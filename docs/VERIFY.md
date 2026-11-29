@@ -68,3 +68,22 @@ Standard teaching stated without a specific citation (worded with "about"; add r
 | 17 | anatomy fontan | Typical Fontan CVP about 10–15 mmHg |
 | 18 | physiology | Normal pressures, CO/CI, SVR, SvO₂ ranges (textbook values) |
 | 19 | anatomy mvr | Mechanical mitral INR goal about 3.0 (2020 ACC/AHA VHD guideline; check exact wording) |
+
+## Phase 3: Pulmonary & critical care
+
+Verified via PubMed on 2026-11-29 (DOI → PMID round-trip), cited in `content/pulm/refs.mjs`: Stanojevic 2022 (PFT interpretation, PMID 34949706), Graham 2017 (DLCO, 28049168), Rusch 2009 (IASLC node map, 19357537), Roberts 2023 (BTS pleural, 37433578), ARDSNet 2000 (10793162), Amato 2015 (driving pressure, 25693014), Matthay 2024 (ARDS definition, 37487152), Light 1972 (4642731), EOLIA 2018 (29791822), LIBERATE 2018 (29787288), NETT 2003 (12759479), AMPLE 2017 (29164255), Michard 2000 (10903232).
+
+Checked against abstracts: ARDSNet 6 mL/kg PBW with plateau ≤ 30 cmH₂O; driving pressure most strongly associated with survival (Amato); pulse pressure variation 13% threshold in ventilated septic patients (Michard). Light 1972 has no PubMed abstract; the three criteria are stated as canonically taught.
+
+Standard teaching stated without a specific citation:
+
+| # | Where | Statement |
+|---|---|---|
+| 20 | physiology | Normal A–a gradient ≈ age/4 + 4 on room air; CO₂ carriage ≈ 70/20/10% |
+| 21 | physiology | Shunt fraction above roughly 30% makes PaO₂ unresponsive to O₂ |
+| 22 | physiology | Acute/chronic respiratory acidosis HCO₃⁻ compensation (1 and 3.5–4 per 10 mmHg) |
+| 23 | anatomy pnx-space | Air–fluid level drop of about 2 cm suggests bronchopleural fistula |
+| 24 | anatomy trach | Tract maturity about one week; cuff pressure about 20–30 cmH₂O |
+| 25 | anatomy nodes | EBUS/EUS station reach (varies by operator and center) |
+| 26 | anatomy ebv | Pneumothorax as the most common serious early complication (LIBERATE cited; rate not stated) |
+| 27 | anatomy pleura | Chylothorax triglycerides > 110 mg/dL; serum–pleural albumin gradient > 1.2 g/dL |

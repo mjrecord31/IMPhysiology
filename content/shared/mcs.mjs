@@ -53,7 +53,7 @@ const BODY = [['mcs-heart', 'organ'], ['mcs-ra', 'venous'], ['mcs-la', 'arterial
   ['mcs-aorta', 'arterial', true], ['mcs-innom', 'arterial'], ['mcs-rsub', 'arterial'], ['mcs-rcar', 'arterial'], ['mcs-lcar', 'arterial'], ['mcs-lsub', 'arterial'], ['mcs-renalR', 'arterial'], ['mcs-renalL', 'arterial'], ['mcs-iliacR', 'arterial', true], ['mcs-iliacL', 'arterial']];
 const bodyLabels = [['Right carotid', 'mcs-rcar', 310, 16], ['Right subclavian', 'mcs-rsub', 240, 52], ['SVC', 'mcs-svc', 318, 100], ['Right atrium', 'mcs-ra', 300, 150], ['IVC', 'mcs-ivc', 334, 300], ['Right iliac / femoral', 'mcs-iliacR', 366, 436],
   ['Left carotid', 'mcs-lcar', 398, 18], ['Left subclavian', 'mcs-lsub', 470, 48], ['Aortic arch', 'mcs-aorta', 420, 62], ['Left ventricle', 'mcs-lv', 396, 176], ['Descending aorta', 'mcs-aorta', 430, 200], ['Renal arteries', 'mcs-renalL', 470, 250], ['Left iliac / femoral', 'mcs-iliacL', 494, 440]];
-const tbl = (access, anticoag, mri, ie) => ({ access, anticoag, mri, ie });
+const tbl = (access, anticoag, mri, ie, imaging = '', follow = '') => ({ access, anticoag, mri, ie, imaging, follow });
 
 export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'mcs', name: 'Temporary MCS' }];
 export const views = [
@@ -61,7 +61,7 @@ export const views = [
     desc: 'Aorta and its major branches, iliac and femoral vessels, and the vena cavae draining into the right atrium.',
     caption: 'Reference for access and mechanical support: femoral arteries and veins, the aortic arch with its three branches, the subclavian and axillary arteries, the internal jugular vein and the cavae. Oxygenated blood leaves the left ventricle through the aortic valve; venous blood returns to the right atrium through the SVC and IVC.',
     indication: 'Reference anatomy for vascular access and temporary mechanical support.',
-    layers: BODY, labels: bodyLabels, table: tbl('Radial or femoral arterial access; IJ or femoral venous access', '—', '—', '—'),
+    layers: BODY, labels: bodyLabels, table: tbl('Radial or femoral arterial access; IJ or femoral venous access', '—', '—', '—', 'CT angiography maps access vessels', '—'),
     impl: { access: ['Femoral arterial puncture should be over the femoral head, below the inguinal ligament: too high risks retroperitoneal bleeding, too low risks pseudoaneurysm', 'Large-bore arterial devices need iliofemoral vessels of adequate size, without severe calcification or tortuosity'],
       imaging: ['CT angiography of the aorta and iliofemoral vessels plans large-bore access'],
       complications: [['No device: baseline anatomy', 'A']], redFlags: ['Back or flank pain with hypotension after femoral access: retroperitoneal hematoma until proven otherwise (CT, surgical/IR consult)'] } }),
@@ -74,7 +74,7 @@ export const views = [
     labels: [['Left subclavian', 'mcs-lsub', 470, 48], ['Balloon tip', 'mcs-iabpBalloon', 430, 86], ['Balloon', 'mcs-iabpBalloon', 430, 160], ['Renal arteries', 'mcs-renalL', 470, 250], ['Femoral catheter', 'mcs-iabpCath', 486, 420], ['Aortic arch', 'mcs-aorta', 372, 62], ['Left ventricle', 'mcs-lv', 360, 186], ['IVC', 'mcs-ivc', 334, 300]],
     effects: [ef('p', 452, 120, 'mcs-iabpBalloon', 'Diastolic augmentation', 'Inflation at the dicrotic notch raises aortic diastolic pressure and coronary perfusion pressure.'), ef('p', 360, 150, 'mcs-lv', 'Afterload reduction', 'Deflation before systole lowers the pressure the LV ejects against: modest rise in stroke volume, lower myocardial O₂ demand.'),
       ef('c', 476, 260, 'mcs-renalL', 'Low balloon', 'A balloon that slips down can cover the renal arteries: falling urine output and rising creatinine.'), ef('c', 486, 392, 'mcs-iliacL', 'Limb ischemia', 'The femoral sheath can obstruct flow: check distal pulses and limb perfusion often.')],
-    table: tbl('Femoral (sometimes axillary for long-term use)', 'Heparin per protocol (some centers omit at 1:1)', 'MR unsafe', 'Not applicable'),
+    table: tbl('Femoral (sometimes axillary for long-term use)', 'Heparin per protocol (some centers omit at 1:1)', 'MR unsafe', 'Not applicable', 'Tip just below the aortic knob on daily CXR', 'Daily position check; wean ratio'),
     impl: { access: ['Femoral artery is occupied: keep the leg straight (femoral placement); use the other side or the radial artery for lines', 'The pump needs a reliable ECG or arterial pressure trigger; tachyarrhythmias and AF degrade timing'],
       imaging: ['Daily CXR: tip about 2–3 cm below the top of the aortic arch, roughly at the level of the carina; too high risks covering the left subclavian or a carotid, too low the renals', 'The radiolucent balloon may show as an air-density sausage in the descending aorta during inflation'],
       complications: [['Limb ischemia, bleeding, vascular injury', 'E'], ['Thrombocytopenia and hemolysis', 'E'], ['Balloon rupture (blood in the helium line) with gas embolism risk', 'A'], ['Malposition: renal or left subclavian compromise', 'A'], ['Aortic dissection on insertion', 'E']],
@@ -88,7 +88,7 @@ export const views = [
     anast: [[372, 180, 'Inlet in the LV', 'port'], [362, 116, 'Outlet above the aortic valve', 'port']],
     labels: [['Outlet (aorta)', 'mcs-impellaOutlet', 360, 116], ['Inlet (LV)', 'mcs-impellaInlet', 372, 182], ['Right femoral access', 'mcs-impellaCath', 366, 436], ['Aortic arch', 'mcs-aorta', 420, 62], ['Left subclavian', 'mcs-lsub', 470, 48], ['Descending aorta', 'mcs-aorta', 430, 260], ['IVC', 'mcs-ivc', 334, 300]],
     effects: [ef('p', 392, 196, 'mcs-lv', 'LV unloading', 'Blood is removed from the LV continuously: LVEDP, wall stress and myocardial O₂ demand fall.'), ef('c', 346, 196, 'mcs-lv', 'Suction and position', 'An inlet against the wall or in an empty ventricle causes suction alarms and hemolysis; position is checked by echo.'), ef('c', 382, 436, 'mcs-iliacR', 'Access bleeding / limb ischemia', 'Large-bore arterial sheath: groin bleeding, limb ischemia, vascular injury.')],
-    table: tbl('Femoral or axillary arterial (large bore)', 'Heparin systemic ± purge solution', 'MR unsafe', 'Not applicable'),
+    table: tbl('Femoral or axillary arterial (large bore)', 'Heparin systemic ± purge solution', 'MR unsafe', 'Not applicable', 'Catheter across the aortic valve; echo for inlet depth', 'Echo position checks; hemolysis labs'),
     impl: { access: ['Large-bore arterial sheath: check distal pulses and limb perfusion; use the opposite limb or radial artery for lines', 'Position is confirmed and adjusted by echo, not by CXR alone'],
       imaging: ['CXR shows the catheter crossing the aortic valve into the LV; echo measures inlet depth below the valve', 'Moving inlet on serial images suggests migration'],
       complications: [['Hemolysis (dark urine, rising LDH and plasma free Hb)', 'E'], ['Access bleeding, limb ischemia', 'E'], ['Device migration into the aorta or deep into the LV', 'A'], ['Aortic or mitral valve injury', 'A'], ['Stroke', 'A']],
@@ -103,7 +103,7 @@ export const views = [
     labels: [['Pump + oxygenator', 'mcs-circuit', 215, 405], ['Drainage cannula', 'mcs-ecmoDrain', 326, 380], ['Cannula tip (IVC–RA)', 'mcs-ecmoDrain', 316, 188], ['Right radial: sample', 'mcs-rsub', 220, 60], ['Mixing zone', 'mcs-mixZone', 410, 60], ['Left ventricle', 'mcs-lv', 400, 180], ['Return cannula', 'mcs-ecmoReturn', 482, 400], ['Descending aorta', 'mcs-aorta', 430, 260]],
     effects: [ef('p', 430, 300, 'mcs-aorta', 'Retrograde flow', 'Oxygenated blood flows up the aorta against LV ejection: high afterload for a weak LV.'), ef('c', 400, 92, 'mcs-mixZone', 'Differential hypoxia', 'Native ejection carries poorly oxygenated blood from injured lungs to the coronaries, brain and right arm; the lower body looks well oxygenated.'),
       ef('c', 378, 170, 'mcs-lv', 'LV distension', 'If the LV cannot open the aortic valve, it distends: pulmonary edema, thrombus. Venting (Impella, IABP, septostomy) may be needed.'), ef('c', 488, 430, 'mcs-iliacL', 'Limb ischemia', 'The return cannula can block flow to the leg; a distal perfusion cannula is often added.')],
-    table: tbl('Femoral vein + femoral artery (or central)', 'Systemic heparin or bivalirudin', 'MR unsafe', 'Not applicable'),
+    table: tbl('Femoral vein + femoral artery (or central)', 'Systemic heparin or bivalirudin', 'MR unsafe', 'Not applicable', 'Drainage tip at IVC–RA junction; LV distension on echo', 'Right-radial gases; daily weaning assessment'),
     impl: { access: ['Draw ABGs and place pulse oximetry on the right arm (radial) to detect differential hypoxia', 'Large-bore cannulas in both groins: check the cannulated leg perfusion and the distal perfusion cannula'],
       imaging: ['CXR or echo: drainage cannula tip at the IVC–RA junction; return cannula in the iliac/femoral artery', 'Echo assesses LV distension and aortic valve opening (pulsatility)'],
       complications: [['Bleeding (anticoagulation, platelet dysfunction, acquired von Willebrand)', 'A'], ['Limb ischemia, compartment syndrome', 'E'], ['LV distension, pulmonary edema, intracardiac thrombus', 'E'], ['Stroke, circuit thrombosis, hemolysis', 'A'], ['Differential hypoxia as native output recovers', 'A']],
@@ -117,7 +117,7 @@ export const views = [
     anast: [[300, 152, 'RA drainage cannula', 'tip'], [356, 92, 'Ascending aortic return cannula', 'tip']],
     labels: [['Pump + oxygenator', 'mcs-circuitC', 176, 130], ['Aortic return cannula', 'mcs-centralReturn', 300, 92], ['RA drainage cannula', 'mcs-centralDrain', 290, 152], ['Aortic arch', 'mcs-aorta', 420, 62], ['Left ventricle', 'mcs-lv', 396, 180], ['Descending aorta', 'mcs-aorta', 430, 260]],
     effects: [ef('p', 380, 80, 'mcs-aorta', 'Antegrade flow', 'Oxygenated blood enters the ascending aorta: coronaries and brain receive circuit blood.'), ef('c', 250, 210, null, 'Bleeding and infection', 'Open or recently closed sternum, coagulopathy after bypass: high bleeding and mediastinitis risk.')],
-    table: tbl('Open chest (RA + ascending aorta)', 'Heparin when bleeding allows', 'MR unsafe', 'Not applicable'),
+    table: tbl('Open chest (RA + ascending aorta)', 'Heparin when bleeding allows', 'MR unsafe', 'Not applicable', 'Mediastinal cannulas; watch mediastinal width', 'Bleeding and tamponade surveillance'),
     impl: { access: ['Peripheral vessels are free for lines; avoid disturbing chest dressings or tubes', 'Any bedside procedure near the sternum needs the cardiac surgery team'],
       imaging: ['CXR shows cannulas entering the mediastinum; widened mediastinum with falling Hb suggests bleeding'],
       complications: [['Mediastinal bleeding and tamponade', 'E'], ['Mediastinitis', 'E'], ['Stroke, circuit thrombosis', 'A'], ['LV distension if the LV does not eject', 'E']],
@@ -131,7 +131,7 @@ export const views = [
     anast: [[366, 128, 'Transseptal cannula tip in the LA', 'tip'], [478, 394, 'Femoral arterial return', 'tip']],
     labels: [['Centrifugal pump', 'mcs-circuit', 215, 405], ['Transseptal cannula', 'mcs-tandemDrain', 330, 300], ['Interatrial septum', 'mcs-septum', 340, 160], ['Tip in left atrium', 'mcs-tandemDrain', 362, 130], ['Left ventricle', 'mcs-lv', 396, 180], ['Arterial return', 'mcs-ecmoReturn', 482, 400]],
     effects: [ef('p', 380, 128, 'mcs-la', 'LA decompression', 'Draining the LA lowers LV preload and pulmonary venous pressure.'), ef('c', 316, 160, 'mcs-ra', 'Cannula migration', 'If the tip falls back into the RA, deoxygenated blood is pumped to the aorta: sudden hypoxemia.')],
-    table: tbl('Femoral vein (transseptal) + femoral artery', 'Systemic heparin', 'MR unsafe', 'Not applicable'),
+    table: tbl('Femoral vein (transseptal) + femoral artery', 'Systemic heparin', 'MR unsafe', 'Not applicable', 'Cannula tip in LA on echo/fluoroscopy', 'Position checks; SpO₂ for migration'),
     impl: { access: ['Both groins occupied; limit leg flexion; avoid femoral lines', 'Iatrogenic ASD remains after removal (usually small)'],
       imaging: ['Echo or fluoroscopy confirms the cannula tip in the LA'],
       complications: [['Cannula migration into the RA (hypoxemia)', 'A'], ['Bleeding, limb ischemia', 'E'], ['Tamponade from transseptal puncture', 'E'], ['Thromboembolism', 'A']],

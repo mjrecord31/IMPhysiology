@@ -64,7 +64,9 @@ Sources (planned, DOIs to verify): 2020 ACC/AHA valvular heart disease guideline
 
 ---
 
-## 3. Pulmonary & critical care (Phase 3)
+## 3. Pulmonary & critical care (Phase 3: built)
+
+**As built:** the A–a gradient is an inline calculator inside the hypoxemia section, and sleep-disordered breathing is folded into control of breathing (10 sections + intro, must-know, sources). Anatomy: 26 pulmonary views + 6 shared MCS views (IABP, Impella, VA-ECMO femoral/central, TandemHeart). Sleeve and segmentectomy are drawn on the RUL and LUL respectively; lobectomy variants for other lobes are described in text rather than drawn separately.
 
 ### Physiology
 | id | Section | Figures | Overlays |

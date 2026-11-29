@@ -429,7 +429,9 @@
     "access": "Radial or femoral arterial access; IJ or femoral venous access",
     "anticoag": "—",
     "mri": "—",
-    "ie": "—"
+    "ie": "—",
+    "imaging": "CT angiography maps access vessels",
+    "follow": "—"
    },
    "indication": "Reference anatomy for vascular access and temporary mechanical support.",
    "implications": {
@@ -666,7 +668,9 @@
     "access": "Femoral (sometimes axillary for long-term use)",
     "anticoag": "Heparin per protocol (some centers omit at 1:1)",
     "mri": "MR unsafe",
-    "ie": "Not applicable"
+    "ie": "Not applicable",
+    "imaging": "Tip just below the aortic knob on daily CXR",
+    "follow": "Daily position check; wean ratio"
    },
    "indication": "Cardiogenic shock (selected), mechanical complications of MI (acute MR, VSD) as a bridge, refractory ischemia, high-risk PCI support.",
    "implications": {
@@ -918,7 +922,9 @@
     "access": "Femoral or axillary arterial (large bore)",
     "anticoag": "Heparin systemic ± purge solution",
     "mri": "MR unsafe",
-    "ie": "Not applicable"
+    "ie": "Not applicable",
+    "imaging": "Catheter across the aortic valve; echo for inlet depth",
+    "follow": "Echo position checks; hemolysis labs"
    },
    "indication": "Cardiogenic shock (LV), high-risk PCI support, LV venting during VA-ECMO.",
    "implications": {
@@ -1199,7 +1205,9 @@
     "access": "Femoral vein + femoral artery (or central)",
     "anticoag": "Systemic heparin or bivalirudin",
     "mri": "MR unsafe",
-    "ie": "Not applicable"
+    "ie": "Not applicable",
+    "imaging": "Drainage tip at IVC–RA junction; LV distension on echo",
+    "follow": "Right-radial gases; daily weaning assessment"
    },
    "indication": "Refractory cardiogenic shock, cardiac arrest (ECPR), massive PE, as a bridge to recovery, durable device or transplant.",
    "implications": {
@@ -1434,7 +1442,9 @@
     "access": "Open chest (RA + ascending aorta)",
     "anticoag": "Heparin when bleeding allows",
     "mri": "MR unsafe",
-    "ie": "Not applicable"
+    "ie": "Not applicable",
+    "imaging": "Mediastinal cannulas; watch mediastinal width",
+    "follow": "Bleeding and tamponade surveillance"
    },
    "indication": "Post-cardiotomy shock, failure to wean from bypass.",
    "implications": {
@@ -1674,7 +1684,9 @@
     "access": "Femoral vein (transseptal) + femoral artery",
     "anticoag": "Systemic heparin",
     "mri": "MR unsafe",
-    "ie": "Not applicable"
+    "ie": "Not applicable",
+    "imaging": "Cannula tip in LA on echo/fluoroscopy",
+    "follow": "Position checks; SpO₂ for migration"
    },
    "indication": "Cardiogenic shock, high-risk PCI (selected centers).",
    "implications": {

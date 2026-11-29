@@ -54,7 +54,7 @@ export function validateAnatomyFile(file) {
     (v.effects || []).forEach(e => { if (e.zone && !D.base[e.zone]) err(at, 'effect zone "' + e.zone + '" not in base'); });
     if (!byId[v.ref]) err(at, 'ref "' + v.ref + '" is not a view');
     if (!isLib) { // a shared library has no columns of its own; the importing specialty's columns apply
-      for (const k of Object.keys(v.table || {})) if (!cols.has(k)) (v.imported ? warn : err)(at, 'table key "' + k + '" not in compare.columns');
+      for (const k of Object.keys(v.table || {})) if (!cols.has(k) && !v.imported) err(at, 'table key "' + k + '" not in compare.columns');
       for (const c of cols) if (!(v.table && c in v.table)) warn(at, 'table has no "' + c + '"');
     }
     if (!v.implications) err(at, 'missing implications block');

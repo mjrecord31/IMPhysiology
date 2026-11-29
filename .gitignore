@@ -3,3 +3,4 @@ dist-inline/
 dist/
 node_modules/
 qa/screenshots/*
+share/
