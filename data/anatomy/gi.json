@@ -1591,7 +1591,25 @@
      "text": "Bile acids form micelles needed for fat and vitamin A, D, E, K absorption."
     }
    ],
-   "indication": "Reference anatomy for comparison; no operation."
+   "indication": "Reference anatomy for comparison; no operation.",
+   "implications": {
+    "access": [
+     "Standard EGD and side-viewing duodenoscope (ERCP) reach every structure shown",
+     "Blind NG or OG tube placement is acceptable; confirm the tip below the diaphragm on X-ray before first use"
+    ],
+    "imaging": [
+     "Use this as the template when reading post-surgical CT: stomach, duodenal C-loop around the pancreatic head, ligament of Treitz to the left of the spine"
+    ],
+    "complications": [
+     {
+      "text": "None from surgery; this view is the comparison baseline",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Any history of foregut surgery changes this map: check the operative note before ordering ERCP, PEG or a nasogastric tube"
+    ]
+   }
   },
   {
    "id": "normal-lower",
@@ -1766,7 +1784,25 @@
      "text": "Stores stool; rectal sensation and the anal sphincters provide continence."
     }
    ],
-   "indication": "Reference anatomy for the small bowel and colorectal views; no operation."
+   "indication": "Reference anatomy for the small bowel and colorectal views; no operation.",
+   "implications": {
+    "access": [
+     "Colonoscopy reaches the terminal ileum through the ileocecal valve",
+     "Rectal tubes, enemas and suppositories act only on the distal colon"
+    ],
+    "imaging": [
+     "The ileocecal valve sits in the right lower quadrant; the cecum is the widest, thinnest part of the colon and the usual site of perforation in distal obstruction or pseudo-obstruction"
+    ],
+    "complications": [
+     {
+      "text": "None from surgery; this view is the comparison baseline",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Cecal diameter on X-ray rising on serial films in large-bowel obstruction or pseudo-obstruction: involve surgery early"
+    ]
+   }
   },
   {
    "id": "normal-portal",
@@ -1966,7 +2002,25 @@
      "text": "Drains spleen and pancreas; in portal hypertension, short gastric and left gastric veins become varices."
     }
    ],
-   "indication": "Reference venous anatomy for the hepatic and portal views; no operation."
+   "indication": "Reference venous anatomy for the hepatic and portal views; no operation.",
+   "implications": {
+    "access": [
+     "TIPS goes from a hepatic vein to a portal branch; transjugular liver biopsy and HVPG use the same jugular-to-hepatic-vein route",
+     "Paracentesis targets the flank or infraumbilical midline lateral to the rectus sheath (inferior epigastric vessels)"
+    ],
+    "imaging": [
+     "Doppler ultrasound: hepatopetal (toward the liver) portal flow is normal; reversed (hepatofugal) flow suggests significant portal hypertension"
+    ],
+    "complications": [
+     {
+      "text": "None from surgery; this view is the comparison baseline",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "New ascites, variceal bleeding or encephalopathy in known liver disease: look for portal vein thrombosis on Doppler or contrast CT"
+    ]
+   }
   },
   {
    "id": "rouxhj",
@@ -2177,7 +2231,42 @@
      "text": "Mesenteric defects can cause internal hernia or limb obstruction; an obstructed biliary limb presents with cholangitis."
     }
    ],
-   "indication": "Bile duct injury (often after cholecystectomy), benign biliary stricture, choledochal cyst excision, or bile duct resection for tumor; also biliary bypass for unresectable distal obstruction."
+   "indication": "Bile duct injury (often after cholecystectomy), benign biliary stricture, choledochal cyst excision, or bile duct resection for tumor; also biliary bypass for unresectable distal obstruction.",
+   "implications": {
+    "access": [
+     "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot",
+     "The native papilla still drains the pancreatic duct and is reachable by standard ERCP"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Intrahepatic duct dilation with a stricture at the HJ on MRCP"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak at the HJ",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "HJ stricture and intrahepatic stones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Reflux cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access",
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "Indication (bile duct injury, stricture, cyst) and date"
+    ]
+   }
   },
   {
    "id": "whipple",
@@ -2446,7 +2535,55 @@
      "text": "Late (post-pancreatectomy) bleeding from a GDA-stump pseudoaneurysm; a sentinel bleed needs urgent CTA."
     }
    ],
-   "indication": "Pancreatic head adenocarcinoma, distal cholangiocarcinoma, ampullary or duodenal cancer, neuroendocrine tumors and cystic neoplasms (IPMN) of the head; occasionally severe head-dominant chronic pancreatitis or trauma."
+   "indication": "Pancreatic head adenocarcinoma, distal cholangiocarcinoma, ampullary or duodenal cancer, neuroendocrine tumors and cystic neoplasms (IPMN) of the head; occasionally severe head-dominant chronic pancreatitis or trauma.",
+   "implications": {
+    "access": [
+     "No papilla: the HJ and PJ are reached only by enteroscopy-assisted ERCP or PTC; EGD reaches the GJ",
+     "Blind NG placement is usually acceptable after the early postoperative period; discuss before placing through a fresh GJ"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Fluid near the PJ in the first weeks may be a postoperative pancreatic fistula; drain amylase helps define it"
+    ],
+    "complications": [
+     {
+      "text": "Postoperative pancreatic fistula at the PJ",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Delayed gastric emptying",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Postpancreatectomy hemorrhage, early or delayed (pseudoaneurysm)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "HJ stricture with cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Afferent loop syndrome",
+      "timing": "any time"
+     },
+     {
+      "text": "Exocrine insufficiency (steatorrhea, weight loss, fat-soluble vitamin deficiency) and new or worse diabetes",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "A small \"sentinel\" GI or drain bleed days to weeks after pancreatic surgery can precede massive hemorrhage from a pseudoaneurysm (often the gastroduodenal artery stump): urgent CT angiography and IR, not just endoscopy",
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access"
+    ],
+    "tellConsultant": [
+     "Pathology (cancer vs other), date of surgery and whether drains are still in",
+     "Most patients need pancreatic enzyme replacement taken with meals"
+    ]
+   }
   },
   {
    "id": "pppd",
@@ -2720,7 +2857,48 @@
      "text": "Late bleeding from a pseudoaneurysm (GDA stump)."
     }
    ],
-   "indication": "Same indications as the classic Whipple (periampullary and pancreatic head tumors) when the pylorus and proximal duodenum can be safely kept; chosen to reduce dumping and preserve the gastric reservoir."
+   "indication": "Same indications as the classic Whipple (periampullary and pancreatic head tumors) when the pylorus and proximal duodenum can be safely kept; chosen to reduce dumping and preserve the gastric reservoir.",
+   "implications": {
+    "access": [
+     "No papilla: enteroscopy-assisted ERCP or PTC for the HJ and PJ; EGD reaches the duodenojejunostomy"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection"
+    ],
+    "complications": [
+     {
+      "text": "Pancreatic fistula",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Delayed gastric emptying (more common than after the classic Whipple in some series)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Postpancreatectomy hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Marginal ulcer at the duodenojejunostomy",
+      "timing": "any time"
+     },
+     {
+      "text": "HJ stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Exocrine insufficiency (steatorrhea, weight loss, fat-soluble vitamin deficiency) and new or worse diabetes",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "A small \"sentinel\" GI or drain bleed days to weeks after pancreatic surgery can precede massive hemorrhage from a pseudoaneurysm (often the gastroduodenal artery stump): urgent CT angiography and IR, not just endoscopy",
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access"
+    ],
+    "tellConsultant": [
+     "Enzyme replacement with meals; screen for diabetes"
+    ]
+   }
   },
   {
    "id": "rygb",
@@ -2997,7 +3175,49 @@
      "text": "Rapid weight loss causes gallstones; CBD stones are hard to reach endoscopically."
     }
    ],
-   "indication": "Obesity (BMI ≥35, or ≥30 with metabolic disease per 2022 ASMBS/IFSO criteria), especially with GERD, type 2 diabetes or Barrett's; also revision after failed sleeve or band."
+   "indication": "Obesity (BMI ≥35, or ≥30 with metabolic disease per 2022 ASMBS/IFSO criteria), especially with GERD, type 2 diabetes or Barrett's; also revision after failed sleeve or band.",
+   "implications": {
+    "access": [
+     "EGD reaches only the pouch, Roux limb and jejunojejunostomy; the excluded stomach, duodenum and papilla need EDGE, laparoscopy-assisted ERCP or enteroscopy",
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon",
+     "Upper GI bleeding with a normal pouch on EGD can come from the excluded stomach or duodenum, which a standard scope cannot see"
+    ],
+    "imaging": [
+     "CT: look for a swirl of mesenteric vessels or a mushroom-shaped small-bowel cluster (internal hernia) and for a dilated excluded stomach (distal obstruction)",
+     "Upper GI series with water-soluble contrast shows the pouch and GJ but not the excluded stomach"
+    ],
+    "complications": [
+     {
+      "text": "Leak at the GJ or staple line",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stricture at the GJ: progressive vomiting of solids",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Iron, B12, folate, calcium/vitamin D, thiamine and copper deficiency; late dumping and post-bypass hypoglycemia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Persistent tachycardia (for example over 120/min) after bariatric surgery can be the only sign of a leak",
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT",
+     "Vomiting patient: give thiamine before glucose-containing fluids"
+    ],
+    "tellConsultant": [
+     "Date and type of bypass, limb lengths if known, any marginal ulcer history",
+     "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
+    ]
+   }
   },
   {
    "id": "b1",
@@ -3203,7 +3423,43 @@
      "text": "Less than after Billroth II."
     }
    ],
-   "indication": "Distal gastric cancer or benign antral/pyloric disease (refractory or complicated peptic ulcer, gastric outlet obstruction) when the duodenum can reach the remnant without tension."
+   "indication": "Distal gastric cancer or benign antral/pyloric disease (refractory or complicated peptic ulcer, gastric outlet obstruction) when the duodenum can reach the remnant without tension.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP through the gastroduodenostomy; the papilla is in its usual position"
+    ],
+    "imaging": [
+     "Short gastric remnant joined directly to the duodenum; bile in the remnant is common and expected"
+    ],
+    "complications": [
+     {
+      "text": "Leak at the gastroduodenostomy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dumping and postprandial hypoglycemia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bile reflux gastritis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Iron and B12 deficiency, bone loss",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Gastric remnant cancer",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New dyspepsia, anemia or weight loss years after gastrectomy: EGD to look for remnant cancer"
+    ],
+    "tellConsultant": [
+     "Indication for the original operation (ulcer vs cancer) and pathology if available"
+    ]
+   }
   },
   {
    "id": "b2",
@@ -3472,7 +3728,46 @@
      "text": "Afferent-limb ERCP has a higher perforation risk; the papilla is seen upside down."
     }
    ],
-   "indication": "Distal gastrectomy for cancer or complicated peptic ulcer disease when a gastroduodenal anastomosis isn't feasible (scarred or short duodenum); now largely replaced by Roux-en-Y."
+   "indication": "Distal gastrectomy for cancer or complicated peptic ulcer disease when a gastroduodenal anastomosis isn't feasible (scarred or short duodenum); now largely replaced by Roux-en-Y.",
+   "implications": {
+    "access": [
+     "EGD reaches the remnant and GJ; ERCP must go up the afferent limb and meets the papilla upside down, with a higher perforation risk (forward-viewing scope or enteroscope often used)",
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon"
+    ],
+    "imaging": [
+     "A dilated, fluid-filled afferent limb beside the pancreas on CT suggests afferent loop syndrome",
+     "The closed duodenal stump lies near the pancreatic head"
+    ],
+    "complications": [
+     {
+      "text": "Duodenal stump blowout",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Afferent loop syndrome: postprandial pain, bilious vomiting, raised bilirubin or lipase",
+      "timing": "any time"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "Dumping, iron and B12 deficiency, bone loss",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stump cancer at the GJ",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Right upper quadrant pain after surgery with jaundice or pancreatitis and a dilated afferent limb: afferent loop obstruction, surgical emergency",
+     "Sudden severe pain in the first week: duodenal stump leak"
+    ],
+    "tellConsultant": [
+     "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
+    ]
+   }
   },
   {
    "id": "tg",
@@ -3733,7 +4028,50 @@
      "text": "Mesenteric defects → closed-loop obstruction."
     }
    ],
-   "indication": "Proximal, diffuse or signet-ring gastric cancer; hereditary diffuse gastric cancer (CDH1) prophylaxis; large proximal GIST or lymphoma not suitable for partial resection."
+   "indication": "Proximal, diffuse or signet-ring gastric cancer; hereditary diffuse gastric cancer (CDH1) prophylaxis; large proximal GIST or lymphoma not suitable for partial resection.",
+   "implications": {
+    "access": [
+     "EGD reaches the esophagojejunostomy and Roux limb only; the papilla is in the biliopancreatic limb (enteroscopy, laparoscopy-assisted ERCP or PTC)",
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon"
+    ],
+    "imaging": [
+     "No stomach on CT; the Roux limb lies in the left upper quadrant at the hiatus",
+     "Duodenal stump near the pancreatic head"
+    ],
+    "complications": [
+     {
+      "text": "Esophagojejunostomy leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Duodenal stump leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "EJ stricture: dysphagia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Lifelong B12 deficiency (no intrinsic factor), iron deficiency, dumping, weight loss",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bile reflux esophagitis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review",
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "B12 replacement must be parenteral or high-dose oral for life"
+    ]
+   }
   },
   {
    "id": "sleeve",
@@ -3941,7 +4279,46 @@
      "text": "From rapid weight loss."
     }
    ],
-   "indication": "Obesity meeting bariatric criteria; the most common bariatric operation, often chosen for simplicity, no bypass, preserved endoscopic access, or as the first stage before duodenal switch."
+   "indication": "Obesity meeting bariatric criteria; the most common bariatric operation, often chosen for simplicity, no bypass, preserved endoscopic access, or as the first stage before duodenal switch.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; the papilla is untouched",
+     "Blind NG placement is usually avoided in the early postoperative period"
+    ],
+    "imaging": [
+     "A leak is classically at the top of the staple line near the angle of His; CT with oral contrast or an upper GI series",
+     "A twisted or stenotic sleeve shows a narrowed mid-body segment on contrast study"
+    ],
+    "complications": [
+     {
+      "text": "Staple-line leak, usually proximal",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding from the staple line",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stenosis or twist: dysphagia, regurgitation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "New or worse reflux, esophagitis and Barrett's",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Gallstones during rapid weight loss",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Tachycardia, fever or left shoulder pain in the first weeks: leak until proven otherwise",
+     "Persistent vomiting with dehydration: thiamine, IV fluids and early bariatric review"
+    ],
+    "tellConsultant": [
+     "Reflux symptoms and any prior EGD (Barrett's screening is often recommended after sleeve)"
+    ]
+   }
   },
   {
    "id": "ds",
@@ -4219,7 +4596,43 @@
      "text": "Mesenteric defects → obstruction."
     }
    ],
-   "indication": "Severe obesity (often BMI ≥50) or poorly controlled type 2 diabetes where maximal weight loss is needed; also revision after inadequate response to a sleeve (SADI-S as a simpler single-anastomosis version)."
+   "indication": "Severe obesity (often BMI ≥50) or poorly controlled type 2 diabetes where maximal weight loss is needed; also revision after inadequate response to a sleeve (SADI-S as a simpler single-anastomosis version).",
+   "implications": {
+    "access": [
+     "EGD reaches the sleeve, duodenoileostomy and alimentary limb; the papilla sits in the long biliopancreatic limb and usually needs laparoscopy-assisted ERCP or PTC"
+    ],
+    "imaging": [
+     "CT: the duodenal stump and closed distal duodenum near the pancreatic head can mimic a collection early after surgery"
+    ],
+    "complications": [
+     {
+      "text": "Leak at the sleeve or duodenoileostomy; duodenal stump leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Protein-calorie malnutrition, fat-soluble vitamin (A, D, E, K) deficiency and metabolic bone disease: more severe than after RYGB",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Calcium oxalate kidney stones (enteric hyperoxaluria)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Diarrhea and steatorrhea",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Edema with low albumin, night blindness or bleeding with a high INR: malabsorption beyond what supplements cover; refer back to the bariatric program"
+    ],
+    "tellConsultant": [
+     "Lifelong labs: vitamins A, D, E, K, B12, iron studies, zinc, copper, PTH, albumin"
+    ]
+   }
   },
   {
    "id": "esoph",
@@ -4446,7 +4859,47 @@
      "text": "Gastric outlet delay at the pylorus (dilation, botox, pyloroplasty)."
     }
    ],
-   "indication": "Esophageal cancer (adenocarcinoma or squamous), high-grade dysplasia not suitable for endoscopic therapy, end-stage achalasia, or severe benign stricture/caustic injury."
+   "indication": "Esophageal cancer (adenocarcinoma or squamous), high-grade dysplasia not suitable for endoscopic therapy, end-stage achalasia, or severe benign stricture/caustic injury.",
+   "implications": {
+    "access": [
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon",
+     "EGD and ERCP through the conduit are usually possible; the pylorus is often widened (pyloroplasty or pyloromyotomy)",
+     "No LES and the conduit sits in the chest: keep the head of the bed at 30–45° and avoid lying flat after meals"
+    ],
+    "imaging": [
+     "The gastric conduit in the posterior mediastinum or retrosternal space can mimic a mass or hiatal hernia on CXR, with an air-fluid level",
+     "Pleural effusion with milky fluid after surgery: test for chyle (triglycerides)"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak (neck: wound infection; chest: sepsis, empyema)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Conduit ischemia or necrosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Chyle leak; recurrent laryngeal nerve palsy with aspiration",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic stricture: dysphagia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Aspiration, reflux, dumping and delayed conduit emptying",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, new atrial fibrillation or respiratory deterioration in the first two weeks: anastomotic leak or conduit necrosis until proven otherwise",
+     "Hoarse voice or coughing with liquids: recurrent laryngeal nerve injury, keep NPO until swallow assessment"
+    ],
+    "tellConsultant": [
+     "Location of the anastomosis (neck vs chest) and the route of the conduit"
+    ]
+   }
   },
   {
    "id": "ltd2d",
@@ -4652,7 +5105,47 @@
      "text": "Biliary casts, sludge and stones."
     }
    ],
-   "indication": "End-stage liver disease, acute liver failure or HCC within criteria; duct-to-duct is the default biliary reconstruction when recipient and donor ducts are healthy and match in size."
+   "indication": "End-stage liver disease, acute liver failure or HCC within criteria; duct-to-duct is the default biliary reconstruction when recipient and donor ducts are healthy and match in size.",
+   "implications": {
+    "access": [
+     "Standard ERCP reaches the duct-to-duct anastomosis through the native papilla (the usual way to treat strictures and leaks)",
+     "Doppler ultrasound is the first test for the hepatic artery"
+    ],
+    "imaging": [
+     "Hepatic artery thrombosis on Doppler (absent arterial flow) threatens the bile ducts",
+     "A narrowing at the duct-to-duct anastomosis is common on MRCP; diffuse irregular intrahepatic strictures suggest ischemic (non-anastomotic) injury"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hepatic artery thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Non-anastomotic (ischemic) strictures, casts and stones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Rejection and recurrent disease",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising liver tests in a recent transplant: Doppler ultrasound the same day, then the transplant team",
+     "Fever or new jaundice on immunosuppression: cholangitis or infection, early cultures and imaging"
+    ],
+    "tellConsultant": [
+     "Transplant center contact, immunosuppressants and levels",
+     "Check drug interactions with tacrolimus or cyclosporine (azoles, macrolides, some antiepileptics)"
+    ]
+   }
   },
   {
    "id": "ltroux",
@@ -4871,7 +5364,45 @@
      "text": "At the JJ mesenteric defect."
     }
    ],
-   "indication": "Liver transplant when the recipient duct is diseased or unusable: PSC, biliary atresia, prior biliary surgery, major size mismatch, retransplant, or many pediatric and split grafts."
+   "indication": "Liver transplant when the recipient duct is diseased or unusable: PSC, biliary atresia, prior biliary surgery, major size mismatch, retransplant, or many pediatric and split grafts.",
+   "implications": {
+    "access": [
+     "The biliary anastomosis is on a Roux limb: enteroscopy-assisted ERCP or PTC; the papilla drains only the pancreas"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Doppler for the hepatic artery as after any liver transplant"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak at the HJ",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hepatic artery thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "HJ stricture and cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Non-anastomotic strictures (and recurrent PSC if that was the indication)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising liver tests: Doppler ultrasound and transplant team",
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access"
+    ],
+    "tellConsultant": [
+     "Transplant center contact and immunosuppression; check drug interactions"
+    ]
+   }
   },
   {
    "id": "oagb",
@@ -5108,7 +5639,43 @@
      "text": "Petersen's space hernia."
     }
    ],
-   "indication": "Obesity meeting bariatric criteria, often with diabetes; chosen as a simpler single-anastomosis bypass, or for revision after sleeve; avoided with significant reflux."
+   "indication": "Obesity meeting bariatric criteria, often with diabetes; chosen as a simpler single-anastomosis bypass, or for revision after sleeve; avoided with significant reflux.",
+   "implications": {
+    "access": [
+     "EGD reaches the pouch and both limbs at the single GJ; the papilla is in the long biliopancreatic limb (EDGE, laparoscopy-assisted ERCP or enteroscopy)"
+    ],
+    "imaging": [
+     "A single loop on CT, without a jejunojejunostomy; bile in the pouch on contrast study suggests bile reflux"
+    ],
+    "complications": [
+     {
+      "text": "Leak at the GJ",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bile reflux gastritis and esophagitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Protein and micronutrient deficiency (long biliopancreatic limb)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Bilious vomiting or bile-stained esophagitis that does not settle with medical therapy: refer for revision to Roux-en-Y"
+    ],
+    "tellConsultant": [
+     "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
+    ]
+   }
   },
   {
    "id": "revision",
@@ -5366,7 +5933,44 @@
      "text": "Mesenteric defects → obstruction."
     }
    ],
-   "indication": "Failed primary bariatric surgery: refractory GERD or Barrett's after sleeve, inadequate weight loss or regain, band complications (slippage, erosion, intolerance), or sleeve stricture/leak."
+   "indication": "Failed primary bariatric surgery: refractory GERD or Barrett's after sleeve, inadequate weight loss or regain, band complications (slippage, erosion, intolerance), or sleeve stricture/leak.",
+   "implications": {
+    "access": [
+     "As for RYGB: the excluded remnant (old sleeve) and papilla are not reachable with a standard scope"
+    ],
+    "imaging": [
+     "Expect more staple lines and adhesions than after a primary bypass; leaks can come from old or new staple lines"
+    ],
+    "complications": [
+     {
+      "text": "Leak, with a higher rate than after primary bypass",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Dilation of the excluded sleeve if distal obstruction develops",
+      "timing": "any time"
+     },
+     {
+      "text": "Micronutrient deficiencies as after RYGB",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT",
+     "Upper abdominal pain with hiccups or a distended remnant on CT: excluded-stomach obstruction needs decompression"
+    ],
+    "tellConsultant": [
+     "Sequence and dates of all previous bariatric operations"
+    ]
+   }
   },
   {
    "id": "lagb",
@@ -5605,7 +6209,42 @@
      "text": "Port infection, flipping, tubing leak or disconnection."
     }
    ],
-   "indication": "Obesity meeting bariatric criteria (historically); now rarely placed because of high long-term reoperation rates, but still seen in patients treated in the 2000s–2010s."
+   "indication": "Obesity meeting bariatric criteria (historically); now rarely placed because of high long-term reoperation rates, but still seen in patients treated in the 2000s–2010s.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP pass through the band if it is deflated; the bariatric team adjusts or empties the band through the subcutaneous port",
+     "Do not puncture the port for anything else; it needs a non-coring needle"
+    ],
+    "imaging": [
+     "Plain X-ray or contrast study: the band normally lies obliquely, pointing toward the left shoulder; a phi angle above about 58°, an \"O\"-shaped band, or an air-fluid level above the band suggests slippage",
+     "The port and tubing are visible on X-ray and CT"
+    ],
+    "complications": [
+     {
+      "text": "Slippage or pouch prolapse: acute dysphagia, vomiting, inability to swallow saliva",
+      "timing": "any time"
+     },
+     {
+      "text": "Band erosion into the stomach: loss of restriction, port-site infection",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Esophageal dilation, pseudoachalasia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Port flip, tubing disconnection or leak",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Cannot swallow saliva, or pain with vomiting: urgent band deflation and bariatric surgery review (slippage can strangulate the stomach)",
+     "Port-site infection late after placement suggests band erosion"
+    ],
+    "tellConsultant": [
+     "Last adjustment date and volume in the band"
+    ]
+   }
   },
   {
    "id": "vbg",
@@ -5826,7 +6465,39 @@
      "text": "Reflux esophagitis."
     }
    ],
-   "indication": "Obesity (historical, 1980s–1990s); no longer performed because of poor long-term weight loss and complications, but seen in older patients and often revised to RYGB."
+   "indication": "Obesity (historical, 1980s–1990s); no longer performed because of poor long-term weight loss and complications, but seen in older patients and often revised to RYGB.",
+   "implications": {
+    "access": [
+     "EGD reaches the pouch and through the banded outlet if it is wide enough; standard ERCP beyond it is usually possible but the outlet may need dilation"
+    ],
+    "imaging": [
+     "Contrast study shows a vertical pouch with a narrow banded outlet; staple-line disruption appears as contrast filling the main stomach directly"
+    ],
+    "complications": [
+     {
+      "text": "Outlet stenosis: vomiting, food intolerance",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Staple-line disruption with weight regain",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Band or mesh erosion",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Severe reflux and esophagitis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Persistent vomiting with weight loss in a patient with a historical VBG: outlet stenosis or erosion, refer for revision (usually to RYGB)"
+    ],
+    "tellConsultant": [
+     "Most patients with VBG were operated on decades ago; obtain old records if possible"
+    ]
+   }
   },
   {
    "id": "esg",
@@ -6014,7 +6685,35 @@
      "text": "Perigastric leak or collection, bleeding."
     }
    ],
-   "indication": "Obesity (often BMI 30–40) in patients who want or need a less invasive, non-surgical option, or who are not surgical candidates; FDA-authorized endoscopic suturing."
+   "indication": "Obesity (often BMI 30–40) in patients who want or need a less invasive, non-surgical option, or who are not surgical candidates; FDA-authorized endoscopic suturing.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; sutures may narrow the gastric lumen and limit maneuvering"
+    ],
+    "imaging": [
+     "CT shows a smaller, tubular stomach without staple lines; suture material is not visible"
+    ],
+    "complications": [
+     {
+      "text": "Pain, nausea and vomiting in the first days",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Rare: bleeding, perigastric collection or leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Suture loosening with weight regain",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with severe abdominal pain after ESG: CT for perigastric collection or leak"
+    ],
+    "tellConsultant": [
+     "ESG is an endoscopic procedure; the endoscopy team, not a surgeon, usually manages early problems"
+    ]
+   }
   },
   {
    "id": "dgry",
@@ -6292,7 +6991,43 @@
      "text": "Mesenteric defects."
     }
    ],
-   "indication": "Distal gastric cancer or complicated benign disease; Roux-en-Y preferred over Billroth II to prevent bile reflux, or when the duodenum can't reach the remnant."
+   "indication": "Distal gastric cancer or complicated benign disease; Roux-en-Y preferred over Billroth II to prevent bile reflux, or when the duodenum can't reach the remnant.",
+   "implications": {
+    "access": [
+     "EGD reaches the remnant, GJ and Roux limb; papilla in the biliopancreatic limb (enteroscopy or laparoscopy-assisted ERCP)"
+    ],
+    "imaging": [
+     "Gastric remnant draining into a Roux limb; closed duodenal stump near the pancreatic head"
+    ],
+    "complications": [
+     {
+      "text": "Duodenal stump leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Roux stasis syndrome: postprandial fullness, vomiting, slow emptying",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Marginal ulcer at the gastrojejunal anastomosis (NSAIDs, smoking, H. pylori, ischemia): pain, bleeding, perforation",
+      "timing": "any time"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Iron and B12 deficiency, bone loss",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
+    ]
+   }
   },
   {
    "id": "proxg",
@@ -6551,7 +7286,43 @@
      "text": "Mesenteric defects."
     }
    ],
-   "indication": "Early cancer of the upper third of the stomach or gastroesophageal junction (especially in East Asian practice), allowing the distal stomach to be kept."
+   "indication": "Early cancer of the upper third of the stomach or gastroesophageal junction (especially in East Asian practice), allowing the distal stomach to be kept.",
+   "implications": {
+    "access": [
+     "EGD reaches the Roux limb and, through the side-to-side jejunogastrostomy, the distal stomach; ERCP to the native papilla may be possible through the distal stomach but is difficult"
+    ],
+    "imaging": [
+     "Two food routes on contrast study: directly down the Roux limb, and through the distal stomach and duodenum"
+    ],
+    "complications": [
+     {
+      "text": "EJ leak or stricture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Reflux esophagitis (no LES)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stasis in the distal stomach remnant",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "B12 and iron deficiency",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "Pathology and surveillance plan for the gastric remnant"
+    ]
+   }
   },
   {
    "id": "pgwhipple",
@@ -6799,7 +7570,45 @@
      "text": "Pancreatic duct stenosis at the PG → pancreatitis, worse exocrine function."
     }
    ],
-   "indication": "Same tumors as a Whipple; pancreaticogastrostomy chosen by some surgeons (especially with a soft gland or small duct) as an alternative to PJ, with endoscopic access to the pancreatic anastomosis."
+   "indication": "Same tumors as a Whipple; pancreaticogastrostomy chosen by some surgeons (especially with a soft gland or small duct) as an alternative to PJ, with endoscopic access to the pancreatic anastomosis.",
+   "implications": {
+    "access": [
+     "The pancreatic remnant opens into the posterior stomach and can be seen (and sometimes cannulated) with an endoscope; the HJ still needs enteroscopy or PTC"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Pancreatic remnant indenting the posterior gastric wall can look like a gastric mass on CT"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding from the pancreaticogastrostomy into the stomach",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "PG leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Delayed gastric emptying",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "PG stenosis with recurrent pancreatitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Exocrine insufficiency (steatorrhea, weight loss, fat-soluble vitamin deficiency) and new or worse diabetes",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hematemesis in the first weeks: PG bleeding or pseudoaneurysm; EGD and early CT angiography",
+     "A small \"sentinel\" GI or drain bleed days to weeks after pancreatic surgery can precede massive hemorrhage from a pseudoaneurysm (often the gastroduodenal artery stump): urgent CT angiography and IR, not just endoscopy"
+    ],
+    "tellConsultant": [
+     "That the reconstruction is a pancreaticogastrostomy (changes where endoscopists look)"
+    ]
+   }
   },
   {
    "id": "tpiat",
@@ -7028,7 +7837,49 @@
      "text": "Common early."
     }
    ],
-   "indication": "Intractable painful chronic pancreatitis or recurrent acute pancreatitis (often hereditary, e.g., PRSS1, SPINK1, CFTR) failing medical and endoscopic therapy, with the aim of preserving insulin production."
+   "indication": "Intractable painful chronic pancreatitis or recurrent acute pancreatitis (often hereditary, e.g., PRSS1, SPINK1, CFTR) failing medical and endoscopic therapy, with the aim of preserving insulin production.",
+   "implications": {
+    "access": [
+     "No pancreas, duodenum or spleen; the HJ is reached by enteroscopy or PTC"
+    ],
+    "imaging": [
+     "No pancreas or spleen on CT; islets are not visible",
+     "Doppler ultrasound of the portal vein is used early because islets are infused into it"
+    ],
+    "complications": [
+     {
+      "text": "Portal vein thrombosis after islet infusion",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding and anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Brittle diabetes: insulin deficiency without glucagon, with severe hypoglycemia risk",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Complete exocrine insufficiency",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Overwhelming post-splenectomy infection",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Chronic pain may persist despite surgery",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hypoglycemia with poor awareness: these patients lack glucagon reserve; glucagon kits and a diabetes plan are essential",
+     "No spleen: pneumococcal, meningococcal and Hib vaccination, and an emergency plan for fever (treat as possible overwhelming post-splenectomy infection)"
+    ],
+    "tellConsultant": [
+     "Islet function (insulin requirement, C-peptide) and the endocrine team contact"
+    ]
+   }
   },
   {
    "id": "distpanc",
@@ -7245,7 +8096,44 @@
      "text": "Late bleeding from a splenic-artery-stump pseudoaneurysm."
     }
    ],
-   "indication": "Tumors of the pancreatic body or tail (adenocarcinoma, neuroendocrine tumors, mucinous cystic neoplasms, IPMN), trauma to the body/tail, or localized chronic pancreatitis; splenectomy for oncologic clearance or splenic involvement."
+   "indication": "Tumors of the pancreatic body or tail (adenocarcinoma, neuroendocrine tumors, mucinous cystic neoplasms, IPMN), trauma to the body/tail, or localized chronic pancreatitis; splenectomy for oncologic clearance or splenic involvement.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; the papilla and pancreatic head are intact"
+    ],
+    "imaging": [
+     "Fluid at the pancreatic stump in the first weeks may be a pancreatic fistula; a stable small collection is common"
+    ],
+    "complications": [
+     {
+      "text": "Pancreatic fistula from the stump (the most common complication)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-splenectomy thrombocytosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "New diabetes",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Overwhelming post-splenectomy infection",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "No spleen: pneumococcal, meningococcal and Hib vaccination, and an emergency plan for fever (treat as possible overwhelming post-splenectomy infection)",
+     "Fever with a growing collection at the stump: CT and drainage (often endoscopic or IR)"
+    ],
+    "tellConsultant": [
+     "Whether the spleen was removed and vaccines given"
+    ]
+   }
   },
   {
    "id": "cpdrain",
@@ -7523,7 +8411,47 @@
      "text": "At the JJ mesenteric defect."
     }
    ],
-   "indication": "Painful chronic pancreatitis with a dilated main duct (Puestow), an inflammatory head mass (Frey, Beger), or complications such as duct stones, biliary or duodenal obstruction after failed endoscopic therapy."
+   "indication": "Painful chronic pancreatitis with a dilated main duct (Puestow), an inflammatory head mass (Frey, Beger), or complications such as duct stones, biliary or duodenal obstruction after failed endoscopic therapy.",
+   "implications": {
+    "access": [
+     "The native papilla is intact for ERCP; the opened duct drains into a Roux limb that a standard scope cannot reach"
+    ],
+    "imaging": [
+     "The Roux limb overlies the pancreas along its length; calcifications of chronic pancreatitis persist"
+    ],
+    "complications": [
+     {
+      "text": "PJ leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent pain from untreated head disease",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Biliary stricture from head fibrosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Pancreatic cancer risk of chronic pancreatitis persists",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Exocrine insufficiency (steatorrhea, weight loss, fat-soluble vitamin deficiency) and new or worse diabetes",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New jaundice, weight loss or a head mass: biliary stricture or cancer; imaging and HPB review"
+    ],
+    "tellConsultant": [
+     "Which operation (Puestow, Frey or Beger) and enzyme and diabetes status"
+    ]
+   }
   },
   {
    "id": "central",
@@ -7761,7 +8689,39 @@
      "text": "At the JJ."
     }
    ],
-   "indication": "Benign or low-grade lesions of the pancreatic neck (neuroendocrine tumors, solid pseudopapillary neoplasm, IPMN, cystic tumors) where sparing parenchyma avoids diabetes and exocrine failure."
+   "indication": "Benign or low-grade lesions of the pancreatic neck (neuroendocrine tumors, solid pseudopapillary neoplasm, IPMN, cystic tumors) where sparing parenchyma avoids diabetes and exocrine failure.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP to the papilla and head; the body-tail remnant drains into a Roux limb or the stomach"
+    ],
+    "imaging": [
+     "Two pancreatic cut surfaces; fluid at either in the first weeks may be a fistula"
+    ],
+    "complications": [
+     {
+      "text": "Pancreatic fistula, more often than after distal pancreatectomy (two cut surfaces)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "PJ leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Lower risk of diabetes than larger resections",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and rising drain amylase or a collection: fistula with infection, CT and drainage"
+    ],
+    "tellConsultant": [
+     "Pathology (central pancreatectomy is for benign or low-grade lesions)"
+    ]
+   }
   },
   {
    "id": "cystgastro",
@@ -7942,7 +8902,35 @@
      "text": "A disconnected pancreatic duct feeds recurrent collections."
     }
    ],
-   "indication": "Symptomatic or infected mature pseudocyst or walled-off necrosis (usually ≥4 weeks) adherent to the stomach; surgical route chosen when endoscopic drainage fails or another operation is needed."
+   "indication": "Symptomatic or infected mature pseudocyst or walled-off necrosis (usually ≥4 weeks) adherent to the stomach; surgical route chosen when endoscopic drainage fails or another operation is needed.",
+   "implications": {
+    "access": [
+     "EGD can see the cystgastrostomy opening on the posterior gastric wall; standard ERCP for the papilla"
+    ],
+    "imaging": [
+     "The collection should shrink on follow-up CT; gas inside soon after surgery is expected"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding from the anastomosis or a pseudoaneurysm",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection of residual necrosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent collection with a disconnected pancreatic duct",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "GI bleeding after cystgastrostomy: CT angiography for pseudoaneurysm before or alongside endoscopy"
+    ],
+    "tellConsultant": [
+     "Whether the pancreatic duct is disconnected (predicts recurrence)"
+    ]
+   }
   },
   {
    "id": "cdd",
@@ -8132,7 +9120,40 @@
      "text": "Duodenal contents reflux into the bile duct."
     }
    ],
-   "indication": "CBD stones that cannot be cleared endoscopically (large, recurrent, many), benign distal CBD stricture, or (EUS-guided) malignant distal biliary obstruction when ERCP fails."
+   "indication": "CBD stones that cannot be cleared endoscopically (large, recurrent, many), benign distal CBD stricture, or (EUS-guided) malignant distal biliary obstruction when ERCP fails.",
+   "implications": {
+    "access": [
+     "The choledochoduodenostomy and papilla are both reachable with a standard duodenoscope"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Debris in the blind distal duct below the anastomosis on MRCP or CT suggests sump syndrome"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sump syndrome: debris in the distal duct causing cholangitis or pancreatitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Reflux cholangitis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Cholangitis or pancreatitis after CDD: ERCP via the anastomosis or papilla to clear the sump"
+    ],
+    "tellConsultant": [
+     "Surgical or EUS-guided (LAMS) choledochoduodenostomy"
+    ]
+   }
   },
   {
    "id": "ccyst",
@@ -8400,7 +9421,41 @@
      "text": "At the JJ."
     }
    ],
-   "indication": "Choledochal cyst (Todani I and IV) because of cholangitis, pancreatitis, stones and a high lifetime risk of cholangiocarcinoma."
+   "indication": "Choledochal cyst (Todani I and IV) because of cholangitis, pancreatitis, stones and a high lifetime risk of cholangiocarcinoma.",
+   "implications": {
+    "access": [
+     "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "A residual intrapancreatic cyst remnant may be visible on MRCP"
+    ],
+    "complications": [
+     {
+      "text": "HJ leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "HJ stricture, stones and cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Cholangiocarcinoma in remaining ducts or a remnant cyst, even years later",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access",
+     "New jaundice, weight loss or a biliary mass years after cyst excision: evaluate for cancer"
+    ],
+    "tellConsultant": [
+     "Lifelong imaging and liver test surveillance is usually advised"
+    ]
+   }
   },
   {
    "id": "hd",
@@ -8598,7 +9653,43 @@
      "text": "Residual biliary cancer risk after cyst excision."
     }
    ],
-   "indication": "After extrahepatic bile duct excision (mainly choledochal cyst, more often in some pediatric centers) when a short, simple reconstruction is preferred over a Roux limb."
+   "indication": "After extrahepatic bile duct excision (mainly choledochal cyst, more often in some pediatric centers) when a short, simple reconstruction is preferred over a Roux limb.",
+   "implications": {
+    "access": [
+     "The hepaticoduodenostomy is usually reachable with a standard endoscope in the duodenum"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Reflux of duodenal contents: cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bile reflux gastritis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Residual cancer risk if done for a choledochal cyst",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Recurrent cholangitis with a patent anastomosis: reflux cholangitis, may need conversion to Roux-en-Y"
+    ],
+    "tellConsultant": [
+     "Indication and surveillance plan"
+    ]
+   }
   },
   {
    "id": "hilar",
@@ -8861,7 +9952,49 @@
      "text": "At the JJ."
     }
    ],
-   "indication": "Perihilar cholangiocarcinoma (Klatskin tumor), hilar bile duct injury or benign hilar stricture, gallbladder cancer involving the hilum."
+   "indication": "Perihilar cholangiocarcinoma (Klatskin tumor), hilar bile duct injury or benign hilar stricture, gallbladder cancer involving the hilum.",
+   "implications": {
+    "access": [
+     "Several separate HJs on a Roux limb: PTC is often the most reliable access; enteroscopy can reach some anastomoses"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Segmental duct dilation in one part of the liver suggests a single anastomotic stricture or tumor recurrence"
+    ],
+    "complications": [
+     {
+      "text": "Post-hepatectomy liver failure",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bile leak from anastomoses or the cut surface",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Cholangitis and liver abscess",
+      "timing": "any time"
+     },
+     {
+      "text": "Multiple HJ strictures",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Tumor recurrence",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising bilirubin and INR in the first postoperative week: liver failure; HPB team now",
+     "Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then involve the HPB team about PTC or enteroscopic access"
+    ],
+    "tellConsultant": [
+     "Extent of liver resection and number of ductal anastomoses"
+    ]
+   }
   },
   {
    "id": "kasai",
@@ -9080,7 +10213,41 @@
      "text": "Progressive cirrhosis; transplant often needed."
     }
    ],
-   "indication": "Biliary atresia diagnosed in infancy, ideally before about 60 days of age, to restore bile flow and delay or avoid transplant."
+   "indication": "Biliary atresia diagnosed in infancy, ideally before about 60 days of age, to restore bile flow and delay or avoid transplant.",
+   "implications": {
+    "access": [
+     "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot",
+     "Adults who had a Kasai in infancy usually have cirrhosis and portal hypertension; many need transplant evaluation"
+    ],
+    "imaging": [
+     "Cirrhotic liver with splenomegaly; intrahepatic bile lakes may appear as cysts"
+    ],
+    "complications": [
+     {
+      "text": "Recurrent cholangitis",
+      "timing": "any time"
+     },
+     {
+      "text": "Portal hypertension and variceal bleeding",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Intrahepatic bile lakes and abscess",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Cirrhosis and hepatocellular carcinoma",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with rising bilirubin: cholangitis; treat early",
+     "Adult survivor with decompensation: refer to a transplant center"
+    ],
+    "tellConsultant": [
+     "Transition records from pediatric hepatology if available"
+    ]
+   }
   },
   {
    "id": "chole",
@@ -9366,7 +10533,45 @@
      "text": "Retained or recurrent common duct stones."
     }
    ],
-   "indication": "Symptomatic gallstones, acute or chronic cholecystitis, gallstone pancreatitis, polyps ≥10 mm; subtotal cholecystectomy when severe inflammation prevents a safe critical view of safety."
+   "indication": "Symptomatic gallstones, acute or chronic cholecystitis, gallstone pancreatitis, polyps ≥10 mm; subtotal cholecystectomy when severe inflammation prevents a safe critical view of safety.",
+   "implications": {
+    "access": [
+     "After standard cholecystectomy, ERCP is unaffected; a bile leak is usually treated by ERCP with sphincterotomy and/or a stent"
+    ],
+    "imaging": [
+     "A small amount of fluid in the gallbladder fossa is common early; a growing collection or bile on HIDA scan means a leak",
+     "Clips at the cystic duct are seen on CT; a clip across the common duct with upstream dilation suggests injury"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak from the cystic stump or a duct of Luschka",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bile duct injury (transection, clipping, stricture)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retained common bile duct stones",
+      "timing": "any time"
+     },
+     {
+      "text": "Stones in a remnant gallbladder after subtotal cholecystectomy",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Late bile duct stricture after injury",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Jaundice, pain or fever in the first weeks after cholecystectomy: imaging and liver tests now; suspected major duct injury goes to an HPB center rather than repair by the original team",
+     "Bile in a drain or bilious ascites: ERCP and drainage"
+    ],
+    "tellConsultant": [
+     "Operative note: complete vs subtotal (fenestrating or reconstituting), intraoperative cholangiogram, drain"
+    ]
+   }
   },
   {
    "id": "eusbd",
@@ -9587,7 +10792,41 @@
      "text": "Ingrowth or overgrowth → recurrent obstruction."
     }
    ],
-   "indication": "Biliary obstruction (usually malignant) when ERCP fails or the papilla is inaccessible (duodenal obstruction, altered anatomy); EUS-GBD for acute cholecystitis in patients unfit for cholecystectomy."
+   "indication": "Biliary obstruction (usually malignant) when ERCP fails or the papilla is inaccessible (duodenal obstruction, altered anatomy); EUS-GBD for acute cholecystitis in patients unfit for cholecystectomy.",
+   "implications": {
+    "access": [
+     "EUS-CDS: the LAMS in the duodenal bulb can be entered with a scope; EUS-HGS: a stent runs from the stomach into the left hepatic duct; EUS-GBD: a LAMS from the duodenum or stomach into the gallbladder"
+    ],
+    "imaging": [
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection",
+     "Stents visible on CT and X-ray; contrast in the duct on CT can come from the bowel through the stent"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak or peritonitis from stent misdeployment",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent migration (HGS especially)",
+      "timing": "any time"
+     },
+     {
+      "text": "Food impaction in the LAMS with cholangitis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Tumor ingrowth with recurrent obstruction",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and rising bilirubin with a LAMS: food or tumor occlusion; endoscopy to clear or replace it",
+     "Abdominal pain with peritonism within days: stent misdeployment"
+    ],
+    "tellConsultant": [
+     "Which route (CDS, HGS, GBD) was used; the papilla may also have a stent"
+    ]
+   }
   },
   {
    "id": "ldlt",
@@ -9824,7 +11063,44 @@
      "text": "At the JJ."
     }
    ],
-   "indication": "Same liver transplant indications, using a living-donor right or left lobe or a split cadaveric graft to overcome organ shortage (common in pediatric and Asian practice)."
+   "indication": "Same liver transplant indications, using a living-donor right or left lobe or a split cadaveric graft to overcome organ shortage (common in pediatric and Asian practice).",
+   "implications": {
+    "access": [
+     "Duct-to-duct reconstruction: standard ERCP, but strictures are often multiple and harder to treat; Roux reconstruction: enteroscopy or PTC"
+    ],
+    "imaging": [
+     "Partial graft with a cut surface; small fluid collections along the cut surface are common early",
+     "Doppler for the hepatic artery and hepatic venous outflow"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak from the cut surface or an anastomosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Small-for-size graft: cholestasis, ascites",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vascular thrombosis or outflow obstruction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Multiple biliary strictures",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising bilirubin with ascites in the first weeks: small-for-size syndrome or outflow problem; transplant team now"
+    ],
+    "tellConsultant": [
+     "Graft type (right lobe, left lobe, split) and number of duct anastomoses"
+    ]
+   }
   },
   {
    "id": "interpos",
@@ -10057,7 +11333,40 @@
      "text": "Adenoma or cancer can develop in the colon conduit."
     }
    ],
-   "indication": "Esophageal replacement when the stomach is unavailable or unsuitable: prior gastrectomy, caustic injury involving the stomach, failed gastric conduit, or long-gap esophageal atresia."
+   "indication": "Esophageal replacement when the stomach is unavailable or unsuitable: prior gastrectomy, caustic injury involving the stomach, failed gastric conduit, or long-gap esophageal atresia.",
+   "implications": {
+    "access": [
+     "EGD through the graft is possible but the colon segment can be redundant and tortuous",
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon"
+    ],
+    "imaging": [
+     "Colon interposition shows haustral markings in the chest on contrast study or CT"
+    ],
+    "complications": [
+     {
+      "text": "Graft ischemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic leak or stricture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Graft redundancy with food stasis and regurgitation",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adenoma or cancer in a colonic graft",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sepsis or foul drainage in the first week: graft necrosis is a surgical emergency"
+    ],
+    "tellConsultant": [
+     "Colonic grafts may need endoscopic surveillance like the native colon"
+    ]
+   }
   },
   {
    "id": "tgpouch",
@@ -10331,7 +11640,45 @@
      "text": "Mesenteric defects."
     }
    ],
-   "indication": "Total gastrectomy (cancer or CDH1 prophylaxis) where a reservoir is added to improve intake, weight and dumping symptoms."
+   "indication": "Total gastrectomy (cancer or CDH1 prophylaxis) where a reservoir is added to improve intake, weight and dumping symptoms.",
+   "implications": {
+    "access": [
+     "As for total gastrectomy: EGD reaches the pouch; papilla in the biliopancreatic limb",
+     "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon"
+    ],
+    "imaging": [
+     "A short jejunal reservoir below the hiatus on contrast study"
+    ],
+    "complications": [
+     {
+      "text": "EJ leak or stricture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Duodenal stump leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pouch stasis and bezoar",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Internal hernia through a mesenteric defect: intermittent colicky pain, often after weight loss; CT can be normal between episodes",
+      "timing": "any time"
+     },
+     {
+      "text": "Lifelong B12 and iron deficiency",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review",
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "Same nutritional follow-up as total gastrectomy"
+    ]
+   }
   },
   {
    "id": "necro",
@@ -10510,7 +11857,40 @@
      "text": "Recurrent collections; long-term plastic stents may be left."
     }
    ],
-   "indication": "Symptomatic or infected walled-off necrosis or pseudocyst (usually ≥4 weeks after onset): pain, gastric outlet or biliary obstruction, infection, or failure to thrive."
+   "indication": "Symptomatic or infected walled-off necrosis or pseudocyst (usually ≥4 weeks after onset): pain, gastric outlet or biliary obstruction, infection, or failure to thrive.",
+   "implications": {
+    "access": [
+     "Repeat necrosectomy goes through the LAMS; the stent is planned for removal once the cavity resolves (protocols vary, often within about 4–6 weeks), so make sure removal is scheduled"
+    ],
+    "imaging": [
+     "CT shows the LAMS dumbbell between stomach and collection; gas in the collection after stenting is expected and not by itself infection"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, often within the first week (procedural) and sometimes from pseudoaneurysm erosion",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent migration or occlusion with necrotic debris",
+      "timing": "any time"
+     },
+     {
+      "text": "Buried stent or delayed bleeding if the stent stays in long term",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Disconnected pancreatic duct: recurrent collections",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hematemesis, melena or a sudden hemoglobin drop with a LAMS in place: CT angiography for pseudoaneurysm and IR embolization",
+     "Recurrent fever with a shrinking collection on imaging: stent occlusion"
+    ],
+    "tellConsultant": [
+     "Date the LAMS was placed and the plan for removal"
+    ]
+   }
   },
   {
    "id": "eusge",
@@ -10707,7 +12087,35 @@
      "text": "Biliary obstruction; the papilla may become unreachable."
     }
    ],
-   "indication": "Malignant (and selected benign) gastric outlet obstruction in patients unfit for or not wanting surgical gastrojejunostomy, as an alternative to duodenal stenting."
+   "indication": "Malignant (and selected benign) gastric outlet obstruction in patients unfit for or not wanting surgical gastrojejunostomy, as an alternative to duodenal stenting.",
+   "implications": {
+    "access": [
+     "EGD can pass into the jejunum through the LAMS; the papilla remains accessible behind the obstruction only if the duodenum allows"
+    ],
+    "imaging": [
+     "LAMS between the stomach and a jejunal loop on CT; contrast flowing from the stomach into the jejunum confirms patency"
+    ],
+    "complications": [
+     {
+      "text": "Misdeployment with peritoneal leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent occlusion by food or tumor ingrowth",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Tumor progression elsewhere",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Severe abdominal pain or peritonitis within days of EUS-GE: misdeployment or dislodgement; urgent CT and endoscopy/surgery"
+    ],
+    "tellConsultant": [
+     "Diet usually advanced from liquids; recurrent vomiting means occlusion or obstruction downstream"
+    ]
+   }
   },
   {
    "id": "duostent",
@@ -10890,7 +12298,40 @@
      "text": "Biliary stent occlusion → cholangitis; the papilla is now inaccessible."
     }
    ],
-   "indication": "Malignant gastric outlet or duodenal obstruction with limited life expectancy, where rapid relief of vomiting and return to eating matter most."
+   "indication": "Malignant gastric outlet or duodenal obstruction with limited life expectancy, where rapid relief of vomiting and return to eating matter most.",
+   "implications": {
+    "access": [
+     "The stent usually covers the papilla, so later ERCP is difficult; EUS-guided biliary drainage or PTC are alternatives",
+     "Low-residue diet; chew well"
+    ],
+    "imaging": [
+     "Mesh stent visible on X-ray and CT; a change in position between films suggests migration"
+    ],
+    "complications": [
+     {
+      "text": "Perforation or bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Food bolus obstruction",
+      "timing": "any time"
+     },
+     {
+      "text": "Tumor ingrowth or overgrowth with recurrent obstruction",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Biliary obstruction and cholangitis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New jaundice or fever with a duodenal stent: biliary obstruction; ERCP may not be possible, involve advanced endoscopy or IR early"
+    ],
+    "tellConsultant": [
+     "Whether a biliary stent is already in place and its type"
+    ]
+   }
   },
   {
    "id": "dmr",
@@ -11056,7 +12497,31 @@
      "text": "With concurrent diabetes medications."
     }
    ],
-   "indication": "Investigational for type 2 diabetes (and fatty liver disease) poorly controlled on oral therapy; available only in clinical trials."
+   "indication": "Investigational for type 2 diabetes (and fatty liver disease) poorly controlled on oral therapy; available only in clinical trials.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; anatomy is unchanged"
+    ],
+    "imaging": [
+     "No visible change on imaging"
+    ],
+    "complications": [
+     {
+      "text": "Abdominal pain, nausea or mild bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypoglycemia if insulin or sulfonylureas are not reduced",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Hypoglycemia after the procedure: review diabetes medications (DMR is investigational and usually done in trials)"
+    ],
+    "tellConsultant": [
+     "Trial protocol and diabetes medication plan"
+    ]
+   }
   },
   {
    "id": "fundo",
@@ -11275,7 +12740,46 @@
      "text": "Device erosion or migration; dysphagia."
     }
    ],
-   "indication": "GERD with objective reflux (abnormal pH study, LA grade C/D esophagitis) failing or intolerant of PPI, regurgitation-predominant disease, or large hiatal/paraesophageal hernia repair; Toupet for weaker motility, Dor after Heller myotomy, LINX for selected patients with small hernias."
+   "indication": "GERD with objective reflux (abnormal pH study, LA grade C/D esophagitis) failing or intolerant of PPI, regurgitation-predominant disease, or large hiatal/paraesophageal hernia repair; Toupet for weaker motility, Dor after Heller myotomy, LINX for selected patients with small hernias.",
+   "implications": {
+    "access": [
+     "EGD passes the wrap with gentle pressure; a blind NG tube can be difficult and should not be forced",
+     "LINX: MRI-conditional with model-specific field-strength limits; check the device card before any MRI"
+    ],
+    "imaging": [
+     "Contrast study: wrap below the diaphragm; a wrap above the diaphragm means herniation, and a \"two-compartment\" stomach suggests slippage",
+     "LINX bead ring is visible on X-ray at the GE junction"
+    ],
+    "complications": [
+     {
+      "text": "Early dysphagia (common, usually settles over weeks)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Gas-bloat, inability to belch or vomit",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Wrap herniation, slippage or disruption with recurrent reflux",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Vagal injury: early satiety, diarrhea",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "LINX erosion",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Retching or vomiting with chest or epigastric pain after fundoplication: acute wrap herniation, which can strangulate; urgent surgical review",
+     "Total dysphagia to liquids: urgent EGD"
+    ],
+    "tellConsultant": [
+     "Type of wrap and any prior revision"
+    ]
+   }
   },
   {
    "id": "achalasia",
@@ -11492,7 +12996,45 @@
      "text": "GERD and esophagitis are common: PPI and surveillance EGD."
     }
    ],
-   "indication": "Achalasia confirmed by high-resolution manometry (types I–III) and other outflow obstruction disorders; POEM preferred for type III and long myotomies, Heller + Dor when reflux risk is a concern."
+   "indication": "Achalasia confirmed by high-resolution manometry (types I–III) and other outflow obstruction disorders; POEM preferred for type III and long myotomies, Heller + Dor when reflux risk is a concern.",
+   "implications": {
+    "access": [
+     "EGD is routine after myotomy; avoid forceful balloon dilation without the treating team"
+    ],
+    "imaging": [
+     "A small capnoperitoneum or capnomediastinum after POEM is common and not by itself an emergency; correlate with the patient",
+     "Barium swallow (timed) is used to judge emptying after treatment"
+    ],
+    "complications": [
+     {
+      "text": "Mucosal perforation or leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding in the POEM tunnel",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Reflux esophagitis, more after POEM than Heller + Dor",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrent dysphagia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Squamous cell cancer risk remains in long-standing achalasia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, chest pain or rising inflammatory markers after POEM: CT with oral contrast for leak or mediastinitis",
+     "Recurrent dysphagia with weight loss in an older patient: exclude cancer before attributing it to the old myotomy"
+    ],
+    "tellConsultant": [
+     "Achalasia subtype and which procedure was done; post-POEM patients often need a PPI and surveillance EGD for reflux"
+    ]
+   }
   },
   {
    "id": "zenker",
@@ -11671,7 +13213,40 @@
      "text": "Recurrent laryngeal nerve injury, fistula, leak."
     }
    ],
-   "indication": "Symptomatic Zenker's diverticulum: dysphagia, regurgitation, aspiration or weight loss; flexible approaches for small to medium pouches and frail patients, open surgery for large pouches."
+   "indication": "Symptomatic Zenker's diverticulum: dysphagia, regurgitation, aspiration or weight loss; flexible approaches for small to medium pouches and frail patients, open surgery for large pouches.",
+   "implications": {
+    "access": [
+     "Blind NG or endoscope passage can enter the pouch and perforate it; place tubes under direct vision",
+     "Aspiration risk is highest when lying flat; elevate the head of the bed"
+    ],
+    "imaging": [
+     "Barium swallow shows the posterior pouch above the cricopharyngeus; after septotomy a shallow residual pouch is common"
+    ],
+    "complications": [
+     {
+      "text": "Perforation, mediastinitis or neck abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent symptoms",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Open surgery: recurrent laryngeal nerve injury, fistula",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Neck or chest pain, fever or subcutaneous emphysema after septotomy: CT and keep NPO"
+    ],
+    "tellConsultant": [
+     "Type of procedure (flexible septotomy, Z-POEM, stapled or open)"
+    ]
+   }
   },
   {
    "id": "tif",
@@ -11793,7 +13368,35 @@
      "text": "Usually short-lived."
     }
    ],
-   "indication": "GERD with small or no hiatal hernia (≤2 cm) in patients who want to avoid long-term PPI or surgery; combined with laparoscopic hernia repair for larger hernias."
+   "indication": "GERD with small or no hiatal hernia (≤2 cm) in patients who want to avoid long-term PPI or surgery; combined with laparoscopic hernia repair for larger hernias.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; the valve is seen on retroflexion"
+    ],
+    "imaging": [
+     "Fasteners are not usually visible on CT; anatomy is otherwise normal"
+    ],
+    "complications": [
+     {
+      "text": "Transient epigastric or left shoulder pain and dysphagia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Rare perforation or bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent reflux as the valve loosens",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever or severe pain after TIF: CT for perforation"
+    ],
+    "tellConsultant": [
+     "Recurrent reflux after TIF still needs objective testing before escalation"
+    ]
+   }
   },
   {
    "id": "ipaa",
@@ -12071,7 +13674,54 @@
      "text": "Reduced female fecundity; sexual dysfunction."
     }
    ],
-   "indication": "Ulcerative colitis refractory to medical therapy or with dysplasia/cancer, and familial adenomatous polyposis; generally avoided in Crohn's disease."
+   "indication": "Ulcerative colitis refractory to medical therapy or with dysplasia/cancer, and familial adenomatous polyposis; generally avoided in Crohn's disease.",
+   "implications": {
+    "access": [
+     "Pouchoscopy with a flexible endoscope through the anus; no colon or rectum remains except the anal transition zone or short cuff",
+     "Avoid rectal thermometers and enemas without discussing with the team early after surgery"
+    ],
+    "imaging": [
+     "Pelvic MRI for fistula, abscess or sinus; contrast pouchogram for leaks before ileostomy closure"
+    ],
+    "complications": [
+     {
+      "text": "Leak at the pouch-anal anastomosis or the tip of the J (pelvic sepsis)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pouchitis: frequency, urgency, cramping",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Cuffitis and dysplasia in the retained cuff",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Crohn's disease of the pouch",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stricture at the pouch inlet or outlet",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adhesive small-bowel obstruction",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Reduced female fecundity and sexual dysfunction after pelvic dissection",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, pelvic or perineal pain, or purulent anal discharge: pelvic sepsis; CT or MRI and surgical review",
+     "Pouchitis that does not respond to antibiotics: pouchoscopy with biopsy, and look for Crohn's, CMV or C. difficile"
+    ],
+    "tellConsultant": [
+     "Indication (UC or FAP), date of ileostomy closure",
+     "Avoid NSAIDs where possible (pouchitis and ulceration)"
+    ]
+   }
   },
   {
    "id": "icr",
@@ -12318,7 +13968,45 @@
      "text": "Adhesions or recurrent stricture."
     }
    ],
-   "indication": "Terminal ileal or ileocecal Crohn's disease with stricture, fistula, abscess or failure of medical therapy; increasingly as an early alternative to biologics (LIR!C trial); also right-sided tumors (as right hemicolectomy)."
+   "indication": "Terminal ileal or ileocecal Crohn's disease with stricture, fistula, abscess or failure of medical therapy; increasingly as an early alternative to biologics (LIR!C trial); also right-sided tumors (as right hemicolectomy).",
+   "implications": {
+    "access": [
+     "Colonoscopy reaches the ileocolic anastomosis and neo-terminal ileum",
+     "Ileocolonoscopy about 6–12 months after surgery to grade recurrence (Rutgeerts score) and guide therapy"
+    ],
+    "imaging": [
+     "MR or CT enterography: wall thickening at the neo-terminal ileum suggests recurrence; staple line at the anastomosis"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak or abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Endoscopic Crohn's recurrence at the anastomosis, often before symptoms",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bile-acid diarrhea and B12 deficiency (terminal ileum loss)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Calcium oxalate kidney stones and gallstones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adhesive small-bowel obstruction",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and right lower quadrant pain in the first weeks: abscess or leak; CT",
+     "New obstructive symptoms: recurrent stricture at the anastomosis"
+    ],
+    "tellConsultant": [
+     "Length of ileum resected; plan for postoperative Crohn's prophylaxis"
+    ]
+   }
   },
   {
    "id": "strictureplasty",
@@ -12488,7 +14176,39 @@
      "text": "Rare small-bowel adenocarcinoma at old strictureplasty sites."
     }
    ],
-   "indication": "Fibrostenotic Crohn's strictures of the small bowel, especially multiple or in patients at risk of short bowel; contraindicated with abscess, phlegmon, fistula or suspected cancer at the site."
+   "indication": "Fibrostenotic Crohn's strictures of the small bowel, especially multiple or in patients at risk of short bowel; contraindicated with abscess, phlegmon, fistula or suspected cancer at the site.",
+   "implications": {
+    "access": [
+     "Enteroscopy or capsule (with patency capsule first) for strictureplasty sites beyond colonoscope reach"
+    ],
+    "imaging": [
+     "MR enterography: strictureplasty sites can look thickened and are not necessarily active disease"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding from the suture line",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Leak or abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Restricture at the site",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Rare small-bowel adenocarcinoma at a long-standing site",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "GI bleeding in the first days after strictureplasty: usually from the suture line, often self-limited; surgical team aware"
+    ],
+    "tellConsultant": [
+     "Number and type of strictureplasties and remaining small-bowel length"
+    ]
+   }
   },
   {
    "id": "ostomy",
@@ -12740,7 +14460,50 @@
      "text": "Leakage or difficult catheterization; pouchitis."
     }
    ],
-   "indication": "End ileostomy after proctocolectomy or colectomy (UC, Crohn's, FAP, emergencies); loop ileostomy to protect a distal anastomosis (IPAA, LAR); colostomy for distal obstruction, perforation or APR; Kock pouch for patients wanting continence who can't have or failed IPAA."
+   "indication": "End ileostomy after proctocolectomy or colectomy (UC, Crohn's, FAP, emergencies); loop ileostomy to protect a distal anastomosis (IPAA, LAR); colostomy for distal obstruction, perforation or APR; Kock pouch for patients wanting continence who can't have or failed IPAA.",
+   "implications": {
+    "access": [
+     "Endoscopy through the stoma is possible (ileoscopy or colonoscopy via stoma); never force a scope or catheter",
+     "Loop ileostomy: the distal (non-functioning) limb leads to the rest of the bowel and can be studied with a contrast enema",
+     "Enteric-coated and extended-release tablets may pass unabsorbed through an ileostomy; prefer immediate-release or liquid forms"
+    ],
+    "imaging": [
+     "CT: a parastomal hernia or obstruction at the fascial level appears as dilated bowel up to the stoma"
+    ],
+    "complications": [
+     {
+      "text": "Stoma ischemia: dark or black mucosa",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retraction, mucocutaneous separation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "High stoma output with dehydration, acute kidney injury, low sodium and low magnesium",
+      "timing": "any time"
+     },
+     {
+      "text": "Peristomal skin injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Parastomal hernia and prolapse",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Kock pouch: nipple-valve slippage with difficulty intubating",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Dusky or black stoma, or no output with pain and distension: urgent surgical review",
+     "Stoma output above about 1.5–2 L/day, or signs of dehydration: oral rehydration solution rather than water or hypotonic drinks, check creatinine, Na⁺, K⁺ and Mg²⁺, and slow transit (loperamide before meals)"
+    ],
+    "tellConsultant": [
+     "Stoma type (end vs loop, ileostomy vs colostomy) and daily output; involve the stoma nurse early"
+    ]
+   }
   },
   {
    "id": "hartmann",
@@ -12910,7 +14673,39 @@
      "text": "Mucus and bleeding from the defunctioned stump."
     }
    ],
-   "indication": "Emergency sigmoid resection when a primary anastomosis is unsafe: perforated diverticulitis with purulent or feculent peritonitis, obstructing cancer, volvulus, or unstable patients."
+   "indication": "Emergency sigmoid resection when a primary anastomosis is unsafe: perforated diverticulitis with purulent or feculent peritonitis, obstructing cancer, volvulus, or unstable patients.",
+   "implications": {
+    "access": [
+     "Colonoscopy through the colostomy for the proximal colon; flexible sigmoidoscopy through the anus for the rectal stump"
+    ],
+    "imaging": [
+     "The rectal stump is a blind pouch on CT; fluid around it early may be a stump leak"
+    ],
+    "complications": [
+     {
+      "text": "Rectal stump leak and pelvic abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stoma complications",
+      "timing": "any time"
+     },
+     {
+      "text": "Diversion proctitis: mucus or blood per rectum",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Parastomal hernia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and pelvic pain after Hartmann's: stump leak or abscess; CT"
+    ],
+    "tellConsultant": [
+     "Mucus discharge from the anus is expected; plan for reversal (needs endoscopic assessment of the stump first)"
+    ]
+   }
   },
   {
    "id": "tacira",
@@ -13063,7 +14858,43 @@
      "text": "Adhesions."
     }
    ],
-   "indication": "Colonic Crohn's disease with rectal sparing, FAP with few rectal polyps, attenuated polyposis or Lynch syndrome colon cancer, slow-transit constipation; also UC in selected patients wishing to avoid a pouch."
+   "indication": "Colonic Crohn's disease with rectal sparing, FAP with few rectal polyps, attenuated polyposis or Lynch syndrome colon cancer, slow-transit constipation; also UC in selected patients wishing to avoid a pouch.",
+   "implications": {
+    "access": [
+     "Flexible proctoscopy or sigmoidoscopy reaches the rectum and anastomosis"
+    ],
+    "imaging": [
+     "No colon on CT; ileum joined to the upper rectum"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Frequent loose stools",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Proctitis or recurrent disease in the retained rectum",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Rectal cancer risk in the retained rectum (UC or polyposis)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adhesive small-bowel obstruction",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rectal bleeding or a change in stool pattern: endoscopy of the rectum"
+    ],
+    "tellConsultant": [
+     "Regular endoscopic surveillance of the retained rectum is required"
+    ]
+   }
   },
   {
    "id": "lar",
@@ -13255,7 +15086,45 @@
      "text": "Urinary and sexual dysfunction (pelvic autonomic nerves)."
     }
    ],
-   "indication": "Mid to low rectal cancer (after neoadjuvant therapy when indicated) where the sphincter can be preserved; diverting ileostomy to reduce the impact of anastomotic leak."
+   "indication": "Mid to low rectal cancer (after neoadjuvant therapy when indicated) where the sphincter can be preserved; diverting ileostomy to reduce the impact of anastomotic leak.",
+   "implications": {
+    "access": [
+     "Flexible sigmoidoscopy reaches the low anastomosis; contrast enema checks it before ileostomy closure",
+     "Enteric-coated and extended-release tablets may pass unabsorbed through an ileostomy; prefer immediate-release or liquid forms"
+    ],
+    "imaging": [
+     "Presacral fluid or gas after the first week suggests anastomotic leak"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak, usually in the first 1–2 weeks and sometimes after discharge",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "High stoma output with dehydration, acute kidney injury, low sodium and low magnesium",
+      "timing": "any time"
+     },
+     {
+      "text": "Low anterior resection syndrome: frequency, urgency, clustering, incontinence",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Urinary and sexual dysfunction (pelvic nerve injury)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review",
+     "Stoma output above about 1.5–2 L/day, or signs of dehydration: oral rehydration solution rather than water or hypotonic drinks, check creatinine, Na⁺, K⁺ and Mg²⁺, and slow transit (loperamide before meals)"
+    ],
+    "tellConsultant": [
+     "Date of planned ileostomy closure and oncologic follow-up plan"
+    ]
+   }
   },
   {
    "id": "konos",
@@ -13398,7 +15267,31 @@
      "text": "Anastomotic leak."
     }
    ],
-   "indication": "Ileocolic or small-bowel resection for Crohn's disease, designed to reduce anastomotic recurrence."
+   "indication": "Ileocolic or small-bowel resection for Crohn's disease, designed to reduce anastomotic recurrence.",
+   "implications": {
+    "access": [
+     "Colonoscopy reaches the wide anastomosis (ileocolic Kono-S)"
+    ],
+    "imaging": [
+     "A wide side-to-side anastomosis; normal postoperative wall thickening early"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Endoscopic recurrence (lower rates reported, but still possible)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and abdominal pain in the first weeks: leak or abscess; CT"
+    ],
+    "tellConsultant": [
+     "Same postoperative Crohn's monitoring as any ileocolic resection"
+    ]
+   }
   },
   {
    "id": "sbs",
@@ -13598,7 +15491,44 @@
      "text": "Anastomotic leak; ischemia of the hemi-loops."
     }
    ],
-   "indication": "Short bowel after massive resection (Crohn's, mesenteric ischemia, volvulus, trauma, necrotizing enterocolitis in children); lengthening (STEP, Bianchi) for dilated remnant bowel to reduce parenteral nutrition dependence; transplant for intestinal failure with complications."
+   "indication": "Short bowel after massive resection (Crohn's, mesenteric ischemia, volvulus, trauma, necrotizing enterocolitis in children); lengthening (STEP, Bianchi) for dilated remnant bowel to reduce parenteral nutrition dependence; transplant for intestinal failure with complications.",
+   "implications": {
+    "access": [
+     "Most patients have a central venous catheter for parenteral nutrition: treat fever as a line infection until proven otherwise"
+    ],
+    "imaging": [
+     "Dilated remaining bowel is common (adaptation, or lengthening procedures); kidney and gallbladder stones are frequent findings"
+    ],
+    "complications": [
+     {
+      "text": "Dehydration and electrolyte loss (Na⁺, K⁺, Mg²⁺)",
+      "timing": "any time"
+     },
+     {
+      "text": "Catheter-related bloodstream infection and venous thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Intestinal failure-associated liver disease",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Calcium oxalate kidney stones (colon in continuity) and gallstones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "D-lactic acidosis with confusion (colon in continuity, high carbohydrate load)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever or rigors in a patient on home PN: blood cultures from the line and peripherally, and empiric antibiotics",
+     "Confusion with a high anion gap and normal lactate: consider D-lactic acidosis"
+    ],
+    "tellConsultant": [
+     "Remaining small-bowel length, whether the colon and ileocecal valve are present, PN prescription and intestinal rehabilitation team"
+    ]
+   }
   },
   {
    "id": "tips",
@@ -13809,7 +15739,46 @@
      "text": "Endotipsitis; hemolysis."
     }
    ],
-   "indication": "Variceal bleeding not controlled by endoscopy (rescue) or pre-emptive in high-risk patients (Child C 10–13 or Child B with active bleeding), refractory ascites or hydrothorax, Budd-Chiari syndrome, portal vein recanalization."
+   "indication": "Variceal bleeding not controlled by endoscopy (rescue) or pre-emptive in high-risk patients (Child C 10–13 or Child B with active bleeding), refractory ascites or hydrothorax, Budd-Chiari syndrome, portal vein recanalization.",
+   "implications": {
+    "access": [
+     "Paracentesis, EGD and ERCP are unaffected",
+     "Doppler ultrasound is the first test for shunt function"
+    ],
+    "imaging": [
+     "Stent from a hepatic vein to a portal branch on X-ray or CT",
+     "On Doppler, low velocity in the shunt or return of hepatofugal flow in portal branches suggests dysfunction; compare with the baseline post-TIPS study"
+    ],
+    "complications": [
+     {
+      "text": "Hepatic encephalopathy",
+      "timing": "any time"
+     },
+     {
+      "text": "Worsening liver function or acute liver failure after TIPS",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Heart failure from increased venous return",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Shunt stenosis or thrombosis: recurrent ascites or bleeding",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "TIPS infection (endotipsitis) or hemolysis",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Recurrent ascites or variceal bleeding after TIPS: Doppler, then IR for venography and revision",
+     "New confusion: treat precipitants and encephalopathy; refractory cases may need shunt reduction"
+    ],
+    "tellConsultant": [
+     "Date and indication, and the post-TIPS portosystemic gradient if known"
+    ]
+   }
   },
   {
    "id": "dsrs",
@@ -14018,7 +15987,35 @@
      "text": "Lymphatics divided during dissection."
     }
    ],
-   "indication": "Recurrent variceal bleeding with preserved liver function (Child A) when TIPS is unsuitable, or in noncirrhotic portal hypertension; rarely done today."
+   "indication": "Recurrent variceal bleeding with preserved liver function (Child A) when TIPS is unsuitable, or in noncirrhotic portal hypertension; rarely done today.",
+   "implications": {
+    "access": [
+     "Paracentesis, EGD and ERCP are unaffected; the splenorenal anastomosis is reached only by IR via the left renal vein"
+    ],
+    "imaging": [
+     "Splenic vein joined to the left renal vein on CT or Doppler; the portal vein should still carry mesenteric flow to the liver"
+    ],
+    "complications": [
+     {
+      "text": "Shunt thrombosis with rebleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Chylous ascites (lymphatic disruption)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Loss of selectivity over time, with encephalopathy",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Variceal rebleeding after DSRS: Doppler or CT for shunt thrombosis"
+    ],
+    "tellConsultant": [
+     "Surgical shunts are uncommon now; ask the HPB or transplant team for the operative details"
+    ]
+   }
   },
   {
    "id": "mesocaval",
@@ -14214,7 +16211,36 @@
      "text": "Reduced portal perfusion can worsen liver function."
     }
    ],
-   "indication": "Variceal bleeding when TIPS is not feasible, including some cases of Budd-Chiari syndrome or extrahepatic portal hypertension; rarely done today."
+   "indication": "Variceal bleeding when TIPS is not feasible, including some cases of Budd-Chiari syndrome or extrahepatic portal hypertension; rarely done today.",
+   "implications": {
+    "access": [
+     "Paracentesis, EGD and ERCP are unaffected; the graft can be reached by IR from the IVC"
+    ],
+    "imaging": [
+     "Short prosthetic graft between SMV and IVC on CT; reduced portal flow to the liver"
+    ],
+    "complications": [
+     {
+      "text": "Graft thrombosis with rebleeding",
+      "timing": "any time"
+     },
+     {
+      "text": "Hepatic encephalopathy",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Progressive liver failure",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rebleeding or new ascites: imaging for graft thrombosis",
+     "Confusion: treat as hepatic encephalopathy"
+    ],
+    "tellConsultant": [
+     "Liver transplant candidacy (a total shunt affects later transplant surgery)"
+    ]
+   }
   },
   {
    "id": "brto",
@@ -14450,7 +16476,39 @@
      "text": "Can occur after obliteration."
     }
    ],
-   "indication": "Bleeding or high-risk gastric fundal varices (GOV2/IGV1) with a gastrorenal shunt; also refractory hepatic encephalopathy from a large spontaneous shunt."
+   "indication": "Bleeding or high-risk gastric fundal varices (GOV2/IGV1) with a gastrorenal shunt; also refractory hepatic encephalopathy from a large spontaneous shunt.",
+   "implications": {
+    "access": [
+     "EGD is unaffected and is used to watch esophageal varices after the procedure"
+    ],
+    "imaging": [
+     "Embolic material (plug, coils or sclerosant cast) in the gastrorenal shunt on CT"
+    ],
+    "complications": [
+     {
+      "text": "Worsening esophageal varices, ascites or hydrothorax as portal pressure rises",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Sclerosant effects: hemoglobinuria, renal injury, fever",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Portal vein thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Shunt recanalization with recurrent gastric varices",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New or worsening ascites, or bleeding esophageal varices weeks to months after BRTO: portal pressure has risen; EGD and hepatology review"
+    ],
+    "tellConsultant": [
+     "Plan for surveillance EGD after BRTO"
+    ]
+   }
   },
   {
    "id": "hepatectomy",
@@ -14693,7 +16751,45 @@
      "text": "Or hemorrhage."
     }
    ],
-   "indication": "Primary or metastatic liver tumors (HCC, colorectal metastases, cholangiocarcinoma), large symptomatic benign lesions, living liver donation, or hilar biliary disease."
+   "indication": "Primary or metastatic liver tumors (HCC, colorectal metastases, cholangiocarcinoma), large symptomatic benign lesions, living liver donation, or hilar biliary disease.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP; ERCP is the usual treatment for a postoperative bile leak"
+    ],
+    "imaging": [
+     "Small fluid collections at the cut surface are common early; a growing collection is a biloma or abscess",
+     "Regeneration enlarges the remnant over weeks"
+    ],
+    "complications": [
+     {
+      "text": "Post-hepatectomy liver failure: rising bilirubin and INR",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bile leak and biloma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Portal vein thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Remnant duct stricture",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rising bilirubin and INR after day 3–5, or new ascites and confusion: liver failure; HPB team now",
+     "Bilious drain output or fever with a collection: CT and ERCP or drainage"
+    ],
+    "tellConsultant": [
+     "Extent of resection and pre-existing liver disease"
+    ]
+   }
   },
   {
    "id": "ng",
@@ -14967,7 +17063,45 @@
    "anastomoses": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Confirm the tip below the diaphragm in the stomach on X-ray before the first feed or medication; pH testing and auscultation alone are not reliable",
+     "Do not place blindly after recent upper-GI surgery, with a known Zenker diverticulum, or with severe facial or skull-base trauma"
+    ],
+    "imaging": [
+     "CXR: the tube should follow the esophagus in the midline, bisect the carina, cross the diaphragm and end in the stomach; a tube that follows a bronchus is in the airway"
+    ],
+    "complications": [
+     {
+      "text": "Placement into the airway or pleura",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Aspiration",
+      "timing": "any time"
+     },
+     {
+      "text": "Sinusitis, nasal pressure ulcer",
+      "timing": "any time"
+     },
+     {
+      "text": "Dislodgement and coiling",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging: flush with water before and after each medication and feed; liquid formulations where possible",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Coughing, desaturation or a tube tip in the lung on X-ray: remove immediately",
+     "Never feed through a tube whose position has not been confirmed"
+    ],
+    "tellConsultant": [
+     "Expected duration; beyond about 4–6 weeks a gastrostomy is usually considered"
+    ]
+   }
   },
   {
    "id": "nj",
@@ -15228,7 +17362,40 @@
    "anastomoses": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Placed endoscopically or under fluoroscopy; repositioning usually needs the same",
+     "Feeds must run continuously by pump; there is no gastric reservoir"
+    ],
+    "imaging": [
+     "Abdominal X-ray: the tip should pass the pylorus, follow the duodenal C-loop and end to the left of the spine beyond the ligament of Treitz"
+    ],
+    "complications": [
+     {
+      "text": "Malposition or migration back into the stomach",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging (narrow bore)",
+      "timing": "any time"
+     },
+     {
+      "text": "Sinusitis and nasal pressure injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Diarrhea or intolerance with bolus or rapid feeds",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Vomiting tube feed: the tip has likely migrated into the stomach; stop feeds and check position"
+    ],
+    "tellConsultant": [
+     "Why post-pyloric feeding was chosen (gastroparesis, aspiration, pancreatitis)"
+    ]
+   }
   },
   {
    "id": "gtube",
@@ -15495,7 +17662,51 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
+     "A mature tract closes within hours: if a mature tube falls out, place a replacement or a Foley catheter of similar size into the tract to keep it open, then confirm position before use",
+     "External bumper should allow about 1 cm of movement; a tight bumper causes ulceration and buried bumper"
+    ],
+    "imaging": [
+     "Free air on CT or X-ray is common for days after PEG and is not by itself a perforation; correlate with the exam",
+     "Contrast through the tube under fluoroscopy confirms intragastric position"
+    ],
+    "complications": [
+     {
+      "text": "Peristomal infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Early dislodgement with peritonitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding, colon or liver injury (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Buried bumper: tube cannot be pushed in or turned, feeds leak",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Peristomal leak, granulation tissue",
+      "timing": "any time"
+     },
+     {
+      "text": "Aspiration (PEG does not prevent it)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Pain with feeding, leakage around the tube or fever in the first days: stop feeds, check position with contrast, and look for peritonitis",
+     "Tube cannot be rotated or pushed in: buried bumper; endoscopy"
+    ],
+    "tellConsultant": [
+     "Date of placement and tube type and size"
+    ]
+   }
   },
   {
    "id": "irg",
@@ -15775,7 +17986,41 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
+     "T-fasteners hold the stomach to the abdominal wall early; the visible sutures are cut or fall off after a few weeks as instructed by IR",
+     "Balloon tubes: check balloon water volume weekly as instructed; a deflated balloon lets the tube slip out"
+    ],
+    "imaging": [
+     "Contrast injection under fluoroscopy confirms the balloon in the stomach"
+    ],
+    "complications": [
+     {
+      "text": "Leak and peristomal infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Early dislodgement",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Balloon deflation or rupture",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging: flush with water before and after each medication and feed; liquid formulations where possible",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Tube out in the first weeks: do not reinsert; contact IR"
+    ],
+    "tellConsultant": [
+     "Tube type (balloon vs other) and balloon volume"
+    ]
+   }
   },
   {
    "id": "surgg",
@@ -16043,7 +18288,40 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
+     "A mature tract closes within hours: if a mature tube falls out, place a replacement or a Foley catheter of similar size into the tract to keep it open, then confirm position before use"
+    ],
+    "imaging": [
+     "Contrast through the tube confirms position; postoperative free air is expected early"
+    ],
+    "complications": [
+     {
+      "text": "Operative risks of the accompanying surgery",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Leak around the tube, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Aspiration",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Peritonitis or feed leaking into the abdomen: stop feeds, CT with contrast via the tube, surgical review"
+    ],
+    "tellConsultant": [
+     "Operation it was placed with and the type of catheter (balloon, Malecot)"
+    ]
+   }
   },
   {
    "id": "pegj",
@@ -16318,7 +18596,45 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "The jejunal arm cannot be replaced at the bedside; repositioning needs endoscopy or fluoroscopy",
+     "Feed through the J port by continuous pump; use the G port to vent or drain",
+     "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)"
+    ],
+    "imaging": [
+     "Abdominal X-ray: the J-arm should follow the duodenal C-loop beyond the ligament of Treitz; a J-arm coiled in the stomach has migrated"
+    ],
+    "complications": [
+     {
+      "text": "J-arm migration back into the stomach",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging of the narrow J-arm",
+      "timing": "any time"
+     },
+     {
+      "text": "Buried bumper of the gastrostomy",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Aspiration if feeds reflux into the stomach",
+      "timing": "any time"
+     },
+     {
+      "text": "Rare: intussusception around the J-arm",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Vomiting feed or tube feed coming out of the G port: J-arm migration; stop jejunal feeds and confirm position"
+    ],
+    "tellConsultant": [
+     "Which port is which (labels wear off) and the size of the J-arm"
+    ]
+   }
   },
   {
    "id": "dpej",
@@ -16590,7 +18906,40 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Direct jejunal tube: replacement and troubleshooting need endoscopy; do not reinsert blindly",
+     "Continuous pump feeds only"
+    ],
+    "imaging": [
+     "Tube enters a loop of proximal jejunum in the left upper quadrant; contrast study confirms position"
+    ],
+    "complications": [
+     {
+      "text": "Leak and peristomal infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Jejunal volvulus or obstruction around the fixation point",
+      "timing": "any time"
+     },
+     {
+      "text": "Dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging: flush with water before and after each medication and feed; liquid formulations where possible",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Colicky pain, vomiting and distension: small-bowel volvulus or obstruction at the tube site; CT"
+    ],
+    "tellConsultant": [
+     "Placed with enteroscopy; the endoscopy team manages problems"
+    ]
+   }
   },
   {
    "id": "surgj",
@@ -16849,7 +19198,40 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
-   "ref": "normal"
+   "ref": "normal",
+   "implications": {
+    "access": [
+     "Needle-catheter jejunostomies are narrow and clog easily; never use them for crushed tablets",
+     "Continuous pump feeds only; do not replace blindly"
+    ],
+    "imaging": [
+     "Catheter enters a jejunal loop near the left upper quadrant; contrast through the catheter shows position and leaks"
+    ],
+    "complications": [
+     {
+      "text": "Leak with peritonitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Obstruction or volvulus around the jejunostomy",
+      "timing": "any time"
+     },
+     {
+      "text": "Clogging: flush with water before and after each medication and feed; liquid formulations where possible",
+      "timing": "any time"
+     },
+     {
+      "text": "Pneumatosis and small-bowel necrosis with feeding in shock",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Distension, rising lactate or hemodynamic instability during jejunal feeds: stop feeds and evaluate for bowel ischemia"
+    ],
+    "tellConsultant": [
+     "Operation it was placed with (esophagectomy, Whipple) and when feeds can be weaned"
+    ]
+   }
   },
   {
    "id": "rygbg",
@@ -17147,7 +19529,41 @@
    },
    "texts": [],
    "category": "feeding",
-   "frame": "upper"
+   "frame": "upper",
+   "implications": {
+    "access": [
+     "Gastrostomy into the excluded stomach can also be used for decompression or as a route for ERCP; a dislodged tube needs IR or the surgical team",
+     "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)"
+    ],
+    "imaging": [
+     "Contrast through the tube fills the excluded stomach and duodenum, not the pouch"
+    ],
+    "complications": [
+     {
+      "text": "Leak and peritonitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Site infection and leakage",
+      "timing": "any time"
+     },
+     {
+      "text": "Dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Injury to an overlying Roux limb or bowel loop",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Abdominal pain and fever after placement: leak; CT with contrast via the tube",
+     "Crampy abdominal pain after any Roux reconstruction that is out of proportion to the exam: surgical review the same day, even with a reassuring CT"
+    ],
+    "tellConsultant": [
+     "Bypass anatomy and whether the tube is for feeding, decompression or endoscopic access"
+    ]
+   }
   }
  ]
 }

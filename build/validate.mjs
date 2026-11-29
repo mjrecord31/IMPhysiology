@@ -55,7 +55,7 @@ export function validateAnatomyFile(file) {
     if (!byId[v.ref]) err(at, 'ref "' + v.ref + '" is not a view');
     for (const k of Object.keys(v.table || {})) if (!cols.has(k)) err(at, 'table key "' + k + '" not in compare.columns');
     for (const c of cols) if (!(v.table && c in v.table)) warn(at, 'table has no "' + c + '"');
-    if (!v.implications) (spec === 'gi' ? warn : err)(at, 'missing implications block');
+    if (!v.implications) err(at, 'missing implications block');
     (v.links || []).forEach(l => { if (!config().specs.some(s => s.id === l.spec)) err(at, 'link to unknown spec ' + l.spec); });
   }
   (D.legend || []).forEach(l => { if (!LEGEND_KEYS.has(l.key)) err(rel, 'legend key "' + l.key + '" has no swatch'); });

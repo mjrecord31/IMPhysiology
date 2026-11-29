@@ -137,7 +137,9 @@ export async function run({ browser, url, quick = false }) {
         for (const v of A.data.views) { document.getElementById('anat-' + v.id).click();
           const n = document.querySelectorAll('#anat-labels .anat-label').length;
           if (n !== v.labels.length) out.push(v.id + ': ' + n + '/' + v.labels.length + ' labels');
-          if (document.getElementById('anat-name').textContent !== v.name) out.push(v.id + ': name not shown'); }
+          if (document.getElementById('anat-name').textContent !== v.name) out.push(v.id + ': name not shown');
+          const im = document.getElementById('anat-impl');
+          if (v.implications && (im.hidden || im.querySelectorAll('dt').length < 4)) out.push(v.id + ': implications block not rendered'); }
         for (const m of ['side', 'overlay', 'diff', 'single']) { document.querySelector('.anat-mode[data-mode="' + m + '"]').click();
           if (document.querySelector('.anat-mode[data-mode="' + m + '"]').getAttribute('aria-pressed') !== 'true') out.push('mode ' + m + ' not pressed'); }
         document.getElementById('anat-' + A.data.views.find(v => v.category !== 'reference').id).click();

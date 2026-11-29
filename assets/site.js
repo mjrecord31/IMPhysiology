@@ -165,7 +165,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
         const title=h2?h2.textContent.trim():tn;
         add({kind:'section',title,crumb:tn+(lbl?' › '+lbl.textContent.trim():''),body:textOf(sec),id:sec.id,w:2});
         sec.querySelectorAll('h3,h4').forEach(h=>{
-          if(h.closest('.scorecard,.pfig,.pquiz,.topic-head,#anat-mount'))return;
+          if(h.closest('.scorecard,.pfig,.pquiz,.topic-head,.anat-figure'))return;
           let body='',n=h.nextElementSibling,c=0;
           while(n&&!/^H[234]$/.test(n.tagName)&&c<6){body+=' '+textOf(n);n=n.nextElementSibling;c++;}
           if(!h.id)h.id='gs-h'+(++hid);

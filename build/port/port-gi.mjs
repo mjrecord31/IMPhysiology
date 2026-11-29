@@ -83,6 +83,14 @@ const gi = {
   synonyms: { rygb: 'gastric bypass', ipaa: 'pouch', tips: 'tips', ercp: 'ercp', mrcp: 'mrcp', eus: 'eus', peg: 'gastrostomy', ng: 'nasogastric', nj: 'nasojejunal', mmc: 'migrating motor complex', icc: 'interstitial cells', les: 'esophageal sphincter', ues: 'esophageal sphincter', zes: 'zollinger', sibo: 'bacterial overgrowth', hvpg: 'hvpg', saag: 'saag', sbp: 'spontaneous bacterial peritonitis', hrs: 'hepatorenal', he: 'hepatic encephalopathy', pvt: 'portal vein thrombosis', psc: 'primary sclerosing cholangitis', pbc: 'primary biliary cholangitis', hcc: 'hepatocellular carcinoma', ibd: 'inflammatory bowel disease', gerd: 'reflux', egd: 'endoscopy', ppi: 'proton pump', lt: 'liver transplant', uc: 'ulcerative colitis', cd: 'crohn' },
   base: rest.base, categories: rest.categories, views: rest.views
 };
+// merge authored "Implications for the internist" (Phase 1b)
+const IMPL = (await import('../../data/anatomy/gi-implications/index.mjs')).default;
+const viewIds = new Set(gi.views.map(v => v.id));
+const extra = Object.keys(IMPL).filter(k => !viewIds.has(k));
+const missing = gi.views.filter(v => !IMPL[v.id]).map(v => v.id);
+if (extra.length || missing.length) { console.error('implications mismatch; unknown:', extra, 'missing:', missing); process.exit(1); }
+gi.views.forEach(v => { v.implications = IMPL[v.id]; });
+console.log('merged implications for', gi.views.length, 'views');
 write('data/anatomy/gi.json', JSON.stringify(gi, null, 1) + '\n');
 
 // anatomy page body: the hero, explorer heading/callout and the compare and sources sections stay static
@@ -94,6 +102,11 @@ const ex0 = abody.indexOf('<div class="anat-cattabs"');
 const ex1 = abody.indexOf('</section>', ex0);
 abody = abody.slice(0, ex0) + '<div id="anat-mount" data-anatomy="gi"></div>\n' + abody.slice(ex1);
 abody = abody.replace(/<script type="application\/json" id="gi-anatomy-data">[\s\S]*?<\/script>\s*/, '');
+abody = abody.replace('</ol></div></section>', [
+  '<li><a href="https://doi.org/10.2214/AJR.13.11650" rel="noopener" target="_blank">Swenson DW, et al. Gastric band slippage: a case-controlled study comparing new and old radiographic signs of this important surgical complication. AJR Am J Roentgenol 2014;203:10-16</a></li>',
+  '<li><a href="https://doi.org/10.1016/S0140-6736(14)61908-5" rel="noopener" target="_blank">De Cruz P, et al. Crohn\'s disease management after intestinal resection: a randomised trial (POCER). Lancet 2015;385:1406-1417</a></li>',
+  '<li><a href="https://doi.org/10.1080/00365521.2019.1710246" rel="noopener" target="_blank">Ahmad W, et al. Protocol of early lumen apposing metal stent removal for pseudocysts and walled off necrosis avoids bleeding complications. Scand J Gastroenterol 2020;55:242-247</a></li>',
+  '</ol></div><p class="note">The "Implications for the internist" blocks are teaching summaries of standard practice; local protocols vary. Specific numbers are referenced above.</p></section>'].join('\n'));
 abody = abody.replace('<div class="kicker">GI quick reference</div>', '<div class="kicker">Gastroenterology &amp; hepatology</div>');
 // Data comes from data/anatomy/gi.js, built from gi.json
 write('gi/anatomy.html', page('gi', 'anatomy', 'GI Surgical Anatomy · IM Physiology &amp; Anatomy Atlas', abody,
