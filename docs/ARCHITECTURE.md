@@ -1,0 +1,171 @@
+# Architecture
+
+Static, framework-free site. Plain HTML, CSS and vanilla JS at runtime; Node is used only for build and check scripts. No runtime CDN or network dependency. Look and interaction follow `reference/gi-quick-reference/` (see `REFERENCE_AUDIT.md`). Scope and architecture follow the project brief.
+
+## 1. Repository layout
+
+```
+/index.html                          hub: specialty grid, global search, "how to use"
+/<spec>/physiology.html              authored content (static HTML sections, inline SVG figures)
+/<spec>/anatomy.html                 thin page: hero + <div data-anatomy="<spec>"> mount + sources
+/assets/site.css                     tokens, shell, components (extracted from reference, deduplicated)
+/assets/specs.css                    per-specialty palettes: body[data-spec="…"] overrides
+/assets/site.js                      shell render, theme, topics, hash routing, page filter, nav spy,
+                                     global search, stepper/overlays/hotspots, quiz, definitions
+/assets/anatomy-engine.js            generic explorer (reference ANAT JS, generalized)
+/assets/manifest.js                  window.ATLAS_MANIFEST: specialties, pages, palettes, order (generated)
+/data/anatomy/<spec>.json            base primitives, categories, views, compare columns, synonyms
+/data/anatomy/shared/<lib>.json      shared view libraries (e.g. mcs.json: ECMO, Impella, IABP)
+/data/physiology/<spec>/*.json       optional external step data (only where inline gets unwieldy)
+/data/schema/anatomy.schema.json     JSON Schema (documentation + used by our own validator)
+/build/build.mjs                     copy → dist, wrap JSON as JS, manifest, search index, --inline
+/build/validate.mjs                  schema + referential integrity
+/build/labels.mjs                    label overlap / out-of-viewBox check (browser-measured)
+/build/smoke.mjs                     Playwright smoke tests + screenshots
+/build/links.mjs                     internal anchors, cross-spec links, external URL form
+/build/weights.mjs                   page-weight report
+/build/textdiff.mjs                  visible-text diff (GI port proof)
+/docs/                               REFERENCE_AUDIT, ARCHITECTURE, CONTENT_PLAN, VERIFY
+/qa/screenshots/                     smoke-test output (git-ignored except a sampled set)
+/dist/                               built output (git-ignored)
+/reference/gi-quick-reference/       untouched reference
+```
+
+Specialty ids: `gi cardio pulm renal endo heme id rheum neuro devices`.
+
+## 2. Why the pages work offline without fetch
+
+`fetch()` of local JSON fails under `file://` in Chromium. So authored data stays as `.json` (validated, diffable), and the build emits `dist/data/anatomy/<spec>.js` as `window.ATLAS_ANATOMY["gi"]={…}`, loaded with a plain `<script>`. Every page in `dist/` opens straight from disk. During development you work from `dist/` (`npm run build -- --watch`, or `npm run serve` for a tiny Node static server). There are no dev-time dependencies beyond Node.
+
+## 3. Page anatomy (runtime contract)
+
+```html
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cardiology physiology · IM Atlas</title>
+<script>/* theme bootstrap: reads localStorage('atlas-theme') → html[data-theme] before paint */</script>
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/specs.css">
+</head>
+<body data-spec="cardio" data-page="physiology">
+<div class="shell"><aside data-shell="aside"></aside><main>
+  <div data-shell="topbar"></div>                     <!-- page tabs + global search -->
+  <div class="topic" id="topic-phys" data-spec="cardio" data-pin="open"> …authored sections… </div>
+</main></div>
+<script src="../assets/manifest.js"></script>
+<script src="../assets/site.js"></script>
+</body></html>
+```
+
+- **Shell (D9).** `site.js` renders the sidebar (brand, specialty switcher, `.sidetabs`, page filter, "On this page" nav built from `section.searchable[id] > h2`, theme control) and the top bar (`.pagetabs` + global search), using the reference's exact class names and markup. Authored content stays static, so with JS off the content is still readable.
+- **Topic wrapper.** The reference's `.topic[data-pin="open"]` wrapper is kept, so topic persistence, the page filter and `reveal()` work unchanged. The specialty pages use one pinned topic per page, as the reference does.
+- **Figure tokens.** The reference scopes `--c-*` tokens to `#topic-phys`. They move to `body` level with per-spec additions (`--c-o2`, `--c-co2`, `--c-k`, `--c-na`, `--c-ca`, `--c-lead`, …), so any page can use them.
+
+## 4. Theming
+
+- **Light / Dark / Auto (D1)**: the three-way control writes `html[data-theme="light"|"dark"]`, or removes the attribute for auto. Existing CSS blocks are reused verbatim.
+- **Specialty palettes (D2)**: `body[data-spec="x"]` overrides the same ~30 accent tokens the reference's pulmonary palette overrides, in the same three blocks (light, auto-dark, forced dark). Neutrals and alert colours (`--ink --paper --wash --warn* --danger*`) are never overridden. Proposed accents, all muted and clinical:
+
+| Spec | Accent (light / dark) | Note |
+|---|---|---|
+| gi | sage `#4a6b5d` / `#93bba6` | unchanged from reference |
+| cardio | claret `#7a3b47` / `#d79aa5` | |
+| pulm | muted blue `#0b4f8a` / `#6fb0d8` | reference's existing pulmonary palette |
+| renal | slate teal `#2f6670` / `#8ec4cc` | |
+| endo | ochre `#7a5a22` / `#d8b878` | |
+| heme | plum `#5e3f6e` / `#b9a0cc` | |
+| id | olive `#5a6328` / `#bfc787` | |
+| rheum | terracotta `#8a4b32` / `#e0a58b` | |
+| neuro | indigo-slate `#3f4a7a` / `#a6b0e0` | |
+| devices | graphite `#4a5158` / `#b4bcc4` | |
+
+  Every palette must pass WCAG AA (4.5:1) for `--blue` on `--paper`, `--btnfg` on `--btn` and `--chipfg` on `--chip`, in both schemes. A contrast assertion runs in `npm run check`.
+- **Render-kind tokens (D3)**: anatomy kinds become CSS variables on `.anat-svg`: `--k-native --k-ghost --k-graft --k-device --k-fluid --k-flow --k-arterial --k-venous --k-sysvein --k-conduit --k-lead --k-cannula --k-airway --k-urine --k-bile --k-panc --k-pduct --k-roux --k-liver --k-organ --k-mass --k-anast --k-cut --k-phys --k-comp`. GI's light values equal today's hard-coded hex, so the port looks pixel-identical in light mode. Every kind also has a non-colour cue (dash pattern, width, marker or fill pattern) and a legend entry, so colour is never the only cue.
+
+## 5. Anatomy engine and data
+
+`anatomy-engine.js` is the reference ANAT IIFE refactored into `AtlasAnatomy.mount(el, data)`. It builds the same DOM skeleton the reference has in static HTML (category tabs, view buttons, mode segment, compare select, switches, stage with two figures, legend, compare table). Behaviour is unchanged: single / side-by-side / overlay normal / highlight changes, effect zones and numbered markers, label hover/click → halo highlight, `localStorage` UI state (key per spec: `atlas-anat-<spec>`), deep links `#anat-<viewId>`.
+
+**Schema v5** (superset of reference v4; the GI v4 data loads unchanged apart from moving the table column definitions up to the spec level):
+
+```jsonc
+{
+  "version": 5, "spec": "cardio", "viewBox": "0 0 680 460",
+  "imports": ["shared/mcs"],                    // merges a shared library: base ids and view ids are namespaced "mcs.*"
+  "effectLabels": {"p": "Physiology changes", "c": "Complications & risks"},
+  "compare": {"title": "Access & imaging at a glance", "columns": [{"key":"access","label":"Safe access"}, …]},
+  "synonyms": {"tavr": "transcatheter aortic valve", "lvad": "left ventricular assist"},
+  "base": { "<id>": {"type": "path|area|rect|circle|point|staple|dots|lams|lead|cannula|coil", …} },
+  "categories": [{"id": "valve", "name": "Valve"}],
+  "views": [{
+    "id", "name", "category", "title", "desc", "indication", "caption", "frame", "ref",
+    "svgLayers": [{"base", "kind", "over?"}],
+    "anastomoses": [{"x", "y", "name", "type?": "anastomosis|part|tip|port"}],   // device parts reuse this channel
+    "labels": [{"text", "x", "y", "tx", "ty", "side": "L|R", "target?"}],
+    "texts", "effects", "notes",
+    "table": {"<column key>": "…"},
+    "implications": {                                                              // new: required for every view
+      "access":   ["…"],                      // where you can and can't stick a needle, cath, place a line
+      "imaging":  ["…"],                      // what it looks like on CXR/CT/echo, MRI conditional status
+      "complications": [{"text": "…", "timing": "early (<30 d)|late|any"}],
+      "redFlags": ["…"],                      // call the surgeon or proceduralist now
+      "tellConsultant": ["…"]                 // optional: what to have ready
+    },
+    "links": [{"spec": "endo", "page": "physiology", "id": "endo-insulin", "label": "Incretins & insulin"}],
+    "xray?": {"layers": […], "quiz": [{"x", "y", "answer", "choices": […]}]}       // devices "identify on X-ray" mode
+  }]
+}
+```
+
+- **Shared definitions.** ECMO, Impella, IABP and similar live once in `data/anatomy/shared/mcs.json` and are imported by both cardio and pulm. Their views render on the shared library's own frame, so the "Compare with" select only offers same-frame references. The engine already disables overlay and diff across frames (reference behaviour).
+- **Devices category** (§10 of the brief) is its own spec (`devices`), using the same engine. Its **"Identify on X-ray" mode** is a fifth compare-mode button. It re-maps the kind tokens to a radiographic look (dark field, radiopaque devices bright, soft tissue grey), hides labels, and asks the user to click each numbered device; reveal shows labels and the implications. GI's NG/PEG views are imported from `gi.json` (`imports: ["gi#feeding"]`), not copied.
+
+## 6. Physiology figures
+
+The reference pattern is kept exactly: inline SVG with `data-s`, `data-ov`, `data-ovhide`, `data-only`, `.hot[data-info]`, `.phorm[data-h]`, an inline `script.psteps` `[{t,d}]` array, and `.povl` buttons with `data-cap`. Additions:
+
+- `data-legend` on each overlay button: a short "what this overlay represents" line, rendered in a new `.povl-legend` row. The brief requires overlay legends.
+- Keyboard: ←/→ step when the figure has focus (in addition to the buttons). The figure wrapper gets `tabindex="0"` and `aria-roledescription="interactive figure"`.
+- Quizzes: unchanged markup and engine. Options are real `<button>`s, so they're already keyboard-operable.
+- Inline calculators that are part of a figure (A–a gradient, stool osmotic gap, anion gap–Δ/Δ) use the reference `.scorecard/.calcrow` styling and a declarative `data-calc` hook, not page-specific global functions.
+
+## 7. Global search
+
+The reference algorithm is ported unchanged: normalization, synonym expansion, word-boundary matching for short terms, the same scoring and weights, Levenshtein "did you mean", combobox ARIA, the `sessionStorage` cross-page highlight handoff, and `/` or ⌘K to focus. Changes:
+
+- **Index generation (D7)**: `build/search-index.mjs` opens every built page in headless Chromium and runs the same extractor the reference uses (`__gsExport`), adding `spec`. Output: `dist/search/<spec>.js` (`window.ATLAS_SEARCH.push(...)`) plus `dist/search/all.js` for the hub.
+- **Lazy load (D8)**: the current page's own entries are indexed from the live DOM, as in the reference. Other specialties' chunks load on first focus of the search box, via injected `<script>` tags (works on `file://`).
+- **Specialty filter**: a chip row above the results ("All · GI · Cardio · …", with counts), defaulting to All, and the current spec ranked first on ties. The `kind` badges gain `spec` colour dots.
+- Routing uses `{spec, page}` from the manifest instead of the hard-coded `PAGES` map.
+
+## 8. Build
+
+`npm run build [-- --inline] [-- --watch]`
+
+1. Validate (fails the build on any error).
+2. Copy pages and assets to `dist/`; wrap anatomy JSON as JS; resolve `imports`; write `manifest.js`.
+3. Generate the search chunks (Playwright, §7).
+4. `--inline`: for every page write `dist-inline/<spec>-<page>.html` with CSS, JS, its own anatomy data and a **trimmed** search index (bodies cut to 600 characters) inlined. Cross-page links are rewritten to the sibling single-file names. This reproduces the reference's self-contained format.
+
+## 9. Decisions on reference conflicts
+
+| Conflict | Resolution |
+|---|---|
+| Brief says the reference has a theme toggle; it doesn't (CSS hooks only) | Build it (D1), with no visual change to the existing themes |
+| Brief describes `data-pin` as "hover/pin info"; in the reference, `data-pin="open"` pins a topic panel open, and hover info is `.hot[data-info]` | Keep the reference semantics; documented in the audit §5.1 |
+| Clinical page is dropped, but physiology has 13 links into it | **Proposed:** keep the link text, remove the `href` (visible text unchanged, so the no-loss diff holds). Awaiting your call |
+| GI physiology contains some management statements ("Hb 7", ORS Na ≥90, PPI trial) inside pearls and case answers | Ported as is (no-content-loss rule); flagged for your decision rather than edited |
+| GI anatomy views have no "Implications for the internist" block | Schema supports it; see the GI question in the Phase 0 summary |
+| Reference sidebar is static HTML | Rendered at runtime with identical markup (D9) |
+
+## 10. Quality checks: `npm run check`
+
+1. `validate.mjs`: hand-written validator driven by `data/schema/anatomy.schema.json`. It checks required fields and types, unique ids, every `svgLayers[].base` and `labels[].target` in base, `ref` resolves to a real view in the same frame family, categories exist, `implications` is present and non-empty (warning for GI until backfilled), `psteps` arrays are well-formed with `t` and `d`, and every overlay button has a matching `[data-ov]` element in its SVG.
+2. `labels.mjs`: loads each view in Chromium, measures real label `getBBox()`, and fails on any pairwise overlap (2 px padding) or any box outside the viewBox. A static estimate is not enough, because font metrics differ.
+3. `smoke.mjs`: every page at 390 px and 1440 px × light and dark. Checks: no console errors or page errors; sidebar nav links reveal their sections; `#hash` deep links (one section and one anatomy view per page); every stepper Next-ed through all steps with the caption changing; every overlay toggled, with its `[data-ov]` elements visible; every quiz question answered and the score text updating; Reset; search for a sample term per spec returns at least one result in that spec; theme toggle works; no horizontal scroll at 390 px. Screenshots go to `qa/screenshots/<spec>-<page>-<w>-<theme>.png`.
+4. `links.mjs`: all `href="#…"` targets exist on the page; cross-page `…html#id` targets exist in the target page; external URLs are well-formed (`https://doi.org/10.` pattern for DOIs). With network access, `--online` does HEAD requests and reports failures as warnings.
+5. `weights.mjs`: per-page transfer size (HTML + its CSS, JS and data, excluding lazily loaded search chunks), plus the `--inline` file sizes. Flags anything over 800 KB.
+6. `textdiff.mjs` (Phase 1 only): extracts visible `innerText` per section, with all `<details>` opened and every stepper step, overlay caption, quiz explanation and anatomy view rendered, from the reference and the port. Normalizes whitespace, strips clinical-page navigation, and fails on any missing sentence.
+
+## 11. Dependencies
+
+Runtime: none. Dev: **`playwright` only** (pinned to the pre-installed 1.63.0, `devDependency`), required by the smoke, label and search-index steps. JSON Schema validation is hand-written, so no Ajv. I'll ask before adding anything else.

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-inline/
+qa/screenshots/*
+!qa/screenshots/.keep
