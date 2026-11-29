@@ -1,0 +1,1715 @@
+{
+ "version": 5,
+ "spec": "shared/mcs",
+ "viewBox": "0 0 680 460",
+ "legend": [
+  {
+   "key": "arterial",
+   "label": "Artery / oxygenated blood"
+  },
+  {
+   "key": "venous",
+   "label": "Vein / deoxygenated blood"
+  },
+  {
+   "key": "organ",
+   "label": "Heart / organ"
+  },
+  {
+   "key": "device",
+   "label": "Pump, balloon or device"
+  },
+  {
+   "key": "cannula",
+   "label": "Cannula or catheter"
+  },
+  {
+   "key": "anast",
+   "label": "Device part or tip"
+  },
+  {
+   "key": "phys",
+   "label": "Physiology change"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "mcs",
+   "name": "Temporary MCS"
+  }
+ ],
+ "base": {
+  "mcs-heart": {
+   "type": "area",
+   "d": "M282 112 C300 92 372 90 404 112 C428 132 424 180 396 206 C370 226 312 222 290 196 C272 174 270 130 282 112 Z"
+  },
+  "mcs-ra": {
+   "type": "area",
+   "d": "M290 140 C292 124 312 118 330 122 L338 124 L338 180 C320 184 300 178 292 166 Z"
+  },
+  "mcs-la": {
+   "type": "area",
+   "d": "M346 116 L392 116 C402 118 404 128 400 140 L346 140 Z"
+  },
+  "mcs-lv": {
+   "type": "area",
+   "d": "M346 148 L404 148 C410 168 400 192 380 204 C366 210 352 204 346 194 Z"
+  },
+  "mcs-aorta": {
+   "d": "M360 120 C356 74 374 52 398 52 C420 52 430 70 430 100 L430 332",
+   "w": 14
+  },
+  "mcs-innom": {
+   "d": "M374 60 C360 44 334 34 306 36",
+   "w": 8
+  },
+  "mcs-rsub": {
+   "d": "M306 36 C268 38 232 52 200 72",
+   "w": 7
+  },
+  "mcs-rcar": {
+   "d": "M314 36 L308 6",
+   "w": 6
+  },
+  "mcs-lcar": {
+   "d": "M398 52 L398 8",
+   "w": 6
+  },
+  "mcs-lsub": {
+   "d": "M414 56 C444 44 474 46 504 66 C518 76 528 90 536 106",
+   "w": 7
+  },
+  "mcs-renalR": {
+   "d": "M430 250 L386 250",
+   "w": 5
+  },
+  "mcs-renalL": {
+   "d": "M430 250 L474 250",
+   "w": 5
+  },
+  "mcs-iliacR": {
+   "d": "M430 332 C414 362 388 382 370 410 L360 456",
+   "w": 9
+  },
+  "mcs-iliacL": {
+   "d": "M430 332 C446 362 472 382 488 410 L498 456",
+   "w": 9
+  },
+  "mcs-ivc": {
+   "d": "M330 456 L330 410 C334 360 334 280 334 230 C334 210 330 196 320 186",
+   "w": 12
+  },
+  "mcs-iliacVR": {
+   "d": "M330 410 C314 430 300 444 292 460",
+   "w": 9
+  },
+  "mcs-svc": {
+   "d": "M318 70 L318 128",
+   "w": 10
+  },
+  "mcs-rij": {
+   "d": "M318 72 L314 6",
+   "w": 7
+  },
+  "mcs-femA": {
+   "type": "circle",
+   "x": 362,
+   "y": 432,
+   "r": 5
+  },
+  "mcs-femAL": {
+   "type": "circle",
+   "x": 494,
+   "y": 436,
+   "r": 5
+  },
+  "mcs-iabpBalloon": {
+   "type": "area",
+   "d": "M424 88 C424 80 436 80 436 88 L436 226 C436 234 424 234 424 226 Z"
+  },
+  "mcs-iabpCath": {
+   "d": "M494 452 L488 410 C472 382 446 362 432 336 L430 232",
+   "w": 3
+  },
+  "mcs-impellaCath": {
+   "d": "M362 452 L370 410 C388 382 414 362 428 336 L430 100 C430 72 420 54 398 54 C376 54 360 74 362 120 C362 140 364 160 372 178",
+   "w": 5
+  },
+  "mcs-impellaInlet": {
+   "type": "circle",
+   "x": 372,
+   "y": 180,
+   "r": 6
+  },
+  "mcs-impellaOutlet": {
+   "type": "circle",
+   "x": 362,
+   "y": 116,
+   "r": 5
+  },
+  "mcs-ecmoDrain": {
+   "d": "M318 456 L326 410 C330 360 330 280 330 230 C330 212 324 198 316 186",
+   "w": 6
+  },
+  "mcs-ecmoReturn": {
+   "d": "M498 456 L492 420 C488 410 482 400 478 394",
+   "w": 6
+  },
+  "mcs-ecmoReturnR": {
+   "d": "M366 456 L370 420",
+   "w": 6
+  },
+  "mcs-circuit": {
+   "type": "rect",
+   "x": 170,
+   "y": 380,
+   "w": 90,
+   "h": 50,
+   "rx": 10
+  },
+  "mcs-circDrain": {
+   "d": "M260 400 C290 400 312 420 318 452",
+   "w": 4
+  },
+  "mcs-circReturn": {
+   "d": "M260 418 C320 440 440 460 498 452",
+   "w": 4
+  },
+  "mcs-mixZone": {
+   "type": "area",
+   "d": "M384 46 C398 40 418 46 428 64 L432 110 L420 112 L416 70 C412 60 400 56 388 60 Z"
+  },
+  "mcs-centralDrain": {
+   "d": "M200 150 C240 150 270 152 300 152",
+   "w": 6
+  },
+  "mcs-centralReturn": {
+   "d": "M200 100 C260 96 320 90 356 92",
+   "w": 6
+  },
+  "mcs-circuitC": {
+   "type": "rect",
+   "x": 150,
+   "y": 96,
+   "w": 50,
+   "h": 70,
+   "rx": 10
+  },
+  "mcs-tandemDrain": {
+   "d": "M318 456 L326 410 C330 360 330 280 330 230 C330 196 336 160 352 134 L366 128",
+   "w": 6
+  },
+  "mcs-septum": {
+   "d": "M340 122 L340 182",
+   "w": 3
+  }
+ },
+ "views": [
+  {
+   "id": "mcs-normal-body",
+   "name": "Normal body vasculature",
+   "category": "reference",
+   "title": "Normal body vasculature",
+   "desc": "Aorta and its major branches, iliac and femoral vessels, and the vena cavae draining into the right atrium.",
+   "caption": "Reference for access and mechanical support: femoral arteries and veins, the aortic arch with its three branches, the subclavian and axillary arteries, the internal jugular vein and the cavae. Oxygenated blood leaves the left ventricle through the aortic valve; venous blood returns to the right atrium through the SVC and IVC.",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right carotid",
+     "x": 310,
+     "y": 16,
+     "tx": 124,
+     "ty": 20,
+     "side": "L",
+     "target": "mcs-rcar"
+    },
+    {
+     "text": "Right subclavian",
+     "x": 240,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "mcs-rsub"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 100,
+     "tx": 124,
+     "ty": 104,
+     "side": "L",
+     "target": "mcs-svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "mcs-ra"
+    },
+    {
+     "text": "IVC",
+     "x": 334,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "mcs-ivc"
+    },
+    {
+     "text": "Right iliac / femoral",
+     "x": 366,
+     "y": 436,
+     "tx": 552,
+     "ty": 433,
+     "side": "R",
+     "target": "mcs-iliacR"
+    },
+    {
+     "text": "Left carotid",
+     "x": 398,
+     "y": 18,
+     "tx": 552,
+     "ty": 22,
+     "side": "R",
+     "target": "mcs-lcar"
+    },
+    {
+     "text": "Left subclavian",
+     "x": 470,
+     "y": 48,
+     "tx": 552,
+     "ty": 52,
+     "side": "R",
+     "target": "mcs-lsub"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 420,
+     "y": 62,
+     "tx": 552,
+     "ty": 71,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 396,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "mcs-lv"
+    },
+    {
+     "text": "Descending aorta",
+     "x": 430,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "mcs-renalL"
+    },
+    {
+     "text": "Left iliac / femoral",
+     "x": 494,
+     "y": 440,
+     "tx": 552,
+     "ty": 452,
+     "side": "R",
+     "target": "mcs-iliacL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Radial or femoral arterial access; IJ or femoral venous access",
+    "anticoag": "—",
+    "mri": "—",
+    "ie": "—"
+   },
+   "indication": "Reference anatomy for vascular access and temporary mechanical support.",
+   "implications": {
+    "access": [
+     "Femoral arterial puncture should be over the femoral head, below the inguinal ligament: too high risks retroperitoneal bleeding, too low risks pseudoaneurysm",
+     "Large-bore arterial devices need iliofemoral vessels of adequate size, without severe calcification or tortuosity"
+    ],
+    "imaging": [
+     "CT angiography of the aorta and iliofemoral vessels plans large-bore access"
+    ],
+    "complications": [
+     {
+      "text": "No device: baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Back or flank pain with hypotension after femoral access: retroperitoneal hematoma until proven otherwise (CT, surgical/IR consult)"
+    ]
+   }
+  },
+  {
+   "id": "mcs-iabp",
+   "name": "Intra-aortic balloon pump (IABP)",
+   "category": "mcs",
+   "title": "Intra-aortic balloon pump (IABP)",
+   "desc": "A balloon in the descending thoracic aorta, inserted through a femoral artery, inflates in diastole and deflates just before systole.",
+   "caption": "The balloon sits in the descending thoracic aorta, its tip just below the left subclavian artery and its lower end above the renal arteries. Inflation at the dicrotic notch raises diastolic (coronary) perfusion pressure; rapid deflation before systole lowers afterload. Output rises modestly (often well under 1 L/min); it needs some native LV function and a stable rhythm to time against.",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iabpCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-iabpBalloon",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 430,
+     "y": 84,
+     "name": "Balloon tip: below the left subclavian",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Left subclavian",
+     "x": 470,
+     "y": 48,
+     "tx": 552,
+     "ty": 52,
+     "side": "R",
+     "target": "mcs-lsub"
+    },
+    {
+     "text": "Balloon tip",
+     "x": 430,
+     "y": 86,
+     "tx": 552,
+     "ty": 90,
+     "side": "R",
+     "target": "mcs-iabpBalloon"
+    },
+    {
+     "text": "Balloon",
+     "x": 430,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "mcs-iabpBalloon"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "mcs-renalL"
+    },
+    {
+     "text": "Femoral catheter",
+     "x": 486,
+     "y": 420,
+     "tx": 552,
+     "ty": 424,
+     "side": "R",
+     "target": "mcs-iabpCath"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 372,
+     "y": 62,
+     "tx": 552,
+     "ty": 71,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 360,
+     "y": 186,
+     "tx": 552,
+     "ty": 190,
+     "side": "R",
+     "target": "mcs-lv"
+    },
+    {
+     "text": "IVC",
+     "x": 334,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "mcs-ivc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 452,
+     "y": 120,
+     "zone": "mcs-iabpBalloon",
+     "title": "Diastolic augmentation",
+     "text": "Inflation at the dicrotic notch raises aortic diastolic pressure and coronary perfusion pressure."
+    },
+    {
+     "t": "p",
+     "x": 360,
+     "y": 150,
+     "zone": "mcs-lv",
+     "title": "Afterload reduction",
+     "text": "Deflation before systole lowers the pressure the LV ejects against: modest rise in stroke volume, lower myocardial O₂ demand."
+    },
+    {
+     "t": "c",
+     "x": 476,
+     "y": 260,
+     "zone": "mcs-renalL",
+     "title": "Low balloon",
+     "text": "A balloon that slips down can cover the renal arteries: falling urine output and rising creatinine."
+    },
+    {
+     "t": "c",
+     "x": 486,
+     "y": 392,
+     "zone": "mcs-iliacL",
+     "title": "Limb ischemia",
+     "text": "The femoral sheath can obstruct flow: check distal pulses and limb perfusion often."
+    }
+   ],
+   "table": {
+    "access": "Femoral (sometimes axillary for long-term use)",
+    "anticoag": "Heparin per protocol (some centers omit at 1:1)",
+    "mri": "MR unsafe",
+    "ie": "Not applicable"
+   },
+   "indication": "Cardiogenic shock (selected), mechanical complications of MI (acute MR, VSD) as a bridge, refractory ischemia, high-risk PCI support.",
+   "implications": {
+    "access": [
+     "Femoral artery is occupied: keep the leg straight (femoral placement); use the other side or the radial artery for lines",
+     "The pump needs a reliable ECG or arterial pressure trigger; tachyarrhythmias and AF degrade timing"
+    ],
+    "imaging": [
+     "Daily CXR: tip about 2–3 cm below the top of the aortic arch, roughly at the level of the carina; too high risks covering the left subclavian or a carotid, too low the renals",
+     "The radiolucent balloon may show as an air-density sausage in the descending aorta during inflation"
+    ],
+    "complications": [
+     {
+      "text": "Limb ischemia, bleeding, vascular injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thrombocytopenia and hemolysis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Balloon rupture (blood in the helium line) with gas embolism risk",
+      "timing": "any time"
+     },
+     {
+      "text": "Malposition: renal or left subclavian compromise",
+      "timing": "any time"
+     },
+     {
+      "text": "Aortic dissection on insertion",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Blood or brown flecks in the gas tubing: balloon rupture, stop pumping and call the team",
+     "Cold, pulseless or painful leg on the IABP side",
+     "Sudden drop in urine output or left-arm pulse after repositioning"
+    ],
+    "tellConsultant": [
+     "Timing ratio (1:1, 1:2), last CXR position, and contraindications to the device (moderate–severe AR, aortic dissection)"
+    ]
+   }
+  },
+  {
+   "id": "mcs-impella",
+   "name": "Impella (transvalvular axial pump)",
+   "category": "mcs",
+   "title": "Impella (transvalvular axial pump)",
+   "desc": "A catheter-mounted axial pump inserted through a femoral (or axillary) artery, crossing the aortic valve, pulls blood from the LV and ejects it into the ascending aorta.",
+   "caption": "The inlet sits in the LV about 3.5–4 cm below the aortic valve and the outlet in the ascending aorta. It unloads the LV directly (lower LVEDP and wall stress) and adds forward flow independent of the heart rhythm. Larger devices give more flow but need larger access. A separate right-sided device exists for RV failure.",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-impellaCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-impellaInlet",
+     "kind": "device"
+    },
+    {
+     "base": "mcs-impellaOutlet",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 372,
+     "y": 180,
+     "name": "Inlet in the LV",
+     "type": "port"
+    },
+    {
+     "x": 362,
+     "y": 116,
+     "name": "Outlet above the aortic valve",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Outlet (aorta)",
+     "x": 360,
+     "y": 116,
+     "tx": 552,
+     "ty": 120,
+     "side": "R",
+     "target": "mcs-impellaOutlet"
+    },
+    {
+     "text": "Inlet (LV)",
+     "x": 372,
+     "y": 182,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "mcs-impellaInlet"
+    },
+    {
+     "text": "Right femoral access",
+     "x": 366,
+     "y": 436,
+     "tx": 552,
+     "ty": 440,
+     "side": "R",
+     "target": "mcs-impellaCath"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 420,
+     "y": 62,
+     "tx": 552,
+     "ty": 71,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "Left subclavian",
+     "x": 470,
+     "y": 48,
+     "tx": 552,
+     "ty": 52,
+     "side": "R",
+     "target": "mcs-lsub"
+    },
+    {
+     "text": "Descending aorta",
+     "x": 430,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "IVC",
+     "x": 334,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "mcs-ivc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 392,
+     "y": 196,
+     "zone": "mcs-lv",
+     "title": "LV unloading",
+     "text": "Blood is removed from the LV continuously: LVEDP, wall stress and myocardial O₂ demand fall."
+    },
+    {
+     "t": "c",
+     "x": 346,
+     "y": 196,
+     "zone": "mcs-lv",
+     "title": "Suction and position",
+     "text": "An inlet against the wall or in an empty ventricle causes suction alarms and hemolysis; position is checked by echo."
+    },
+    {
+     "t": "c",
+     "x": 382,
+     "y": 436,
+     "zone": "mcs-iliacR",
+     "title": "Access bleeding / limb ischemia",
+     "text": "Large-bore arterial sheath: groin bleeding, limb ischemia, vascular injury."
+    }
+   ],
+   "table": {
+    "access": "Femoral or axillary arterial (large bore)",
+    "anticoag": "Heparin systemic ± purge solution",
+    "mri": "MR unsafe",
+    "ie": "Not applicable"
+   },
+   "indication": "Cardiogenic shock (LV), high-risk PCI support, LV venting during VA-ECMO.",
+   "implications": {
+    "access": [
+     "Large-bore arterial sheath: check distal pulses and limb perfusion; use the opposite limb or radial artery for lines",
+     "Position is confirmed and adjusted by echo, not by CXR alone"
+    ],
+    "imaging": [
+     "CXR shows the catheter crossing the aortic valve into the LV; echo measures inlet depth below the valve",
+     "Moving inlet on serial images suggests migration"
+    ],
+    "complications": [
+     {
+      "text": "Hemolysis (dark urine, rising LDH and plasma free Hb)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Access bleeding, limb ischemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Device migration into the aorta or deep into the LV",
+      "timing": "any time"
+     },
+     {
+      "text": "Aortic or mitral valve injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Stroke",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Suction alarms with hypotension: hypovolemia, RV failure or malposition; echo and call the team",
+     "Red or tea-colored urine: hemolysis, check position",
+     "Cold or mottled leg"
+    ],
+    "tellConsultant": [
+     "Device type, performance level and flow, last echo position, purge and anticoagulation plan"
+    ]
+   }
+  },
+  {
+   "id": "mcs-vaecmo",
+   "name": "VA-ECMO (femoral) and differential hypoxia",
+   "category": "mcs",
+   "title": "VA-ECMO (femoral) and differential hypoxia",
+   "desc": "Venous blood drained from the IVC/RA is pumped through an oxygenator and returned retrograde up the femoral artery into the aorta.",
+   "caption": "A drainage cannula from the femoral vein sits at the IVC–RA junction; the return cannula enters the femoral artery and pumps oxygenated blood retrograde up the aorta. Full cardiopulmonary support, but retrograde flow raises LV afterload. If the heart recovers while the lungs do not, poorly oxygenated blood ejected by the LV supplies the coronaries, brain and right arm, while ECMO blood perfuses the lower body: differential hypoxia (north–south syndrome).",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ecmoDrain",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-ecmoReturn",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-circuit",
+     "kind": "device"
+    },
+    {
+     "base": "mcs-circDrain",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-circReturn",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-mixZone",
+     "kind": "fluid"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 316,
+     "y": 186,
+     "name": "Drainage cannula tip at the IVC–RA junction",
+     "type": "tip"
+    },
+    {
+     "x": 478,
+     "y": 394,
+     "name": "Return cannula (retrograde)",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pump + oxygenator",
+     "x": 215,
+     "y": 405,
+     "tx": 124,
+     "ty": 409,
+     "side": "L",
+     "target": "mcs-circuit"
+    },
+    {
+     "text": "Drainage cannula",
+     "x": 326,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mcs-ecmoDrain"
+    },
+    {
+     "text": "Cannula tip (IVC–RA)",
+     "x": 316,
+     "y": 188,
+     "tx": 124,
+     "ty": 192,
+     "side": "L",
+     "target": "mcs-ecmoDrain"
+    },
+    {
+     "text": "Right radial: sample",
+     "x": 220,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "mcs-rsub"
+    },
+    {
+     "text": "Mixing zone",
+     "x": 410,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "mcs-mixZone"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 400,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "mcs-lv"
+    },
+    {
+     "text": "Return cannula",
+     "x": 482,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "mcs-ecmoReturn"
+    },
+    {
+     "text": "Descending aorta",
+     "x": 430,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "mcs-aorta"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 430,
+     "y": 300,
+     "zone": "mcs-aorta",
+     "title": "Retrograde flow",
+     "text": "Oxygenated blood flows up the aorta against LV ejection: high afterload for a weak LV."
+    },
+    {
+     "t": "c",
+     "x": 400,
+     "y": 92,
+     "zone": "mcs-mixZone",
+     "title": "Differential hypoxia",
+     "text": "Native ejection carries poorly oxygenated blood from injured lungs to the coronaries, brain and right arm; the lower body looks well oxygenated."
+    },
+    {
+     "t": "c",
+     "x": 378,
+     "y": 170,
+     "zone": "mcs-lv",
+     "title": "LV distension",
+     "text": "If the LV cannot open the aortic valve, it distends: pulmonary edema, thrombus. Venting (Impella, IABP, septostomy) may be needed."
+    },
+    {
+     "t": "c",
+     "x": 488,
+     "y": 430,
+     "zone": "mcs-iliacL",
+     "title": "Limb ischemia",
+     "text": "The return cannula can block flow to the leg; a distal perfusion cannula is often added."
+    }
+   ],
+   "table": {
+    "access": "Femoral vein + femoral artery (or central)",
+    "anticoag": "Systemic heparin or bivalirudin",
+    "mri": "MR unsafe",
+    "ie": "Not applicable"
+   },
+   "indication": "Refractory cardiogenic shock, cardiac arrest (ECPR), massive PE, as a bridge to recovery, durable device or transplant.",
+   "implications": {
+    "access": [
+     "Draw ABGs and place pulse oximetry on the right arm (radial) to detect differential hypoxia",
+     "Large-bore cannulas in both groins: check the cannulated leg perfusion and the distal perfusion cannula"
+    ],
+    "imaging": [
+     "CXR or echo: drainage cannula tip at the IVC–RA junction; return cannula in the iliac/femoral artery",
+     "Echo assesses LV distension and aortic valve opening (pulsatility)"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding (anticoagulation, platelet dysfunction, acquired von Willebrand)",
+      "timing": "any time"
+     },
+     {
+      "text": "Limb ischemia, compartment syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "LV distension, pulmonary edema, intracardiac thrombus",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stroke, circuit thrombosis, hemolysis",
+      "timing": "any time"
+     },
+     {
+      "text": "Differential hypoxia as native output recovers",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Falling right-radial SpO₂ or PaO₂ with normal lower-body oxygenation: differential hypoxia",
+     "Loss of arterial pulsatility with rising PA pressures: LV not ejecting, needs venting",
+     "Chattering lines or flow drops: hypovolemia or cannula malposition"
+    ],
+    "tellConsultant": [
+     "Flow (L/min), sweep gas and FiO₂, anticoagulation target, right-radial gases, plan for LV venting and weaning"
+    ]
+   }
+  },
+  {
+   "id": "mcs-vaecmo-central",
+   "name": "VA-ECMO (central)",
+   "category": "mcs",
+   "title": "VA-ECMO (central)",
+   "desc": "After cardiac surgery, cannulas placed directly in the right atrium and ascending aorta through the open chest.",
+   "caption": "Drainage directly from the right atrium and antegrade return into the ascending aorta, usually when a patient cannot wean from cardiopulmonary bypass. Flow is antegrade, so differential hypoxia is not a problem, but the chest is often left open or the cannulas exit through it, with high bleeding and infection risk.",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-circuitC",
+     "kind": "device"
+    },
+    {
+     "base": "mcs-centralDrain",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-centralReturn",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 152,
+     "name": "RA drainage cannula",
+     "type": "tip"
+    },
+    {
+     "x": 356,
+     "y": 92,
+     "name": "Ascending aortic return cannula",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pump + oxygenator",
+     "x": 176,
+     "y": 130,
+     "tx": 124,
+     "ty": 134,
+     "side": "L",
+     "target": "mcs-circuitC"
+    },
+    {
+     "text": "Aortic return cannula",
+     "x": 300,
+     "y": 92,
+     "tx": 124,
+     "ty": 96,
+     "side": "L",
+     "target": "mcs-centralReturn"
+    },
+    {
+     "text": "RA drainage cannula",
+     "x": 290,
+     "y": 152,
+     "tx": 124,
+     "ty": 156,
+     "side": "L",
+     "target": "mcs-centralDrain"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 420,
+     "y": 62,
+     "tx": 552,
+     "ty": 66,
+     "side": "R",
+     "target": "mcs-aorta"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 396,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "mcs-lv"
+    },
+    {
+     "text": "Descending aorta",
+     "x": 430,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "mcs-aorta"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 80,
+     "zone": "mcs-aorta",
+     "title": "Antegrade flow",
+     "text": "Oxygenated blood enters the ascending aorta: coronaries and brain receive circuit blood."
+    },
+    {
+     "t": "c",
+     "x": 250,
+     "y": 210,
+     "zone": null,
+     "title": "Bleeding and infection",
+     "text": "Open or recently closed sternum, coagulopathy after bypass: high bleeding and mediastinitis risk."
+    }
+   ],
+   "table": {
+    "access": "Open chest (RA + ascending aorta)",
+    "anticoag": "Heparin when bleeding allows",
+    "mri": "MR unsafe",
+    "ie": "Not applicable"
+   },
+   "indication": "Post-cardiotomy shock, failure to wean from bypass.",
+   "implications": {
+    "access": [
+     "Peripheral vessels are free for lines; avoid disturbing chest dressings or tubes",
+     "Any bedside procedure near the sternum needs the cardiac surgery team"
+    ],
+    "imaging": [
+     "CXR shows cannulas entering the mediastinum; widened mediastinum with falling Hb suggests bleeding"
+    ],
+    "complications": [
+     {
+      "text": "Mediastinal bleeding and tamponade",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Mediastinitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stroke, circuit thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "LV distension if the LV does not eject",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Rising chest tube output, falling circuit flow or rising CVP: tamponade or bleeding, surgical team at once"
+    ],
+    "tellConsultant": [
+     "Operation performed, chest open or closed, cannula sites, flow and anticoagulation"
+    ]
+   }
+  },
+  {
+   "id": "mcs-tandem",
+   "name": "TandemHeart (left atrial–femoral bypass)",
+   "category": "mcs",
+   "title": "TandemHeart (left atrial–femoral bypass)",
+   "desc": "A drainage cannula from the femoral vein crosses the atrial septum into the left atrium; an extracorporeal centrifugal pump returns blood to the femoral artery.",
+   "caption": "Oxygenated blood is taken from the left atrium (via a transseptal cannula) and pumped into the femoral artery, bypassing the LV. Adding an oxygenator converts it to a form of ECMO. Cannula migration back into the right atrium causes a right-to-left shunt and hypoxemia.",
+   "frame": "mcs-body",
+   "ref": "mcs-normal-body",
+   "svgLayers": [
+    {
+     "base": "mcs-heart",
+     "kind": "organ"
+    },
+    {
+     "base": "mcs-ra",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-la",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-svc",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-rij",
+     "kind": "venous"
+    },
+    {
+     "base": "mcs-aorta",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-rcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lcar",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-lsub",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalR",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-renalL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-iliacR",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "mcs-iliacL",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcs-tandemDrain",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-septum",
+     "kind": "wall"
+    },
+    {
+     "base": "mcs-ecmoReturn",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-circuit",
+     "kind": "device"
+    },
+    {
+     "base": "mcs-circDrain",
+     "kind": "cannula"
+    },
+    {
+     "base": "mcs-circReturn",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 366,
+     "y": 128,
+     "name": "Transseptal cannula tip in the LA",
+     "type": "tip"
+    },
+    {
+     "x": 478,
+     "y": 394,
+     "name": "Femoral arterial return",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Centrifugal pump",
+     "x": 215,
+     "y": 405,
+     "tx": 124,
+     "ty": 409,
+     "side": "L",
+     "target": "mcs-circuit"
+    },
+    {
+     "text": "Transseptal cannula",
+     "x": 330,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "mcs-tandemDrain"
+    },
+    {
+     "text": "Interatrial septum",
+     "x": 340,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "mcs-septum"
+    },
+    {
+     "text": "Tip in left atrium",
+     "x": 362,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "mcs-tandemDrain"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 396,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "mcs-lv"
+    },
+    {
+     "text": "Arterial return",
+     "x": 482,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "mcs-ecmoReturn"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 128,
+     "zone": "mcs-la",
+     "title": "LA decompression",
+     "text": "Draining the LA lowers LV preload and pulmonary venous pressure."
+    },
+    {
+     "t": "c",
+     "x": 316,
+     "y": 160,
+     "zone": "mcs-ra",
+     "title": "Cannula migration",
+     "text": "If the tip falls back into the RA, deoxygenated blood is pumped to the aorta: sudden hypoxemia."
+    }
+   ],
+   "table": {
+    "access": "Femoral vein (transseptal) + femoral artery",
+    "anticoag": "Systemic heparin",
+    "mri": "MR unsafe",
+    "ie": "Not applicable"
+   },
+   "indication": "Cardiogenic shock, high-risk PCI (selected centers).",
+   "implications": {
+    "access": [
+     "Both groins occupied; limit leg flexion; avoid femoral lines",
+     "Iatrogenic ASD remains after removal (usually small)"
+    ],
+    "imaging": [
+     "Echo or fluoroscopy confirms the cannula tip in the LA"
+    ],
+    "complications": [
+     {
+      "text": "Cannula migration into the RA (hypoxemia)",
+      "timing": "any time"
+     },
+     {
+      "text": "Bleeding, limb ischemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Tamponade from transseptal puncture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thromboembolism",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Abrupt fall in SpO₂ on TandemHeart: cannula in the RA until proven otherwise"
+    ],
+    "tellConsultant": [
+     "Flow, anticoagulation, last echo of cannula position"
+    ]
+   }
+  }
+ ]
+}

@@ -86,7 +86,7 @@
     if(t==='rect'){
       el('rect',{class:'anat-halo',x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx,'stroke-width':10},g);
       if(k==='ghostOutline')el('rect',Object.assign({x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx},GHOST),g);
-      else el('rect',Object.assign({x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx},fillFor('liver')),g);return;}
+      else el('rect',Object.assign({x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx},fillFor(k==='native'?'liver':k)),g);return;}
     if(t==='point'){el('circle',{class:'anat-halo',cx:b.x,cy:b.y,r:6,'stroke-width':8},g);el('circle',{cx:b.x,cy:b.y,r:4,style:'fill:var(--paper)',stroke:C.bile,'stroke-width':2.5},g);return;}
     if(t==='staple'){el('path',{d:b.d,class:'anat-staple'},g);return;}
     if(t==='dots'){const a=fillFor(k);b.pts.forEach(p=>el('circle',Object.assign({cx:p[0],cy:p[1],r:b.r},a),g));return;}

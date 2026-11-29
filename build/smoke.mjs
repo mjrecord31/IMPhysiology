@@ -5,7 +5,7 @@ import path from 'node:path';
 import { ROOT, pages, liveSpecs } from './lib.mjs';
 
 const SHOTS = path.join(ROOT, 'qa/screenshots');
-const SAMPLE = { gi: 'secretin' };            // one search term per specialty (add as specialties go live)
+const SAMPLE = { gi: 'secretin', cardio: 'wedge' };            // one search term per specialty (add as specialties go live)
 const WIDTHS = [390, 1440], THEMES = ['light', 'dark'];
 
 export async function run({ browser, url, quick = false }) {

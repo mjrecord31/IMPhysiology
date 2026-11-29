@@ -46,3 +46,25 @@ Standard teaching stated without a specific citation (written conservatively wit
 | 8 | ng | Confirm NG position on X-ray before first use; consider gastrostomy beyond about 4–6 weeks |
 | 9 | fundo | LINX is MRI-conditional with model-specific limits |
 | 10 | esoph | Head of bed 30–45° after esophagectomy |
+
+## Phase 2: Cardiology
+
+Verified via PubMed on 2026-11-29 (DOI → PMID round-trip) and cited in `content/cardio/refs.mjs`: Otto 2021 (VHD, PMID 33332150), Heidenreich 2022 (HF, 35363499), Kusumoto 2019 (bradycardia, 30586772), Humbert 2022 (PH, 36017548), Vincent & De Backer 2013 (shock, 24171518), Naidu 2022 (SCAI update, 35115207), Baran 2019 (SCAI, 31104355), Monnet & Teboul 2015 (PLR, 25658678), Fincke 2004 (cardiac power, 15261929), Wilson 2021 (AHA IE prevention, 33853363), Isselbacher 2022 (aortic, 36322642), Stout 2019 (ACHD, 30586767), Chung 2023 (physiologic pacing, 37283271), Glikson 2021 (ESC pacing, 34455430), Saeed 2023 (ISHLT MCS, 37245143), Indik 2017 (HRS MRI/CIED, 28502708), Mehra 2023 (ARIES-HM3, 37950897).
+
+Claims checked against abstracts: cardiac power output = MAP × CO / 451 and strongest hemodynamic correlate of mortality in the SHOCK registry (Fincke; no threshold is given in the abstract, so none is stated); aspirin omission non-inferior with fewer bleeds on a fully magnetically levitated LVAD (ARIES-HM3); AHA 2021 reaffirms the 2007 highest-risk categories (Wilson).
+
+Removed during verification: a cardiac power output threshold ("below about 0.6 W") and an oxygen step-up percentage for shunts, neither confirmable from the sources at hand.
+
+Standard teaching stated without a specific citation (worded with "about"; add references if wanted):
+
+| # | Where | Statement |
+|---|---|---|
+| 11 | anatomy mcs-iabp | IABP tip about 2–3 cm below the top of the aortic arch, roughly at the carina on CXR |
+| 12 | anatomy mcs-impella | Impella inlet about 3.5–4 cm below the aortic valve |
+| 13 | anatomy normal-coronary | Right-dominant circulation in about 70–80% |
+| 14 | anatomy tavr | Conduction block more frequent with self-expanding valves |
+| 15 | anatomy laao, lvad (table) | Endocarditis prophylaxis for LAAO devices and LVADs is not explicit in the AHA abstract; stated as "practice varies / follow the device team" |
+| 16 | anatomy transplant | Denervated heart resting rate about 90–110/min; reduce adenosine dose |
+| 17 | anatomy fontan | Typical Fontan CVP about 10–15 mmHg |
+| 18 | physiology | Normal pressures, CO/CI, SVR, SvO₂ ranges (textbook values) |
+| 19 | anatomy mvr | Mechanical mitral INR goal about 3.0 (2020 ACC/AHA VHD guideline; check exact wording) |

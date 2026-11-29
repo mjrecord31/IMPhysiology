@@ -26,12 +26,13 @@ export function loadAnatomy(spec) {
   for (const imp of D.imports || []) {
     const [lib, cat] = imp.split('#');
     const L = readJSON(path.join(ROOT, 'data/anatomy', lib + '.json'));
-    const ns = lib.split('/').pop() + '.';
-    const pre = id => ns + id;
-    for (const [k, b] of Object.entries(L.base)) D.base[pre(k)] = b;
+    // shared libraries already namespace their own ids ("mcs-…"), so they merge as-is
+    const pre = id => id;
+    const catOf = c => (c === 'reference' && D.categories.some(x => x.id === 'reference')) ? 'reference' : c;
+    for (const [k, b] of Object.entries(L.base)) { if (D.base[k]) throw new Error('base id collision on import: ' + k); D.base[k] = b; }
     const views = L.views.filter(v => !cat || v.category === cat);
-    for (const c of L.categories) if (views.some(v => v.category === c.id) && !D.categories.some(x => x.id === pre(c.id))) D.categories.push({ ...c, id: pre(c.id) });
-    for (const v of views) D.views.push({ ...v, id: pre(v.id), category: pre(v.category), ref: v.ref ? pre(v.ref) : v.ref, imported: lib,
+    for (const c of L.categories) if (views.some(v => v.category === c.id) && !D.categories.some(x => x.id === catOf(c.id))) D.categories.push({ ...c });
+    for (const v of views) D.views.push({ ...v, id: pre(v.id), category: catOf(v.category), ref: v.ref ? pre(v.ref) : v.ref, imported: lib,
       svgLayers: v.svgLayers.map(l => ({ ...l, base: pre(l.base) })), labels: v.labels.map(l => ({ ...l, target: l.target ? pre(l.target) : l.target })),
       effects: (v.effects || []).map(e => ({ ...e, zone: e.zone ? pre(e.zone) : e.zone })) });
   }

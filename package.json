@@ -10,7 +10,8 @@
     "validate": "node build/validate.mjs",
     "serve": "node build/serve.mjs",
     "check": "node build/check.mjs",
-    "port:gi": "node build/port/port-gi.mjs"
+    "port:gi": "node build/port/port-gi.mjs",
+    "author": "node content/cardio/physiology.mjs && node content/cardio/anatomy.mjs"
   },
   "devDependencies": {
     "playwright": "1.63.0"

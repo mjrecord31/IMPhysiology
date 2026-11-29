@@ -177,3 +177,15 @@ Runtime: none. Dev: **`playwright` only** (pinned to the pre-installed 1.63.0, `
 - **Specialty status** lives in `site.config.json` (`live` | `planned`). Planned specialties show in the hub and sidebar but have no pages; flipping to `live` makes build, validate and check require their pages.
 - **Playwright.** The pre-installed 1.63.0 is used (`node_modules` may be a symlink to the global install in this environment; `npm install` works elsewhere).
 - **Label check** measures with the browser's fallback font when Segoe UI is absent (Linux CI). Margins are a few px, so a view that passes here can still be tight on Windows. The 4 labels flagged by the static estimate in the audit pass with real metrics.
+
+## 13. Authoring new specialties (Phase 2)
+
+New specialties are written as data and generated, not hand-written HTML/JSON:
+
+- `build/author/html.mjs`: helpers that emit the reference's physiology markup exactly (`section`, `t30`, `pfig`, `quiz`, `pboxes`, `pcase`, `wrong`, `page`). Quiz answers are checked at author time.
+- `build/author/svg.mjs`: computed figures (smooth curves, axes, boxes). The Wiggers diagram, PV loops, Starling/venous-return and action potentials are generated from physiologic keypoints, so overlays stay consistent.
+- `build/author/anat.mjs`: compact anatomy view definitions (`v()`, `ef()`) with automatic gutter label layout (19 px pitch, verified by the browser label check).
+- Sources live in `content/<spec>/refs.mjs`, each DOI resolved to a PMID before use.
+- `npm run author` regenerates `cardio/physiology.html`, `cardio/anatomy.html`, `data/anatomy/cardio.json` and the shared `data/anatomy/shared/mcs.json`.
+- Shared libraries (`data/anatomy/shared/*.json`) namespace their own ids (`mcs-…`), carry no comparison columns (the importing specialty's apply) and merge their reference views into the host's Reference category. Host views may reuse imported primitives (cardio PCI/TAVR access and EVAR use the `mcs-body` frame).
+- Engine change: rect primitives are filled by their render kind (GI rects only use `liver`/`ghostOutline`, so GI is unchanged; the text diff confirms).

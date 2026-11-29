@@ -8,8 +8,8 @@
   "specs": [
     {"id": "gi", "name": "Gastroenterology & hepatology", "short": "GI", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Esophagus to motility: acid secretion, absorption, portal flow, bilirubin, bile acids. 69 post-surgical and endoscopic anatomies."},
-    {"id": "cardio", "name": "Cardiology", "short": "Cardio", "status": "planned", "pages": ["physiology", "anatomy"],
-     "blurb": "Wiggers diagram, pressure–volume loops, action potentials, hemodynamics. CABG, valves, devices, MCS, congenital repairs."},
+    {"id": "cardio", "name": "Cardiology", "short": "Cardio", "status": "live", "pages": ["physiology", "anatomy"],
+     "blurb": "Wiggers diagram, pressure–volume loops, action potentials, ECG, coronary flow, PA catheter and shock. CABG, valves, aorta, devices, MCS, LVAD, transplant and congenital repairs."},
     {"id": "pulm", "name": "Pulmonary & critical care", "short": "Pulm", "status": "planned", "pages": ["physiology", "anatomy"],
      "blurb": "V/Q and hypoxemia, O₂–Hb curve, loops, ventilator waveforms. Resections, transplant, airway, pleura, VV-ECMO."},
     {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "planned", "pages": ["physiology", "anatomy"],
