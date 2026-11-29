@@ -21,3 +21,5 @@ The reference DOIs were checked via PubMed on 2026-11-29. Each resolves to the c
 |---|---|---|
 | 1 | CONTENT_PLAN, all specialties | Every planned guideline and review citation: DOI, authors, year, title to be resolved at the start of each phase |
 | 2 | GI port | Clinical content in the reference was not re-verified in Phase 0 (it's being ported as is). Spot-check of numeric values planned during the Phase 1 text diff |
+| 3 | gi/physiology.html #pf-swallow | Step 5 ("Clearance and the antireflux barrier") highlights no SVG element (reference behaviour, ported unchanged). Consider tagging the LES/crura with `data-s="5"` |
+| 4 | Reference DOIs | Two source titles are paraphrased (Gellért 2025, Elsharif 2020); kept verbatim in the port for the no-loss diff. Fix to exact titles? |

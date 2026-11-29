@@ -1,0 +1,30 @@
+{
+  "site": {
+    "title": "IM Physiology & Anatomy Atlas",
+    "subtitle": "Physiology · surgical & device anatomy",
+    "footer": "IM Physiology & Surgical Anatomy Atlas · educational reference for internal medicine residents and fellows · simplified schematics, not to scale",
+    "status": "Educational reference. Simplified schematics; verify clinical details against current sources."
+  },
+  "specs": [
+    {"id": "gi", "name": "Gastroenterology & hepatology", "short": "GI", "status": "live", "pages": ["physiology", "anatomy"],
+     "blurb": "Esophagus to motility: acid secretion, absorption, portal flow, bilirubin, bile acids. 69 post-surgical and endoscopic anatomies."},
+    {"id": "cardio", "name": "Cardiology", "short": "Cardio", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Wiggers diagram, pressure–volume loops, action potentials, hemodynamics. CABG, valves, devices, MCS, congenital repairs."},
+    {"id": "pulm", "name": "Pulmonary & critical care", "short": "Pulm", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "V/Q and hypoxemia, O₂–Hb curve, loops, ventilator waveforms. Resections, transplant, airway, pleura, VV-ECMO."},
+    {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Nephron transport and diuretics, GFR, countercurrent, K⁺ and acid–base. Transplant, dialysis access, urinary diversions."},
+    {"id": "endo", "name": "Endocrinology", "short": "Endo", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Pituitary axes, thyroid, steroidogenesis, insulin, DKA vs HHS, calcium. Thyroid, parathyroid, adrenal and pituitary surgery."},
+    {"id": "heme", "name": "Hematology & oncology", "short": "Heme", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Coagulation, platelets, iron and hepcidin, hemolysis, tumor lysis. Central access, ports, splenectomy, IVC filters."},
+    {"id": "id", "name": "Infectious disease & immunology", "short": "ID", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Immunity, complement, hypersensitivity, antimicrobial targets, sepsis, HIV. Spaces of spread, device infection sites."},
+    {"id": "rheum", "name": "Rheumatology", "short": "Rheum", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Joint and cartilage, bone remodeling, urate, cytokine and biologic targets. Joint replacements and aspiration landmarks."},
+    {"id": "neuro", "name": "Neurology for the internist", "short": "Neuro", "status": "planned", "pages": ["physiology", "anatomy"],
+     "blurb": "Autoregulation and ICP, CSF, localization, neuromuscular junction. Shunts, EVD, carotid, DBS and VNS."},
+    {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "planned", "pages": ["anatomy"],
+     "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT and trach, pacemakers, LVAD and Impella, with an identify-on-X-ray mode."}
+  ]
+}

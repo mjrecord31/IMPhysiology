@@ -1,0 +1,90 @@
+// Build: validate → dist/ (pages, assets, data as JS, manifest) → search index chunks → optional --inline single files.
+// Usage: node build/build.mjs [--inline] [--no-search]
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT, DIST, DIST_INLINE, config, liveSpecs, loadAnatomy, pages, serve, browser } from './lib.mjs';
+import { run as validate } from './validate.mjs';
+
+const args = new Set(process.argv.slice(2));
+const t0 = Date.now();
+const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const wr = (f, s) => { const p = path.join(DIST, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
+
+// 1. validate
+const v = validate();
+if (v.errors.length) { console.error('build: validation failed (' + v.errors.length + ' errors); run `node build/validate.mjs`'); process.exit(1); }
+
+// 2. dist
+fs.rmSync(DIST, { recursive: true, force: true });
+const cfg = config();
+wr('assets/site.css', rd('assets/site.base.css') + '\n' + rd('assets/site.atlas.css'));
+wr('assets/site.js', rd('assets/site.js'));
+wr('assets/anatomy-engine.js', rd('assets/anatomy-engine.js'));
+const synonyms = {};
+for (const s of liveSpecs()) {
+  const D = loadAnatomy(s.id);
+  if (!D) continue;
+  Object.assign(synonyms, D.synonyms || {});
+  wr('data/anatomy/' + s.id + '.js', 'window.ATLAS_ANATOMY=window.ATLAS_ANATOMY||{};window.ATLAS_ANATOMY[' + JSON.stringify(s.id) + ']=' + JSON.stringify(D) + ';\n');
+}
+const manifest = { site: cfg.site, specs: cfg.specs.map(({ id, name, short, status, pages }) => ({ id, name, short, status, pages })), synonyms };
+wr('assets/manifest.js', 'window.ATLAS_MANIFEST=' + JSON.stringify(manifest) + ';\n');
+
+// hub specialty grid (static HTML so it is searchable and works without JS)
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const grid = '<div class="spec-grid">' + cfg.specs.map(s => {
+  const live = s.status === 'live';
+  const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + (p === 'physiology' ? 'Physiology' : 'Surgical anatomy') + '</a>').join('') : '';
+  return '<div class="spec-card ' + s.id + (live ? '' : ' planned') + '" id="spec-' + s.id + '"><h3><span class="sdot ' + s.id + '" aria-hidden="true"></span>' + esc(s.name) + '</h3>' +
+    (live ? '' : '<span class="chip">Planned</span>') + '<p>' + esc(s.blurb) + '</p><div class="links">' + links + '</div></div>';
+}).join('') + '</div>';
+for (const p of pages()) {
+  let h = rd(p.rel);
+  if (p.key === 'hub') h = h.replace('<!-- SPEC-GRID -->', grid);
+  wr(p.rel, h);
+}
+console.log('build: dist/ written (' + pages().length + ' pages)');
+
+// 3. search index chunks (same extractor as the reference: window.__gsExport in a real browser)
+if (!args.has('--no-search')) {
+  const srv = await serve(DIST);
+  const b = await browser();
+  const pg = await b.newPage();
+  const bySpec = {};
+  for (const p of pages().filter(p => p.spec)) {
+    await pg.goto(srv.url + p.rel, { waitUntil: 'load' });
+    const entries = await pg.evaluate(() => window.__gsExport());
+    (bySpec[p.spec] = bySpec[p.spec] || []).push(...entries);
+  }
+  await b.close(); srv.close();
+  for (const [spec, entries] of Object.entries(bySpec)) wr('search/' + spec + '.js', '(window.ATLAS_SEARCH=window.ATLAS_SEARCH||[]).push(...' + JSON.stringify(entries) + ');\n');
+  console.log('build: search index ' + Object.entries(bySpec).map(([s, e]) => s + ' ' + e.length).join(', ') + ' entries');
+}
+
+// 4. --inline: self-contained single-file pages, like the reference
+if (args.has('--inline')) {
+  fs.rmSync(DIST_INLINE, { recursive: true, force: true }); fs.mkdirSync(DIST_INLINE, { recursive: true });
+  const dr = f => fs.readFileSync(path.join(DIST, f), 'utf8');
+  const searchAll = liveSpecs().map(s => fs.existsSync(path.join(DIST, 'search', s.id + '.js')) ? dr('search/' + s.id + '.js') : '').join('');
+  // trimmed index for inline pages: bodies cut to 600 characters
+  const trimmed = searchAll.replace(/"body":"((?:[^"\\]|\\.)*)"/g, (m, b) => '"body":"' + (b.length > 600 ? b.slice(0, 600).replace(/\\+$/, '') : b) + '"');
+  const scriptSafe = s => s.replace(/<\/script/gi, '<\\/script');
+  const flat = rel => rel === 'index.html' ? 'index.html' : rel.replace('/', '-');
+  for (const p of pages()) {
+    let h = dr(p.rel);
+    const prefix = p.spec ? '../' : '';
+    h = h.replace(/<link rel="stylesheet" href="[^"]*assets\/site\.css">/, () => '<style>' + dr('assets/site.css') + '</style>');
+    h = h.replace(/<script src="([^"]+)"><\/script>/g, (m, src) => {
+      const f = path.normalize(path.join(path.dirname(p.rel), src));
+      let js = dr(f);
+      if (f === 'assets/manifest.js') js = js.replace('window.ATLAS_MANIFEST={', 'window.ATLAS_MANIFEST={"inline":true,') + scriptSafe(trimmed);
+      return '<script>' + scriptSafe(js) + '</script>';
+    });
+    // rewrite links to sibling single files: ../gi/anatomy.html → gi-anatomy.html, gi/x.html → gi-x.html, ../index.html → index.html
+    h = h.replace(/href="(?:\.\.\/)?(?:([a-z]+)\/(physiology|anatomy)\.html|index\.html)(#[^"]*)?"/g, (m, s, pg, hash) => 'href="' + (s ? s + '-' + pg + '.html' : 'index.html') + (hash || '') + '"');
+    fs.writeFileSync(path.join(DIST_INLINE, flat(p.rel)), h);
+    void prefix;
+  }
+  console.log('build: dist-inline/ written');
+}
+console.log('build: done in ' + ((Date.now() - t0) / 1000).toFixed(1) + ' s');

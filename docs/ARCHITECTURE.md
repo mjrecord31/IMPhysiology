@@ -152,9 +152,10 @@ The reference algorithm is ported unchanged: normalization, synonym expansion, w
 |---|---|
 | Brief says the reference has a theme toggle; it doesn't (CSS hooks only) | Build it (D1), with no visual change to the existing themes |
 | Brief describes `data-pin` as "hover/pin info"; in the reference, `data-pin="open"` pins a topic panel open, and hover info is `.hot[data-info]` | Keep the reference semantics; documented in the audit §5.1 |
-| Clinical page is dropped, but physiology has 13 links into it | **Proposed:** keep the link text, remove the `href` (visible text unchanged, so the no-loss diff holds). Awaiting your call |
-| GI physiology contains some management statements ("Hb 7", ORS Na ≥90, PPI trial) inside pearls and case answers | Ported as is (no-content-loss rule); flagged for your decision rather than edited |
-| GI anatomy views have no "Implications for the internist" block | Schema supports it; see the GI question in the Phase 0 summary |
+| Clinical page is dropped, but physiology has 13 links into it | **Decided:** link text kept, `href` removed (done by `build/port/port-gi.mjs`) |
+| "Teaching videos ↗" external link in every page's tabs | **Decided:** dropped for now (user, Phase 1) |
+| GI physiology contains some management statements inside pearls and case answers | **Decided:** small treatment pearls are fine in physiology pages; keep them brief and secondary to mechanism |
+| GI anatomy views have no "Implications for the internist" block | Schema and engine support it; GI backfill is Phase 1b (validator warns until then) |
 | Reference sidebar is static HTML | Rendered at runtime with identical markup (D9) |
 
 ## 10. Quality checks: `npm run check`
@@ -169,3 +170,10 @@ The reference algorithm is ported unchanged: normalization, synonym expansion, w
 ## 11. Dependencies
 
 Runtime: none. Dev: **`playwright` only** (pinned to the pre-installed 1.63.0, `devDependency`), required by the smoke, label and search-index steps. JSON Schema validation is hand-written, so no Ajv. I'll ask before adding anything else.
+
+## 12. Implementation notes (Phase 1)
+
+- **Source → dist.** Authored files: `index.html`, `<spec>/*.html`, `assets/site.base.css` (generated from the reference by `npm run port:gi -- --css`, not hand-edited), `assets/site.atlas.css` (hand-written additions), `assets/site.js`, `assets/anatomy-engine.js`, `data/anatomy/*.json`, `site.config.json`. `npm run build` writes `dist/` (CSS concatenated, JSON wrapped as JS, manifest generated, hub grid injected, search chunks generated). `--inline` also writes `dist-inline/`.
+- **Specialty status** lives in `site.config.json` (`live` | `planned`). Planned specialties show in the hub and sidebar but have no pages; flipping to `live` makes build, validate and check require their pages.
+- **Playwright.** The pre-installed 1.63.0 is used (`node_modules` may be a symlink to the global install in this environment; `npm install` works elsewhere).
+- **Label check** measures with the browser's fallback font when Segoe UI is absent (Linux CI). Margins are a few px, so a view that passes here can still be tight on Windows. The 4 labels flagged by the static estimate in the audit pass with real metrics.
