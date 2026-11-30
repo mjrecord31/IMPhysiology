@@ -192,3 +192,20 @@ Standard teaching stated without a specific citation:
 | 69 | physiology id-abx | PK/PD patterns; daptomycin inactivated by surfactant; ceftaroline binds PBP2a |
 | 70 | anatomy dneck | Retropharyngeal space to about the upper thoracic level; danger space to the diaphragm |
 | 71 | anatomy perinephric | Consider abscess if pyelonephritis is not improving after about 3 days |
+
+## Phase 8: Rheumatology
+
+Verified via PubMed on 2026-11-30 and cited in `content/rheum/refs.mjs`: FitzGerald 2020 ACR gout (PMID 32391934), Parvizi 2018 ICM PJI definition (29551303), Humphrey 2023 ACR GIOP (37845798), Jennette 2013 Chapel Hill nomenclature (23045170), Margaretten 2007 septic arthritis (17405973).
+
+Checked against abstracts: ACR 2020 gout strong recommendations (ULT indications, allopurinol first line incl. CKD, low starting doses, treat to < 6 mg/dL, 3–6 months prophylaxis, flare options); Margaretten likelihood ratios (WBC ≥ 25,000 LR 2.9, > 50,000 LR 7.7, > 100,000 LR 28, PMN ≥ 90% LR 3.4); ICM 2018 synovial WBC > 3,000/µL and PMN > 80%, two positive cultures or sinus tract as major criteria; ACR 2022 GIOP scope (> 3 months, ≥ 2.5 mg/day) and assessment.
+
+Standard teaching stated without a specific citation:
+
+| # | Where | Statement |
+|---|---|---|
+| 72 | physiology rheum-joint | Synovial fluid category cut-offs (2,000 / 50,000) |
+| 73 | physiology rheum-urate | About 90% of filtered urate reabsorbed; kidney about 2/3, gut about 1/3 of excretion; HLA-B*58:01 testing advice (ACR 2020 full text) |
+| 74 | physiology rheum-bone | Denosumab rebound fractures; romosozumab one-year course |
+| 75 | physiology rheum-cytokine | Biologic safety signals (TB with anti-TNF, IBD with IL-17, JAK warnings) |
+| 76 | anatomy knee-aspiration | Superolateral approach description; anticoagulation generally acceptable for knee aspiration |
+| 77 | anatomy tha, tka | PJI timing categories (early within about 3 months) |

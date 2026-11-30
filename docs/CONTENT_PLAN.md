@@ -221,7 +221,9 @@ Sources (planned): *Janeway's Immunobiology*; *Mandell, Douglas, and Bennett's P
 
 ---
 
-## 8. Rheumatology (Phase 8)
+## 8. Rheumatology (Phase 8: built)
+
+**As built:** 5 sections (the 4 planned plus ➕ `rheum-vasc`, vasculitis by vessel size) + intro, must-know, sources. Anatomy: 9 views on three frames (hip, knee, shoulder): normal hip, total hip, hemiarthroplasty, normal knee, knee aspiration, total knee, normal shoulder, anatomic and reverse shoulder arthroplasty. Shoulder/ankle/wrist aspiration landmarks are mentioned in text only (native hip and shoulder aspiration are image-guided).
 
 ### Physiology
 | id | Section | Figures | Overlays |

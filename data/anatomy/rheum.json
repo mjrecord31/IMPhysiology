@@ -1,0 +1,2286 @@
+{
+ "version": 5,
+ "spec": "rheum",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Joint replacement and aspiration diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Function",
+   "list": "Function and physiology",
+   "none": "No functional note for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & risks",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Peri-procedure"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Bone"
+  },
+  {
+   "key": "native",
+   "label": "Cartilage, meniscus, cuff or polyethylene"
+  },
+  {
+   "key": "device",
+   "label": "Metal implant or needle"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "bile",
+   "label": "Nerve"
+  },
+  {
+   "key": "flow",
+   "label": "Joint recess (pouch)"
+  },
+  {
+   "key": "collection",
+   "label": "Effusion, cement or bone change"
+  },
+  {
+   "key": "wall",
+   "label": "Tendon, muscle outline or landmark"
+  },
+  {
+   "key": "ghost",
+   "label": "Torn or removed structure"
+  },
+  {
+   "key": "staple",
+   "label": "Fracture line"
+  },
+  {
+   "key": "anast",
+   "label": "Needle tip or bearing"
+  },
+  {
+   "key": "phys",
+   "label": "Function"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "All views are frontal schematics of the patient's right side, so lateral is on your left for the knee and hip. Not to scale.",
+ "synonyms": {
+  "tha": "total hip",
+  "thr": "total hip",
+  "tka": "total knee",
+  "tkr": "total knee",
+  "rtsa": "reverse shoulder",
+  "tsa": "shoulder arthroplasty",
+  "pji": "prosthetic joint infection",
+  "arthrocentesis": "aspiration",
+  "hemi": "hemiarthroplasty"
+ },
+ "base": {
+  "pelvisH": {
+   "type": "area",
+   "d": "M250 20 C330 10 470 30 520 80 C540 140 520 200 480 230 L430 250 C410 230 380 210 350 206 C320 202 300 210 286 230 L250 240 C220 180 220 80 250 20 Z"
+  },
+  "acetab": {
+   "d": "M286 230 C296 180 360 168 396 196",
+   "w": 6
+  },
+  "headF": {
+   "type": "circle",
+   "x": 334,
+   "y": 230,
+   "r": 44
+  },
+  "neckF": {
+   "type": "area",
+   "d": "M300 250 C280 280 260 300 238 316 L270 352 C290 330 320 300 350 272 Z"
+  },
+  "shaftF": {
+   "type": "area",
+   "d": "M200 300 C230 290 262 300 280 330 L296 452 L222 452 L206 340 C202 326 200 312 200 300 Z"
+  },
+  "gtroch": {
+   "type": "area",
+   "d": "M180 286 C186 262 214 256 236 270 C246 290 240 312 220 318 C200 320 184 306 180 286 Z"
+  },
+  "ltroch": {
+   "type": "circle",
+   "x": 292,
+   "y": 356,
+   "r": 12
+  },
+  "pubis": {
+   "type": "area",
+   "d": "M430 250 C470 262 520 270 560 260 L560 300 C520 310 470 306 440 292 Z"
+  },
+  "sciaticH": {
+   "d": "M470 120 C440 200 420 300 400 452",
+   "w": 4
+  },
+  "femVes": {
+   "d": "M450 60 C430 160 410 260 380 452",
+   "w": 6
+  },
+  "cup": {
+   "d": "M282 232 C290 172 372 158 404 200",
+   "w": 10
+  },
+  "liner": {
+   "d": "M294 230 C302 186 362 176 388 204",
+   "w": 5
+  },
+  "prosHead": {
+   "type": "circle",
+   "x": 340,
+   "y": 228,
+   "r": 28
+  },
+  "stem": {
+   "d": "M330 250 C304 276 270 300 254 330 L250 440",
+   "w": 16
+  },
+  "cementMantle": {
+   "d": "M330 250 C304 276 270 300 254 330 L250 440",
+   "w": 26
+  },
+  "hemiHead": {
+   "type": "circle",
+   "x": 334,
+   "y": 230,
+   "r": 42
+  },
+  "dislocated": {
+   "type": "circle",
+   "x": 330,
+   "y": 300,
+   "r": 28
+  },
+  "gtrochFx": {
+   "type": "staple",
+   "d": "M200 300 L230 320"
+  },
+  "femurK": {
+   "type": "area",
+   "d": "M240 20 L420 20 L428 170 C440 200 440 230 420 246 C400 260 360 252 340 238 C320 252 280 260 260 246 C240 230 240 200 252 170 Z"
+  },
+  "tibiaK": {
+   "type": "area",
+   "d": "M236 290 C260 280 300 284 340 290 C380 284 420 280 444 290 L430 330 L412 452 L268 452 L250 330 Z"
+  },
+  "fibulaK": {
+   "type": "area",
+   "d": "M200 320 C210 312 226 312 232 322 L226 452 L206 452 Z"
+  },
+  "patella": {
+   "type": "area",
+   "d": "M316 140 C330 120 352 120 364 140 C370 164 360 188 340 192 C320 188 310 164 316 140 Z"
+  },
+  "meniscusL": {
+   "d": "M246 274 C266 262 300 264 326 274",
+   "w": 7
+  },
+  "meniscusM": {
+   "d": "M354 274 C380 264 414 262 434 274",
+   "w": 7
+  },
+  "cartK": {
+   "d": "M252 250 C270 262 320 262 340 248 C360 262 410 262 428 250 M246 284 C270 278 410 278 434 284",
+   "w": 4
+  },
+  "suprapat": {
+   "type": "area",
+   "d": "M290 70 C300 50 380 50 390 70 L396 134 C380 120 300 120 284 134 Z"
+  },
+  "effusion": {
+   "type": "area",
+   "d": "M280 60 C296 36 384 36 400 60 L408 140 C390 124 290 124 272 140 Z"
+  },
+  "quadTendon": {
+   "d": "M340 20 L340 120",
+   "w": 10
+  },
+  "patTendon": {
+   "d": "M340 192 L340 300",
+   "w": 8
+  },
+  "femComp": {
+   "d": "M252 196 C246 236 268 256 300 254 C320 252 334 244 340 234 C346 244 360 252 380 254 C412 256 434 236 428 196",
+   "w": 10
+  },
+  "tibTray": {
+   "d": "M244 296 L436 296 M340 296 L340 360",
+   "w": 9
+  },
+  "polyInsert": {
+   "type": "rect",
+   "x": 248,
+   "y": 266,
+   "w": 184,
+   "h": 22,
+   "rx": 6
+  },
+  "patButton": {
+   "type": "area",
+   "d": "M322 150 C330 140 350 140 358 150 L358 176 C350 184 330 184 322 176 Z"
+  },
+  "needleK": {
+   "d": "M180 40 L284 104",
+   "w": 4
+  },
+  "peroneal": {
+   "d": "M200 230 C204 270 214 300 222 330",
+   "w": 3
+  },
+  "clavS": {
+   "d": "M440 40 C380 34 320 40 280 60",
+   "w": 14
+  },
+  "acromion": {
+   "type": "area",
+   "d": "M260 50 C300 40 380 44 420 70 L410 92 C370 74 300 74 266 84 Z"
+  },
+  "scapula": {
+   "type": "area",
+   "d": "M380 110 C420 120 460 180 470 300 L440 420 L380 340 C374 260 372 180 380 110 Z"
+  },
+  "glenoid": {
+   "d": "M372 140 C366 170 366 210 374 240",
+   "w": 8
+  },
+  "coracoid": {
+   "type": "area",
+   "d": "M380 110 C400 96 430 98 440 112 C430 120 410 124 392 126 Z"
+  },
+  "humHead": {
+   "type": "circle",
+   "x": 320,
+   "y": 190,
+   "r": 52
+  },
+  "humShaft": {
+   "type": "area",
+   "d": "M268 220 C290 250 320 260 344 238 L332 452 L276 452 Z"
+  },
+  "cuff": {
+   "d": "M372 120 C340 100 290 110 262 150",
+   "w": 10
+  },
+  "deltoid": {
+   "d": "M250 70 C200 120 200 260 280 330",
+   "w": 3
+  },
+  "axNerve": {
+   "d": "M370 260 C340 280 300 280 272 262",
+   "w": 3
+  },
+  "glenComp": {
+   "d": "M368 150 C362 174 362 206 370 230",
+   "w": 9
+  },
+  "aTsaHead": {
+   "type": "circle",
+   "x": 322,
+   "y": 190,
+   "r": 44,
+   "w": 6
+  },
+  "aTsaStem": {
+   "d": "M314 230 L304 400",
+   "w": 12
+  },
+  "glenosphere": {
+   "type": "circle",
+   "x": 366,
+   "y": 190,
+   "r": 30,
+   "w": 7
+  },
+  "baseplate": {
+   "d": "M380 160 L380 220",
+   "w": 8
+  },
+  "rTsaCup": {
+   "d": "M332 162 C316 176 316 206 332 220",
+   "w": 8
+  },
+  "rTsaStem": {
+   "d": "M326 222 L306 410",
+   "w": 14
+  },
+  "cuffTorn": {
+   "d": "M372 120 C352 108 330 108 316 116",
+   "w": 10
+  },
+  "notching": {
+   "type": "area",
+   "d": "M372 222 C380 230 392 236 396 246 C384 248 372 240 368 230 Z"
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "hip",
+   "name": "Hip"
+  },
+  {
+   "id": "knee",
+   "name": "Knee"
+  },
+  {
+   "id": "shoulder",
+   "name": "Shoulder"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-hip",
+   "name": "Hip joint and proximal femur",
+   "category": "reference",
+   "title": "Hip joint and proximal femur",
+   "desc": "Frontal schematic of the right hip: acetabulum, femoral head, neck, greater and lesser trochanters and shaft, with the sciatic nerve behind and femoral vessels in front.",
+   "caption": "A deep ball-and-socket joint. The femoral head gets most of its blood from retinacular branches running up the neck, so displaced femoral neck fractures disrupt it (avascular necrosis risk), favoring replacement over fixation in older adults. The sciatic nerve passes behind the joint (at risk in posterior dislocation and posterior surgical approaches); the femoral vessels and nerve lie in front.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "neckF",
+     "kind": "organ"
+    },
+    {
+     "base": "headF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral neck",
+     "x": 280,
+     "y": 290,
+     "tx": 124,
+     "ty": 313,
+     "side": "L",
+     "target": "neckF"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Acetabulum",
+     "x": 340,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "acetab"
+    },
+    {
+     "text": "Femoral head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "headF"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Hip aspiration is image-guided (IR or orthopedics)",
+    "imaging": "AP pelvis and lateral hip X-ray",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for hip replacement.",
+   "implications": {
+    "access": [
+     "Native hip aspiration needs imaging guidance: it is too deep for landmark technique"
+    ],
+    "imaging": [
+     "Groin pain with normal X-ray in a high-risk patient: MRI for occult fracture or avascular necrosis"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hip pain with fever, inability to bear weight: septic arthritis until proven otherwise (aspirate under imaging)"
+    ]
+   }
+  },
+  {
+   "id": "normal-knee",
+   "name": "Knee joint and suprapatellar pouch",
+   "category": "reference",
+   "title": "Knee joint and suprapatellar pouch",
+   "desc": "Frontal schematic of the right knee: femoral condyles, tibia, fibular head, patella with quadriceps and patellar tendons, menisci, articular cartilage, the suprapatellar pouch and the common peroneal nerve around the fibular neck.",
+   "caption": "The suprapatellar pouch communicates with the knee joint and fills with fluid in an effusion; it is the usual target for aspiration. The common peroneal nerve wraps around the fibular neck (foot drop if injured by casts, positioning or surgery).",
+   "frame": "knee",
+   "ref": "normal-knee",
+   "svgLayers": [
+    {
+     "base": "femurK",
+     "kind": "organ"
+    },
+    {
+     "base": "tibiaK",
+     "kind": "organ"
+    },
+    {
+     "base": "fibulaK",
+     "kind": "organ"
+    },
+    {
+     "base": "suprapat",
+     "kind": "flow"
+    },
+    {
+     "base": "quadTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "patTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "patella",
+     "kind": "organ"
+    },
+    {
+     "base": "cartK",
+     "kind": "native"
+    },
+    {
+     "base": "meniscusL",
+     "kind": "native"
+    },
+    {
+     "base": "meniscusM",
+     "kind": "native"
+    },
+    {
+     "base": "peroneal",
+     "kind": "bile"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Lateral condyle",
+     "x": 270,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "femurK"
+    },
+    {
+     "text": "Lateral meniscus",
+     "x": 270,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "meniscusL"
+    },
+    {
+     "text": "Fibular head",
+     "x": 214,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "fibulaK"
+    },
+    {
+     "text": "Common peroneal n.",
+     "x": 214,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "peroneal"
+    },
+    {
+     "text": "Tibia",
+     "x": 300,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tibiaK"
+    },
+    {
+     "text": "Quadriceps tendon",
+     "x": 340,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "quadTendon"
+    },
+    {
+     "text": "Suprapatellar pouch",
+     "x": 380,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "suprapat"
+    },
+    {
+     "text": "Patella",
+     "x": 350,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "patella"
+    },
+    {
+     "text": "Articular cartilage",
+     "x": 400,
+     "y": 254,
+     "tx": 552,
+     "ty": 258,
+     "side": "R",
+     "target": "cartK"
+    },
+    {
+     "text": "Medial meniscus",
+     "x": 410,
+     "y": 270,
+     "tx": 552,
+     "ty": 277,
+     "side": "R",
+     "target": "meniscusM"
+    },
+    {
+     "text": "Patellar tendon",
+     "x": 340,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "patTendon"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Standing AP and lateral X-ray",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for knee aspiration and replacement.",
+   "implications": {
+    "access": [
+     "Knee effusion: ballottable patella, bulge sign; ultrasound confirms and guides aspiration"
+    ],
+    "imaging": [
+     "Weight-bearing films show joint-space narrowing better"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hot swollen knee: aspirate"
+    ]
+   }
+  },
+  {
+   "id": "normal-shoulder",
+   "name": "Shoulder joint and rotator cuff",
+   "category": "reference",
+   "title": "Shoulder joint and rotator cuff",
+   "desc": "Frontal schematic of the right shoulder: humeral head, glenoid, acromion, clavicle, coracoid, scapula, rotator cuff (supraspinatus), deltoid and the axillary nerve below the humeral head.",
+   "caption": "A shallow ball-and-socket joint stabilized mainly by the rotator cuff. The axillary nerve runs below the humeral head (at risk in dislocation, fractures and surgery: deltoid weakness, numbness over the lateral shoulder).",
+   "frame": "shoulder",
+   "ref": "normal-shoulder",
+   "svgLayers": [
+    {
+     "base": "scapula",
+     "kind": "organ"
+    },
+    {
+     "base": "coracoid",
+     "kind": "organ"
+    },
+    {
+     "base": "acromion",
+     "kind": "organ"
+    },
+    {
+     "base": "clavS",
+     "kind": "wall"
+    },
+    {
+     "base": "deltoid",
+     "kind": "wall"
+    },
+    {
+     "base": "humShaft",
+     "kind": "organ"
+    },
+    {
+     "base": "humHead",
+     "kind": "organ"
+    },
+    {
+     "base": "glenoid",
+     "kind": "native"
+    },
+    {
+     "base": "cuff",
+     "kind": "native"
+    },
+    {
+     "base": "axNerve",
+     "kind": "bile"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Deltoid",
+     "x": 220,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "deltoid"
+    },
+    {
+     "text": "Humeral head",
+     "x": 300,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "humHead"
+    },
+    {
+     "text": "Axillary nerve",
+     "x": 300,
+     "y": 274,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "axNerve"
+    },
+    {
+     "text": "Humeral shaft",
+     "x": 300,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "humShaft"
+    },
+    {
+     "text": "Clavicle",
+     "x": 400,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "clavS"
+    },
+    {
+     "text": "Acromion",
+     "x": 360,
+     "y": 66,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "acromion"
+    },
+    {
+     "text": "Rotator cuff",
+     "x": 330,
+     "y": 108,
+     "tx": 124,
+     "ty": 112,
+     "side": "L",
+     "target": "cuff"
+    },
+    {
+     "text": "Coracoid",
+     "x": 420,
+     "y": 112,
+     "tx": 552,
+     "ty": 116,
+     "side": "R",
+     "target": "coracoid"
+    },
+    {
+     "text": "Glenoid",
+     "x": 370,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "glenoid"
+    },
+    {
+     "text": "Scapula",
+     "x": 430,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "scapula"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Glenohumeral aspiration is usually image-guided",
+    "imaging": "AP, axillary and scapular Y views",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for shoulder replacement.",
+   "implications": {
+    "access": [
+     "Image-guided aspiration for suspected septic shoulder"
+    ],
+    "imaging": [
+     "High-riding humeral head on X-ray suggests a massive rotator cuff tear"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Shoulder pain with fever, or after injection: septic arthritis"
+    ]
+   }
+  },
+  {
+   "id": "tha",
+   "name": "Total hip arthroplasty",
+   "category": "hip",
+   "title": "Total hip arthroplasty",
+   "desc": "The acetabulum is lined by a metal cup with a polyethylene liner and the femoral head and neck are replaced by a prosthetic head on a stem in the femoral canal.",
+   "caption": "Both sides of the joint are replaced. The cup is press-fit (often with screws) and the stem is press-fit or cemented. Most patients do very well; problems include dislocation (especially early, and with posterior approaches), periprosthetic fracture, infection, aseptic loosening from wear-particle osteolysis, leg length difference and venous thromboembolism.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "cup",
+     "kind": "device"
+    },
+    {
+     "base": "liner",
+     "kind": "native"
+    },
+    {
+     "base": "stem",
+     "kind": "device"
+    },
+    {
+     "base": "prosHead",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 228,
+     "name": "Bearing surface (head on liner)",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    },
+    {
+     "text": "Acetabular cup",
+     "x": 340,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "cup"
+    },
+    {
+     "text": "Polyethylene liner",
+     "x": 360,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "liner"
+    },
+    {
+     "text": "Prosthetic head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "prosHead"
+    },
+    {
+     "text": "Femoral stem",
+     "x": 252,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "stem"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 300,
+     "zone": "prosHead",
+     "title": "Dislocation",
+     "text": "Mostly early; leg shortened and internally rotated after posterior dislocation."
+    },
+    {
+     "t": "c",
+     "x": 200,
+     "y": 420,
+     "zone": "stem",
+     "title": "Periprosthetic fracture / loosening",
+     "text": "New thigh or groin pain after a fall or years later."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 160,
+     "zone": "cup",
+     "title": "Infection",
+     "text": "Early wound problems or late hematogenous seeding (S. aureus bacteremia)."
+    }
+   ],
+   "table": {
+    "access": "VTE prophylaxis per surgical protocol; follow hip precautions if given",
+    "imaging": "Cup and stem positions; lucent lines suggest loosening",
+    "follow": "Orthopedic follow-up; PJI workup for new pain"
+   },
+   "indication": "End-stage hip arthritis (OA, inflammatory, avascular necrosis); some femoral neck fractures.",
+   "implications": {
+    "access": [
+     "Hot, swollen or newly painful prosthetic joint: involve orthopedics; obtain cultures (aspiration) before antibiotics when the patient is stable",
+     "S. aureus bacteremia in a patient with a prosthetic joint: examine every prosthesis and consider aspiration of any painful one"
+    ],
+    "imaging": [
+     "Lucency at the bone–implant interface or component migration suggests loosening or infection; compare with previous films"
+    ],
+    "complications": [
+     {
+      "text": "Dislocation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "VTE",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound complications, early infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Periprosthetic fracture",
+      "timing": "any time"
+     },
+     {
+      "text": "Prosthetic joint infection: early (within about 3 months), delayed, or late hematogenous",
+      "timing": "any time"
+     },
+     {
+      "text": "Aseptic loosening, osteolysis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden pain and leg deformity after a hip replacement: dislocation or fracture",
+     "Fever with a painful prosthetic hip: aspirate before antibiotics if stable"
+    ],
+    "tellConsultant": [
+     "Date of surgery, approach (if known), any recent bacteremia or wound problems"
+    ]
+   },
+   "links": [
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "hemi",
+   "name": "Hip hemiarthroplasty",
+   "category": "hip",
+   "title": "Hip hemiarthroplasty",
+   "desc": "Only the femoral side is replaced: a large prosthetic head on a stem articulates with the native acetabulum.",
+   "caption": "Common for displaced femoral neck fractures in frail older adults. Faster and with lower dislocation risk than total hip replacement in this group; the native acetabular cartilage can wear over years (acetabular erosion), causing groin pain. Medical issues dominate: delirium, VTE, anemia, pneumonia, and secondary fracture prevention.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    },
+    {
+     "base": "cementMantle",
+     "kind": "collection"
+    },
+    {
+     "base": "stem",
+     "kind": "device"
+    },
+    {
+     "base": "hemiHead",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Acetabulum",
+     "x": 340,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "acetab"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    },
+    {
+     "text": "Prosthetic head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "hemiHead"
+    },
+    {
+     "text": "Cemented stem",
+     "x": 252,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "stem"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 320,
+     "zone": "hemiHead",
+     "title": "Acetabular erosion",
+     "text": "Years later: groin pain from wear of native cartilage."
+    },
+    {
+     "t": "p",
+     "x": 160,
+     "y": 360,
+     "zone": "stem",
+     "title": "Osteoporosis treatment",
+     "text": "A hip fracture is a fragility fracture: start bone protection."
+    }
+   ],
+   "table": {
+    "access": "Delirium prevention, VTE prophylaxis, early mobilization",
+    "imaging": "Stem position, cement mantle",
+    "follow": "Osteoporosis treatment and falls prevention"
+   },
+   "indication": "Displaced femoral neck fracture in older, lower-demand patients.",
+   "implications": {
+    "access": [
+     "Start or refer for osteoporosis treatment after any fragility hip fracture"
+    ],
+    "imaging": [
+     "Cement mantle around the stem is expected"
+    ],
+    "complications": [
+     {
+      "text": "Delirium, pneumonia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "VTE",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bone cement implantation syndrome (rare, intraoperative)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dislocation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Acetabular erosion",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Prosthetic joint infection: early (within about 3 months), delayed, or late hematogenous",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hypotension and hypoxia during cemented stem insertion: bone cement implantation syndrome"
+    ],
+    "tellConsultant": [
+     "Pre-fracture mobility and cognition"
+    ]
+   },
+   "links": [
+    {
+     "spec": "rheum",
+     "page": "physiology",
+     "id": "rheum-bone",
+     "label": "Bone remodeling and osteoporosis drugs"
+    }
+   ]
+  },
+  {
+   "id": "knee-aspiration",
+   "name": "Knee aspiration (arthrocentesis)",
+   "category": "knee",
+   "title": "Knee aspiration (arthrocentesis)",
+   "desc": "With the knee extended, a needle enters from the superolateral side under the patella into a distended suprapatellar pouch.",
+   "caption": "The superolateral approach enters about a fingerbreadth above and lateral to the upper outer corner of the patella, aiming under the patella into the pouch; medial and lateral mid-patellar approaches are alternatives. Ultrasound improves success with small effusions. Send fluid for cell count with differential, crystals, Gram stain and culture. Avoid passing through cellulitis; prosthetic knees are aspirated by orthopedics.",
+   "frame": "knee",
+   "ref": "normal-knee",
+   "svgLayers": [
+    {
+     "base": "femurK",
+     "kind": "organ"
+    },
+    {
+     "base": "tibiaK",
+     "kind": "organ"
+    },
+    {
+     "base": "fibulaK",
+     "kind": "organ"
+    },
+    {
+     "base": "quadTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "patTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "patella",
+     "kind": "organ"
+    },
+    {
+     "base": "cartK",
+     "kind": "native"
+    },
+    {
+     "base": "meniscusL",
+     "kind": "native"
+    },
+    {
+     "base": "meniscusM",
+     "kind": "native"
+    },
+    {
+     "base": "peroneal",
+     "kind": "bile"
+    },
+    {
+     "base": "effusion",
+     "kind": "collection"
+    },
+    {
+     "base": "needleK",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 284,
+     "y": 104,
+     "name": "Needle tip in suprapatellar pouch",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral condyle",
+     "x": 270,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "femurK"
+    },
+    {
+     "text": "Lateral meniscus",
+     "x": 270,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "meniscusL"
+    },
+    {
+     "text": "Fibular head",
+     "x": 214,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "fibulaK"
+    },
+    {
+     "text": "Common peroneal n.",
+     "x": 214,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "peroneal"
+    },
+    {
+     "text": "Tibia",
+     "x": 300,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tibiaK"
+    },
+    {
+     "text": "Quadriceps tendon",
+     "x": 340,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "quadTendon"
+    },
+    {
+     "text": "Patella",
+     "x": 350,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "patella"
+    },
+    {
+     "text": "Articular cartilage",
+     "x": 400,
+     "y": 254,
+     "tx": 552,
+     "ty": 258,
+     "side": "R",
+     "target": "cartK"
+    },
+    {
+     "text": "Medial meniscus",
+     "x": 410,
+     "y": 270,
+     "tx": 552,
+     "ty": 277,
+     "side": "R",
+     "target": "meniscusM"
+    },
+    {
+     "text": "Patellar tendon",
+     "x": 340,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "patTendon"
+    },
+    {
+     "text": "Effusion (pouch)",
+     "x": 380,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "effusion"
+    },
+    {
+     "text": "Aspiration needle",
+     "x": 200,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "needleK"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 160,
+     "y": 100,
+     "zone": "needleK",
+     "title": "Iatrogenic infection",
+     "text": "Rare; strict asepsis; never through infected skin."
+    },
+    {
+     "t": "p",
+     "x": 440,
+     "y": 120,
+     "zone": "effusion",
+     "title": "What to send",
+     "text": "Cell count and differential, crystals, Gram stain, culture (blood culture bottles can raise yield)."
+    }
+   ],
+   "table": {
+    "access": "Anticoagulation is usually not a contraindication; avoid cellulitic skin",
+    "imaging": "Ultrasound to confirm and guide",
+    "follow": "Act on Gram stain, culture and cell count"
+   },
+   "indication": "Acute monoarthritis, suspected septic or crystal arthritis, symptomatic effusion.",
+   "implications": {
+    "access": [
+     "Aseptic technique; therapeutic anticoagulation is generally acceptable for knee aspiration in practice",
+     "Prosthetic knee: orthopedics or IR"
+    ],
+    "imaging": [
+     "Ultrasound shows effusion size and best entry point"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, hemarthrosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dry tap",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Purulent fluid or WBC > 50,000/µL: treat as septic until cultures return"
+    ],
+    "tellConsultant": [
+     "Fluid appearance, volume and tests sent"
+    ]
+   },
+   "links": [
+    {
+     "spec": "rheum",
+     "page": "physiology",
+     "id": "rheum-joint",
+     "label": "Synovial fluid analysis"
+    }
+   ]
+  },
+  {
+   "id": "tka",
+   "name": "Total knee arthroplasty",
+   "category": "knee",
+   "title": "Total knee arthroplasty",
+   "desc": "Metal femoral and tibial components with a polyethylene insert between them, and often a polyethylene patellar button.",
+   "caption": "Bone ends are resurfaced: a femoral component caps the condyles, a tibial tray holds a polyethylene insert, and the patella may be resurfaced. Common problems are stiffness (arthrofibrosis), persistent pain, infection, VTE, instability and loosening. Common peroneal nerve palsy is uncommon but important.",
+   "frame": "knee",
+   "ref": "normal-knee",
+   "svgLayers": [
+    {
+     "base": "femurK",
+     "kind": "organ"
+    },
+    {
+     "base": "tibiaK",
+     "kind": "organ"
+    },
+    {
+     "base": "fibulaK",
+     "kind": "organ"
+    },
+    {
+     "base": "suprapat",
+     "kind": "flow"
+    },
+    {
+     "base": "quadTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "patTendon",
+     "kind": "wall"
+    },
+    {
+     "base": "peroneal",
+     "kind": "bile"
+    },
+    {
+     "base": "patella",
+     "kind": "organ"
+    },
+    {
+     "base": "patButton",
+     "kind": "native"
+    },
+    {
+     "base": "femComp",
+     "kind": "device"
+    },
+    {
+     "base": "polyInsert",
+     "kind": "native"
+    },
+    {
+     "base": "tibTray",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Lateral condyle",
+     "x": 270,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "femurK"
+    },
+    {
+     "text": "Fibular head",
+     "x": 214,
+     "y": 330,
+     "tx": 124,
+     "ty": 342,
+     "side": "L",
+     "target": "fibulaK"
+    },
+    {
+     "text": "Common peroneal n.",
+     "x": 214,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "peroneal"
+    },
+    {
+     "text": "Tibia",
+     "x": 300,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tibiaK"
+    },
+    {
+     "text": "Quadriceps tendon",
+     "x": 340,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "quadTendon"
+    },
+    {
+     "text": "Suprapatellar pouch",
+     "x": 380,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "suprapat"
+    },
+    {
+     "text": "Patellar tendon",
+     "x": 340,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "patTendon"
+    },
+    {
+     "text": "Femoral component",
+     "x": 270,
+     "y": 230,
+     "tx": 124,
+     "ty": 253,
+     "side": "L",
+     "target": "femComp"
+    },
+    {
+     "text": "Polyethylene insert",
+     "x": 410,
+     "y": 276,
+     "tx": 552,
+     "ty": 280,
+     "side": "R",
+     "target": "polyInsert"
+    },
+    {
+     "text": "Tibial tray",
+     "x": 270,
+     "y": 300,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "tibTray"
+    },
+    {
+     "text": "Patellar button",
+     "x": 350,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "patButton"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 460,
+     "y": 200,
+     "zone": "femComp",
+     "title": "Prosthetic knee infection",
+     "text": "Most common in the first 2 years; low synovial thresholds (ICM 2018)."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 260,
+     "zone": "peroneal",
+     "title": "Peroneal nerve palsy",
+     "text": "Foot drop after surgery; check dorsiflexion."
+    }
+   ],
+   "table": {
+    "access": "VTE prophylaxis; early physiotherapy",
+    "imaging": "Component alignment; lucency suggests loosening",
+    "follow": "Orthopedic follow-up; aspirate new effusions with orthopedics"
+   },
+   "indication": "End-stage knee arthritis.",
+   "implications": {
+    "access": [
+     "Hot, swollen or newly painful prosthetic joint: involve orthopedics; obtain cultures (aspiration) before antibiotics when the patient is stable",
+     "S. aureus bacteremia in a patient with a prosthetic joint: examine every prosthesis and consider aspiration of any painful one"
+    ],
+    "imaging": [
+     "Lucency at the bone–implant interface or component migration suggests loosening or infection; compare with previous films"
+    ],
+    "complications": [
+     {
+      "text": "VTE",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound problems, early infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stiffness (arthrofibrosis)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Peroneal nerve palsy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Prosthetic joint infection: early (within about 3 months), delayed, or late hematogenous",
+      "timing": "any time"
+     },
+     {
+      "text": "Instability, aseptic loosening",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New warmth, effusion or pain in a replaced knee: suspect infection"
+    ],
+    "tellConsultant": [
+     "Date of surgery, previous revisions, recent bacteremia"
+    ]
+   },
+   "links": [
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "atsa",
+   "name": "Anatomic total shoulder arthroplasty",
+   "category": "shoulder",
+   "title": "Anatomic total shoulder arthroplasty",
+   "desc": "A metal humeral head on a stem articulates with a polyethylene glenoid component, reproducing normal anatomy; it relies on an intact rotator cuff.",
+   "caption": "For glenohumeral osteoarthritis with a functioning rotator cuff. The glenoid component can loosen over time, and a later cuff failure leads to instability. Infection is often indolent, with Cutibacterium acnes a typical organism.",
+   "frame": "shoulder",
+   "ref": "normal-shoulder",
+   "svgLayers": [
+    {
+     "base": "scapula",
+     "kind": "organ"
+    },
+    {
+     "base": "coracoid",
+     "kind": "organ"
+    },
+    {
+     "base": "acromion",
+     "kind": "organ"
+    },
+    {
+     "base": "clavS",
+     "kind": "wall"
+    },
+    {
+     "base": "deltoid",
+     "kind": "wall"
+    },
+    {
+     "base": "humShaft",
+     "kind": "organ"
+    },
+    {
+     "base": "cuff",
+     "kind": "native"
+    },
+    {
+     "base": "axNerve",
+     "kind": "bile"
+    },
+    {
+     "base": "glenComp",
+     "kind": "native"
+    },
+    {
+     "base": "aTsaStem",
+     "kind": "device"
+    },
+    {
+     "base": "aTsaHead",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Deltoid",
+     "x": 220,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "deltoid"
+    },
+    {
+     "text": "Axillary nerve",
+     "x": 300,
+     "y": 274,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "axNerve"
+    },
+    {
+     "text": "Humeral shaft",
+     "x": 300,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "humShaft"
+    },
+    {
+     "text": "Clavicle",
+     "x": 400,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "clavS"
+    },
+    {
+     "text": "Acromion",
+     "x": 360,
+     "y": 66,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "acromion"
+    },
+    {
+     "text": "Rotator cuff",
+     "x": 330,
+     "y": 108,
+     "tx": 124,
+     "ty": 112,
+     "side": "L",
+     "target": "cuff"
+    },
+    {
+     "text": "Coracoid",
+     "x": 420,
+     "y": 112,
+     "tx": 552,
+     "ty": 116,
+     "side": "R",
+     "target": "coracoid"
+    },
+    {
+     "text": "Scapula",
+     "x": 430,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "scapula"
+    },
+    {
+     "text": "Prosthetic head",
+     "x": 300,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aTsaHead"
+    },
+    {
+     "text": "Glenoid component",
+     "x": 370,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "glenComp"
+    },
+    {
+     "text": "Humeral stem",
+     "x": 304,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "aTsaStem"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 440,
+     "y": 220,
+     "zone": "glenComp",
+     "title": "Glenoid loosening",
+     "text": "Late pain and clunking."
+    },
+    {
+     "t": "c",
+     "x": 260,
+     "y": 120,
+     "zone": "cuff",
+     "title": "Cuff failure",
+     "text": "Superior migration of the head, weakness."
+    }
+   ],
+   "table": {
+    "access": "Sling as instructed",
+    "imaging": "Component position; lucency around the glenoid",
+    "follow": "Orthopedic follow-up"
+   },
+   "indication": "Shoulder osteoarthritis with an intact rotator cuff.",
+   "implications": {
+    "access": [
+     "Hot, swollen or newly painful prosthetic joint: involve orthopedics; obtain cultures (aspiration) before antibiotics when the patient is stable"
+    ],
+    "imaging": [
+     "Superior migration of the humeral head suggests cuff failure"
+    ],
+    "complications": [
+     {
+      "text": "Nerve injury (axillary)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Prosthetic joint infection: early (within about 3 months), delayed, or late hematogenous",
+      "timing": "any time"
+     },
+     {
+      "text": "Glenoid loosening",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Rotator cuff failure, instability",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Persistent pain and stiffness with a normal CRP can still be C. acnes infection"
+    ]
+   }
+  },
+  {
+   "id": "rtsa",
+   "name": "Reverse total shoulder arthroplasty",
+   "category": "shoulder",
+   "title": "Reverse total shoulder arthroplasty",
+   "desc": "The ball (glenosphere) is fixed on the glenoid and a cup sits on the humeral stem, reversing the normal anatomy so the deltoid can lift the arm without a functioning rotator cuff.",
+   "caption": "Used for cuff tear arthropathy, massive irreparable cuff tears, complex proximal humerus fractures in older adults and revisions. Moving the center of rotation medially and distally lengthens the deltoid lever arm. Specific risks: dislocation, scapular notching, acromial stress fractures and infection.",
+   "frame": "shoulder",
+   "ref": "normal-shoulder",
+   "svgLayers": [
+    {
+     "base": "scapula",
+     "kind": "organ"
+    },
+    {
+     "base": "coracoid",
+     "kind": "organ"
+    },
+    {
+     "base": "acromion",
+     "kind": "organ"
+    },
+    {
+     "base": "clavS",
+     "kind": "wall"
+    },
+    {
+     "base": "deltoid",
+     "kind": "wall"
+    },
+    {
+     "base": "humShaft",
+     "kind": "organ"
+    },
+    {
+     "base": "axNerve",
+     "kind": "bile"
+    },
+    {
+     "base": "cuffTorn",
+     "kind": "ghost"
+    },
+    {
+     "base": "baseplate",
+     "kind": "device"
+    },
+    {
+     "base": "glenosphere",
+     "kind": "device"
+    },
+    {
+     "base": "rTsaCup",
+     "kind": "native"
+    },
+    {
+     "base": "rTsaStem",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Deltoid",
+     "x": 220,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "deltoid"
+    },
+    {
+     "text": "Axillary nerve",
+     "x": 300,
+     "y": 274,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "axNerve"
+    },
+    {
+     "text": "Humeral shaft",
+     "x": 300,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "humShaft"
+    },
+    {
+     "text": "Clavicle",
+     "x": 400,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "clavS"
+    },
+    {
+     "text": "Acromion",
+     "x": 360,
+     "y": 66,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "acromion"
+    },
+    {
+     "text": "Coracoid",
+     "x": 420,
+     "y": 112,
+     "tx": 552,
+     "ty": 116,
+     "side": "R",
+     "target": "coracoid"
+    },
+    {
+     "text": "Scapula",
+     "x": 430,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "scapula"
+    },
+    {
+     "text": "Glenosphere (ball)",
+     "x": 366,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "glenosphere"
+    },
+    {
+     "text": "Humeral cup",
+     "x": 324,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "rTsaCup"
+    },
+    {
+     "text": "Humeral stem",
+     "x": 310,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "rTsaStem"
+    },
+    {
+     "text": "Deficient cuff",
+     "x": 330,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "cuffTorn"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 220,
+     "y": 120,
+     "zone": "deltoid",
+     "title": "Deltoid-powered elevation",
+     "text": "Medialized center of rotation tensions the deltoid."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 250,
+     "zone": "notching",
+     "title": "Scapular notching",
+     "text": "Humeral cup impinging on the scapular neck; seen on X-ray."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 40,
+     "zone": "acromion",
+     "title": "Acromial stress fracture",
+     "text": "New top-of-shoulder pain and loss of elevation."
+    }
+   ],
+   "table": {
+    "access": "Avoid combined extension, adduction and internal rotation early (dislocation risk) as instructed",
+    "imaging": "Glenosphere and stem position; notching",
+    "follow": "Orthopedic follow-up"
+   },
+   "indication": "Rotator cuff-deficient arthritis; complex proximal humerus fracture in older adults.",
+   "implications": {
+    "access": [
+     "Hot, swollen or newly painful prosthetic joint: involve orthopedics; obtain cultures (aspiration) before antibiotics when the patient is stable"
+    ],
+    "imaging": [
+     "Inferior scapular notching is common and often stable"
+    ],
+    "complications": [
+     {
+      "text": "Dislocation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Axillary nerve injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Prosthetic joint infection: early (within about 3 months), delayed, or late hematogenous",
+      "timing": "any time"
+     },
+     {
+      "text": "Acromial stress fracture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Scapular notching",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden loss of arm elevation after reverse shoulder replacement: dislocation or acromial fracture"
+    ]
+   }
+  }
+ ]
+}
