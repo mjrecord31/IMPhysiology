@@ -134,3 +134,22 @@ Standard teaching stated without a specific citation:
 | 47 | anatomy transsphenoidal | Delayed hyponatremia around a week after surgery |
 
 Build change: the search index embedded in single-file pages now keeps 240 characters of body text per entry (was 600) so every standalone file stays under the 800 KB limit as specialties are added. The full site's search is unchanged.
+
+## Phase 10 (built early): Lines, tubes, drains & devices
+
+Verified via PubMed on 2026-11-30 and cited in `content/devices/refs.mjs`: Godoy 2012 ICU chest radiography Part 1 (PMID 22357994) and Part 2 (22357995), ASA central venous access 2020 (31821240), ASPEN safe enteral nutrition practices 2017 (27815525). BTS pleural 2023 reused from the pulmonary page.
+
+Checked against abstracts: ASPEN recommends radiographic confirmation of blindly placed tubes and advises against auscultation (abstract is general; confirm the exact recommendation wording in the full text).
+
+Standard teaching stated without a specific citation:
+
+| # | Where | Statement |
+|---|---|---|
+| 48 | anatomy ett | ETT tip about 3–5 cm above the carina with the head neutral; flexion moves it down, extension up; carina at about T4–T5 |
+| 49 | anatomy ng | Tip and side port well beyond the GE junction; four-point film check |
+| 50 | anatomy ij-cvc, sc-cvc, picc, port | Tip in the lower SVC / cavoatrial junction |
+| 51 | anatomy femoral | Higher infection and thrombosis rates for femoral lines "in many studies" |
+| 52 | anatomy chest-tube | Last side hole must be inside the chest wall; apical for air, basal for fluid |
+| 53 | anatomy minnesota | Gastric balloon confirmed below the diaphragm before full inflation; scissors at the bedside |
+| 54 | anatomy icd | A magnet suspends tachy therapies but not pacing on most ICDs (manufacturer-specific) |
+| 55 | anatomy picc | Avoid PICCs in advanced CKD (vein preservation; KDOQI 2019 cited on the renal page) |

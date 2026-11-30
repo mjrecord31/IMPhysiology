@@ -263,7 +263,9 @@ Sources (planned): *Adams and Victor's Principles of Neurology*; Brain Trauma Fo
 
 ---
 
-## 10. Cross-cutting: lines, tubes, drains & devices (Phase 10)
+## 10. Cross-cutting: lines, tubes, drains & devices (Phase 10: built early, on request)
+
+**As built:** 21 views on one `cxr` frame (frontal supine chest and abdomen) in 7 categories, correct positions and common malpositions side by side, plus the 6 shared temporary MCS views imported from `shared/mcs`. Tracheostomy, gastrostomy, nephrostomy, dialysis access and LVAD stay on their specialty pages and are linked from the matching device views. "Identify on X-ray" is a separate section: three radiograph-style cases generated from the same geometry, numbered unknowns with native disclosure answers (keyboard-accessible, work without JavaScript) and a reveal-all button; opening an answer highlights the device. Radial arterial lines and nasal bridles are described in text (not visible on a chest film).
 
 One explorer (`devices/anatomy.html`) linked from every specialty's sidebar. Frame: `cxr` (frontal chest/abdomen schematic) plus imported views.
 

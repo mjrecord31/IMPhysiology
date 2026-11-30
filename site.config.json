@@ -24,7 +24,7 @@
      "blurb": "Joint and cartilage, bone remodeling, urate, cytokine and biologic targets. Joint replacements and aspiration landmarks."},
     {"id": "neuro", "name": "Neurology for the internist", "short": "Neuro", "status": "planned", "pages": ["physiology", "anatomy"],
      "blurb": "Autoregulation and ICP, CSF, localization, neuromuscular junction. Shunts, EVD, carotid, DBS and VNS."},
-    {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "planned", "pages": ["anatomy"],
-     "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT and trach, pacemakers, LVAD and Impella, with an identify-on-X-ray mode."}
+    {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
+     "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."}
   ]
 }

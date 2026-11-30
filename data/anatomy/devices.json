@@ -1,0 +1,8026 @@
+{
+ "version": 5,
+ "spec": "devices",
+ "viewBox": "0 0 680 460",
+ "imports": [
+  "shared/mcs"
+ ],
+ "explorerLabel": "Lines, tubes and devices on a frontal film",
+ "effectLabels": {
+  "p": {
+   "switch": "Physiology & function",
+   "list": "Physiology & function notes",
+   "none": "No functional note for this view."
+  },
+  "c": {
+   "switch": "Complications & malposition",
+   "list": "Complications & malposition",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Before first use"
+   },
+   {
+    "key": "imaging",
+    "label": "On the film"
+   },
+   {
+    "key": "follow",
+    "label": "Care & removal"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "airway",
+   "label": "Airway or lung"
+  },
+  {
+   "key": "organ",
+   "label": "Heart"
+  },
+  {
+   "key": "native",
+   "label": "Esophagus, stomach, bowel"
+  },
+  {
+   "key": "urine",
+   "label": "Bladder"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein or right atrium"
+  },
+  {
+   "key": "cannula",
+   "label": "Line, tube or drain"
+  },
+  {
+   "key": "device",
+   "label": "Airway tube, balloon, generator or tip"
+  },
+  {
+   "key": "lead",
+   "label": "Pacing or shock lead"
+  },
+  {
+   "key": "collection",
+   "label": "Pneumothorax or collapse"
+  },
+  {
+   "key": "wall",
+   "label": "Bone, skin or diaphragm"
+  },
+  {
+   "key": "anast",
+   "label": "Device tip or part"
+  },
+  {
+   "key": "phys",
+   "label": "Physiology change"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Views are drawn as a frontal supine chest and abdomen film with the patient's right on your left. Hover or tap a label to highlight its structure; hover a numbered marker for its note. Not to scale.",
+ "synonyms": {
+  "ett": "endotracheal",
+  "ngt": "nasogastric",
+  "ng": "nasogastric",
+  "ogt": "orogastric",
+  "nj": "nasojejunal",
+  "cvc": "central line",
+  "cvl": "central line",
+  "ij": "internal jugular",
+  "picc": "peripherally inserted",
+  "port-a-cath": "port",
+  "ppm": "pacemaker",
+  "icd": "defibrillator",
+  "crt": "biventricular",
+  "blakemore": "minnesota",
+  "sengstaken": "minnesota",
+  "foley": "urethral catheter",
+  "ptx": "pneumothorax",
+  "iabp": "intra-aortic balloon",
+  "ecmo": "extracorporeal"
+ },
+ "base": {
+  "skin": {
+   "d": "M200 20 C170 60 150 120 150 200 C150 280 160 340 175 400 L190 455 M480 20 C510 60 530 120 530 200 C530 280 520 340 505 400 L490 455",
+   "w": 3
+  },
+  "spine": {
+   "type": "rect",
+   "x": 330,
+   "y": 20,
+   "w": 20,
+   "h": 400,
+   "rx": 4
+  },
+  "clavR": {
+   "d": "M230 74 C270 66 310 72 332 82",
+   "w": 6
+  },
+  "clavL": {
+   "d": "M450 74 C410 66 370 72 348 82",
+   "w": 6
+  },
+  "ribs": {
+   "d": "M180 110 C220 96 280 98 326 112 M172 150 C214 136 276 138 326 152 M168 190 C210 176 276 178 326 192 M170 230 C212 216 276 218 326 232 M176 270 C214 256 276 258 326 272 M500 110 C460 96 400 98 354 112 M508 150 C466 136 404 138 354 152 M512 190 C470 176 404 178 354 192 M510 230 C468 216 404 218 354 232 M504 270 C466 256 404 258 354 272",
+   "w": 1.5
+  },
+  "lungR": {
+   "type": "area",
+   "d": "M326 58 C270 50 204 90 186 170 C176 230 180 276 192 298 L326 290 Z"
+  },
+  "lungL": {
+   "type": "area",
+   "d": "M354 58 C410 50 476 90 494 170 C504 230 500 276 488 300 L440 300 C450 250 420 200 380 196 L354 196 Z"
+  },
+  "trachea": {
+   "d": "M340 20 L340 150",
+   "w": 14
+  },
+  "rmb": {
+   "d": "M340 150 L312 180",
+   "w": 10
+  },
+  "lmb": {
+   "d": "M340 150 L376 186",
+   "w": 9
+  },
+  "rllb": {
+   "d": "M312 180 L296 236",
+   "w": 6
+  },
+  "esoph": {
+   "d": "M347 20 L347 150 L352 262 L372 312",
+   "w": 7
+  },
+  "aorta": {
+   "d": "M352 142 C354 114 388 108 396 136 L384 300 L354 400",
+   "w": 11
+  },
+  "heart": {
+   "type": "area",
+   "d": "M300 200 C320 180 400 180 432 222 C462 270 444 302 402 306 L310 306 C296 282 292 232 300 200 Z"
+  },
+  "rij": {
+   "d": "M300 20 L312 96 L318 102",
+   "w": 8
+  },
+  "lij": {
+   "d": "M382 20 L372 90",
+   "w": 8
+  },
+  "subVR": {
+   "d": "M150 122 C176 104 200 96 226 92 C260 92 296 96 316 102",
+   "w": 6
+  },
+  "subVL": {
+   "d": "M470 94 C432 90 396 90 372 92",
+   "w": 6
+  },
+  "bcvL": {
+   "d": "M372 92 C352 100 332 102 318 104",
+   "w": 8
+  },
+  "svc": {
+   "d": "M318 100 L318 198",
+   "w": 12
+  },
+  "ra": {
+   "type": "area",
+   "d": "M302 198 C284 212 286 262 304 272 C318 276 326 252 324 232 L322 198 Z"
+  },
+  "ivc": {
+   "d": "M320 296 L322 420",
+   "w": 13
+  },
+  "diaphR": {
+   "d": "M180 302 C220 272 290 272 326 298",
+   "w": 4
+  },
+  "diaphL": {
+   "d": "M354 302 C390 278 460 278 500 306",
+   "w": 4
+  },
+  "stomach": {
+   "type": "area",
+   "d": "M380 312 C420 302 472 312 472 352 C472 382 442 394 412 386 C396 382 386 368 374 362 C362 354 362 322 380 312 Z"
+  },
+  "duod": {
+   "d": "M374 362 C350 372 330 374 318 382 C300 394 300 410 320 416 C340 420 356 414 368 404 L404 406",
+   "w": 8
+  },
+  "bladder": {
+   "type": "area",
+   "d": "M310 426 C310 416 370 416 370 426 C372 446 360 456 340 456 C320 456 308 446 310 426 Z"
+  },
+  "iliacV": {
+   "d": "M322 418 C312 430 304 444 298 460",
+   "w": 8
+  },
+  "iliacA": {
+   "d": "M354 400 C330 420 300 440 278 460",
+   "w": 6
+  },
+  "ett": {
+   "d": "M340 4 L340 112",
+   "w": 6
+  },
+  "ettCuff": {
+   "type": "circle",
+   "x": 340,
+   "y": 96,
+   "r": 9,
+   "w": 2
+  },
+  "ettDeep": {
+   "d": "M340 4 L340 150 L318 174",
+   "w": 6
+  },
+  "ettDeepCuff": {
+   "type": "circle",
+   "x": 340,
+   "y": 136,
+   "r": 9,
+   "w": 2
+  },
+  "ettHigh": {
+   "d": "M340 4 L340 48",
+   "w": 6
+  },
+  "ettHighCuff": {
+   "type": "circle",
+   "x": 340,
+   "y": 34,
+   "r": 9,
+   "w": 2
+  },
+  "lulCollapse": {
+   "type": "area",
+   "d": "M354 58 C410 50 450 80 462 140 C440 170 400 180 370 176 L354 176 Z"
+  },
+  "ng": {
+   "d": "M348 4 L347 150 L352 262 L372 312 C396 330 424 340 446 346",
+   "w": 4
+  },
+  "ngBronch": {
+   "d": "M346 4 L342 120 L340 150 L312 180 L294 240 L284 272",
+   "w": 4
+  },
+  "ngCoil": {
+   "d": "M348 4 L347 140 C326 148 368 160 347 172 C326 184 368 196 347 208 C330 216 360 226 350 236",
+   "w": 4
+  },
+  "ngShort": {
+   "d": "M348 4 L347 150 L352 262 L366 300",
+   "w": 4
+  },
+  "nj": {
+   "d": "M348 4 L347 150 L352 262 L372 312 C398 330 432 346 424 362 C404 372 362 368 334 378 C306 392 304 410 322 416 C342 420 362 412 396 406",
+   "w": 4
+  },
+  "bridle": {
+   "d": "M336 4 C332 14 352 16 352 6",
+   "w": 3
+  },
+  "mt": {
+   "d": "M347 4 L347 150 L352 262 L372 312 L404 334",
+   "w": 7
+  },
+  "mtEso": {
+   "type": "area",
+   "d": "M340 168 C340 160 360 160 360 168 L364 262 C364 272 344 272 344 262 Z"
+  },
+  "mtGas": {
+   "type": "circle",
+   "x": 406,
+   "y": 336,
+   "r": 17,
+   "w": 3
+  },
+  "ijCvc": {
+   "d": "M300 20 L312 96 L318 110 L318 192",
+   "w": 4
+  },
+  "scCvc": {
+   "d": "M228 90 C262 90 298 96 316 102 L318 190",
+   "w": 4
+  },
+  "picc": {
+   "d": "M150 122 C176 104 200 96 226 92 C260 92 296 96 316 102 L318 188",
+   "w": 3
+  },
+  "piccIJ": {
+   "d": "M150 122 C176 104 200 96 226 92 C260 92 296 96 314 100 L308 60 L302 26",
+   "w": 3
+  },
+  "port": {
+   "type": "circle",
+   "x": 252,
+   "y": 132,
+   "r": 11,
+   "w": 3
+  },
+  "portCath": {
+   "d": "M252 132 C270 116 288 70 300 36 L308 70 L314 100 L318 112 L318 192",
+   "w": 3
+  },
+  "femCvc": {
+   "d": "M298 460 L322 418 L322 330",
+   "w": 4
+  },
+  "femArt": {
+   "d": "M278 460 L296 446",
+   "w": 4
+  },
+  "chestTube": {
+   "d": "M150 332 C178 302 204 232 222 138",
+   "w": 6
+  },
+  "chestTubeHole": {
+   "type": "circle",
+   "x": 172,
+   "y": 304,
+   "r": 4,
+   "w": 2
+  },
+  "pnx": {
+   "type": "area",
+   "d": "M214 72 C190 90 180 130 178 180 C178 120 196 84 214 72 Z"
+  },
+  "gen": {
+   "type": "rect",
+   "x": 412,
+   "y": 104,
+   "w": 40,
+   "h": 26,
+   "rx": 8
+  },
+  "raLead": {
+   "d": "M412 116 C380 104 350 96 320 104 L318 196 C312 204 300 208 300 218 C300 224 308 224 312 218",
+   "w": 3
+  },
+  "rvLead": {
+   "d": "M412 120 C382 110 352 100 320 108 L320 198 C330 240 350 270 372 292",
+   "w": 3
+  },
+  "rvCoil": {
+   "d": "M330 234 C342 258 356 276 370 290",
+   "w": 7
+  },
+  "svcCoil": {
+   "d": "M320 120 L320 176",
+   "w": 7
+  },
+  "lvLead": {
+   "d": "M412 124 C384 114 354 104 322 112 L322 200 C344 214 400 214 438 252",
+   "w": 3
+  },
+  "foley": {
+   "d": "M340 460 L340 444",
+   "w": 4
+  },
+  "foleyBal": {
+   "type": "circle",
+   "x": 340,
+   "y": 438,
+   "r": 7,
+   "w": 2
+  },
+  "tipCvc": {
+   "type": "circle",
+   "x": 318,
+   "y": 192,
+   "r": 5
+  },
+  "tipEtt": {
+   "type": "circle",
+   "x": 340,
+   "y": 112,
+   "r": 5
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "airway",
+   "name": "Airway"
+  },
+  {
+   "id": "enteric",
+   "name": "Enteric tubes"
+  },
+  {
+   "id": "vascular",
+   "name": "Vascular lines"
+  },
+  {
+   "id": "thoracic",
+   "name": "Chest drains"
+  },
+  {
+   "id": "cardiac",
+   "name": "Cardiac devices"
+  },
+  {
+   "id": "urinary",
+   "name": "Urinary"
+  },
+  {
+   "id": "mcs",
+   "name": "Temporary MCS"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-cxr",
+   "name": "Film landmarks for lines and tubes",
+   "category": "reference",
+   "title": "Film landmarks for lines and tubes",
+   "desc": "Frontal chest and upper abdomen schematic with the landmarks used to check devices: trachea and carina, clavicles, SVC and right atrium, aortic knob, hemidiaphragms, esophagus, stomach, duodenum, IVC and bladder.",
+   "caption": "A systematic device check reads every tube and line from entry to tip. Key landmarks: the carina (endotracheal tube depth), the right tracheobronchial angle and the cavoatrial junction (central venous catheter tips), the aortic knob (intra-aortic balloon tip), the left hemidiaphragm and gastric bubble (enteric tubes) and the course of the esophagus in the midline. On a portable supine film, a pneumothorax collects anteriorly and basally rather than at the apex.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Read each device from entry to tip; then look for pneumothorax, malposition and complications",
+    "follow": "—"
+   },
+   "indication": "Reference landmarks for the device views.",
+   "implications": {
+    "access": [
+     "Compare with the previous film: a tube that has moved matters more than its absolute position"
+    ],
+    "imaging": [
+     "On supine films look for a deep sulcus sign or unusually sharp heart border (anterior pneumothorax)"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Any device tip outside its expected course (airway tube in a bronchus, enteric tube in the lung, line crossing the midline unexpectedly) before use"
+    ]
+   }
+  },
+  {
+   "id": "ett",
+   "name": "Endotracheal tube: correct position",
+   "category": "airway",
+   "title": "Endotracheal tube: correct position",
+   "desc": "The endotracheal tube runs down the trachea with its tip a few centimeters above the carina and the cuff below the vocal cords.",
+   "caption": "With the head neutral, the tip should sit roughly 3–5 cm above the carina, around the level of the clavicular heads. Neck flexion moves the tip down toward the carina and extension moves it up, so a tip near either limit can slip into a bronchus or above the cords when the patient moves. The cuff should not be overdistended relative to the tracheal width.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ett",
+     "kind": "device"
+    },
+    {
+     "base": "ettCuff",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 112,
+     "name": "ETT tip",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 153,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 172,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "ETT tip",
+     "x": 340,
+     "y": 112,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "ett"
+    },
+    {
+     "text": "Cuff",
+     "x": 340,
+     "y": 96,
+     "tx": 552,
+     "ty": 115,
+     "side": "R",
+     "target": "ettCuff"
+    },
+    {
+     "text": "Trachea",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 120,
+     "zone": "trachea",
+     "title": "Margin for movement",
+     "text": "A few cm above the carina allows head movement without bronchial intubation."
+    }
+   ],
+   "table": {
+    "access": "End-tidal CO₂ confirms tracheal placement; the film confirms depth, not tracheal vs esophageal",
+    "imaging": "Tip roughly 3–5 cm above the carina (head neutral)",
+    "follow": "Record the depth at the teeth or lips on every check"
+   },
+   "indication": "Invasive mechanical ventilation.",
+   "implications": {
+    "access": [
+     "Capnography is the test for tracheal placement; a chest film is for depth"
+    ],
+    "imaging": [
+     "If the carina is hard to see, it usually projects over T4–T5"
+    ],
+    "complications": [
+     {
+      "text": "Esophageal intubation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Mainstem intubation",
+      "timing": "any time"
+     },
+     {
+      "text": "Self-extubation or dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Cuff leak",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Sudden desaturation in a ventilated patient: DOPE (dislodgement, obstruction, pneumothorax, equipment)"
+    ],
+    "tellConsultant": [
+     "Depth at the lips and the last film"
+    ]
+   },
+   "links": [
+    {
+     "spec": "pulm",
+     "page": "anatomy",
+     "id": "anat-trach-surgical",
+     "label": "Tracheostomy (pulmonary anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "ett-deep",
+   "name": "ETT in the right main bronchus",
+   "category": "airway",
+   "title": "ETT in the right main bronchus",
+   "desc": "The endotracheal tube passes the carina into the right main bronchus; the left lung is not ventilated and collapses.",
+   "caption": "The right main bronchus is shorter, wider and more vertical, so a deep tube usually goes right. Only one lung is ventilated: peak pressures rise, hypoxemia develops and the unventilated left lung (and sometimes the right upper lobe, whose bronchus is bypassed) collapses. Auscultation may still be misleading.",
+   "frame": "cxr",
+   "ref": "ett",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "lulCollapse",
+     "kind": "collection"
+    },
+    {
+     "base": "ettDeep",
+     "kind": "device"
+    },
+    {
+     "base": "ettDeepCuff",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 174,
+     "name": "ETT tip in right main bronchus",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 212,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Tip in R bronchus",
+     "x": 318,
+     "y": 174,
+     "tx": 124,
+     "ty": 193,
+     "side": "L",
+     "target": "ettDeep"
+    },
+    {
+     "text": "Left lung collapse",
+     "x": 420,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "lulCollapse"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 290,
+     "y": 150,
+     "zone": "ettDeep",
+     "title": "One-lung ventilation",
+     "text": "High peak pressure, hypoxemia, barotrauma risk to the ventilated lung."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 190,
+     "zone": "lulCollapse",
+     "title": "Collapse of the other lung",
+     "text": "Volume loss, mediastinal shift toward the collapsed side."
+    }
+   ],
+   "table": {
+    "access": "Withdraw to the correct depth, then recheck",
+    "imaging": "Tip beyond the carina, usually in the right main bronchus; left lung collapse",
+    "follow": "Film after repositioning"
+   },
+   "indication": "Malposition: recognize and withdraw.",
+   "implications": {
+    "access": [
+     "Deflate the cuff, withdraw by the measured distance, reinflate and reassess"
+    ],
+    "imaging": [
+     "Unilateral collapse or new asymmetry in a ventilated patient: check the tube tip first"
+    ],
+    "complications": [
+     {
+      "text": "Hypoxemia, atelectasis",
+      "timing": "any time"
+     },
+     {
+      "text": "Barotrauma (pneumothorax) of the ventilated lung",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising peak pressures with unilateral breath sounds"
+    ]
+   }
+  },
+  {
+   "id": "ett-high",
+   "name": "ETT too high",
+   "category": "airway",
+   "title": "ETT too high",
+   "desc": "The endotracheal tube tip lies well above the clavicles, with the cuff at or above the vocal cords.",
+   "caption": "A tip high in the trachea risks accidental extubation and leaves the cuff at the cords (cuff leak, vocal cord injury). An audible leak or a large volume needed to seal the cuff are clinical clues.",
+   "frame": "cxr",
+   "ref": "ett",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ettHigh",
+     "kind": "device"
+    },
+    {
+     "base": "ettHighCuff",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 48,
+     "name": "ETT tip high",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 113,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "High ETT tip",
+     "x": 340,
+     "y": 48,
+     "tx": 552,
+     "ty": 57,
+     "side": "R",
+     "target": "ettHigh"
+    },
+    {
+     "text": "Cuff near cords",
+     "x": 340,
+     "y": 34,
+     "tx": 552,
+     "ty": 38,
+     "side": "R",
+     "target": "ettHighCuff"
+    },
+    {
+     "text": "Trachea",
+     "x": 352,
+     "y": 90,
+     "tx": 552,
+     "ty": 94,
+     "side": "R",
+     "target": "trachea"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 380,
+     "y": 40,
+     "zone": "ettHigh",
+     "title": "Extubation risk",
+     "text": "Small head movements can pull the tube out; cuff injures the cords."
+    }
+   ],
+   "table": {
+    "access": "Advance under controlled conditions (airway-capable team present)",
+    "imaging": "Tip above the clavicular heads",
+    "follow": "Repeat film"
+   },
+   "indication": "Malposition: recognize and advance under controlled conditions.",
+   "implications": {
+    "access": [
+     "Have airway equipment and an experienced operator ready before repositioning"
+    ],
+    "imaging": [
+     "Tip well above the clavicles, cuff bulging the upper trachea"
+    ],
+    "complications": [
+     {
+      "text": "Accidental extubation",
+      "timing": "any time"
+     },
+     {
+      "text": "Cuff leak, cord injury",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Phonation or audible leak in an intubated patient: tube at or above the cords"
+    ]
+   }
+  },
+  {
+   "id": "ng",
+   "name": "Nasogastric tube: correct position",
+   "category": "enteric",
+   "title": "Nasogastric tube: correct position",
+   "desc": "The nasogastric tube follows the esophagus down the midline, bisects the carina, crosses the diaphragm and ends in the stomach below the left hemidiaphragm.",
+   "caption": "A correctly placed tube stays in the midline down the esophagus, passes the carina without following a bronchus, crosses the diaphragm and curves left into the stomach, with the tip and side port well beyond the gastroesophageal junction. Fine-bore feeding tubes are easy to misplace into the airway, often without coughing in sedated patients.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ng",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 446,
+     "y": 346,
+     "name": "NG tip in stomach",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "NG tube",
+     "x": 350,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ng"
+    },
+    {
+     "text": "NG tip",
+     "x": 446,
+     "y": 346,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "ng"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 300,
+     "y": 260,
+     "zone": "ng",
+     "title": "Four checks",
+     "text": "Midline down the esophagus, bisects the carina, crosses the diaphragm, tip below the left hemidiaphragm."
+    }
+   ],
+   "table": {
+    "access": "Confirm position on a film (or by the method the protocol specifies) before first use (ASPEN 2017: radiographic confirmation for blindly placed tubes)",
+    "imaging": "Midline course, tip in the stomach beyond the GE junction",
+    "follow": "Mark and record the external length; recheck if it changes"
+   },
+   "indication": "Gastric decompression, enteral feeding or drug administration.",
+   "implications": {
+    "access": [
+     "Auscultation of insufflated air is not a reliable placement test (ASPEN 2017)",
+     "Recheck the external mark before every use"
+    ],
+    "imaging": [
+     "Follow the whole tube: a tip near the diaphragm can be in the lung base"
+    ],
+    "complications": [
+     {
+      "text": "Airway placement, pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Coiling in the esophagus or pharynx",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sinusitis, nasal pressure injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Dislodgement",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Cough, desaturation or respiratory distress during insertion or feeding"
+    ],
+    "tellConsultant": [
+     "External length at the nose and the date of the confirming film"
+    ]
+   },
+   "links": [
+    {
+     "spec": "gi",
+     "page": "anatomy",
+     "id": "anat-ng",
+     "label": "Nasogastric tube (GI anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "ng-bronchus",
+   "name": "Feeding tube in the right lower lobe bronchus",
+   "category": "enteric",
+   "title": "Feeding tube in the right lower lobe bronchus",
+   "desc": "A fine-bore tube follows the trachea instead of the esophagus, passes the carina into the right main bronchus and ends in the right lower lobe.",
+   "caption": "The tube deviates from the midline at the carina and follows a bronchus. Feeding through it causes aspiration pneumonia; the tube or stylet can also perforate the lung and cause a pneumothorax. Remove it, check for pneumothorax and replace with confirmation.",
+   "frame": "cxr",
+   "ref": "ng",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ngBronch",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 284,
+     "y": 272,
+     "name": "Tube tip in right lower lobe",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Tube in bronchus",
+     "x": 294,
+     "y": 240,
+     "tx": 124,
+     "ty": 263,
+     "side": "L",
+     "target": "ngBronch"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 260,
+     "y": 270,
+     "zone": "ngBronch",
+     "title": "Aspiration and pneumothorax",
+     "text": "Feeding into the lung or perforation of the visceral pleura."
+    }
+   ],
+   "table": {
+    "access": "Do not use; remove and replace",
+    "imaging": "Tube follows a bronchus below the carina",
+    "follow": "Check for pneumothorax after removal"
+   },
+   "indication": "Malposition: do not use.",
+   "implications": {
+    "access": [
+     "Never flush or feed through a tube whose tip is not confirmed below the diaphragm"
+    ],
+    "imaging": [
+     "Deviation from the midline at the carina is the key sign"
+    ],
+    "complications": [
+     {
+      "text": "Aspiration pneumonia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Any respiratory deterioration after a feeding tube is placed"
+    ]
+   }
+  },
+  {
+   "id": "ng-coiled",
+   "name": "NG tube coiled in the esophagus",
+   "category": "enteric",
+   "title": "NG tube coiled in the esophagus",
+   "desc": "The nasogastric tube loops back on itself in the esophagus and never reaches the stomach.",
+   "caption": "Coiling, or a tip that stops above the gastroesophageal junction, means feeds and drugs go into the esophagus, with high aspiration risk. A tip just past the diaphragm may leave the side port in the esophagus: advance it.",
+   "frame": "cxr",
+   "ref": "ng",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ngCoil",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 350,
+     "y": 236,
+     "name": "Tip in esophagus",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Coiled tube",
+     "x": 352,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "ngCoil"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 386,
+     "y": 200,
+     "zone": "ngCoil",
+     "title": "Aspiration",
+     "text": "Feeds pool in the esophagus and reflux into the airway."
+    }
+   ],
+   "table": {
+    "access": "Withdraw and re-pass",
+    "imaging": "Loops above the diaphragm; tip not in the stomach",
+    "follow": "Repeat film"
+   },
+   "indication": "Malposition: reposition.",
+   "implications": {
+    "access": [
+     "Do not feed until the tip is confirmed in the stomach"
+    ],
+    "imaging": [
+     "Tip and side port both below the diaphragm and in the gastric bubble"
+    ],
+    "complications": [
+     {
+      "text": "Aspiration",
+      "timing": "any time"
+     },
+     {
+      "text": "Esophageal injury",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Vomiting or coughing up feed"
+    ]
+   }
+  },
+  {
+   "id": "nj",
+   "name": "Post-pyloric (nasojejunal) tube",
+   "category": "enteric",
+   "title": "Post-pyloric (nasojejunal) tube",
+   "desc": "A nasojejunal tube passes through the stomach and pylorus around the duodenal C-loop to end beyond the duodenojejunal flexure.",
+   "caption": "Post-pyloric feeding is used when gastric feeding fails (gastroparesis, high residuals, recurrent aspiration) or in severe pancreatitis when gastric feeding is not tolerated. On the film the tube crosses the midline to the right with the duodenal C-loop and returns left to the jejunum. Placement is endoscopic, fluoroscopic or with electromagnetic guidance.",
+   "frame": "cxr",
+   "ref": "ng",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "nj",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 396,
+     "y": 406,
+     "name": "Tip beyond the duodenojejunal flexure",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "NJ tube",
+     "x": 350,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "nj"
+    },
+    {
+     "text": "C-loop",
+     "x": 304,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "nj"
+    },
+    {
+     "text": "Jejunal tip",
+     "x": 396,
+     "y": 406,
+     "tx": 552,
+     "ty": 410,
+     "side": "R",
+     "target": "nj"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 440,
+     "y": 420,
+     "zone": "nj",
+     "title": "Continuous feeding",
+     "text": "Jejunal feeds must be continuous (no bolus); no gastric reservoir."
+    }
+   ],
+   "table": {
+    "access": "Confirm with film (or endoscopic report)",
+    "imaging": "Tube follows the duodenal C-loop and ends left of the spine",
+    "follow": "Flush regularly: fine bore blocks easily"
+   },
+   "indication": "Intolerance of gastric feeding; high aspiration risk.",
+   "implications": {
+    "access": [
+     "Continuous feeds only; flush before and after drugs; liquid drug forms where possible"
+    ],
+    "imaging": [
+     "A tube that curls back into the stomach has migrated"
+    ],
+    "complications": [
+     {
+      "text": "Blockage",
+      "timing": "any time"
+     },
+     {
+      "text": "Migration back into the stomach",
+      "timing": "any time"
+     },
+     {
+      "text": "Malabsorption of some drugs given jejunally",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Abdominal pain, distension and feed intolerance on jejunal feeding: bowel ischemia (rare) or obstruction"
+    ]
+   },
+   "links": [
+    {
+     "spec": "gi",
+     "page": "anatomy",
+     "id": "anat-nj",
+     "label": "Nasojejunal tube (GI anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "bridle",
+   "name": "Nasal bridle",
+   "category": "enteric",
+   "title": "Nasal bridle",
+   "desc": "A tape or tube loop passes around the back of the nasal septum (vomer) and is clipped to the feeding tube to anchor it.",
+   "caption": "Bridles reduce accidental dislodgement of nasogastric and nasojejunal tubes, especially in confused patients. The loop is not usually visible on a chest film; check the nose and the clip. Pressure injury of the septum and nares is the main risk.",
+   "frame": "cxr",
+   "ref": "ng",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ng",
+     "kind": "cannula"
+    },
+    {
+     "base": "bridle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 344,
+     "y": 10,
+     "name": "Bridle loop around the vomer",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Bridle loop",
+     "x": 344,
+     "y": 10,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "bridle"
+    },
+    {
+     "text": "Anchored NG tube",
+     "x": 350,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ng"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 380,
+     "y": 16,
+     "zone": "bridle",
+     "title": "Nasal pressure injury",
+     "text": "Inspect the septum and nares daily."
+    }
+   ],
+   "table": {
+    "access": "Check the clip and nasal skin daily",
+    "imaging": "Not usually seen on CXR; tube position checked as usual",
+    "follow": "Remove with the tube when feeding ends"
+   },
+   "indication": "Repeated tube dislodgement in patients who need nasal feeding.",
+   "implications": {
+    "access": [
+     "Cut the bridle tape before removing the tube"
+    ],
+    "imaging": [
+     "Confirm the anchored tube position as for any feeding tube"
+    ],
+    "complications": [
+     {
+      "text": "Septal or alar pressure injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Epistaxis",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Bleeding or skin breakdown at the nose"
+    ]
+   }
+  },
+  {
+   "id": "minnesota",
+   "name": "Minnesota / Sengstaken–Blakemore tube",
+   "category": "enteric",
+   "title": "Minnesota / Sengstaken–Blakemore tube",
+   "desc": "A large balloon tamponade tube: the gastric balloon is inflated in the stomach and pulled up against the cardia; an esophageal balloon can be inflated along the lower esophagus.",
+   "caption": "A temporary bridge to definitive therapy (endoscopy, TIPS) for uncontrolled variceal bleeding. The gastric balloon is inflated only after confirming it lies below the diaphragm, then gentle traction compresses the gastric fundus and cardia. The esophageal balloon is used if bleeding continues. The Minnesota tube has an extra esophageal aspiration port. Airway protection with intubation is usual first.",
+   "frame": "cxr",
+   "ref": "ng",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "mt",
+     "kind": "device"
+    },
+    {
+     "base": "mtEso",
+     "kind": "device"
+    },
+    {
+     "base": "mtGas",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 406,
+     "y": 336,
+     "name": "Gastric balloon in fundus",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Esophageal balloon",
+     "x": 352,
+     "y": 214,
+     "tx": 552,
+     "ty": 218,
+     "side": "R",
+     "target": "mtEso"
+    },
+    {
+     "text": "Gastric balloon",
+     "x": 406,
+     "y": 336,
+     "tx": 552,
+     "ty": 340,
+     "side": "R",
+     "target": "mtGas"
+    },
+    {
+     "text": "Tamponade tube",
+     "x": 348,
+     "y": 100,
+     "tx": 552,
+     "ty": 115,
+     "side": "R",
+     "target": "mt"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 300,
+     "zone": "mtGas",
+     "title": "Esophageal rupture",
+     "text": "If the gastric balloon is inflated in the esophagus: confirm position before full inflation."
+    },
+    {
+     "t": "c",
+     "x": 400,
+     "y": 220,
+     "zone": "mtEso",
+     "title": "Pressure necrosis",
+     "text": "Limit balloon time per protocol; deflate periodically."
+    }
+   ],
+   "table": {
+    "access": "Intubate first; confirm the gastric balloon below the diaphragm before full inflation",
+    "imaging": "Round gastric balloon below the left hemidiaphragm",
+    "follow": "Bridge to endoscopy or TIPS; scissors at the bedside"
+   },
+   "indication": "Life-threatening variceal bleeding uncontrolled by endoscopy, as a bridge.",
+   "implications": {
+    "access": [
+     "Keep scissors at the bedside: if the balloon migrates upward and obstructs the airway, cut the tube to deflate"
+    ],
+    "imaging": [
+     "Gastric balloon must project below the diaphragm"
+    ],
+    "complications": [
+     {
+      "text": "Esophageal rupture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Airway obstruction from balloon migration",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Aspiration",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Mucosal necrosis",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Sudden stridor or respiratory distress: balloon migration, cut and remove"
+    ]
+   },
+   "links": [
+    {
+     "spec": "gi",
+     "page": "anatomy",
+     "id": "anat-tips",
+     "label": "TIPS (GI anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "ij-cvc",
+   "name": "Right internal jugular central line",
+   "category": "vascular",
+   "title": "Right internal jugular central line",
+   "desc": "A central venous catheter enters the right internal jugular vein and runs down the brachiocephalic vein and SVC to a tip in the lower SVC near the cavoatrial junction.",
+   "caption": "The right IJ gives the straightest route to the SVC. The tip should lie in the lower SVC or at the cavoatrial junction, parallel to the vessel wall. Tips abutting the wall, in a small tributary (azygos, internal mammary) or crossing the midline into an artery need correction. Always look for a pneumothorax.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ijCvc",
+     "kind": "cannula"
+    },
+    {
+     "base": "tipCvc",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 192,
+     "name": "Catheter tip near cavoatrial junction",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 215,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "IJ catheter",
+     "x": 306,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijCvc"
+    },
+    {
+     "text": "Tip: lower SVC",
+     "x": 318,
+     "y": 192,
+     "tx": 124,
+     "ty": 196,
+     "side": "L",
+     "target": "tipCvc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 250,
+     "y": 60,
+     "zone": "rij",
+     "title": "Arterial placement",
+     "text": "Carotid cannulation: a catheter course to the left of the trachea or a pulsatile return. Do not remove large-bore arterial catheters without vascular advice."
+    },
+    {
+     "t": "c",
+     "x": 220,
+     "y": 140,
+     "zone": "lungR",
+     "title": "Pneumothorax",
+     "text": "Less common than with subclavian access, but always check."
+    }
+   ],
+   "table": {
+    "access": "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax",
+    "imaging": "Tip in lower SVC / cavoatrial junction; no pneumothorax",
+    "follow": "Remove as soon as it is no longer needed: each line-day adds bloodstream infection and thrombosis risk"
+   },
+   "indication": "Vasopressors, irritant drugs, monitoring, poor peripheral access.",
+   "implications": {
+    "access": [
+     "Ultrasound guidance for insertion (ASA 2020)",
+     "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax"
+    ],
+    "imaging": [
+     "Tip projecting below the right tracheobronchial angle, at or above the right atrium"
+    ],
+    "complications": [
+     {
+      "text": "Arterial puncture or cannulation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Air embolism",
+      "timing": "any time"
+     },
+     {
+      "text": "Catheter-related bloodstream infection",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Catheter-related thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Bright red pulsatile flow or a line that crosses to the left: arterial malposition, leave it in and get help"
+    ],
+    "tellConsultant": [
+     "Site, date, tip position on the film"
+    ]
+   },
+   "links": [
+    {
+     "spec": "renal",
+     "page": "anatomy",
+     "id": "anat-tunneled-cvc",
+     "label": "Tunneled dialysis catheter (renal anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "sc-cvc",
+   "name": "Right subclavian central line",
+   "category": "vascular",
+   "title": "Right subclavian central line",
+   "desc": "The catheter enters the right subclavian vein under the clavicle and joins the SVC; the tip lies in the lower SVC.",
+   "caption": "Subclavian lines have the lowest infection risk of the classic sites and are comfortable for awake patients, but more pneumothorax risk and the vessel cannot be compressed if punctured. Avoid in patients who may need arm dialysis access (central venous stenosis). The catheter can turn up into the IJ instead of down.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "scCvc",
+     "kind": "cannula"
+    },
+    {
+     "base": "tipCvc",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 190,
+     "name": "Catheter tip in lower SVC",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 213,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Subclavian catheter",
+     "x": 250,
+     "y": 92,
+     "tx": 124,
+     "ty": 96,
+     "side": "L",
+     "target": "scCvc"
+    },
+    {
+     "text": "Tip: lower SVC",
+     "x": 318,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "tipCvc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 216,
+     "y": 130,
+     "zone": "lungR",
+     "title": "Pneumothorax",
+     "text": "The pleural dome lies just under the subclavian vein."
+    },
+    {
+     "t": "c",
+     "x": 290,
+     "y": 70,
+     "zone": "scCvc",
+     "title": "Upward malposition",
+     "text": "Tip turned up into the IJ: reposition."
+    }
+   ],
+   "table": {
+    "access": "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax",
+    "imaging": "Course under the clavicle into the SVC; check for pneumothorax",
+    "follow": "Remove as soon as it is no longer needed: each line-day adds bloodstream infection and thrombosis risk; avoid in CKD (future fistula arm)"
+   },
+   "indication": "As for central access; preferred by some for infection risk.",
+   "implications": {
+    "access": [
+     "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax",
+     "Bleeding cannot be compressed: caution with coagulopathy"
+    ],
+    "imaging": [
+     "Look carefully at the apex for pneumothorax"
+    ],
+    "complications": [
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Subclavian artery puncture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Malposition into the IJ",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Central venous stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Infection, thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Dyspnea or falling saturation after insertion: pneumothorax"
+    ]
+   }
+  },
+  {
+   "id": "picc",
+   "name": "PICC (right arm)",
+   "category": "vascular",
+   "title": "PICC (right arm)",
+   "desc": "A peripherally inserted central catheter runs from an upper-arm vein through the axillary and subclavian veins to a tip in the lower SVC.",
+   "caption": "PICCs are placed in the basilic or brachial vein above the elbow and are used for weeks to months (antibiotics, parenteral nutrition, chemotherapy). They carry a substantial risk of upper-limb deep vein thrombosis and, in CKD, can destroy veins needed for a future fistula. Tips migrate with arm movement.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "picc",
+     "kind": "cannula"
+    },
+    {
+     "base": "tipCvc",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 188,
+     "name": "PICC tip in lower SVC",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 211,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "PICC from arm",
+     "x": 190,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "picc"
+    },
+    {
+     "text": "Tip: lower SVC",
+     "x": 318,
+     "y": 188,
+     "tx": 124,
+     "ty": 192,
+     "side": "L",
+     "target": "tipCvc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 166,
+     "y": 140,
+     "zone": "picc",
+     "title": "Arm DVT",
+     "text": "Arm swelling or pain: ultrasound the arm veins."
+    },
+    {
+     "t": "c",
+     "x": 270,
+     "y": 120,
+     "zone": "subVR",
+     "title": "Vein loss in CKD",
+     "text": "Avoid PICCs in patients who may need hemodialysis access."
+    }
+   ],
+   "table": {
+    "access": "Confirm position on a film (or by the method the protocol specifies) before first use; avoid in CKD stage 3b or worse when possible",
+    "imaging": "Line crosses from the arm under the clavicle to the SVC",
+    "follow": "Weekly dressing; remove when therapy ends"
+   },
+   "indication": "Medium-term IV therapy where a tunneled line or port is not needed.",
+   "implications": {
+    "access": [
+     "No BP cuffs or venipuncture on the PICC arm",
+     "Ask nephrology before a PICC in anyone with advanced CKD"
+    ],
+    "imaging": [
+     "A tip that turns up into the neck or crosses to the left brachiocephalic vein needs repositioning"
+    ],
+    "complications": [
+     {
+      "text": "Malposition (IJ, contralateral vein)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Upper-limb DVT",
+      "timing": "any time"
+     },
+     {
+      "text": "Occlusion",
+      "timing": "any time"
+     },
+     {
+      "text": "Bloodstream infection",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Arm swelling, pain or new collateral veins: DVT"
+    ]
+   }
+  },
+  {
+   "id": "picc-ij",
+   "name": "PICC tip turned up into the neck",
+   "category": "vascular",
+   "title": "PICC tip turned up into the neck",
+   "desc": "The PICC enters the right subclavian vein but turns cephalad into the internal jugular vein instead of descending into the SVC.",
+   "caption": "A common malposition. Infusions into the IJ run against flow and irritant drugs can cause thrombosis or ear and neck pain. The line should be repositioned before use for central-only infusions.",
+   "frame": "cxr",
+   "ref": "picc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "piccIJ",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 302,
+     "y": 26,
+     "name": "PICC tip in IJ",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Tip in IJ",
+     "x": 302,
+     "y": 26,
+     "tx": 124,
+     "ty": 30,
+     "side": "L",
+     "target": "piccIJ"
+    },
+    {
+     "text": "PICC",
+     "x": 190,
+     "y": 104,
+     "tx": 124,
+     "ty": 117,
+     "side": "L",
+     "target": "piccIJ"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 40,
+     "zone": "piccIJ",
+     "title": "Thrombosis and pain",
+     "text": "Infusing against flow; vesicant drugs injure the vein."
+    }
+   ],
+   "table": {
+    "access": "Do not use for vesicants or PN until repositioned",
+    "imaging": "Catheter turns up into the neck",
+    "follow": "Repeat film after repositioning"
+   },
+   "indication": "Malposition: reposition before central-only infusions.",
+   "implications": {
+    "access": [
+     "Repositioning can often be done by the vascular access team"
+    ],
+    "imaging": [
+     "Follow the line past the clavicle: it should turn down, not up"
+    ],
+    "complications": [
+     {
+      "text": "Venous thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Neck or ear pain with infusion",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling or headache during infusion"
+    ]
+   }
+  },
+  {
+   "id": "port",
+   "name": "Implanted port",
+   "category": "vascular",
+   "title": "Implanted port",
+   "desc": "A subcutaneous reservoir on the upper chest wall connects to a catheter tunnelled to the right internal jugular vein, with its tip in the lower SVC.",
+   "caption": "Ports are fully implanted, accessed through the skin with a non-coring (Huber) needle, and suit intermittent long-term therapy such as chemotherapy. Low infection risk when not accessed. The catheter can fracture where it is pinched between clavicle and first rib (pinch-off) and embolize.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "port",
+     "kind": "device"
+    },
+    {
+     "base": "portCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "tipCvc",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 192,
+     "name": "Port catheter tip",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 215,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Port reservoir",
+     "x": 252,
+     "y": 132,
+     "tx": 124,
+     "ty": 136,
+     "side": "L",
+     "target": "port"
+    },
+    {
+     "text": "Port catheter",
+     "x": 296,
+     "y": 50,
+     "tx": 124,
+     "ty": 73,
+     "side": "L",
+     "target": "portCath"
+    },
+    {
+     "text": "Tip: lower SVC",
+     "x": 318,
+     "y": 192,
+     "tx": 124,
+     "ty": 196,
+     "side": "L",
+     "target": "tipCvc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 226,
+     "y": 160,
+     "zone": "port",
+     "title": "Pocket infection, occlusion",
+     "text": "Redness over the reservoir; failure to aspirate (fibrin sheath, thrombus)."
+    },
+    {
+     "t": "c",
+     "x": 286,
+     "y": 110,
+     "zone": "portCath",
+     "title": "Catheter fracture",
+     "text": "Pinch-off or fracture with fragment embolization to the heart or pulmonary artery."
+    }
+   ],
+   "table": {
+    "access": "Access only with a non-coring needle by trained staff",
+    "imaging": "Reservoir over the chest wall; continuous catheter to the SVC",
+    "follow": "Flush per protocol when not in use"
+   },
+   "indication": "Long-term intermittent IV therapy (chemotherapy).",
+   "implications": {
+    "access": [
+     "Use a non-coring needle; aseptic access"
+    ],
+    "imaging": [
+     "Check that the catheter is continuous along its whole length"
+    ],
+    "complications": [
+     {
+      "text": "Pocket hematoma or infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Occlusion",
+      "timing": "any time"
+     },
+     {
+      "text": "Catheter fracture and embolization",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Swelling or pain at the port during infusion: extravasation, stop infusing"
+    ]
+   }
+  },
+  {
+   "id": "femoral",
+   "name": "Femoral venous and arterial lines",
+   "category": "vascular",
+   "title": "Femoral venous and arterial lines",
+   "desc": "A femoral venous catheter runs up the iliac vein into the IVC; a short femoral arterial catheter sits in the femoral artery, which lies lateral to the vein in the groin.",
+   "caption": "Femoral access is quick and avoids the chest (useful in cardiac arrest and coagulopathy), but has higher infection and thrombosis rates in many studies and prevents mobilization. The femoral vein is medial to the artery. The venous tip lies in the IVC and is checked on an abdominal film if needed. Radial arterial lines (the usual first choice) are not visible on a chest film.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "femCvc",
+     "kind": "cannula"
+    },
+    {
+     "base": "femArt",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 322,
+     "y": 330,
+     "name": "Femoral catheter tip in IVC",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Femoral CVC",
+     "x": 310,
+     "y": 440,
+     "tx": 124,
+     "ty": 433,
+     "side": "L",
+     "target": "femCvc"
+    },
+    {
+     "text": "Tip in IVC",
+     "x": 322,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "femCvc"
+    },
+    {
+     "text": "Femoral art. line",
+     "x": 286,
+     "y": 452,
+     "tx": 124,
+     "ty": 452,
+     "side": "L",
+     "target": "femArt"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 260,
+     "y": 420,
+     "zone": "femArt",
+     "title": "Retroperitoneal bleeding",
+     "text": "High arterial puncture above the inguinal ligament: flank pain, falling hemoglobin."
+    },
+    {
+     "t": "c",
+     "x": 370,
+     "y": 340,
+     "zone": "femCvc",
+     "title": "Infection and DVT",
+     "text": "Change to another site when feasible."
+    }
+   ],
+   "table": {
+    "access": "Venous: confirm venous flow; arterial: confirm waveform",
+    "imaging": "Venous tip in the IVC on an abdominal film",
+    "follow": "Remove or re-site as soon as practical"
+   },
+   "indication": "Emergency central access; arterial monitoring when radial access is not possible.",
+   "implications": {
+    "access": [
+     "Femoral vein is medial to the femoral artery (nerve–artery–vein from lateral to medial)"
+    ],
+    "imaging": [
+     "Chest film does not show femoral lines; use an abdominal film if tip position matters"
+    ],
+    "complications": [
+     {
+      "text": "Arterial puncture, hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retroperitoneal hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Catheter infection",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "DVT",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Limb ischemia (arterial lines)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hypotension and flank or back pain after femoral puncture: retroperitoneal bleeding",
+     "Cold, pale leg distal to an arterial line"
+    ]
+   }
+  },
+  {
+   "id": "chest-tube",
+   "name": "Chest tube for pneumothorax",
+   "category": "thoracic",
+   "title": "Chest tube for pneumothorax",
+   "desc": "A chest drain enters the right chest wall in the mid-axillary line and is directed toward the apex to drain air; all side holes lie inside the pleural space.",
+   "caption": "Drains for air are aimed anteriorly and apically; for fluid, basally and posteriorly. The last side hole (seen as a gap in the radiopaque stripe) must be inside the chest wall, otherwise air leaks into the soft tissues. Tubes in a fissure or the lung parenchyma drain poorly. Persistent bubbling means an ongoing air leak.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "pnx",
+     "kind": "collection"
+    },
+    {
+     "base": "chestTube",
+     "kind": "cannula"
+    },
+    {
+     "base": "chestTubeHole",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 222,
+     "y": 138,
+     "name": "Drain tip at apex",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Chest drain",
+     "x": 196,
+     "y": 250,
+     "tx": 124,
+     "ty": 263,
+     "side": "L",
+     "target": "chestTube"
+    },
+    {
+     "text": "Last side hole",
+     "x": 172,
+     "y": 304,
+     "tx": 124,
+     "ty": 308,
+     "side": "L",
+     "target": "chestTubeHole"
+    },
+    {
+     "text": "Residual apical air",
+     "x": 196,
+     "y": 100,
+     "tx": 124,
+     "ty": 117,
+     "side": "L",
+     "target": "pnx"
+    },
+    {
+     "text": "Right lung",
+     "x": 260,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 150,
+     "y": 360,
+     "zone": "chestTubeHole",
+     "title": "Side hole outside the chest",
+     "text": "Subcutaneous emphysema and poor drainage."
+    },
+    {
+     "t": "c",
+     "x": 270,
+     "y": 110,
+     "zone": "pnx",
+     "title": "Persistent pneumothorax",
+     "text": "Ongoing air leak, tube blockage or malposition."
+    }
+   ],
+   "table": {
+    "access": "Never clamp a bubbling drain; keep the bottle below the chest",
+    "imaging": "Tip directed to the apex (air) or base (fluid); all side holes inside the pleura",
+    "follow": "Daily film while air leak persists"
+   },
+   "indication": "Pneumothorax, effusion, empyema, hemothorax.",
+   "implications": {
+    "access": [
+     "Ultrasound guidance and the safe triangle for insertion (BTS 2023, see pulmonary page)"
+    ],
+    "imaging": [
+     "A gap in the radiopaque line marks the last side hole: it must be medial to the ribs"
+    ],
+    "complications": [
+     {
+      "text": "Malposition (fissure, subcutaneous, lung)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding (intercostal artery)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Re-expansion pulmonary edema",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Swinging stops and dyspnea worsens: blocked or kinked tube",
+     "Frank blood draining briskly: hemothorax"
+    ]
+   },
+   "links": [
+    {
+     "spec": "pulm",
+     "page": "anatomy",
+     "id": "anat-chest-tube",
+     "label": "Chest tube and safe triangle (pulmonary anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "ppm",
+   "name": "Dual-chamber pacemaker",
+   "category": "cardiac",
+   "title": "Dual-chamber pacemaker",
+   "desc": "A left infraclavicular generator with leads through the subclavian vein and SVC: one J-shaped into the right atrial appendage and one to the right ventricular apex or septum.",
+   "caption": "On a frontal film the atrial lead curves anteriorly and upward into the right atrial appendage; the ventricular lead crosses the tricuspid valve to the apex or septum. Early problems are lead dislodgement and pneumothorax; later, lead fracture (often under the clavicle) and generator pocket problems. A twisted lead coil suggests twiddler syndrome.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "gen",
+     "kind": "device"
+    },
+    {
+     "base": "raLead",
+     "kind": "lead"
+    },
+    {
+     "base": "rvLead",
+     "kind": "lead"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 372,
+     "y": 292,
+     "name": "RV lead tip",
+     "type": "tip"
+    },
+    {
+     "x": 312,
+     "y": 218,
+     "name": "RA lead tip",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 139,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Generator",
+     "x": 432,
+     "y": 116,
+     "tx": 552,
+     "ty": 120,
+     "side": "R",
+     "target": "gen"
+    },
+    {
+     "text": "RA lead (J-shaped)",
+     "x": 304,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "raLead"
+    },
+    {
+     "text": "RV lead",
+     "x": 364,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "rvLead"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 230,
+     "zone": "raLead",
+     "title": "Lead dislodgement",
+     "text": "Usually in the first weeks: loss of capture on the ECG; compare lead position with the first film."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 140,
+     "zone": "gen",
+     "title": "Pocket hematoma or infection",
+     "text": "Swelling, erythema or erosion over the generator."
+    }
+   ],
+   "table": {
+    "access": "Avoid ipsilateral arm abduction early per the implanting team",
+    "imaging": "Generator, lead tips in RA appendage and RV; no pneumothorax",
+    "follow": "Device clinic and remote monitoring"
+   },
+   "indication": "Bradycardia (sinus node disease, AV block).",
+   "implications": {
+    "access": [
+     "MRI only if the whole system is MR-conditional and per protocol",
+     "Avoid central lines on the device side when possible"
+    ],
+    "imaging": [
+     "Compare lead tips with the post-implant film to detect dislodgement"
+    ],
+    "complications": [
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Lead dislodgement",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pocket hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Device infection, endocarditis",
+      "timing": "any time"
+     },
+     {
+      "text": "Lead fracture",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, bacteremia or erosion over a device: device infection until proven otherwise"
+    ],
+    "tellConsultant": [
+     "Device type, indication, pacing dependence"
+    ]
+   },
+   "links": [
+    {
+     "spec": "cardio",
+     "page": "anatomy",
+     "id": "anat-pm",
+     "label": "Pacemaker (cardiology anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "icd",
+   "name": "ICD (shock coils)",
+   "category": "cardiac",
+   "title": "ICD (shock coils)",
+   "desc": "An implantable cardioverter-defibrillator: like a pacemaker but the right ventricular lead carries a thick radiopaque shock coil, sometimes with a second coil in the SVC.",
+   "caption": "The thicker coil segments on the RV lead are the easiest way to distinguish an ICD from a pacemaker on a film. Inappropriate shocks (AF with fast ventricular rates, lead fracture noise, oversensing) and appropriate shocks both need device interrogation.",
+   "frame": "cxr",
+   "ref": "ppm",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "gen",
+     "kind": "device"
+    },
+    {
+     "base": "rvLead",
+     "kind": "lead"
+    },
+    {
+     "base": "rvCoil",
+     "kind": "lead"
+    },
+    {
+     "base": "svcCoil",
+     "kind": "lead"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 372,
+     "y": 292,
+     "name": "RV lead tip",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 139,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Generator",
+     "x": 432,
+     "y": 116,
+     "tx": 552,
+     "ty": 120,
+     "side": "R",
+     "target": "gen"
+    },
+    {
+     "text": "RV shock coil",
+     "x": 350,
+     "y": 262,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "rvCoil"
+    },
+    {
+     "text": "SVC coil",
+     "x": 320,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "svcCoil"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 300,
+     "zone": "rvCoil",
+     "title": "Shocks",
+     "text": "After any shock: ECG, electrolytes, and device interrogation; urgent if several shocks."
+    }
+   ],
+   "table": {
+    "access": "A magnet suspends tachy therapies (not pacing) on most ICDs",
+    "imaging": "Thick shock coil on the RV lead",
+    "follow": "Device clinic; interrogation after shocks"
+   },
+   "indication": "Primary or secondary prevention of sudden cardiac death.",
+   "implications": {
+    "access": [
+     "Deactivate shock therapies for end-of-life care when appropriate, after discussion"
+    ],
+    "imaging": [
+     "Coil segments appear as thick dense bands"
+    ],
+    "complications": [
+     {
+      "text": "Inappropriate shocks",
+      "timing": "any time"
+     },
+     {
+      "text": "Lead fracture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Infection",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "More than one shock in 24 hours or ongoing shocks: urgent evaluation"
+    ]
+   },
+   "links": [
+    {
+     "spec": "cardio",
+     "page": "anatomy",
+     "id": "anat-icd",
+     "label": "ICD (cardiology anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "crt",
+   "name": "CRT (biventricular device)",
+   "category": "cardiac",
+   "title": "CRT (biventricular device)",
+   "desc": "A cardiac resynchronization device adds a left ventricular lead passed through the coronary sinus to a lateral cardiac vein.",
+   "caption": "The LV lead runs from the right atrium into the coronary sinus and out along the posterolateral heart border. Loss of biventricular pacing (from AF, ectopy or lead dislodgement) removes the benefit; phrenic nerve stimulation causes hiccups.",
+   "frame": "cxr",
+   "ref": "ppm",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "gen",
+     "kind": "device"
+    },
+    {
+     "base": "raLead",
+     "kind": "lead"
+    },
+    {
+     "base": "rvLead",
+     "kind": "lead"
+    },
+    {
+     "base": "lvLead",
+     "kind": "lead"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 438,
+     "y": 252,
+     "name": "LV lead tip in lateral vein",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 139,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Generator",
+     "x": 432,
+     "y": 116,
+     "tx": 552,
+     "ty": 120,
+     "side": "R",
+     "target": "gen"
+    },
+    {
+     "text": "LV lead (CS vein)",
+     "x": 430,
+     "y": 244,
+     "tx": 552,
+     "ty": 259,
+     "side": "R",
+     "target": "lvLead"
+    },
+    {
+     "text": "RV lead",
+     "x": 364,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "rvLead"
+    },
+    {
+     "text": "RA lead",
+     "x": 304,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "raLead"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 470,
+     "y": 280,
+     "zone": "lvLead",
+     "title": "LV lead dislodgement / phrenic capture",
+     "text": "Loss of resynchronization; rhythmic hiccups."
+    }
+   ],
+   "table": {
+    "access": "As for pacemakers",
+    "imaging": "Third lead along the lateral heart border",
+    "follow": "Device clinic: aim for near-continuous biventricular pacing"
+   },
+   "indication": "Heart failure with reduced EF and wide QRS (especially LBBB).",
+   "implications": {
+    "access": [
+     "As for pacemakers and ICDs"
+    ],
+    "imaging": [
+     "LV lead in a lateral or posterolateral vein"
+    ],
+    "complications": [
+     {
+      "text": "Coronary sinus dissection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "LV lead dislodgement",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Phrenic nerve stimulation",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Worsening heart failure with low biventricular pacing percentage on interrogation"
+    ]
+   },
+   "links": [
+    {
+     "spec": "cardio",
+     "page": "anatomy",
+     "id": "anat-crt",
+     "label": "CRT (cardiology anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "foley",
+   "name": "Urethral (Foley) catheter",
+   "category": "urinary",
+   "title": "Urethral (Foley) catheter",
+   "desc": "A urethral catheter enters the bladder with its balloon inflated inside the bladder lumen.",
+   "caption": "The balloon must be inflated only after urine drains, to avoid inflating it in the urethra (urethral trauma, hematuria, retention). Catheter-associated urinary tract infection risk rises with every day: review the need daily.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "spine",
+     "kind": "wall"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "foley",
+     "kind": "cannula"
+    },
+    {
+     "base": "foleyBal",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 438,
+     "name": "Balloon in bladder",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Catheter balloon",
+     "x": 340,
+     "y": 438,
+     "tx": 552,
+     "ty": 452,
+     "side": "R",
+     "target": "foleyBal"
+    },
+    {
+     "text": "Bladder",
+     "x": 364,
+     "y": 430,
+     "tx": 552,
+     "ty": 433,
+     "side": "R",
+     "target": "bladder"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 450,
+     "zone": "foleyBal",
+     "title": "Balloon in urethra",
+     "text": "Pain, bleeding and no drainage after inflation: deflate and reposition."
+    }
+   ],
+   "table": {
+    "access": "Inflate the balloon only after urine flows",
+    "imaging": "Not normally imaged; balloon in the bladder on pelvic imaging",
+    "follow": "Daily review of need; remove as soon as possible"
+   },
+   "indication": "Retention, accurate output monitoring in critical illness, perioperative use.",
+   "implications": {
+    "access": [
+     "Do not treat asymptomatic bacteriuria in catheterized patients"
+    ],
+    "imaging": [
+     "Bladder ultrasound if no drainage"
+    ],
+    "complications": [
+     {
+      "text": "Urethral trauma, false passage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Catheter-associated UTI",
+      "timing": "any time"
+     },
+     {
+      "text": "Blockage, bypassing",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "No urine with a palpable bladder: blocked catheter"
+    ]
+   },
+   "links": [
+    {
+     "spec": "renal",
+     "page": "anatomy",
+     "id": "anat-spc",
+     "label": "Suprapubic catheter (renal anatomy)"
+    },
+    {
+     "spec": "renal",
+     "page": "anatomy",
+     "id": "anat-nephrostomy",
+     "label": "Nephrostomy (renal anatomy)"
+    }
+   ]
+  }
+ ]
+}
