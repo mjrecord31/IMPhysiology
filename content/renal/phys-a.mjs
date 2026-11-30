@@ -221,7 +221,7 @@ function ccFig() {
   const P = 'fk', OVK = 'cdi ndi loopw siadh';
   let s = '';
   [[80, 'horm', '.05', '300'], [150, 'horm', '.11', '600'], [220, 'horm', '.17', '900'], [290, 'horm', '.24', '1200']].forEach(([y, c, o, l]) => {
-    s += `<rect x="30" y="${y}" width="580" height="70" class="${c}" fill-opacity="${o}" stroke="none"/>` + text(40, y + 40, l, 'ss', 'start');
+    s += `<rect x="30" y="${y}" width="580" height="70" class="${c}" fill-opacity="${o}" style="stroke:none"/>` + text(40, y + 40, l, 'ss', 'start');
   });
   s += text(40, 72, 'mOsm/kg', 'ss', 'start');
   s += text(190, 44, 'Thin desc.', 'sl') + text(270, 44, 'TAL', 'sl') + text(400, 44, 'Collecting duct', 'sl') + text(560, 44, 'Vasa recta', 'sl');

@@ -137,7 +137,9 @@ Sources (planned): *Brenner & Rector's The Kidney*; Rose & Post, *Clinical Physi
 
 ---
 
-## 5. Endocrinology (Phase 5)
+## 5. Endocrinology (Phase 5: built)
+
+**As built:** 8 sections + intro, must-know, sources. `endo-calcium` and `endo-water` have their own figures (PTH–Ca²⁺ set-point curve; ADH–osmolality curve) and link to `renal-mineral`, `renal-cc` and `renal-nawater` instead of duplicating them. Effective osmolality / corrected Na⁺ / anion gap calculator is inline in `endo-dka`. Anatomy: 13 views on three frames (anterior neck, adrenal, sagittal sella), including a macroadenoma teaching view; SPK, bariatric and pancreatic views are linked, not duplicated.
 
 ### Physiology
 | id | Section | Figures | Overlays |

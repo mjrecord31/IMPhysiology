@@ -104,7 +104,7 @@ export const ca = () => section({
 function dialFig() {
   const P = 'fd', OVK = 'dis hypo pduf recirc lowk';
   let s = '';
-  s += `<rect x="60" y="70" width="520" height="70" rx="8" class="art" fill-opacity=".14" stroke="none"/>` + text(66, 62, 'Blood (from access) →', 'sl', 'start');
+  s += `<rect x="60" y="70" width="520" height="70" rx="8" class="art" fill-opacity=".14" style="stroke:none"/>` + text(66, 62, 'Blood (from access) →', 'sl', 'start');
   s += `<line x1="60" y1="150" x2="580" y2="150" class="wall" stroke-dasharray="8 5"/>` + text(574, 168, 'membrane', 'ss', 'end');
   s += `<rect x="60" y="160" width="520" height="70" rx="8" class="lum"/>` + text(574, 252, '← Dialysate (countercurrent)', 'sl', 'end');
   s += g({ 'data-s': '1' }, arr(100, 105, 560, 105, P) + arr(560, 195, 100, 195, P));

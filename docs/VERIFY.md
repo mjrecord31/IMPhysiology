@@ -109,3 +109,28 @@ Standard teaching stated without a specific citation (worded with "about"; add r
 | 36 | anatomy rc-avf, bc-avf | Steal more common with brachial-based access, diabetes, PAD; juxta-anastomotic stenosis as commonest cause of RC non-maturation |
 | 37 | anatomy tunneled-cvc | Tip at the cavoatrial junction or upper RA (check exact KDOQI wording) |
 | 38 | anatomy spc | Mature track can begin to close within hours of dislodgement |
+
+## Phase 5: Endocrinology
+
+Verified via PubMed on 2026-11-30 (DOI → PMID round-trip) and cited in `content/endo/refs.mjs`: Ross 2016 ATA hyperthyroidism (PMID 27521067), Haugen 2016 ATA nodules/DTC (26462967), Umpierrez 2024 hyperglycemic crises consensus (39052901), Bilezikian 2022 PHPT workshop (36245251), Wilhelm 2016 AAES PHPT (27532368), Bornstein 2016 adrenal insufficiency (26760044), Lenders 2014 pheochromocytoma (24893135), Nieman 2008 Cushing (18334580), Fleseriu 2016 hypopituitarism (27736313), Funder 2016 primary aldosteronism (26934393), Melmed 2011 hyperprolactinemia (21296991).
+
+Checked against the abstract only (full text not available here); confirm against the full documents:
+
+| # | Where | Statement |
+|---|---|---|
+| 39 | physiology endo-dka | 2024 DKA/HHS criteria: glucose ≥ 200 or known diabetes, β-OHB ≥ 3.0, pH < 7.3 and/or HCO₃⁻ < 18; HHS glucose ≥ 600, effective osmolality > 300 (total > 320) |
+| 40 | physiology endo-calcium | Fifth Workshop surgical criteria for asymptomatic PHPT (age < 50, osteoporosis/fracture, stones or reduced kidney function, Ca²⁺ > 1 mg/dL above normal) |
+
+Standard teaching stated without a specific citation:
+
+| # | Where | Statement |
+|---|---|---|
+| 41 | physiology endo-thyroid | About 80% of circulating T3 from peripheral conversion |
+| 42 | physiology endo-adrenal | 21-OH deficiency > 90% of CAH |
+| 43 | physiology endo-dka | K⁺ threshold of about 3.3–3.5 before insulin; euglycemic DKA glucose "below about 250" |
+| 44 | physiology endo-calcium | PTH curve set point near the middle of the normal ionized Ca²⁺ range (axis values schematic); FHH Ca:Cr clearance ratio below about 0.01 |
+| 45 | physiology endo-water | Osmotic threshold about 280–285 mOsm/kg; thirst threshold higher; pregnancy lowers threshold by several mOsm/kg |
+| 46 | anatomy focused-ptx | Intraoperative PTH fall used to confirm cure (criteria vary by center; no threshold stated) |
+| 47 | anatomy transsphenoidal | Delayed hyponatremia around a week after surgery |
+
+Build change: the search index embedded in single-file pages now keeps 240 characters of body text per entry (was 600) so every standalone file stays under the 800 KB limit as specialties are added. The full site's search is unchanged.

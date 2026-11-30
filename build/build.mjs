@@ -66,8 +66,8 @@ if (args.has('--inline')) {
   fs.rmSync(DIST_INLINE, { recursive: true, force: true }); fs.mkdirSync(DIST_INLINE, { recursive: true });
   const dr = f => fs.readFileSync(path.join(DIST, f), 'utf8');
   const searchAll = liveSpecs().map(s => fs.existsSync(path.join(DIST, 'search', s.id + '.js')) ? dr('search/' + s.id + '.js') : '').join('');
-  // trimmed index for inline pages: bodies cut to 600 characters
-  const trimmed = searchAll.replace(/"body":"((?:[^"\\]|\\.)*)"/g, (m, b) => '"body":"' + (b.length > 600 ? b.slice(0, 600).replace(/\\+$/, '') : b) + '"');
+  // trimmed index for inline pages: bodies cut to 240 characters (keeps every single file under the weight limit as specialties grow)
+  const trimmed = searchAll.replace(/"body":"((?:[^"\\]|\\.)*)"/g, (m, b) => '"body":"' + (b.length > 240 ? b.slice(0, 240).replace(/\\+$/, '') : b) + '"');
   const scriptSafe = s => s.replace(/<\/script/gi, '<\\/script');
   const flat = rel => rel === 'index.html' ? 'index.html' : rel.replace('/', '-');
   for (const p of pages()) {

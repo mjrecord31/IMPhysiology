@@ -100,7 +100,7 @@ function kFig() {
   // collecting duct principal cell
   s += `<rect x="334" y="48" width="60" height="300" rx="8" class="lum"/>` + text(364, 66, 'Lumen', 'ss') + text(364, 200, '−', 'sh');
   s += `<rect x="404" y="90" width="140" height="220" rx="10" class="tis" fill-opacity=".7"/>` + text(474, 110, 'Principal cell', 'sl');
-  s += `<rect x="554" y="48" width="66" height="300" rx="8" class="art" fill-opacity=".12" stroke="none"/>` + text(587, 66, 'Blood', 'ss');
+  s += `<rect x="554" y="48" width="66" height="300" rx="8" class="art" fill-opacity=".12" style="stroke:none"/>` + text(587, 66, 'Blood', 'ss');
   s += g({ 'data-s': '3 4' }, text(474, 336, 'most filtered K⁺ already', 'ss') + text(474, 350, 'reabsorbed upstream', 'ss'));
   s += g({ 'data-s': '4 5' }, `<circle cx="404" cy="150" r="9" class="base"/>` + arr(368, 150, 392, 150, P, 'base') + text(420, 154, 'ENaC Na⁺', 'ss', 'start'));
   s += g({ 'data-s': '4 5' }, `<circle cx="404" cy="250" r="9" class="horm"/>` + arr(398, 250, 372, 250, P, 'horm') + text(420, 254, 'ROMK K⁺', 'ss', 'start'));
@@ -190,7 +190,7 @@ function abFig() {
   const P = 'fa', OVK = 'rta1 rta2 rta4 ckd alk';
   let s = '';
   s += `<rect x="20" y="40" width="600" height="64" rx="10" class="lum"/>` + text(30, 58, 'Tubular lumen', 'ss', 'start');
-  s += `<rect x="20" y="300" width="600" height="40" rx="10" class="art" fill-opacity=".12" stroke="none"/>` + text(30, 326, 'Blood', 'ss', 'start');
+  s += `<rect x="20" y="300" width="600" height="40" rx="10" class="art" fill-opacity=".12" style="stroke:none"/>` + text(30, 326, 'Blood', 'ss', 'start');
   s += `<rect x="60" y="112" width="240" height="180" rx="12" class="tis" fill-opacity=".7"/>` + text(180, 132, 'Proximal tubule cell', 'sl');
   s += `<rect x="350" y="112" width="240" height="180" rx="12" class="tis" fill-opacity=".7"/>` + text(470, 132, 'α-intercalated cell', 'sl');
   s += g({ 'data-s': '1' }, `<circle cx="120" cy="112" r="9" class="base"/>` + arr(120, 104, 120, 80, P, 'acid') + text(132, 84, 'H⁺ (NHE3)', 'ss', 'start') + text(215, 62, 'H⁺ + HCO₃⁻ → CO₂ + H₂O', 'ss') + text(180, 170, 'CO₂ + H₂O → H⁺ + HCO₃⁻', 'ss'));

@@ -96,7 +96,7 @@
       [[b.x1,b.y1],[b.x2,b.y2]].forEach(p=>el('line',{x1:p[0]-nx,y1:p[1]-ny,x2:p[0]+nx,y2:p[1]+ny,style:'stroke:var(--anat-device)','stroke-width':4,'stroke-linecap':'round'},g));return;}
     if(t==='circle'){
       if(b.w){el('circle',{class:'anat-halo',cx:b.x,cy:b.y,r:b.r,'stroke-width':b.w+12},g);el('circle',{cx:b.x,cy:b.y,r:b.r,fill:'none',style:strokeStyle(k),'stroke-width':b.w},g);}
-      else{el('circle',{class:'anat-halo',cx:b.x,cy:b.y,r:b.r+3,'stroke-width':8},g);el('circle',Object.assign({cx:b.x,cy:b.y,r:b.r},fillFor(k)),g);}
+      else{el('circle',{class:'anat-halo',cx:b.x,cy:b.y,r:b.r+3,'stroke-width':8},g);el('circle',Object.assign({cx:b.x,cy:b.y,r:b.r},k==='ghostOutline'?GHOST:fillFor(k)),g);}
       return;}
     if(t==='area'){
       el('path',{class:'anat-halo',d:b.d,'stroke-width':10},g);

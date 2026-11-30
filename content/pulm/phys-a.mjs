@@ -10,7 +10,7 @@ function vqFig() {
   const P = 'fv';
   const unit = (cx, lbl, { fluid = false, block = false, thin = false, thick = false } = {}) => {
     let s = `<path d="M${cx} 24 L${cx} 100" class="wall" style="stroke-width:${thin ? 5 : 12}"/>`;
-    s += `<circle cx="${cx}" cy="150" r="48" class="lum"/>` + (fluid ? `<circle cx="${cx}" cy="150" r="44" class="base" fill-opacity=".35" stroke="none"/>` + text(cx, 154, 'fluid / collapse', 'ss') : text(cx, 154, 'alveolus', 'ss'));
+    s += `<circle cx="${cx}" cy="150" r="48" class="lum"/>` + (fluid ? `<circle cx="${cx}" cy="150" r="44" class="base" fill-opacity=".35" style="stroke:none"/>` + text(cx, 154, 'fluid / collapse', 'ss') : text(cx, 154, 'alveolus', 'ss'));
     s += `<rect x="${cx - 80}" y="212" width="80" height="30" rx="6" class="vein" fill-opacity=".55"/><rect x="${cx}" y="212" width="80" height="30" rx="6" class="${fluid ? 'vein' : 'art'}" fill-opacity=".55"/>`;
     if (thick) s += `<path d="M${cx - 46} 200 L${cx + 46} 200" class="wall" style="stroke-width:7"/>`;
     if (block) s += `<line x1="${cx - 12}" y1="215" x2="${cx + 12}" y2="239" class="xmark"/><line x1="${cx - 12}" y1="239" x2="${cx + 12}" y2="215" class="xmark"/>`;
@@ -22,8 +22,8 @@ function vqFig() {
   s += g({ 'data-s': '2 4' }, unit(130, 'High V/Q (dead space)', { block: true }));
   s += g({ 'data-s': '3 4' }, unit(510, 'Shunt (V/Q = 0)', { fluid: true }));
   s += g({ 'data-s': '1' }, text(320, 290, 'PAO₂ ≈ 100, PACO₂ ≈ 40 → end-capillary PO₂ ≈ 100', 'ss'));
-  s += g({ 'data-s': '4' }, `<rect x="80" y="300" width="480" height="40" rx="8" class="box"/>` + text(320, 318, 'Mixed arterial blood: low-V/Q and shunt units cannot be offset', 'sl') + text(320, 333, 'by high-V/Q units (the O₂–Hb curve is flat at the top)', 'ss'));
-  s += g({ 'data-s': '5' }, `<rect x="80" y="300" width="480" height="40" rx="8" class="box"/>` + text(320, 318, 'A–a gradient = PAO₂ (alveolar gas equation) − PaO₂', 'sl') + text(320, 333, 'Normal ≈ 5–15 mmHg in the young; rises with age', 'ss'));
+  s += g({ 'data-s': '4', 'data-only': '4' }, `<rect x="80" y="300" width="480" height="40" rx="8" class="box"/>` + text(320, 318, 'Mixed arterial blood: low-V/Q and shunt units cannot be offset', 'sl') + text(320, 333, 'by high-V/Q units (the O₂–Hb curve is flat at the top)', 'ss'));
+  s += g({ 'data-s': '5', 'data-only': '5' }, `<rect x="80" y="300" width="480" height="40" rx="8" class="box"/>` + text(320, 318, 'A–a gradient = PAO₂ (alveolar gas equation) − PaO₂', 'sl') + text(320, 333, 'Normal ≈ 5–15 mmHg in the young; rises with age', 'ss'));
   const sum = (k, l1, l2, l3) => g({ 'data-ov': k }, `<rect x="40" y="350" width="560" height="46" rx="8" class="ovfill"/>` + text(320, 368, l1, 'sl') + text(320, 386, l2 + '  ·  ' + l3, 'ss'));
   s += g({ 'data-ov': 'hypo' }, text(320, 20, 'Low minute ventilation: PACO₂ ↑ displaces O₂', 'sl acid') + [130, 320, 510].map(x => `<path d="M${x} 24 L${x} 100" style="stroke:var(--c-acid)" stroke-width="3" stroke-dasharray="4 4"/>`).join(''));
   s += sum('hypo', 'Hypoventilation', 'A–a gradient normal; PaCO₂ high', 'Corrects with O₂ (treat the cause)');

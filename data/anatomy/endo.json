@@ -1,0 +1,4249 @@
+{
+ "version": 5,
+ "spec": "endo",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Endocrine surgical anatomy diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Physiology & function",
+   "list": "Physiology & function changes",
+   "none": "No major functional change for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & new risks",
+   "none": "No procedure-specific complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Peri-procedure checks"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging & labs"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Gland, cartilage or organ"
+  },
+  {
+   "key": "native",
+   "label": "Hypothalamus / posterior pituitary"
+  },
+  {
+   "key": "pancreas",
+   "label": "Parathyroid gland"
+  },
+  {
+   "key": "airway",
+   "label": "Airway or sinus"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "bile",
+   "label": "Nerve or optic chiasm"
+  },
+  {
+   "key": "collection",
+   "label": "Adenoma, tumor or ectopic gland"
+  },
+  {
+   "key": "cannula",
+   "label": "Sampling catheter"
+  },
+  {
+   "key": "device",
+   "label": "Endoscope"
+  },
+  {
+   "key": "graft",
+   "label": "Repair graft or flap"
+  },
+  {
+   "key": "cut",
+   "label": "Incision or opening"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed tissue"
+  },
+  {
+   "key": "staple",
+   "label": "Clip or ligated vessel"
+  },
+  {
+   "key": "wall",
+   "label": "Bone, skin or landmark"
+  },
+  {
+   "key": "anast",
+   "label": "Sampling site or vessel stump"
+  },
+  {
+   "key": "phys",
+   "label": "Physiology change"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Hover or tap a label to highlight its structure; hover a numbered marker for its note. Neck and adrenal views are frontal with the patient's right on your left (parathyroids, which lie behind the thyroid, are drawn at its edges); the sella view is sagittal with the face on the left. Not to scale.",
+ "synonyms": {
+  "rln": "recurrent laryngeal",
+  "ebsln": "external laryngeal",
+  "ptx": "parathyroidectomy",
+  "mip": "focused parathyroidectomy",
+  "phpt": "primary hyperparathyroidism",
+  "hpt": "hyperparathyroidism",
+  "men": "multiple endocrine neoplasia",
+  "avs": "adrenal vein sampling",
+  "adx": "adrenalectomy",
+  "pheo": "pheochromocytoma",
+  "tss": "transsphenoidal",
+  "csf": "cerebrospinal",
+  "di": "diabetes insipidus",
+  "siadh": "antidiuretic",
+  "sestamibi": "parathyroid",
+  "4d-ct": "parathyroid"
+ },
+ "base": {
+  "ijR": {
+   "d": "M240 20 L238 420",
+   "w": 8
+  },
+  "ijL": {
+   "d": "M440 20 L442 420",
+   "w": 8
+  },
+  "arch": {
+   "d": "M318 460 C340 438 420 436 480 460",
+   "w": 14
+  },
+  "innom": {
+   "d": "M330 452 C320 440 310 430 300 420",
+   "w": 10
+  },
+  "subclR": {
+   "d": "M300 420 C270 410 230 400 180 404",
+   "w": 8
+  },
+  "carotidR": {
+   "d": "M300 420 C284 300 268 150 262 30",
+   "w": 7
+  },
+  "carotidL": {
+   "d": "M372 450 C396 300 412 150 418 30",
+   "w": 7
+  },
+  "stAR": {
+   "d": "M270 70 C286 90 300 120 308 152",
+   "w": 3
+  },
+  "stAL": {
+   "d": "M410 70 C394 90 380 120 372 152",
+   "w": 3
+  },
+  "itAR": {
+   "d": "M230 330 C260 320 290 300 304 268",
+   "w": 3
+  },
+  "itAL": {
+   "d": "M450 330 C420 320 390 300 376 268",
+   "w": 3
+  },
+  "thyCart": {
+   "type": "area",
+   "d": "M310 40 L370 40 L362 108 L340 116 L318 108 Z"
+  },
+  "cricoid": {
+   "type": "rect",
+   "x": 316,
+   "y": 122,
+   "w": 48,
+   "h": 14,
+   "rx": 4
+  },
+  "trachea": {
+   "d": "M340 138 L340 450",
+   "w": 34
+  },
+  "lobeR": {
+   "type": "area",
+   "d": "M322 146 C302 146 288 190 290 240 C292 276 306 290 320 282 C326 270 326 236 324 226 Z"
+  },
+  "lobeL": {
+   "type": "area",
+   "d": "M358 146 C378 146 392 190 390 240 C388 276 374 290 360 282 C354 270 354 236 356 226 Z"
+  },
+  "isthmus": {
+   "type": "rect",
+   "x": 322,
+   "y": 212,
+   "w": 36,
+   "h": 24,
+   "rx": 4
+  },
+  "rlnR": {
+   "d": "M236 430 C236 400 262 392 276 404 C290 416 300 380 312 320 C318 260 322 200 326 140",
+   "w": 2.5
+  },
+  "rlnL": {
+   "d": "M454 452 C440 430 410 430 402 410 C394 380 380 340 368 300 C362 250 358 200 354 140",
+   "w": 2.5
+  },
+  "ebslnR": {
+   "d": "M276 30 C290 60 300 100 314 124",
+   "w": 2
+  },
+  "ebslnL": {
+   "d": "M404 30 C390 60 380 100 366 124",
+   "w": 2
+  },
+  "ptSR": {
+   "type": "circle",
+   "x": 306,
+   "y": 178,
+   "r": 7
+  },
+  "ptSL": {
+   "type": "circle",
+   "x": 374,
+   "y": 178,
+   "r": 7
+  },
+  "ptIR": {
+   "type": "circle",
+   "x": 304,
+   "y": 272,
+   "r": 7
+  },
+  "ptIL": {
+   "type": "circle",
+   "x": 376,
+   "y": 272,
+   "r": 7
+  },
+  "adenomaIL": {
+   "type": "circle",
+   "x": 378,
+   "y": 280,
+   "r": 13
+  },
+  "remnantSR": {
+   "type": "circle",
+   "x": 306,
+   "y": 178,
+   "r": 3.5
+  },
+  "remnantClip": {
+   "type": "staple",
+   "d": "M298 186 L314 186"
+  },
+  "clavR": {
+   "d": "M180 420 C240 412 300 418 326 428",
+   "w": 5
+  },
+  "clavL": {
+   "d": "M500 420 C440 412 380 418 354 428",
+   "w": 5
+  },
+  "ectUndesc": {
+   "type": "circle",
+   "x": 296,
+   "y": 64,
+   "r": 7
+  },
+  "ectIntra": {
+   "type": "circle",
+   "x": 308,
+   "y": 234,
+   "r": 6
+  },
+  "ectRetro": {
+   "type": "circle",
+   "x": 352,
+   "y": 330,
+   "r": 7
+  },
+  "ectThymic": {
+   "type": "circle",
+   "x": 392,
+   "y": 440,
+   "r": 7
+  },
+  "thymus": {
+   "type": "area",
+   "d": "M366 430 C380 418 404 420 412 436 C418 452 398 460 380 458 C366 452 362 440 366 430 Z"
+  },
+  "hematoma": {
+   "type": "area",
+   "d": "M286 150 C300 130 380 130 394 150 C410 200 404 280 380 296 C360 306 320 306 300 296 C276 280 270 200 286 150 Z"
+  },
+  "incision": {
+   "d": "M270 312 C300 324 380 324 410 312",
+   "w": 3
+  },
+  "liverA": {
+   "type": "area",
+   "d": "M140 20 L330 20 L322 140 C280 162 200 152 140 120 Z"
+  },
+  "spleen": {
+   "type": "area",
+   "d": "M508 96 C540 104 548 150 532 176 C516 160 504 128 508 96 Z"
+  },
+  "aortaA": {
+   "d": "M362 20 L362 452",
+   "w": 16
+  },
+  "renalAR2": {
+   "d": "M362 300 L244 322",
+   "w": 6
+  },
+  "renalAL2": {
+   "d": "M362 306 L456 314",
+   "w": 6
+  },
+  "ivcA": {
+   "d": "M310 20 L310 452",
+   "w": 22
+  },
+  "renalVR2": {
+   "d": "M310 300 L246 312",
+   "w": 8
+  },
+  "renalVL2": {
+   "d": "M310 286 L456 292",
+   "w": 8
+  },
+  "kidneyRA": {
+   "type": "area",
+   "d": "M206 232 C164 240 156 382 202 396 C228 402 250 378 246 354 C238 338 238 306 248 292 C258 268 236 224 206 232 Z"
+  },
+  "kidneyLA": {
+   "type": "area",
+   "d": "M494 222 C536 230 544 372 498 386 C472 392 450 368 454 344 C462 328 462 296 452 282 C442 258 464 214 494 222 Z"
+  },
+  "adrenalRA": {
+   "type": "area",
+   "d": "M196 230 C200 192 236 162 262 170 C276 192 260 224 240 238 Z"
+  },
+  "adrenalLA": {
+   "type": "area",
+   "d": "M456 252 C446 222 450 182 474 172 C496 182 500 212 488 228 Z"
+  },
+  "adrVR": {
+   "d": "M262 188 L298 192",
+   "w": 5
+  },
+  "adrVL": {
+   "d": "M470 214 C466 240 462 262 458 290",
+   "w": 4
+  },
+  "phrenicVL": {
+   "d": "M502 150 C488 170 478 190 472 212",
+   "w": 3
+  },
+  "adenomaLA": {
+   "type": "circle",
+   "x": 474,
+   "y": 200,
+   "r": 14
+  },
+  "adenomaRA": {
+   "type": "circle",
+   "x": 236,
+   "y": 196,
+   "r": 14
+  },
+  "adrRClip": {
+   "type": "staple",
+   "d": "M282 182 L284 200"
+  },
+  "adrLClip": {
+   "type": "staple",
+   "d": "M458 262 L474 264"
+  },
+  "avsR": {
+   "d": "M302 452 L302 196 C298 190 286 190 272 189",
+   "w": 3
+  },
+  "avsL": {
+   "d": "M318 452 L318 294 C350 292 420 292 452 292 C460 276 466 250 468 228",
+   "w": 3
+  },
+  "skull": {
+   "d": "M148 60 C196 28 292 20 388 36 C468 52 524 100 540 172 M172 252 C156 236 148 212 152.8 188 L140 180 C140 132 141.6 92 148 60",
+   "w": 3
+  },
+  "brainBase": {
+   "d": "M188 148 C244 132 308 124 356 100 C396 84 452 85.6 500 116",
+   "w": 2
+  },
+  "nasal": {
+   "type": "area",
+   "d": "M148 189.6 C180 183.2 252 183.2 295.2 191.2 L295.2 248.8 C252 255.2 188 255.2 172 252 C159.2 244 151.2 220 148 189.6 Z"
+  },
+  "sphenoid": {
+   "type": "area",
+   "d": "M301.6 183.2 C324 176.8 360.8 176.8 372 188 L372 239.2 C356 248.8 316 248.8 301.6 242.4 Z"
+  },
+  "sellaFloor": {
+   "d": "M370.4 152.8 C370.4 183.2 424.8 183.2 424.8 152.8",
+   "w": 5
+  },
+  "dorsum": {
+   "d": "M424.8 152.8 L428 132",
+   "w": 5
+  },
+  "clivus": {
+   "d": "M426.4 181.6 C442.4 220 458.4 252 476 284",
+   "w": 8
+  },
+  "pituitary": {
+   "type": "area",
+   "d": "M375.2 157.6 C375.2 144.8 389.6 140 397.6 141.6 C413.6 140 421.6 146.4 421.6 157.6 C421.6 170.4 408.8 176.8 397.6 176.8 C386.4 176.8 375.2 170.4 375.2 157.6 Z"
+  },
+  "postPit": {
+   "type": "area",
+   "d": "M400.8 144.8 C413.6 143.2 420 149.6 420 159.2 C420 168.8 410.4 175.2 400.8 173.6 Z"
+  },
+  "stalk": {
+   "d": "M399.2 141.6 L407.2 111.2",
+   "w": 5
+  },
+  "hypoth": {
+   "type": "area",
+   "d": "M388 85.6 C412 76 452 79.2 468 95.2 C460 111.2 428 114.4 407.2 111.2 C396 106.4 388 96.8 388 85.6 Z"
+  },
+  "chiasm": {
+   "type": "area",
+   "d": "M359.2 122.4 C368.8 114.4 388 114.4 396 120.8 C391.2 128.8 372 130.4 359.2 122.4 Z"
+  },
+  "icaSag": {
+   "d": "M468 300 C452 252 428 212 436 188 C442.4 168.8 428 152.8 408.8 148",
+   "w": 6
+  },
+  "adenomaP": {
+   "type": "area",
+   "d": "M370.4 172 C362.4 140 375.2 106.4 404 104.8 C431.2 104.8 436 140 428 168.8 C418.4 183.2 383.2 184.8 370.4 172 Z"
+  },
+  "scope": {
+   "d": "M76 221.6 L292 218.4 C324 215.2 356 196 378.4 175.2",
+   "w": 7
+  },
+  "sphenoidOpen": {
+   "type": "staple",
+   "d": "M301.6 204 L301.6 228"
+  },
+  "sellaOpen": {
+   "type": "staple",
+   "d": "M380 176.8 L413.6 176.8"
+  },
+  "repair": {
+   "type": "area",
+   "d": "M375.2 175.2 C388 189.6 412 189.6 421.6 175.2 C416.8 183.2 384.8 184.8 375.2 175.2 Z"
+  },
+  "flap": {
+   "d": "M196 252 C244 248.8 292 252 324 248.8 C356 244 375.2 204 388 183.2",
+   "w": 4
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "thyroid",
+   "name": "Thyroid"
+  },
+  {
+   "id": "parathyroid",
+   "name": "Parathyroid"
+  },
+  {
+   "id": "adrenal",
+   "name": "Adrenal"
+  },
+  {
+   "id": "pituitary",
+   "name": "Pituitary"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-neck",
+   "name": "Thyroid, parathyroids and laryngeal nerves",
+   "category": "reference",
+   "title": "Thyroid, parathyroids and laryngeal nerves",
+   "desc": "Frontal schematic of the larynx, trachea, thyroid lobes and isthmus, four parathyroid glands, recurrent and external laryngeal nerves, carotid arteries and internal jugular veins.",
+   "caption": "The thyroid lobes lie on either side of the trachea, joined by the isthmus over the second to fourth tracheal rings. The four parathyroid glands sit on the back of the lobes (drawn at the edges here): the superior pair fairly constant near the cricothyroid junction, the inferior pair more variable. The recurrent laryngeal nerves run up in the tracheoesophageal grooves, the right looping under the subclavian artery and the left under the aortic arch, to enter the larynx behind the cricothyroid joint; they supply all intrinsic laryngeal muscles except cricothyroid. The external branch of the superior laryngeal nerve runs with the superior thyroid artery to cricothyroid (voice pitch).",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Ultrasound for nodules and parathyroid localization",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for thyroid and parathyroid surgery.",
+   "implications": {
+    "access": [
+     "Internal jugular cannulation runs lateral to the carotid, away from the thyroid"
+    ],
+    "imaging": [
+     "Neck ultrasound first for thyroid nodules (ATA risk patterns guide FNA)"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "New hoarseness with a neck or chest mass: recurrent laryngeal nerve involvement (thyroid cancer, mediastinal or apical lung tumor, aortic aneurysm on the left)"
+    ]
+   }
+  },
+  {
+   "id": "normal-adrenal",
+   "name": "Adrenals and their veins",
+   "category": "reference",
+   "title": "Adrenals and their veins",
+   "desc": "Frontal schematic of both adrenal glands on the upper poles of the kidneys, the short right adrenal vein entering the IVC and the left adrenal vein joining the inferior phrenic vein and draining into the left renal vein.",
+   "caption": "The right adrenal is pyramidal and tucked behind the IVC and liver; its single vein is very short and enters the posterior IVC directly. The left adrenal is crescentic, near the aorta, pancreas tail and spleen; its vein is longer, joins the inferior phrenic vein and drains into the left renal vein. These differences explain why right adrenal vein sampling is technically harder and why right adrenalectomy risks IVC bleeding.",
+   "frame": "adrenal",
+   "ref": "normal-adrenal",
+   "svgLayers": [
+    {
+     "base": "liverA",
+     "kind": "liver"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaA",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR2",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL2",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcA",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR2",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL2",
+     "kind": "venous"
+    },
+    {
+     "base": "kidneyRA",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalRA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrVR",
+     "kind": "venous"
+    },
+    {
+     "base": "phrenicVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrVL",
+     "kind": "venous"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "liverA"
+    },
+    {
+     "text": "Right adrenal",
+     "x": 236,
+     "y": 200,
+     "tx": 124,
+     "ty": 213,
+     "side": "L",
+     "target": "adrenalRA"
+    },
+    {
+     "text": "R adrenal vein",
+     "x": 280,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "adrVR"
+    },
+    {
+     "text": "IVC",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "ivcA"
+    },
+    {
+     "text": "Right kidney",
+     "x": 200,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "kidneyRA"
+    },
+    {
+     "text": "Aorta",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "aortaA"
+    },
+    {
+     "text": "Spleen",
+     "x": 540,
+     "y": 170,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Inf. phrenic vein",
+     "x": 490,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "phrenicVL"
+    },
+    {
+     "text": "Left adrenal",
+     "x": 476,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "adrenalLA"
+    },
+    {
+     "text": "L adrenal vein",
+     "x": 466,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "adrVL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 410,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "renalVL2"
+    },
+    {
+     "text": "Left kidney",
+     "x": 496,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "kidneyLA"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Adrenal-protocol CT (unenhanced attenuation, washout) characterizes nodules",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for adrenalectomy and adrenal vein sampling.",
+   "implications": {
+    "access": [
+     "Adrenal nodules are common incidental findings: assess function (cortisol, metanephrines, and aldosterone if hypertensive) and imaging features"
+    ],
+    "imaging": [
+     "Low unenhanced CT attenuation (lipid-rich) suggests a benign adenoma"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Large or growing adrenal mass with heterogeneous imaging: adrenocortical carcinoma until proven otherwise"
+    ]
+   }
+  },
+  {
+   "id": "normal-sella",
+   "name": "Sella and pituitary (sagittal)",
+   "category": "reference",
+   "title": "Sella and pituitary (sagittal)",
+   "desc": "Sagittal schematic of the nasal cavity, sphenoid sinus, sella turcica with anterior and posterior pituitary, stalk, hypothalamus, optic chiasm, clivus and internal carotid artery.",
+   "caption": "The pituitary sits in the sella turcica, a bony cup in the sphenoid bone, directly above the sphenoid sinus. The optic chiasm lies just above and in front of the stalk; the cavernous sinuses with the internal carotid arteries and cranial nerves III, IV, V1, V2 and VI lie on either side. The anterior lobe is glandular (portal blood supply); the posterior lobe is neural tissue releasing ADH and oxytocin.",
+   "frame": "sella",
+   "ref": "normal-sella",
+   "svgLayers": [
+    {
+     "base": "skull",
+     "kind": "wall"
+    },
+    {
+     "base": "brainBase",
+     "kind": "wall"
+    },
+    {
+     "base": "nasal",
+     "kind": "airway"
+    },
+    {
+     "base": "sphenoid",
+     "kind": "airway"
+    },
+    {
+     "base": "sellaFloor",
+     "kind": "wall"
+    },
+    {
+     "base": "dorsum",
+     "kind": "wall"
+    },
+    {
+     "base": "clivus",
+     "kind": "wall"
+    },
+    {
+     "base": "icaSag",
+     "kind": "arterial"
+    },
+    {
+     "base": "hypoth",
+     "kind": "native"
+    },
+    {
+     "base": "chiasm",
+     "kind": "bile"
+    },
+    {
+     "base": "stalk",
+     "kind": "organ"
+    },
+    {
+     "base": "pituitary",
+     "kind": "organ"
+    },
+    {
+     "base": "postPit",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Nasal cavity",
+     "x": 212,
+     "y": 218.4,
+     "tx": 124,
+     "ty": 235,
+     "side": "L",
+     "target": "nasal"
+    },
+    {
+     "text": "Sphenoid sinus",
+     "x": 316,
+     "y": 212,
+     "tx": 124,
+     "ty": 216,
+     "side": "L",
+     "target": "sphenoid"
+    },
+    {
+     "text": "Optic chiasm",
+     "x": 368.8,
+     "y": 120.8,
+     "tx": 552,
+     "ty": 125,
+     "side": "R",
+     "target": "chiasm"
+    },
+    {
+     "text": "Anterior pituitary",
+     "x": 386.4,
+     "y": 159.2,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "pituitary"
+    },
+    {
+     "text": "Hypothalamus",
+     "x": 436,
+     "y": 95.2,
+     "tx": 552,
+     "ty": 99,
+     "side": "R",
+     "target": "hypoth"
+    },
+    {
+     "text": "Pituitary stalk",
+     "x": 404,
+     "y": 124,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "stalk"
+    },
+    {
+     "text": "Posterior pituitary",
+     "x": 413.6,
+     "y": 160.8,
+     "tx": 552,
+     "ty": 201,
+     "side": "R",
+     "target": "postPit"
+    },
+    {
+     "text": "Sella floor",
+     "x": 397.6,
+     "y": 180,
+     "tx": 552,
+     "ty": 220,
+     "side": "R",
+     "target": "sellaFloor"
+    },
+    {
+     "text": "Dorsum sellae",
+     "x": 426.4,
+     "y": 140,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "dorsum"
+    },
+    {
+     "text": "Clivus",
+     "x": 452,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "clivus"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 445.6,
+     "y": 276,
+     "tx": 552,
+     "ty": 280,
+     "side": "R",
+     "target": "icaSag"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Pituitary-protocol MRI",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for pituitary tumors and transsphenoidal surgery.",
+   "implications": {
+    "access": [
+     "Upward growth compresses the chiasm (bitemporal field loss); lateral growth enters the cavernous sinus (diplopia)"
+    ],
+    "imaging": [
+     "Dedicated pituitary MRI with contrast; formal visual fields for macroadenomas"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Sudden severe headache, visual loss or ophthalmoplegia with a known adenoma: apoplexy, give hydrocortisone and get urgent imaging"
+    ]
+   }
+  },
+  {
+   "id": "total-thyroidectomy",
+   "name": "Total thyroidectomy",
+   "category": "thyroid",
+   "title": "Total thyroidectomy",
+   "desc": "Both thyroid lobes and the isthmus are removed through a low collar incision, preserving the parathyroid glands, recurrent laryngeal nerves and external laryngeal nerves.",
+   "caption": "Each lobe is mobilized by ligating the superior pole vessels close to the gland (to spare the external laryngeal nerve) and the inferior thyroid artery branches close to the gland (to preserve parathyroid blood supply), then lifted off the trachea once the recurrent laryngeal nerve is identified. Parathyroids that are devascularized may be minced and autotransplanted into muscle. Lifelong levothyroxine is needed.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "lobeR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "lobeL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "isthmus",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "incision",
+     "kind": "cut"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 339,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Removed right lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Removed left lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Collar incision",
+     "x": 390,
+     "y": 316,
+     "tx": 552,
+     "ty": 320,
+     "side": "R",
+     "target": "incision"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 280,
+     "y": 290,
+     "zone": "ptIR",
+     "title": "Hypoparathyroidism",
+     "text": "Transient hypocalcemia is common in the first days; permanent in a minority."
+    },
+    {
+     "t": "c",
+     "x": 312,
+     "y": 330,
+     "zone": "rlnR",
+     "title": "RLN injury",
+     "text": "Unilateral: hoarse, breathy voice, aspiration. Bilateral: stridor and airway obstruction after extubation."
+    },
+    {
+     "t": "c",
+     "x": 330,
+     "y": 170,
+     "zone": "hematoma",
+     "title": "Neck hematoma",
+     "text": "Usually within 24 hours; can compress the airway."
+    },
+    {
+     "t": "p",
+     "x": 360,
+     "y": 190,
+     "zone": "trachea",
+     "title": "Hypothyroid by design",
+     "text": "Levothyroxine from discharge; TSH goal depends on cancer risk."
+    }
+   ],
+   "table": {
+    "access": "Check calcium (and PTH if the protocol uses it) the morning after surgery; ask about perioral or fingertip tingling",
+    "imaging": "Thyroid bed empty on ultrasound; thyroglobulin as a cancer marker",
+    "follow": "TSH 6–8 weeks after starting levothyroxine; oncology surveillance per ATA risk"
+   },
+   "indication": "Thyroid cancer (per ATA risk), Graves disease, large or toxic multinodular goiter.",
+   "implications": {
+    "access": [
+     "Check calcium (and PTH if the protocol uses it) the morning after surgery; ask about perioral or fingertip tingling",
+     "Voice and swallow assessment if hoarse"
+    ],
+    "imaging": [
+     "After cancer surgery, thyroglobulin and neck ultrasound are the surveillance tools (ATA 2015)"
+    ],
+    "complications": [
+     {
+      "text": "Neck hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypocalcemia (hypoparathyroidism)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent laryngeal nerve palsy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "External laryngeal nerve injury (loss of high pitch)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Permanent hypoparathyroidism",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Over- or under-replacement of thyroxine",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling with stridor or breathing difficulty after neck surgery: compressive hematoma, open the wound at the bedside and call surgery and anesthesia immediately",
+     "Stridor after extubation: bilateral RLN palsy",
+     "Tetany, carpopedal spasm or prolonged QT: hypocalcemia"
+    ],
+    "tellConsultant": [
+     "Indication, pathology, parathyroid autotransplant, nerve monitoring findings"
+    ]
+   }
+  },
+  {
+   "id": "hemithyroidectomy",
+   "name": "Hemithyroidectomy (lobectomy)",
+   "category": "thyroid",
+   "title": "Hemithyroidectomy (lobectomy)",
+   "desc": "The right thyroid lobe and isthmus are removed; the left lobe, both left parathyroids and the left recurrent laryngeal nerve are untouched.",
+   "caption": "Used for indeterminate nodules, low-risk small cancers and unilateral compressive nodules. Only one recurrent laryngeal nerve is at risk, so bilateral cord palsy cannot occur, and the contralateral parathyroids make permanent hypoparathyroidism very unlikely. Many patients stay euthyroid without levothyroxine; some need it.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "lobeR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "isthmus",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "incision",
+     "kind": "cut"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Removed right lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Isthmus divided",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 410,
+     "y": 250,
+     "zone": "lobeL",
+     "title": "Remaining lobe",
+     "text": "Often maintains euthyroidism; check TSH at about 6 weeks."
+    },
+    {
+     "t": "c",
+     "x": 312,
+     "y": 330,
+     "zone": "rlnR",
+     "title": "Unilateral RLN risk",
+     "text": "Hoarseness or weak cough if injured; airway safe because the other cord moves."
+    }
+   ],
+   "table": {
+    "access": "Calcium checks usually not needed (contralateral glands intact)",
+    "imaging": "Remaining lobe on ultrasound",
+    "follow": "TSH at about 6 weeks; completion thyroidectomy if pathology requires"
+   },
+   "indication": "Indeterminate or suspicious unilateral nodule; low-risk differentiated thyroid cancer; unilateral compressive nodule.",
+   "implications": {
+    "access": [
+     "Voice check if hoarse"
+    ],
+    "imaging": [
+     "Surveillance ultrasound of the remaining lobe"
+    ],
+    "complications": [
+     {
+      "text": "Hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Unilateral RLN palsy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypothyroidism",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling with stridor or breathing difficulty after neck surgery: compressive hematoma, open the wound at the bedside and call surgery and anesthesia immediately"
+    ],
+    "tellConsultant": [
+     "Final pathology and whether completion surgery is planned"
+    ]
+   }
+  },
+  {
+   "id": "focused-ptx",
+   "name": "Focused parathyroidectomy (single adenoma)",
+   "category": "parathyroid",
+   "title": "Focused parathyroidectomy (single adenoma)",
+   "desc": "A localized left inferior parathyroid adenoma is removed through a small incision; the other three glands are left in place.",
+   "caption": "Most primary hyperparathyroidism is due to one adenoma. When preoperative imaging (ultrasound, sestamibi or 4D-CT) agrees on a single gland, a focused (minimally invasive) approach removes it, usually guided by intraoperative PTH: a large fall after excision suggests no other overactive gland. The remaining glands are suppressed and recover over days to weeks.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "adenomaIL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ptIL",
+     "kind": "ghost"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 378,
+     "y": 280,
+     "name": "Adenoma bed (inferior thyroid artery branch ligated)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Adenoma removed",
+     "x": 380,
+     "y": 284,
+     "tx": 552,
+     "ty": 288,
+     "side": "R",
+     "target": "adenomaIL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 420,
+     "y": 300,
+     "zone": "adenomaIL",
+     "title": "Transient hypocalcemia / hungry bone",
+     "text": "Suppressed remaining glands; hungry bone if bone disease is severe (low Ca²⁺, phosphate and Mg²⁺)."
+    },
+    {
+     "t": "p",
+     "x": 280,
+     "y": 180,
+     "zone": "ptSR",
+     "title": "Suppressed glands recover",
+     "text": "PTH normalizes as the remaining glands wake up."
+    }
+   ],
+   "table": {
+    "access": "Calcium check after surgery; vitamin D repletion",
+    "imaging": "Localization: ultrasound, sestamibi, 4D-CT (for planning, not diagnosis)",
+    "follow": "Calcium and PTH at about 6 months to confirm cure"
+   },
+   "indication": "Primary hyperparathyroidism meeting surgical criteria with concordant localization.",
+   "implications": {
+    "access": [
+     "Check calcium (and PTH if the protocol uses it) the morning after surgery; ask about perioral or fingertip tingling"
+    ],
+    "imaging": [
+     "Imaging localizes; it does not diagnose: a negative scan does not exclude primary HPT (AAES 2016)"
+    ],
+    "complications": [
+     {
+      "text": "Transient hypocalcemia, hungry bone syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "RLN injury (uncommon)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Persistent disease (missed second gland)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Persistently high Ca²⁺ after surgery: missed multigland disease or ectopic gland"
+    ],
+    "tellConsultant": [
+     "Intraoperative PTH values and pathology"
+    ]
+   }
+  },
+  {
+   "id": "four-gland",
+   "name": "Bilateral exploration / subtotal parathyroidectomy",
+   "category": "parathyroid",
+   "title": "Bilateral exploration / subtotal parathyroidectomy",
+   "desc": "All four glands are explored; for hyperplasia, three and a half glands are removed, leaving a small vascularized remnant marked with a clip.",
+   "caption": "Bilateral exploration is used when imaging is negative or discordant, and for multigland disease: MEN1, lithium-associated and secondary or tertiary hyperparathyroidism in kidney disease. Subtotal parathyroidectomy leaves about half of one gland on its blood supply; alternatively, total parathyroidectomy with autotransplantation into forearm or neck muscle.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ptIR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ptIL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ptSR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "remnantSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "remnantClip",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Remnant (½ gland)",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "remnantSR"
+    },
+    {
+     "text": "Removed gland",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Removed glands",
+     "x": 374,
+     "y": 178,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "ptSL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 200,
+     "zone": "remnantSR",
+     "title": "Hypoparathyroidism",
+     "text": "Remnant may fail; risk higher than focused surgery."
+    },
+    {
+     "t": "c",
+     "x": 410,
+     "y": 180,
+     "zone": "ptSL",
+     "title": "Recurrence",
+     "text": "The remnant can regrow in MEN1 or ongoing CKD stimulus."
+    }
+   ],
+   "table": {
+    "access": "Close Ca²⁺ monitoring; in dialysis patients, hungry bone can need IV calcium",
+    "imaging": "Clip marks the remnant on imaging",
+    "follow": "Ca²⁺, PTH; recurrence surveillance (MEN1, CKD)"
+   },
+   "indication": "Multigland hyperplasia (MEN1, tertiary HPT, lithium); non-localizing primary HPT.",
+   "implications": {
+    "access": [
+     "Check calcium (and PTH if the protocol uses it) the morning after surgery; ask about perioral or fingertip tingling",
+     "Dialysis patients: plan calcium and active vitamin D with the renal team"
+    ],
+    "imaging": [
+     "Clip at the remnant guides any re-operation"
+    ],
+    "complications": [
+     {
+      "text": "Hungry bone syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypoparathyroidism",
+      "timing": "any time"
+     },
+     {
+      "text": "RLN injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent hyperparathyroidism",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Severe hypocalcemia in the first days after parathyroidectomy for renal HPT: hungry bone"
+    ],
+    "tellConsultant": [
+     "Number of glands removed, remnant or autograft site"
+    ]
+   }
+  },
+  {
+   "id": "ectopic-pth",
+   "name": "Ectopic parathyroid sites",
+   "category": "parathyroid",
+   "title": "Ectopic parathyroid sites",
+   "desc": "Usual positions of the four glands with common ectopic sites: undescended (high in the neck), intrathyroidal, retroesophageal and thymic or anterior mediastinal.",
+   "caption": "Inferior parathyroids descend with the thymus (third pharyngeal pouch) and can stop high near the carotid bifurcation or travel into the thymus and anterior mediastinum. Superior glands (fourth pouch) can drift behind the esophagus. Glands can also lie within the thyroid. Ectopic glands explain many failed explorations; 4D-CT or sestamibi with SPECT helps find them.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "thymus",
+     "kind": "organ"
+    },
+    {
+     "base": "ectUndesc",
+     "kind": "collection"
+    },
+    {
+     "base": "ectIntra",
+     "kind": "collection"
+    },
+    {
+     "base": "ectRetro",
+     "kind": "collection"
+    },
+    {
+     "base": "ectThymic",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 102,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Undescended",
+     "x": 296,
+     "y": 64,
+     "tx": 124,
+     "ty": 83,
+     "side": "L",
+     "target": "ectUndesc"
+    },
+    {
+     "text": "Intrathyroidal",
+     "x": 308,
+     "y": 234,
+     "tx": 124,
+     "ty": 243,
+     "side": "L",
+     "target": "ectIntra"
+    },
+    {
+     "text": "Retroesophageal",
+     "x": 352,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "ectRetro"
+    },
+    {
+     "text": "Thymic",
+     "x": 392,
+     "y": 440,
+     "tx": 552,
+     "ty": 452,
+     "side": "R",
+     "target": "ectThymic"
+    },
+    {
+     "text": "Thymus",
+     "x": 400,
+     "y": 430,
+     "tx": 552,
+     "ty": 433,
+     "side": "R",
+     "target": "thymus"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 420,
+     "y": 400,
+     "zone": "ectThymic",
+     "title": "Missed gland",
+     "text": "Persistent hypercalcemia after surgery often reflects an ectopic or fifth gland."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "4D-CT, sestamibi SPECT, ultrasound; selective venous sampling in re-operation",
+    "follow": "Re-operation at experienced centers"
+   },
+   "indication": "Persistent or recurrent hyperparathyroidism; non-localizing imaging.",
+   "implications": {
+    "access": [
+     "Re-operative neck surgery carries higher nerve and parathyroid risk"
+    ],
+    "imaging": [
+     "Mediastinal glands may need thoracoscopic removal"
+    ],
+    "complications": [
+     {
+      "text": "Persistent disease after first surgery",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Hypercalcemia persisting beyond 6 months after parathyroidectomy: persistent disease"
+    ],
+    "tellConsultant": [
+     "Previous operative notes and all imaging"
+    ]
+   }
+  },
+  {
+   "id": "right-adx",
+   "name": "Right adrenalectomy",
+   "category": "adrenal",
+   "title": "Right adrenalectomy",
+   "desc": "The right adrenal with a tumor is removed, usually laparoscopically or retroperitoneoscopically; the short right adrenal vein is clipped flush with the IVC.",
+   "caption": "The liver is retracted and the gland dissected off the IVC. The short, wide right adrenal vein is the critical step: tearing it causes brisk IVC bleeding. In pheochromocytoma, early vein control limits catecholamine surges. After removal of a cortisol-producing adenoma, the contralateral gland is suppressed and needs glucocorticoid cover.",
+   "frame": "adrenal",
+   "ref": "normal-adrenal",
+   "svgLayers": [
+    {
+     "base": "liverA",
+     "kind": "liver"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaA",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR2",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL2",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcA",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR2",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL2",
+     "kind": "venous"
+    },
+    {
+     "base": "kidneyRA",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalLA",
+     "kind": "organ"
+    },
+    {
+     "base": "phrenicVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalRA",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "adenomaRA",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "adrVR",
+     "kind": "ghost"
+    },
+    {
+     "base": "adrRClip",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "liverA"
+    },
+    {
+     "text": "IVC",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "ivcA"
+    },
+    {
+     "text": "Right kidney",
+     "x": 200,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "kidneyRA"
+    },
+    {
+     "text": "Aorta",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "aortaA"
+    },
+    {
+     "text": "Spleen",
+     "x": 540,
+     "y": 170,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Inf. phrenic vein",
+     "x": 490,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "phrenicVL"
+    },
+    {
+     "text": "Left adrenal",
+     "x": 476,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "adrenalLA"
+    },
+    {
+     "text": "L adrenal vein",
+     "x": 466,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "adrVL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 410,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "renalVL2"
+    },
+    {
+     "text": "Left kidney",
+     "x": 496,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "kidneyLA"
+    },
+    {
+     "text": "Removed adrenal",
+     "x": 236,
+     "y": 200,
+     "tx": 124,
+     "ty": 213,
+     "side": "L",
+     "target": "adrenalRA"
+    },
+    {
+     "text": "Adrenal vein clip",
+     "x": 284,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "adrRClip"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 286,
+     "y": 214,
+     "zone": "adrRClip",
+     "title": "IVC injury",
+     "text": "Bleeding from the short adrenal vein or IVC."
+    },
+    {
+     "t": "p",
+     "x": 200,
+     "y": 150,
+     "zone": "adrenalRA",
+     "title": "Hormone withdrawal",
+     "text": "Cortisol adenoma: adrenal insufficiency of the other gland; aldosteronoma: hyperkalemia risk; pheo: hypotension and hypoglycemia."
+    }
+   ],
+   "table": {
+    "access": "Pheo: α-blockade beforehand; cortisol adenoma: perioperative glucocorticoids",
+    "imaging": "Empty adrenal bed, clips by the IVC",
+    "follow": "Biochemical cure testing (aldosterone, cortisol, metanephrines)"
+   },
+   "indication": "Aldosterone- or cortisol-producing adenoma, pheochromocytoma, suspicious or large mass.",
+   "implications": {
+    "access": [
+     "Pheochromocytoma: α-blockade and volume before surgery; watch BP and glucose after tumor removal",
+     "Cortisol-producing adenoma: steroid cover and taper with testing of HPA recovery"
+    ],
+    "imaging": [
+     "Clips at the IVC; no gland in the right adrenal bed"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding (IVC, adrenal vein)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Adrenal insufficiency after cortisol adenoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyperkalemia after aldosteronoma (suppressed contralateral zona glomerulosa)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-pheo hypotension, rebound hypoglycemia",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension, vomiting and hyponatremia after adrenalectomy for Cushing: adrenal insufficiency, give hydrocortisone"
+    ],
+    "tellConsultant": [
+     "Tumor type, perioperative steroid plan"
+    ]
+   }
+  },
+  {
+   "id": "left-adx",
+   "name": "Left adrenalectomy",
+   "category": "adrenal",
+   "title": "Left adrenalectomy",
+   "desc": "The left adrenal with an adenoma is removed; the left adrenal vein is clipped near its junction with the left renal vein.",
+   "caption": "The spleen and pancreatic tail are mobilized medially. The left adrenal vein is longer, joins the inferior phrenic vein and drains into the left renal vein, so it is controlled close to the renal vein. Pancreatic tail and splenic injuries are the left-sided risks.",
+   "frame": "adrenal",
+   "ref": "normal-adrenal",
+   "svgLayers": [
+    {
+     "base": "liverA",
+     "kind": "liver"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaA",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR2",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL2",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcA",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR2",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL2",
+     "kind": "venous"
+    },
+    {
+     "base": "kidneyRA",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalRA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrVR",
+     "kind": "venous"
+    },
+    {
+     "base": "phrenicVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalLA",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "adenomaLA",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "adrVL",
+     "kind": "ghost"
+    },
+    {
+     "base": "adrLClip",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "liverA"
+    },
+    {
+     "text": "Right adrenal",
+     "x": 236,
+     "y": 200,
+     "tx": 124,
+     "ty": 213,
+     "side": "L",
+     "target": "adrenalRA"
+    },
+    {
+     "text": "R adrenal vein",
+     "x": 280,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "adrVR"
+    },
+    {
+     "text": "IVC",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "ivcA"
+    },
+    {
+     "text": "Right kidney",
+     "x": 200,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "kidneyRA"
+    },
+    {
+     "text": "Aorta",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "aortaA"
+    },
+    {
+     "text": "Spleen",
+     "x": 540,
+     "y": 170,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Inf. phrenic vein",
+     "x": 490,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "phrenicVL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 410,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "renalVL2"
+    },
+    {
+     "text": "Left kidney",
+     "x": 496,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "kidneyLA"
+    },
+    {
+     "text": "Removed adrenal",
+     "x": 476,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "adrenalLA"
+    },
+    {
+     "text": "Adrenal vein clip",
+     "x": 466,
+     "y": 262,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "adrLClip"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 540,
+     "y": 240,
+     "zone": "spleen",
+     "title": "Spleen or pancreatic tail injury",
+     "text": "Bleeding, pancreatic leak (drain amylase)."
+    },
+    {
+     "t": "p",
+     "x": 420,
+     "y": 190,
+     "zone": "adrenalLA",
+     "title": "Cure of aldosteronism",
+     "text": "BP and K⁺ improve; many still need some antihypertensives."
+    }
+   ],
+   "table": {
+    "access": "As for right adrenalectomy",
+    "imaging": "Clips at the left renal vein",
+    "follow": "Biochemical cure testing"
+   },
+   "indication": "Aldosterone- or cortisol-producing adenoma, pheochromocytoma, suspicious or large mass.",
+   "implications": {
+    "access": [
+     "Stop K⁺ supplements and MRAs after aldosteronoma removal; check K⁺ and creatinine in the first weeks"
+    ],
+    "imaging": [
+     "Clips near the left renal vein"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pancreatic leak, splenic injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyperkalemia after aldosteronoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Adrenal insufficiency after cortisol adenoma",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Fever and left upper quadrant collection: pancreatic leak"
+    ],
+    "tellConsultant": [
+     "Tumor type, preoperative K⁺ and BP regimen"
+    ]
+   }
+  },
+  {
+   "id": "avs",
+   "name": "Adrenal vein sampling (AVS)",
+   "category": "adrenal",
+   "title": "Adrenal vein sampling (AVS)",
+   "desc": "Catheters introduced from the femoral vein sample blood from the right adrenal vein (directly off the IVC) and the left adrenal vein (via the left renal vein), with a peripheral IVC sample for comparison.",
+   "caption": "AVS shows whether primary aldosteronism is unilateral (surgically curable) or bilateral (treated with MRAs). Cortisol in each sample confirms the catheter was in the adrenal vein (selectivity); aldosterone:cortisol ratios compare the two sides (lateralization). The right vein is short and hard to cannulate, the commonest cause of failed AVS.",
+   "frame": "adrenal",
+   "ref": "normal-adrenal",
+   "svgLayers": [
+    {
+     "base": "liverA",
+     "kind": "liver"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaA",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR2",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL2",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcA",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR2",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL2",
+     "kind": "venous"
+    },
+    {
+     "base": "kidneyRA",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalRA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalLA",
+     "kind": "organ"
+    },
+    {
+     "base": "adrVR",
+     "kind": "venous"
+    },
+    {
+     "base": "phrenicVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrVL",
+     "kind": "venous"
+    },
+    {
+     "base": "avsR",
+     "kind": "cannula"
+    },
+    {
+     "base": "avsL",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 272,
+     "y": 189,
+     "name": "Right adrenal vein sample",
+     "type": "tip"
+    },
+    {
+     "x": 468,
+     "y": 228,
+     "name": "Left adrenal vein sample",
+     "type": "tip"
+    },
+    {
+     "x": 302,
+     "y": 420,
+     "name": "Peripheral (IVC) sample",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "liverA"
+    },
+    {
+     "text": "Right adrenal",
+     "x": 236,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "adrenalRA"
+    },
+    {
+     "text": "IVC",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "ivcA"
+    },
+    {
+     "text": "Right kidney",
+     "x": 200,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "kidneyRA"
+    },
+    {
+     "text": "Aorta",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "aortaA"
+    },
+    {
+     "text": "Spleen",
+     "x": 540,
+     "y": 170,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Inf. phrenic vein",
+     "x": 490,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "phrenicVL"
+    },
+    {
+     "text": "Left adrenal",
+     "x": 476,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "adrenalLA"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 410,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "renalVL2"
+    },
+    {
+     "text": "Left kidney",
+     "x": 496,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "kidneyLA"
+    },
+    {
+     "text": "Right AVS catheter",
+     "x": 300,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "avsR"
+    },
+    {
+     "text": "Left AVS catheter",
+     "x": 420,
+     "y": 292,
+     "tx": 552,
+     "ty": 313,
+     "side": "R",
+     "target": "avsL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 230,
+     "y": 260,
+     "zone": "adrVR",
+     "title": "Selectivity and lateralization",
+     "text": "Adrenal-to-peripheral cortisol confirms position; a much higher aldosterone:cortisol ratio on one side indicates a unilateral source."
+    },
+    {
+     "t": "c",
+     "x": 270,
+     "y": 160,
+     "zone": "adrVR",
+     "title": "Adrenal vein injury",
+     "text": "Rare: rupture, thrombosis or infarction with flank pain."
+    }
+   ],
+   "table": {
+    "access": "Correct hypokalemia beforehand; MRAs may need adjusting per center protocol",
+    "imaging": "Venography confirms catheter position",
+    "follow": "Surgery if lateralized"
+   },
+   "indication": "Confirmed primary aldosteronism in a patient who would accept surgery (Funder 2016).",
+   "implications": {
+    "access": [
+     "Correct K⁺ before sampling; follow the center's protocol for interfering drugs and whether cosyntropin is used"
+    ],
+    "imaging": [
+     "CT alone misclassifies laterality in a significant share of patients, hence AVS"
+    ],
+    "complications": [
+     {
+      "text": "Groin hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Adrenal vein rupture or thrombosis (rare)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Severe flank or back pain after AVS: adrenal vein injury or hemorrhage"
+    ],
+    "tellConsultant": [
+     "Selectivity and lateralization indices from the report"
+    ]
+   }
+  },
+  {
+   "id": "macroadenoma",
+   "name": "Pituitary macroadenoma",
+   "category": "pituitary",
+   "title": "Pituitary macroadenoma",
+   "desc": "An adenoma larger than 1 cm expands the sella and grows upward to compress the optic chiasm and stalk.",
+   "caption": "Macroadenomas present with visual loss, headache or hypopituitarism, or as incidental findings. Upward extension compresses the chiasm; stalk compression raises prolactin modestly; compression of normal gland causes deficiencies, typically GH and gonadotropins first, then TSH and ACTH. Prolactinomas are treated medically; most other symptomatic macroadenomas are resected transsphenoidally.",
+   "frame": "sella",
+   "ref": "normal-sella",
+   "svgLayers": [
+    {
+     "base": "skull",
+     "kind": "wall"
+    },
+    {
+     "base": "brainBase",
+     "kind": "wall"
+    },
+    {
+     "base": "nasal",
+     "kind": "airway"
+    },
+    {
+     "base": "sphenoid",
+     "kind": "airway"
+    },
+    {
+     "base": "sellaFloor",
+     "kind": "wall"
+    },
+    {
+     "base": "dorsum",
+     "kind": "wall"
+    },
+    {
+     "base": "clivus",
+     "kind": "wall"
+    },
+    {
+     "base": "icaSag",
+     "kind": "arterial"
+    },
+    {
+     "base": "hypoth",
+     "kind": "native"
+    },
+    {
+     "base": "chiasm",
+     "kind": "bile"
+    },
+    {
+     "base": "stalk",
+     "kind": "organ"
+    },
+    {
+     "base": "adenomaP",
+     "kind": "collection"
+    },
+    {
+     "base": "postPit",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Nasal cavity",
+     "x": 212,
+     "y": 218.4,
+     "tx": 124,
+     "ty": 235,
+     "side": "L",
+     "target": "nasal"
+    },
+    {
+     "text": "Sphenoid sinus",
+     "x": 316,
+     "y": 212,
+     "tx": 124,
+     "ty": 216,
+     "side": "L",
+     "target": "sphenoid"
+    },
+    {
+     "text": "Optic chiasm",
+     "x": 368.8,
+     "y": 120.8,
+     "tx": 552,
+     "ty": 125,
+     "side": "R",
+     "target": "chiasm"
+    },
+    {
+     "text": "Hypothalamus",
+     "x": 436,
+     "y": 95.2,
+     "tx": 552,
+     "ty": 99,
+     "side": "R",
+     "target": "hypoth"
+    },
+    {
+     "text": "Pituitary stalk",
+     "x": 404,
+     "y": 124,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "stalk"
+    },
+    {
+     "text": "Posterior pituitary",
+     "x": 413.6,
+     "y": 160.8,
+     "tx": 552,
+     "ty": 201,
+     "side": "R",
+     "target": "postPit"
+    },
+    {
+     "text": "Sella floor",
+     "x": 397.6,
+     "y": 180,
+     "tx": 552,
+     "ty": 220,
+     "side": "R",
+     "target": "sellaFloor"
+    },
+    {
+     "text": "Dorsum sellae",
+     "x": 426.4,
+     "y": 140,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "dorsum"
+    },
+    {
+     "text": "Clivus",
+     "x": 452,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "clivus"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 445.6,
+     "y": 276,
+     "tx": 552,
+     "ty": 280,
+     "side": "R",
+     "target": "icaSag"
+    },
+    {
+     "text": "Macroadenoma",
+     "x": 388,
+     "y": 148,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "adenomaP"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 368.8,
+     "y": 100,
+     "zone": "chiasm",
+     "title": "Chiasm compression",
+     "text": "Bitemporal hemianopia; check formal visual fields."
+    },
+    {
+     "t": "c",
+     "x": 428,
+     "y": 116,
+     "zone": "stalk",
+     "title": "Stalk effect",
+     "text": "Mild hyperprolactinemia from interrupted dopamine."
+    },
+    {
+     "t": "c",
+     "x": 428,
+     "y": 180,
+     "zone": "adenomaP",
+     "title": "Hypopituitarism and apoplexy",
+     "text": "Loss of axes; sudden hemorrhage causes apoplexy."
+    }
+   ],
+   "table": {
+    "access": "Check all axes; hydrocortisone first if ACTH-deficient",
+    "imaging": "MRI: size, chiasm contact, cavernous invasion",
+    "follow": "Visual fields, hormone testing"
+   },
+   "indication": "Teaching view: mass effects of a pituitary tumor.",
+   "implications": {
+    "access": [
+     "Screen all axes (cortisol, free T4, prolactin, IGF-1, gonadal hormones)"
+    ],
+    "imaging": [
+     "Very large tumors with only mild prolactin rise: request a diluted prolactin (hook effect)"
+    ],
+    "complications": [
+     {
+      "text": "Visual loss",
+      "timing": "any time"
+     },
+     {
+      "text": "Hypopituitarism",
+      "timing": "any time"
+     },
+     {
+      "text": "Apoplexy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Apoplexy: thunderclap headache, visual loss, ophthalmoplegia, hypotension"
+    ],
+    "tellConsultant": [
+     "Hormone panel, visual fields and MRI size"
+    ]
+   }
+  },
+  {
+   "id": "transsphenoidal",
+   "name": "Endoscopic transsphenoidal surgery",
+   "category": "pituitary",
+   "title": "Endoscopic transsphenoidal surgery",
+   "desc": "An endoscope passes through the nostril and sphenoid sinus, the sella floor is opened and the tumor removed; the defect is repaired, often with a nasoseptal flap.",
+   "caption": "The approach goes through the nasal cavity, opens the front wall of the sphenoid sinus and then the floor of the sella. The tumor is removed from below, decompressing the chiasm. The opening is sealed with fat, fascia or a vascularized nasoseptal flap to prevent CSF leak. Water balance and cortisol are the main medical issues afterwards.",
+   "frame": "sella",
+   "ref": "normal-sella",
+   "svgLayers": [
+    {
+     "base": "skull",
+     "kind": "wall"
+    },
+    {
+     "base": "brainBase",
+     "kind": "wall"
+    },
+    {
+     "base": "nasal",
+     "kind": "airway"
+    },
+    {
+     "base": "sphenoid",
+     "kind": "airway"
+    },
+    {
+     "base": "sellaFloor",
+     "kind": "wall"
+    },
+    {
+     "base": "dorsum",
+     "kind": "wall"
+    },
+    {
+     "base": "clivus",
+     "kind": "wall"
+    },
+    {
+     "base": "icaSag",
+     "kind": "arterial"
+    },
+    {
+     "base": "hypoth",
+     "kind": "native"
+    },
+    {
+     "base": "chiasm",
+     "kind": "bile"
+    },
+    {
+     "base": "stalk",
+     "kind": "organ"
+    },
+    {
+     "base": "postPit",
+     "kind": "native"
+    },
+    {
+     "base": "pituitary",
+     "kind": "organ"
+    },
+    {
+     "base": "scope",
+     "kind": "device"
+    },
+    {
+     "base": "sphenoidOpen",
+     "kind": "cut"
+    },
+    {
+     "base": "sellaOpen",
+     "kind": "cut"
+    },
+    {
+     "base": "repair",
+     "kind": "graft"
+    },
+    {
+     "base": "flap",
+     "kind": "graft"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Nasal cavity",
+     "x": 212,
+     "y": 218.4,
+     "tx": 124,
+     "ty": 235,
+     "side": "L",
+     "target": "nasal"
+    },
+    {
+     "text": "Sphenoid sinus",
+     "x": 316,
+     "y": 212,
+     "tx": 124,
+     "ty": 216,
+     "side": "L",
+     "target": "sphenoid"
+    },
+    {
+     "text": "Optic chiasm",
+     "x": 368.8,
+     "y": 120.8,
+     "tx": 552,
+     "ty": 125,
+     "side": "R",
+     "target": "chiasm"
+    },
+    {
+     "text": "Anterior pituitary",
+     "x": 386.4,
+     "y": 159.2,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "pituitary"
+    },
+    {
+     "text": "Hypothalamus",
+     "x": 436,
+     "y": 95.2,
+     "tx": 552,
+     "ty": 99,
+     "side": "R",
+     "target": "hypoth"
+    },
+    {
+     "text": "Pituitary stalk",
+     "x": 404,
+     "y": 124,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "stalk"
+    },
+    {
+     "text": "Posterior pituitary",
+     "x": 413.6,
+     "y": 160.8,
+     "tx": 552,
+     "ty": 201,
+     "side": "R",
+     "target": "postPit"
+    },
+    {
+     "text": "Dorsum sellae",
+     "x": 426.4,
+     "y": 140,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "dorsum"
+    },
+    {
+     "text": "Clivus",
+     "x": 452,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "clivus"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 445.6,
+     "y": 276,
+     "tx": 552,
+     "ty": 280,
+     "side": "R",
+     "target": "icaSag"
+    },
+    {
+     "text": "Endoscope path",
+     "x": 180,
+     "y": 220,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "scope"
+    },
+    {
+     "text": "Sphenoid opened",
+     "x": 301.6,
+     "y": 220,
+     "tx": 124,
+     "ty": 273,
+     "side": "L",
+     "target": "sphenoidOpen"
+    },
+    {
+     "text": "Sella repair",
+     "x": 397.6,
+     "y": 183.2,
+     "tx": 552,
+     "ty": 220,
+     "side": "R",
+     "target": "repair"
+    },
+    {
+     "text": "Nasoseptal flap",
+     "x": 244,
+     "y": 250.4,
+     "tx": 124,
+     "ty": 292,
+     "side": "L",
+     "target": "flap"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 428,
+     "y": 196,
+     "zone": "repair",
+     "title": "CSF leak",
+     "text": "Clear, salty nasal drip, especially on leaning forward; meningitis risk."
+    },
+    {
+     "t": "c",
+     "x": 452,
+     "y": 108,
+     "zone": "stalk",
+     "title": "DI and SIADH",
+     "text": "DI in the first days, delayed hyponatremia often around a week after surgery."
+    },
+    {
+     "t": "c",
+     "x": 372,
+     "y": 236,
+     "zone": "icaSag",
+     "title": "Carotid injury (rare)",
+     "text": "Massive epistaxis intraoperatively."
+    },
+    {
+     "t": "p",
+     "x": 356,
+     "y": 132,
+     "zone": "chiasm",
+     "title": "Vision improves",
+     "text": "Decompression often improves visual fields."
+    }
+   ],
+   "table": {
+    "access": "No nose blowing, straws or CPAP without surgical approval; steroid cover per protocol",
+    "imaging": "Postoperative MRI after healing",
+    "follow": "Na⁺ checks for about 1–2 weeks; reassess all axes"
+   },
+   "indication": "Non-functioning macroadenoma with mass effect; Cushing disease; acromegaly; selected prolactinomas.",
+   "implications": {
+    "access": [
+     "Avoid nasal instrumentation (NG tubes, nasal CPAP, nasotracheal intubation) unless the neurosurgeon agrees",
+     "Glucocorticoid cover until the HPA axis is tested"
+    ],
+    "imaging": [
+     "Early MRI shows packing and blood; true residual tumor is judged later"
+    ],
+    "complications": [
+     {
+      "text": "Diabetes insipidus",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Delayed hyponatremia (SIADH-like)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Adrenal insufficiency",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "CSF leak, meningitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Epistaxis, sinusitis",
+      "timing": "any time"
+     },
+     {
+      "text": "New hypopituitarism",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Clear nasal drainage or headache with fever after transsphenoidal surgery: CSF leak or meningitis",
+     "Polyuria with rising Na⁺: DI; confusion with falling Na⁺ a week later: SIADH phase"
+    ],
+    "tellConsultant": [
+     "Tumor type, intraoperative CSF leak, steroid plan, desmopressin needs"
+    ]
+   }
+  }
+ ]
+}
