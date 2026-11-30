@@ -425,3 +425,49 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   document.addEventListener('click',hide);addEventListener('scroll',()=>{if(tipFor)show(tipFor)},{passive:true});
 })();
 // PHYS JS END
+// ---- figure zoom and full screen (physiology figures, anatomy explorer, X-ray cases) ----
+(function(){
+  function initZoom(){
+    const targets=[];
+    document.querySelectorAll('.pfig').forEach(f=>{const w=f.querySelector('.pfig-svgwrap');if(w)targets.push({box:f,before:w,wraps:[w]});});
+    const st=document.getElementById('anat-stage');if(st)targets.push({box:st,before:st.firstElementChild,wraps:[...st.querySelectorAll('.anat-scroll')]});
+    document.querySelectorAll('.xr-case').forEach(c=>{const w=c.querySelector('.xr');if(w)targets.push({box:c,before:w,wraps:[w]});});
+    targets.forEach(setup);
+  }
+  function setup(t){
+    if(t.box.dataset.zoom)return;t.box.dataset.zoom='1';
+    const bar=document.createElement('div');bar.className='zbar';bar.setAttribute('role','group');bar.setAttribute('aria-label','Figure size');
+    bar.innerHTML='<span class="zlab">Size</span><button type="button" data-z="out" aria-label="Make figure smaller">−</button><span class="zpct" aria-live="polite">100%</span><button type="button" data-z="in" aria-label="Make figure bigger">+</button><button type="button" data-z="fit">Fit to screen</button><button type="button" data-z="full" aria-pressed="false">⛶ Full screen</button>';
+    t.before.parentNode.insertBefore(bar,t.before);
+    let z=null;const pct=bar.querySelector('.zpct'),fullBtn=bar.querySelector('[data-z="full"]');
+    const svgs=()=>t.wraps.flatMap(w=>[...w.querySelectorAll('svg')]).filter(s=>s.viewBox&&s.viewBox.baseVal&&s.viewBox.baseVal.width&&s.getBoundingClientRect().width>0);
+    const vis=()=>t.wraps.find(w=>w.clientWidth>0)||t.wraps[0];
+    function wrapW(w){return w.clientWidth-(parseFloat(getComputedStyle(w).paddingLeft)||0)-(parseFloat(getComputedStyle(w).paddingRight)||0);}
+    function current(){const s=svgs()[0],w=vis();if(!s||!w)return 1;return s.getBoundingClientRect().width/Math.max(1,wrapW(w));}
+    function fitZ(){ // fit width, and in full screen also fit height
+      const s=svgs()[0],w=vis();if(!s||!w)return 1;
+      if(!t.box.classList.contains('zfull'))return 1;
+      const vb=s.viewBox.baseVal,top=s.getBoundingClientRect().top-t.box.getBoundingClientRect().top+t.box.scrollTop,avail=Math.max(220,innerHeight-top-56);
+      return Math.min(1,(avail*vb.width/vb.height)/Math.max(1,wrapW(w)));
+    }
+    function apply(nz){z=Math.max(0.4,Math.min(4,nz));
+      t.wraps.forEach(w=>{w.style.overflow='auto';w.querySelectorAll('svg').forEach(s=>{s.style.minWidth='0';s.style.width=(z*100)+'%';s.style.marginLeft=s.style.marginRight=z<1?'auto':'';});});
+      pct.textContent=Math.round(z*100)+'%';}
+    bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.z;
+      if(k==='in')apply((z===null?current():z)+0.25);
+      else if(k==='out')apply((z===null?current():z)-0.25);
+      else if(k==='fit')apply(fitZ());
+      else if(k==='full')toggleFull();});
+    function onKey(e){if(e.key==='Escape'&&t.box.classList.contains('zfull')){e.preventDefault();toggleFull();}}
+    function toggleFull(){
+      const on=!t.box.classList.contains('zfull');
+      t.box.classList.toggle('zfull',on);document.body.classList.toggle('zlock',on||!!document.querySelector('.zfull'));
+      fullBtn.setAttribute('aria-pressed',String(on));fullBtn.textContent=on?'✕ Exit full screen':'⛶ Full screen';
+      if(on){document.addEventListener('keydown',onKey);requestAnimationFrame(()=>{apply(fitZ());fullBtn.focus();});}
+      else{document.removeEventListener('keydown',onKey);apply(1);fullBtn.focus();}
+    }
+    addEventListener('resize',()=>{if(t.box.classList.contains('zfull'))apply(fitZ());});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(initZoom,0));else setTimeout(initZoom,0);
+  window.AtlasZoom={init:initZoom};
+})();

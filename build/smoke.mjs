@@ -164,6 +164,17 @@ export async function run({ browser, url, quick = false }) {
       if (!n) errors.push(at + ': search "' + term + '" returned no results');
       await pg.keyboard.press('Escape');
     }
+    // figure size controls: bigger, fit, full screen, Escape
+    const zbars = await pg.$$('.zbar');
+    if ((figs.length || p.page === 'anatomy') && !zbars.length) errors.push(at + ': no figure size controls');
+    if (zbars.length) {
+      const zb = zbars[0]; await zb.scrollIntoViewIfNeeded();
+      await (await zb.$('[data-z="in"]')).click(); await (await zb.$('[data-z="fit"]')).click(); await (await zb.$('[data-z="full"]')).click();
+      if (!(await pg.$('.zfull'))) errors.push(at + ': full screen did not open');
+      await pg.keyboard.press('Escape');
+      if (await pg.$('.zfull')) errors.push(at + ': Escape did not close full screen');
+      if (await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errors.push(at + ': horizontal overflow after zoom');
+    }
     // "/" focuses search
     await pg.click('main', { position: { x: 5, y: 5 } }).catch(() => {});
     await pg.keyboard.press('/');
