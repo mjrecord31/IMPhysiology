@@ -195,7 +195,9 @@ Sources (planned): *Hoffman Hematology*; *Williams Hematology*; Hoffman M, Monro
 
 ---
 
-## 7. Infectious disease & immunology (Phase 7)
+## 7. Infectious disease & immunology (Phase 7: built)
+
+**As built:** 7 sections + intro, must-know, sources. `id-complement` has its own deficiency-focused figure and links to `heme-complement` for PNH/aHUS. No calculator. Anatomy: 10 views on three frames (sagittal deep neck, frontal retroperitoneum/psoas, sagittal spine) plus a device-infection index section linking to the device views on cardiology, nephrology, hematology and devices pages (prosthetic joint listed without a view).
 
 ### Physiology
 | id | Section | Figures | Overlays |

@@ -168,3 +168,27 @@ Verified via PubMed on 2026-11-30 and cited in `content/heme/refs.mjs`: Ganz 201
 | 61 | physiology heme-complement | TTP ADAMTS13 "usually below 10%" (ISTH 2020 abstract does not state the threshold) |
 | 62 | anatomy splenectomy | Vaccinate at least 2 weeks before elective splenectomy (CDC/ACIP; linked as guidance, not cited) |
 | 63 | anatomy ivc-filter-comp | Filter tilt "> 15°" as a retrieval-difficulty marker |
+
+## Phase 7: Infectious disease
+
+Verified via PubMed on 2026-11-30 and cited in `content/id/refs.mjs`: Singer 2016 Sepsis-3 (PMID 26903338), Evans 2021 Surviving Sepsis (34605781), Baddour 2015 AHA endocarditis (26373316), Kusumoto 2017 HRS lead extraction (28919379), Osmon 2013 IDSA PJI (23223583), Berbari 2015 IDSA vertebral osteomyelitis (26229122), Darouiche 2006 epidural abscess (17093252). DHHS ART guidelines cited as a living-document link.
+
+Checked against abstracts: Sepsis-3 definitions, SOFA ≥ 2, septic shock criteria (vasopressors for MAP ≥ 65 and lactate > 2 mmol/L without hypovolemia), qSOFA components and the > 40% mortality figure.
+
+Not confirmable from abstracts (no abstract for Evans 2021, Kusumoto 2017, Darouiche 2006); verify against full text:
+
+| # | Where | Statement |
+|---|---|---|
+| 64 | physiology id-sepsis | SSC 2021: norepinephrine first line, MAP 65, antimicrobials within 1 hour when shock likely, balanced crystalloids, dynamic measures |
+| 65 | anatomy device index | HRS 2017: complete system removal for CIED infection |
+| 66 | anatomy discitis | IDSA 2015: biopsy when cultures negative; hold antibiotics only if stable and neurologically intact |
+
+Standard teaching stated without a specific citation:
+
+| # | Where | Statement |
+|---|---|---|
+| 67 | physiology id-immunity | HIV prophylaxis thresholds (PJP < 200, toxoplasma < 100) — pointed to current DHHS OI guidance |
+| 68 | physiology id-hyper | IM epinephrine 0.3–0.5 mg; SJS/TEN onset 4–28 days, DRESS 2–8 weeks; HLA-B*58:01 and HLA-B*15:02 associations |
+| 69 | physiology id-abx | PK/PD patterns; daptomycin inactivated by surfactant; ceftaroline binds PBP2a |
+| 70 | anatomy dneck | Retropharyngeal space to about the upper thoracic level; danger space to the diaphragm |
+| 71 | anatomy perinephric | Consider abscess if pyelonephritis is not improving after about 3 days |

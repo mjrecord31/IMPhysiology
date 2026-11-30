@@ -18,7 +18,7 @@
      "blurb": "Pituitary axes, thyroid, steroidogenesis, insulin, DKA vs HHS, calcium. Thyroid, parathyroid, adrenal and pituitary surgery."},
     {"id": "heme", "name": "Hematology & oncology", "short": "Heme", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Coagulation, platelets, iron and hepcidin, hemolysis, complement, tumor lysis. Splenectomy, IVC filters, marrow biopsy, node regions."},
-    {"id": "id", "name": "Infectious disease & immunology", "short": "ID", "status": "planned", "pages": ["physiology", "anatomy"],
+    {"id": "id", "name": "Infectious disease & immunology", "short": "ID", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Immunity, complement, hypersensitivity, antimicrobial targets, sepsis, HIV. Spaces of spread, device infection sites."},
     {"id": "rheum", "name": "Rheumatology", "short": "Rheum", "status": "planned", "pages": ["physiology", "anatomy"],
      "blurb": "Joint and cartilage, bone remodeling, urate, cytokine and biologic targets. Joint replacements and aspiration landmarks."},

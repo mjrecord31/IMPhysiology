@@ -1,0 +1,2728 @@
+{
+ "version": 5,
+ "spec": "id",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Infection spaces diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Spread & physiology",
+   "list": "Routes of spread",
+   "none": "No spread notes for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & risks",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "First steps"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Muscle, organ or bone"
+  },
+  {
+   "key": "native",
+   "label": "Pharynx or bowel"
+  },
+  {
+   "key": "airway",
+   "label": "Airway"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "bile",
+   "label": "Spinal cord or nerves"
+  },
+  {
+   "key": "flow",
+   "label": "Potential space (fascial or epidural)"
+  },
+  {
+   "key": "collection",
+   "label": "Pus, cellulitis, stone or infected tissue"
+  },
+  {
+   "key": "wall",
+   "label": "Bone, skin or fascia"
+  },
+  {
+   "key": "anast",
+   "label": "Marker"
+  },
+  {
+   "key": "phys",
+   "label": "Spread or physiology"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Neck and spine views are sagittal (neck: face on the left; spine: front on the left); the retroperitoneum is frontal with the patient's right on your left. Potential spaces are drawn wider than real life. Not to scale.",
+ "synonyms": {
+  "sea": "epidural abscess",
+  "rpa": "retropharyngeal",
+  "pta": "peritonsillar",
+  "ludwig": "submandibular",
+  "lemierre": "peritonsillar",
+  "discitis": "vertebral osteomyelitis",
+  "spondylodiscitis": "vertebral osteomyelitis",
+  "cied": "pacemaker"
+ },
+ "base": {
+  "skinFace": {
+   "d": "M180 20 C170 60 160 100 170 130 C150 150 156 176 180 186 C200 196 214 212 222 240 L226 452",
+   "w": 3
+  },
+  "skullBase": {
+   "d": "M220 26 L500 26",
+   "w": 4
+  },
+  "mandible": {
+   "d": "M178 186 C190 220 230 236 290 226",
+   "w": 7
+  },
+  "tongue": {
+   "type": "area",
+   "d": "M190 150 C210 112 262 104 292 120 C312 132 318 160 302 186 C280 206 230 210 206 196 C192 186 186 168 190 150 Z"
+  },
+  "floorMouth": {
+   "type": "area",
+   "d": "M200 200 C230 214 270 216 296 206 L292 228 C260 238 220 236 196 222 Z"
+  },
+  "hyoid": {
+   "type": "rect",
+   "x": 252,
+   "y": 244,
+   "w": 40,
+   "h": 8,
+   "rx": 3
+  },
+  "larynxN": {
+   "type": "area",
+   "d": "M248 262 L298 262 L294 330 L254 330 Z"
+  },
+  "tracheaN": {
+   "d": "M274 332 L274 452",
+   "w": 24
+  },
+  "pharynx": {
+   "d": "M326 40 C320 120 318 200 316 300 L316 452",
+   "w": 16
+  },
+  "tonsil": {
+   "type": "circle",
+   "x": 306,
+   "y": 150,
+   "r": 9
+  },
+  "retroSp": {
+   "d": "M336 40 L334 236",
+   "w": 7
+  },
+  "dangerSp": {
+   "d": "M346 40 L346 420",
+   "w": 7
+  },
+  "prevertSp": {
+   "d": "M356 40 L356 452",
+   "w": 5
+  },
+  "vertebraeN": {
+   "d": "M366 46 L420 46 M366 86 L420 86 M366 126 L420 126 M366 166 L420 166 M366 206 L420 206 M366 246 L420 246 M366 286 L420 286 M366 326 L420 326 M366 366 L420 366 M366 406 L420 406",
+   "w": 22
+  },
+  "cordN": {
+   "d": "M450 30 L450 452",
+   "w": 12
+  },
+  "mediastinum": {
+   "type": "area",
+   "d": "M232 380 C260 360 330 362 360 380 L362 452 L232 452 Z"
+  },
+  "heartN": {
+   "type": "area",
+   "d": "M236 410 C252 394 300 394 318 412 L318 452 L236 452 Z"
+  },
+  "ludwig": {
+   "type": "area",
+   "d": "M196 196 C226 212 270 214 300 202 L296 240 C262 252 216 248 190 230 Z"
+  },
+  "tongueUp": {
+   "type": "area",
+   "d": "M196 132 C214 92 264 86 294 102 C316 116 322 146 306 172 C282 192 232 196 208 182 C194 170 190 150 196 132 Z"
+  },
+  "rpAbscess": {
+   "type": "area",
+   "d": "M330 120 C344 112 352 140 350 180 C348 220 342 236 332 230 C322 218 322 150 330 120 Z"
+  },
+  "dangerSpread": {
+   "type": "area",
+   "d": "M340 200 L352 200 L356 400 C340 410 330 400 336 380 Z"
+  },
+  "periton": {
+   "type": "area",
+   "d": "M294 140 C302 128 318 134 318 152 C318 170 304 176 296 166 Z"
+  },
+  "spineR": {
+   "type": "rect",
+   "x": 322,
+   "y": 40,
+   "w": 36,
+   "h": 330,
+   "rx": 6
+  },
+  "discsR": {
+   "d": "M322 96 L358 96 M322 152 L358 152 M322 208 L358 208 M322 264 L358 264 M322 320 L358 320",
+   "w": 3
+  },
+  "psoasRt": {
+   "type": "area",
+   "d": "M320 90 C300 150 286 250 270 340 C262 380 250 420 240 452 L262 452 C278 400 296 330 314 250 C320 200 322 150 322 90 Z"
+  },
+  "psoasLt": {
+   "type": "area",
+   "d": "M360 90 C380 150 394 250 410 340 C418 380 430 420 440 452 L418 452 C402 400 384 330 366 250 C360 200 358 150 358 90 Z"
+  },
+  "kidRt": {
+   "type": "area",
+   "d": "M232 120 C202 128 196 220 232 232 C254 238 268 220 266 202 C260 190 260 170 268 160 C274 140 258 114 232 120 Z"
+  },
+  "kidLt": {
+   "type": "area",
+   "d": "M448 110 C478 118 484 210 448 222 C426 228 412 210 414 192 C420 180 420 160 412 150 C406 130 422 104 448 110 Z"
+  },
+  "gerotaRt": {
+   "d": "M226 104 C180 118 176 246 236 252 C280 254 290 200 282 160 C276 124 260 100 226 104 Z",
+   "w": 2
+  },
+  "aortaR": {
+   "d": "M346 30 L346 330",
+   "w": 10
+  },
+  "ivcR": {
+   "d": "M332 30 L332 330",
+   "w": 10
+  },
+  "colonAsc": {
+   "d": "M190 260 C186 320 190 380 200 440",
+   "w": 22
+  },
+  "ileumR": {
+   "d": "M200 440 C240 420 270 400 300 400",
+   "w": 12
+  },
+  "appendix": {
+   "d": "M200 446 C210 456 222 458 230 452",
+   "w": 6
+  },
+  "psoasAbsc": {
+   "type": "area",
+   "d": "M300 230 C318 240 318 320 300 360 C286 380 272 370 276 340 C282 300 288 250 300 230 Z"
+  },
+  "discInf": {
+   "type": "area",
+   "d": "M322 200 L358 200 L358 216 L322 216 Z"
+  },
+  "perinephric": {
+   "type": "area",
+   "d": "M226 108 C188 120 184 242 236 248 C276 250 284 204 278 160 C272 126 258 104 226 108 Z"
+  },
+  "stoneR": {
+   "type": "circle",
+   "x": 262,
+   "y": 182,
+   "r": 6
+  },
+  "hipJoint": {
+   "type": "circle",
+   "x": 250,
+   "y": 440,
+   "r": 10
+  },
+  "skinBack": {
+   "d": "M560 20 C566 160 566 300 560 452",
+   "w": 3
+  },
+  "vbodies": {
+   "d": "M210 40 L300 40 M210 112 L300 112 M210 184 L300 184 M210 256 L300 256 M210 328 L300 328 M210 400 L300 400",
+   "w": 52
+  },
+  "discsS": {
+   "d": "M214 76 L296 76 M214 148 L296 148 M214 220 L296 220 M214 292 L296 292 M214 364 L296 364",
+   "w": 12
+  },
+  "canalAnt": {
+   "d": "M308 20 L308 452",
+   "w": 2
+  },
+  "dura": {
+   "d": "M334 20 L334 452 M384 20 L384 330 C384 360 380 400 378 452",
+   "w": 2
+  },
+  "cordS": {
+   "d": "M359 20 L359 290 C359 300 356 308 352 312",
+   "w": 22
+  },
+  "cauda": {
+   "d": "M352 312 L346 452 M358 312 L356 452 M364 310 L366 452",
+   "w": 2
+  },
+  "epidAnt": {
+   "d": "M320 20 L320 452",
+   "w": 10
+  },
+  "epidPost": {
+   "d": "M396 20 L396 452",
+   "w": 12
+  },
+  "lamina": {
+   "d": "M412 40 L470 40 M412 112 L470 112 M412 184 L470 184 M412 256 L470 256 M412 328 L470 328 M412 400 L470 400",
+   "w": 26
+  },
+  "spinous": {
+   "d": "M470 40 L520 56 M470 112 L520 128 M470 184 L520 200 M470 256 L520 272 M470 328 L520 344 M470 400 L520 416",
+   "w": 10
+  },
+  "aortaS": {
+   "d": "M150 20 L150 452",
+   "w": 14
+  },
+  "discitis": {
+   "type": "area",
+   "d": "M210 196 L300 196 L300 244 L210 244 Z"
+  },
+  "discEndplate": {
+   "type": "area",
+   "d": "M216 210 L294 210 L294 230 L216 230 Z"
+  },
+  "sea": {
+   "type": "area",
+   "d": "M388 150 C404 160 406 280 392 300 C382 290 380 170 388 150 Z"
+  },
+  "cordComp": {
+   "d": "M359 20 L359 160 C352 200 348 240 359 290 C359 300 356 308 352 312",
+   "w": 22
+  },
+  "psoasS": {
+   "type": "area",
+   "d": "M176 220 C196 230 200 330 180 380 C168 360 166 260 176 220 Z"
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "neck",
+   "name": "Deep neck"
+  },
+  {
+   "id": "retro",
+   "name": "Retroperitoneum"
+  },
+  {
+   "id": "spine",
+   "name": "Spine"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-dneck",
+   "name": "Deep neck spaces (sagittal)",
+   "category": "reference",
+   "title": "Deep neck spaces (sagittal)",
+   "desc": "Sagittal schematic of the tongue, floor of mouth (submandibular space), tonsil, pharynx, larynx and trachea, with the retropharyngeal, danger and prevertebral spaces in front of the cervical spine continuing into the mediastinum.",
+   "caption": "Behind the pharynx lie three potential spaces in front of the spine. The retropharyngeal space runs from the skull base to about the upper thoracic level. The danger space, just behind it, runs from the skull base to the diaphragm through the posterior mediastinum: infection here can track straight into the chest. The prevertebral space runs the length of the spine. In front, the submandibular space under the floor of the mouth is the site of Ludwig angina.",
+   "frame": "dneck",
+   "ref": "normal-dneck",
+   "svgLayers": [
+    {
+     "base": "skinFace",
+     "kind": "wall"
+    },
+    {
+     "base": "skullBase",
+     "kind": "wall"
+    },
+    {
+     "base": "mediastinum",
+     "kind": "organ"
+    },
+    {
+     "base": "heartN",
+     "kind": "organ"
+    },
+    {
+     "base": "vertebraeN",
+     "kind": "wall"
+    },
+    {
+     "base": "cordN",
+     "kind": "bile"
+    },
+    {
+     "base": "prevertSp",
+     "kind": "flow"
+    },
+    {
+     "base": "dangerSp",
+     "kind": "flow"
+    },
+    {
+     "base": "retroSp",
+     "kind": "flow"
+    },
+    {
+     "base": "pharynx",
+     "kind": "native"
+    },
+    {
+     "base": "tonsil",
+     "kind": "organ"
+    },
+    {
+     "base": "tongue",
+     "kind": "organ"
+    },
+    {
+     "base": "floorMouth",
+     "kind": "flow"
+    },
+    {
+     "base": "mandible",
+     "kind": "wall"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "larynxN",
+     "kind": "airway"
+    },
+    {
+     "base": "tracheaN",
+     "kind": "airway"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Tongue",
+     "x": 240,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "tongue"
+    },
+    {
+     "text": "Mandible",
+     "x": 200,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "mandible"
+    },
+    {
+     "text": "Submandibular space",
+     "x": 230,
+     "y": 218,
+     "tx": 124,
+     "ty": 229,
+     "side": "L",
+     "target": "floorMouth"
+    },
+    {
+     "text": "Hyoid",
+     "x": 262,
+     "y": 248,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "hyoid"
+    },
+    {
+     "text": "Larynx",
+     "x": 262,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "larynxN"
+    },
+    {
+     "text": "Trachea",
+     "x": 274,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tracheaN"
+    },
+    {
+     "text": "Mediastinum",
+     "x": 260,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mediastinum"
+    },
+    {
+     "text": "Skull base",
+     "x": 420,
+     "y": 26,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "skullBase"
+    },
+    {
+     "text": "Palatine tonsil",
+     "x": 306,
+     "y": 150,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "tonsil"
+    },
+    {
+     "text": "Pharynx",
+     "x": 320,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "pharynx"
+    },
+    {
+     "text": "Retropharyngeal",
+     "x": 336,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "retroSp"
+    },
+    {
+     "text": "Danger space",
+     "x": 346,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "dangerSp"
+    },
+    {
+     "text": "Prevertebral space",
+     "x": 356,
+     "y": 430,
+     "tx": 552,
+     "ty": 434,
+     "side": "R",
+     "target": "prevertSp"
+    },
+    {
+     "text": "Cervical vertebrae",
+     "x": 400,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "vertebraeN"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 450,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "cordN"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Airway assessment first in any deep neck infection",
+    "imaging": "CT neck with contrast; lateral neck X-ray shows prevertebral widening",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for deep neck infections.",
+   "implications": {
+    "access": [
+     "Avoid blind nasal instrumentation when a retropharyngeal process is suspected"
+    ],
+    "imaging": [
+     "Prevertebral soft tissue widening on a lateral neck film suggests retropharyngeal disease"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Stridor, drooling, trismus, muffled voice or neck stiffness with sore throat: deep neck infection, protect the airway"
+    ]
+   }
+  },
+  {
+   "id": "normal-retro",
+   "name": "Retroperitoneum and psoas",
+   "category": "reference",
+   "title": "Retroperitoneum and psoas",
+   "desc": "Frontal schematic of the lumbar spine and discs, both psoas muscles running down to the hips, kidneys within Gerota's fascia, aorta, IVC, ascending colon, ileum and appendix.",
+   "caption": "The psoas muscles arise from the lumbar vertebrae and discs and run down to the lesser trochanter. Their sheath is next to the spine, kidneys, ureters, colon, appendix and terminal ileum, so infection from any of these can reach it and track down to the groin and hip. The kidneys sit in perinephric fat within Gerota's fascia.",
+   "frame": "retro",
+   "ref": "normal-retro",
+   "svgLayers": [
+    {
+     "base": "colonAsc",
+     "kind": "native"
+    },
+    {
+     "base": "ileumR",
+     "kind": "native"
+    },
+    {
+     "base": "appendix",
+     "kind": "native"
+    },
+    {
+     "base": "spineR",
+     "kind": "wall"
+    },
+    {
+     "base": "discsR",
+     "kind": "wall"
+    },
+    {
+     "base": "psoasRt",
+     "kind": "organ"
+    },
+    {
+     "base": "psoasLt",
+     "kind": "organ"
+    },
+    {
+     "base": "ivcR",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "gerotaRt",
+     "kind": "wall"
+    },
+    {
+     "base": "kidRt",
+     "kind": "organ"
+    },
+    {
+     "base": "kidLt",
+     "kind": "organ"
+    },
+    {
+     "base": "hipJoint",
+     "kind": "wall"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 232,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "kidRt"
+    },
+    {
+     "text": "Gerota's fascia",
+     "x": 196,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "gerotaRt"
+    },
+    {
+     "text": "Ascending colon",
+     "x": 190,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "colonAsc"
+    },
+    {
+     "text": "Right psoas",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "psoasRt"
+    },
+    {
+     "text": "Appendix",
+     "x": 216,
+     "y": 452,
+     "tx": 124,
+     "ty": 452,
+     "side": "L",
+     "target": "appendix"
+    },
+    {
+     "text": "Hip joint",
+     "x": 250,
+     "y": 440,
+     "tx": 124,
+     "ty": 433,
+     "side": "L",
+     "target": "hipJoint"
+    },
+    {
+     "text": "Aorta",
+     "x": 346,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaR"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 340,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "spineR"
+    },
+    {
+     "text": "Left kidney",
+     "x": 448,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "kidLt"
+    },
+    {
+     "text": "Left psoas",
+     "x": 392,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "psoasLt"
+    },
+    {
+     "text": "Intervertebral disc",
+     "x": 350,
+     "y": 264,
+     "tx": 552,
+     "ty": 268,
+     "side": "R",
+     "target": "discsR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "CT abdomen and pelvis with contrast",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for retroperitoneal infection.",
+   "implications": {
+    "access": [
+     "Psoas sign: pain on hip extension suggests psoas irritation"
+    ],
+    "imaging": [
+     "CT shows psoas enlargement, fluid or gas"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever, back or flank pain and a limp or hip flexion: think psoas abscess"
+    ]
+   }
+  },
+  {
+   "id": "normal-spine",
+   "name": "Spine and epidural space (sagittal)",
+   "category": "reference",
+   "title": "Spine and epidural space (sagittal)",
+   "desc": "Sagittal schematic of thoracolumbar vertebral bodies and discs, the anterior and posterior epidural spaces, dura, spinal cord ending at the conus near L1–L2, cauda equina, laminae, spinous processes and the aorta in front.",
+   "caption": "The epidural space lies between the dura and the bone: thin anteriorly, wider posteriorly with fat and a venous plexus, which is why epidural abscesses usually collect posteriorly. Discs in adults are largely avascular; infection usually starts in the vertebral endplate and spreads to the disc and adjacent vertebra.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vbodies",
+     "kind": "organ"
+    },
+    {
+     "base": "discsS",
+     "kind": "wall"
+    },
+    {
+     "base": "canalAnt",
+     "kind": "wall"
+    },
+    {
+     "base": "epidAnt",
+     "kind": "flow"
+    },
+    {
+     "base": "epidPost",
+     "kind": "flow"
+    },
+    {
+     "base": "dura",
+     "kind": "wall"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "cauda",
+     "kind": "bile"
+    },
+    {
+     "base": "lamina",
+     "kind": "organ"
+    },
+    {
+     "base": "spinous",
+     "kind": "organ"
+    },
+    {
+     "base": "skinBack",
+     "kind": "wall"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Aorta",
+     "x": 150,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "Vertebral body",
+     "x": 240,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "vbodies"
+    },
+    {
+     "text": "Disc",
+     "x": 240,
+     "y": 148,
+     "tx": 124,
+     "ty": 152,
+     "side": "L",
+     "target": "discsS"
+    },
+    {
+     "text": "Anterior epidural",
+     "x": 320,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "epidAnt"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 359,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (≈ L1–L2)",
+     "x": 354,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 356,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cauda"
+    },
+    {
+     "text": "Dura / thecal sac",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "dura"
+    },
+    {
+     "text": "Posterior epidural",
+     "x": 396,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "epidPost"
+    },
+    {
+     "text": "Lamina",
+     "x": 440,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "lamina"
+    },
+    {
+     "text": "Spinous process",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "spinous"
+    },
+    {
+     "text": "Skin of back",
+     "x": 562,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "skinBack"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "MRI with contrast of the whole spine when infection is suspected",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for spinal infection.",
+   "implications": {
+    "access": [
+     "Lumbar puncture through a suspected epidural abscess risks seeding the CSF"
+    ],
+    "imaging": [
+     "MRI with gadolinium is the test of choice for vertebral osteomyelitis and epidural abscess"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Back pain with fever, new neurological deficit or bacteremia"
+    ]
+   }
+  },
+  {
+   "id": "ludwig",
+   "name": "Ludwig angina (submandibular space)",
+   "category": "neck",
+   "title": "Ludwig angina (submandibular space)",
+   "desc": "Bilateral cellulitis of the submandibular and sublingual spaces pushes the tongue upward and backward toward the airway.",
+   "caption": "Usually from a lower molar dental infection; mixed oral flora including anaerobes. The space is bounded below by the mylohyoid and fascia, so swelling pushes the tongue up and back: drooling, dysphagia, a woody floor of mouth and airway obstruction that can develop rapidly. It spreads by fascial planes rather than forming a single drainable abscess early.",
+   "frame": "dneck",
+   "ref": "normal-dneck",
+   "svgLayers": [
+    {
+     "base": "skinFace",
+     "kind": "wall"
+    },
+    {
+     "base": "skullBase",
+     "kind": "wall"
+    },
+    {
+     "base": "mediastinum",
+     "kind": "organ"
+    },
+    {
+     "base": "heartN",
+     "kind": "organ"
+    },
+    {
+     "base": "vertebraeN",
+     "kind": "wall"
+    },
+    {
+     "base": "cordN",
+     "kind": "bile"
+    },
+    {
+     "base": "prevertSp",
+     "kind": "flow"
+    },
+    {
+     "base": "dangerSp",
+     "kind": "flow"
+    },
+    {
+     "base": "retroSp",
+     "kind": "flow"
+    },
+    {
+     "base": "pharynx",
+     "kind": "native"
+    },
+    {
+     "base": "tonsil",
+     "kind": "organ"
+    },
+    {
+     "base": "mandible",
+     "kind": "wall"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "larynxN",
+     "kind": "airway"
+    },
+    {
+     "base": "tracheaN",
+     "kind": "airway"
+    },
+    {
+     "base": "ludwig",
+     "kind": "collection"
+    },
+    {
+     "base": "tongueUp",
+     "kind": "organ"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 200,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "mandible"
+    },
+    {
+     "text": "Hyoid",
+     "x": 262,
+     "y": 248,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "hyoid"
+    },
+    {
+     "text": "Larynx",
+     "x": 262,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "larynxN"
+    },
+    {
+     "text": "Trachea",
+     "x": 274,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tracheaN"
+    },
+    {
+     "text": "Mediastinum",
+     "x": 260,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mediastinum"
+    },
+    {
+     "text": "Skull base",
+     "x": 420,
+     "y": 26,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "skullBase"
+    },
+    {
+     "text": "Palatine tonsil",
+     "x": 306,
+     "y": 150,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "tonsil"
+    },
+    {
+     "text": "Pharynx",
+     "x": 320,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "pharynx"
+    },
+    {
+     "text": "Retropharyngeal",
+     "x": 336,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "retroSp"
+    },
+    {
+     "text": "Danger space",
+     "x": 346,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "dangerSp"
+    },
+    {
+     "text": "Prevertebral space",
+     "x": 356,
+     "y": 430,
+     "tx": 552,
+     "ty": 434,
+     "side": "R",
+     "target": "prevertSp"
+    },
+    {
+     "text": "Cervical vertebrae",
+     "x": 400,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "vertebraeN"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 450,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "cordN"
+    },
+    {
+     "text": "Cellulitis",
+     "x": 240,
+     "y": 226,
+     "tx": 124,
+     "ty": 230,
+     "side": "L",
+     "target": "ludwig"
+    },
+    {
+     "text": "Tongue pushed up",
+     "x": 250,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "tongueUp"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 200,
+     "y": 110,
+     "zone": "tongueUp",
+     "title": "Airway obstruction",
+     "text": "Tongue displacement and edema; can progress within hours."
+    },
+    {
+     "t": "p",
+     "x": 160,
+     "y": 240,
+     "zone": "ludwig",
+     "title": "Spread",
+     "text": "Along fascial planes to parapharyngeal and retropharyngeal spaces and the mediastinum."
+    }
+   ],
+   "table": {
+    "access": "Secure the airway early (often awake fiberoptic intubation or surgical airway)",
+    "imaging": "CT neck with contrast",
+    "follow": "Dental source control"
+   },
+   "indication": "Teaching view: airway emergency from dental infection.",
+   "implications": {
+    "access": [
+     "Airway first: an anesthesia/ENT-led plan; avoid sedation without airway backup"
+    ],
+    "imaging": [
+     "CT shows gas, fluid and extent; do not lay the patient flat for imaging if the airway is threatened"
+    ],
+    "complications": [
+     {
+      "text": "Airway obstruction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Descending mediastinitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sepsis",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Inability to lie flat, stridor or drooling"
+    ],
+    "tellConsultant": [
+     "Airway status and dental source"
+    ]
+   }
+  },
+  {
+   "id": "peritonsillar",
+   "name": "Peritonsillar abscess",
+   "category": "neck",
+   "title": "Peritonsillar abscess",
+   "desc": "A collection between the tonsil capsule and the pharyngeal constrictor, lateral to the tonsil.",
+   "caption": "The commonest deep neck abscess in young adults. Severe sore throat, trismus, \"hot potato\" voice and uvular deviation. Spread laterally into the parapharyngeal space can involve the carotid sheath; internal jugular septic thrombophlebitis (Lemierre syndrome, often Fusobacterium) causes septic lung emboli.",
+   "frame": "dneck",
+   "ref": "normal-dneck",
+   "svgLayers": [
+    {
+     "base": "skinFace",
+     "kind": "wall"
+    },
+    {
+     "base": "skullBase",
+     "kind": "wall"
+    },
+    {
+     "base": "mediastinum",
+     "kind": "organ"
+    },
+    {
+     "base": "heartN",
+     "kind": "organ"
+    },
+    {
+     "base": "vertebraeN",
+     "kind": "wall"
+    },
+    {
+     "base": "cordN",
+     "kind": "bile"
+    },
+    {
+     "base": "prevertSp",
+     "kind": "flow"
+    },
+    {
+     "base": "dangerSp",
+     "kind": "flow"
+    },
+    {
+     "base": "retroSp",
+     "kind": "flow"
+    },
+    {
+     "base": "pharynx",
+     "kind": "native"
+    },
+    {
+     "base": "tonsil",
+     "kind": "organ"
+    },
+    {
+     "base": "tongue",
+     "kind": "organ"
+    },
+    {
+     "base": "floorMouth",
+     "kind": "flow"
+    },
+    {
+     "base": "mandible",
+     "kind": "wall"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "larynxN",
+     "kind": "airway"
+    },
+    {
+     "base": "tracheaN",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Tongue",
+     "x": 240,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "tongue"
+    },
+    {
+     "text": "Mandible",
+     "x": 200,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "mandible"
+    },
+    {
+     "text": "Submandibular space",
+     "x": 230,
+     "y": 218,
+     "tx": 124,
+     "ty": 229,
+     "side": "L",
+     "target": "floorMouth"
+    },
+    {
+     "text": "Hyoid",
+     "x": 262,
+     "y": 248,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "hyoid"
+    },
+    {
+     "text": "Larynx",
+     "x": 262,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "larynxN"
+    },
+    {
+     "text": "Trachea",
+     "x": 274,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tracheaN"
+    },
+    {
+     "text": "Mediastinum",
+     "x": 260,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mediastinum"
+    },
+    {
+     "text": "Skull base",
+     "x": 420,
+     "y": 26,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "skullBase"
+    },
+    {
+     "text": "Pharynx",
+     "x": 320,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "pharynx"
+    },
+    {
+     "text": "Retropharyngeal",
+     "x": 336,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "retroSp"
+    },
+    {
+     "text": "Danger space",
+     "x": 346,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "dangerSp"
+    },
+    {
+     "text": "Prevertebral space",
+     "x": 356,
+     "y": 430,
+     "tx": 552,
+     "ty": 434,
+     "side": "R",
+     "target": "prevertSp"
+    },
+    {
+     "text": "Cervical vertebrae",
+     "x": 400,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "vertebraeN"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 450,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "cordN"
+    },
+    {
+     "text": "Peritonsillar pus",
+     "x": 306,
+     "y": 150,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "periton"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 120,
+     "zone": "periton",
+     "title": "Lateral spread",
+     "text": "Parapharyngeal space and carotid sheath: Lemierre syndrome."
+    }
+   ],
+   "table": {
+    "access": "Drainage (needle aspiration or incision) plus antibiotics",
+    "imaging": "Clinical diagnosis; CT if deep extension suspected",
+    "follow": "Recurrence may prompt tonsillectomy"
+   },
+   "indication": "Teaching view: tonsillar infection and its spread.",
+   "implications": {
+    "access": [
+     "ENT drainage; pain control and hydration"
+    ],
+    "imaging": [
+     "CT neck if trismus prevents examination or deep spread is suspected"
+    ],
+    "complications": [
+     {
+      "text": "Airway compromise (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Parapharyngeal spread, Lemierre syndrome",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling along the jugular vein with fever and pulmonary nodules: Lemierre syndrome"
+    ]
+   }
+  },
+  {
+   "id": "retropharyngeal",
+   "name": "Retropharyngeal abscess and danger space spread",
+   "category": "neck",
+   "title": "Retropharyngeal abscess and danger space spread",
+   "desc": "A retropharyngeal collection behind the pharynx with spread down the danger space into the posterior mediastinum.",
+   "caption": "In adults, usually after trauma (instrumentation, foreign body), spread from adjacent infection or in immunosuppression. Neck pain and stiffness, odynophagia and fever; widened prevertebral soft tissues on a lateral film. Extension into the danger space can produce descending necrotizing mediastinitis.",
+   "frame": "dneck",
+   "ref": "normal-dneck",
+   "svgLayers": [
+    {
+     "base": "skinFace",
+     "kind": "wall"
+    },
+    {
+     "base": "skullBase",
+     "kind": "wall"
+    },
+    {
+     "base": "mediastinum",
+     "kind": "organ"
+    },
+    {
+     "base": "heartN",
+     "kind": "organ"
+    },
+    {
+     "base": "vertebraeN",
+     "kind": "wall"
+    },
+    {
+     "base": "cordN",
+     "kind": "bile"
+    },
+    {
+     "base": "prevertSp",
+     "kind": "flow"
+    },
+    {
+     "base": "dangerSp",
+     "kind": "flow"
+    },
+    {
+     "base": "retroSp",
+     "kind": "flow"
+    },
+    {
+     "base": "pharynx",
+     "kind": "native"
+    },
+    {
+     "base": "tonsil",
+     "kind": "organ"
+    },
+    {
+     "base": "tongue",
+     "kind": "organ"
+    },
+    {
+     "base": "floorMouth",
+     "kind": "flow"
+    },
+    {
+     "base": "mandible",
+     "kind": "wall"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "larynxN",
+     "kind": "airway"
+    },
+    {
+     "base": "tracheaN",
+     "kind": "airway"
+    },
+    {
+     "base": "rpAbscess",
+     "kind": "collection"
+    },
+    {
+     "base": "dangerSpread",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Tongue",
+     "x": 240,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "tongue"
+    },
+    {
+     "text": "Mandible",
+     "x": 200,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "mandible"
+    },
+    {
+     "text": "Submandibular space",
+     "x": 230,
+     "y": 218,
+     "tx": 124,
+     "ty": 229,
+     "side": "L",
+     "target": "floorMouth"
+    },
+    {
+     "text": "Hyoid",
+     "x": 262,
+     "y": 248,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "hyoid"
+    },
+    {
+     "text": "Larynx",
+     "x": 262,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "larynxN"
+    },
+    {
+     "text": "Trachea",
+     "x": 274,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tracheaN"
+    },
+    {
+     "text": "Mediastinum",
+     "x": 260,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mediastinum"
+    },
+    {
+     "text": "Skull base",
+     "x": 420,
+     "y": 26,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "skullBase"
+    },
+    {
+     "text": "Palatine tonsil",
+     "x": 306,
+     "y": 150,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "tonsil"
+    },
+    {
+     "text": "Pharynx",
+     "x": 320,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "pharynx"
+    },
+    {
+     "text": "Prevertebral space",
+     "x": 356,
+     "y": 430,
+     "tx": 552,
+     "ty": 434,
+     "side": "R",
+     "target": "prevertSp"
+    },
+    {
+     "text": "Cervical vertebrae",
+     "x": 400,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "vertebraeN"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 450,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "cordN"
+    },
+    {
+     "text": "Retropharyngeal pus",
+     "x": 340,
+     "y": 170,
+     "tx": 552,
+     "ty": 189,
+     "side": "R",
+     "target": "rpAbscess"
+    },
+    {
+     "text": "Danger space spread",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "dangerSpread"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 360,
+     "zone": "dangerSpread",
+     "title": "Descending mediastinitis",
+     "text": "Chest pain, widened mediastinum, sepsis; requires surgical drainage."
+    }
+   ],
+   "table": {
+    "access": "Airway assessment; surgical drainage",
+    "imaging": "CT neck and chest with contrast",
+    "follow": "Repeat imaging if not improving"
+   },
+   "indication": "Teaching view: retropharyngeal infection and mediastinitis.",
+   "implications": {
+    "access": [
+     "Image the chest as well as the neck"
+    ],
+    "imaging": [
+     "Gas or fluid tracking below the thoracic inlet: mediastinitis"
+    ],
+    "complications": [
+     {
+      "text": "Airway obstruction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Descending mediastinitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vertebral osteomyelitis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Chest pain or new mediastinal widening with a neck infection"
+    ]
+   }
+  },
+  {
+   "id": "psoas-abscess",
+   "name": "Psoas abscess",
+   "category": "retro",
+   "title": "Psoas abscess",
+   "desc": "An abscess within the right psoas, secondary to an infected lumbar disc, with possible spread to the groin and hip.",
+   "caption": "Primary psoas abscess is hematogenous (S. aureus, often in people who inject drugs, diabetes, immunosuppression). Secondary abscess spreads from vertebral osteomyelitis/discitis (S. aureus, TB), Crohn disease, appendicitis, diverticulitis or the kidney (enteric organisms). Treatment combines drainage and pathogen-directed antibiotics; look for the source.",
+   "frame": "retro",
+   "ref": "normal-retro",
+   "svgLayers": [
+    {
+     "base": "colonAsc",
+     "kind": "native"
+    },
+    {
+     "base": "ileumR",
+     "kind": "native"
+    },
+    {
+     "base": "appendix",
+     "kind": "native"
+    },
+    {
+     "base": "spineR",
+     "kind": "wall"
+    },
+    {
+     "base": "discsR",
+     "kind": "wall"
+    },
+    {
+     "base": "psoasRt",
+     "kind": "organ"
+    },
+    {
+     "base": "psoasLt",
+     "kind": "organ"
+    },
+    {
+     "base": "ivcR",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "gerotaRt",
+     "kind": "wall"
+    },
+    {
+     "base": "kidRt",
+     "kind": "organ"
+    },
+    {
+     "base": "kidLt",
+     "kind": "organ"
+    },
+    {
+     "base": "hipJoint",
+     "kind": "wall"
+    },
+    {
+     "base": "discInf",
+     "kind": "collection"
+    },
+    {
+     "base": "psoasAbsc",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 232,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "kidRt"
+    },
+    {
+     "text": "Gerota's fascia",
+     "x": 196,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "gerotaRt"
+    },
+    {
+     "text": "Ascending colon",
+     "x": 190,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "colonAsc"
+    },
+    {
+     "text": "Appendix",
+     "x": 216,
+     "y": 452,
+     "tx": 124,
+     "ty": 452,
+     "side": "L",
+     "target": "appendix"
+    },
+    {
+     "text": "Hip joint",
+     "x": 250,
+     "y": 440,
+     "tx": 124,
+     "ty": 433,
+     "side": "L",
+     "target": "hipJoint"
+    },
+    {
+     "text": "Aorta",
+     "x": 346,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaR"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 340,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "spineR"
+    },
+    {
+     "text": "Left kidney",
+     "x": 448,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "kidLt"
+    },
+    {
+     "text": "Left psoas",
+     "x": 392,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "psoasLt"
+    },
+    {
+     "text": "Psoas abscess",
+     "x": 296,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "psoasAbsc"
+    },
+    {
+     "text": "Infected disc",
+     "x": 340,
+     "y": 208,
+     "tx": 552,
+     "ty": 212,
+     "side": "R",
+     "target": "discInf"
+    },
+    {
+     "text": "Right psoas",
+     "x": 270,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "psoasRt"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 240,
+     "y": 300,
+     "zone": "psoasAbsc",
+     "title": "Sources",
+     "text": "Spine (most), bowel (Crohn, appendix, diverticula), kidney."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 220,
+     "zone": "discInf",
+     "title": "Vertebral osteomyelitis",
+     "text": "MRI the spine; see spine views."
+    }
+   ],
+   "table": {
+    "access": "Blood cultures; CT-guided drainage and culture",
+    "imaging": "CT or MRI shows the collection and source",
+    "follow": "Repeat imaging if not improving"
+   },
+   "indication": "Teaching view: sources and spread of psoas infection.",
+   "implications": {
+    "access": [
+     "Percutaneous drainage for most; surgery for complex or enteric-fistula cases"
+    ],
+    "imaging": [
+     "MRI spine if the abscess abuts the vertebrae"
+    ],
+    "complications": [
+     {
+      "text": "Sepsis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Septic hip arthritis",
+      "timing": "any time"
+     },
+     {
+      "text": "Recurrence if source not controlled",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Enteric organisms in the drainage: look for a bowel fistula"
+    ]
+   },
+   "links": [
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-discitis",
+     "label": "Vertebral osteomyelitis"
+    }
+   ]
+  },
+  {
+   "id": "perinephric",
+   "name": "Perinephric abscess",
+   "category": "retro",
+   "title": "Perinephric abscess",
+   "desc": "Pus fills the perinephric fat within Gerota's fascia around the right kidney, here behind an obstructing stone.",
+   "caption": "Usually a complication of pyelonephritis with obstruction (stones), diabetes or hematogenous S. aureus spread. Suspect it when pyelonephritis does not respond after several days of appropriate antibiotics. Gerota's fascia contains the infection initially; drainage is usually needed.",
+   "frame": "retro",
+   "ref": "normal-retro",
+   "svgLayers": [
+    {
+     "base": "colonAsc",
+     "kind": "native"
+    },
+    {
+     "base": "ileumR",
+     "kind": "native"
+    },
+    {
+     "base": "appendix",
+     "kind": "native"
+    },
+    {
+     "base": "spineR",
+     "kind": "wall"
+    },
+    {
+     "base": "discsR",
+     "kind": "wall"
+    },
+    {
+     "base": "psoasRt",
+     "kind": "organ"
+    },
+    {
+     "base": "psoasLt",
+     "kind": "organ"
+    },
+    {
+     "base": "ivcR",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "gerotaRt",
+     "kind": "wall"
+    },
+    {
+     "base": "kidLt",
+     "kind": "organ"
+    },
+    {
+     "base": "hipJoint",
+     "kind": "wall"
+    },
+    {
+     "base": "perinephric",
+     "kind": "collection"
+    },
+    {
+     "base": "kidRt",
+     "kind": "organ"
+    },
+    {
+     "base": "stoneR",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 232,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "kidRt"
+    },
+    {
+     "text": "Ascending colon",
+     "x": 190,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "colonAsc"
+    },
+    {
+     "text": "Right psoas",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "psoasRt"
+    },
+    {
+     "text": "Appendix",
+     "x": 216,
+     "y": 452,
+     "tx": 124,
+     "ty": 452,
+     "side": "L",
+     "target": "appendix"
+    },
+    {
+     "text": "Hip joint",
+     "x": 250,
+     "y": 440,
+     "tx": 124,
+     "ty": 433,
+     "side": "L",
+     "target": "hipJoint"
+    },
+    {
+     "text": "Aorta",
+     "x": 346,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaR"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 340,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "spineR"
+    },
+    {
+     "text": "Left kidney",
+     "x": 448,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "kidLt"
+    },
+    {
+     "text": "Left psoas",
+     "x": 392,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "psoasLt"
+    },
+    {
+     "text": "Intervertebral disc",
+     "x": 350,
+     "y": 264,
+     "tx": 552,
+     "ty": 268,
+     "side": "R",
+     "target": "discsR"
+    },
+    {
+     "text": "Perinephric pus",
+     "x": 200,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "perinephric"
+    },
+    {
+     "text": "Obstructing stone",
+     "x": 262,
+     "y": 182,
+     "tx": 124,
+     "ty": 199,
+     "side": "L",
+     "target": "stoneR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 180,
+     "y": 260,
+     "zone": "perinephric",
+     "title": "Non-response",
+     "text": "Persistent fever beyond about 3 days of therapy: image for abscess or obstruction."
+    }
+   ],
+   "table": {
+    "access": "Drainage (percutaneous) and relief of obstruction",
+    "imaging": "CT abdomen with contrast",
+    "follow": "Urology follow-up for stones"
+   },
+   "indication": "Teaching view: complicated pyelonephritis.",
+   "implications": {
+    "access": [
+     "Decompress obstruction (nephrostomy or stent) and drain the collection"
+    ],
+    "imaging": [
+     "Ultrasound may miss it; CT is preferred"
+    ],
+    "complications": [
+     {
+      "text": "Sepsis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Psoas extension",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Pyelonephritis not improving after several days"
+    ]
+   },
+   "links": [
+    {
+     "spec": "renal",
+     "page": "anatomy",
+     "id": "anat-nephrostomy",
+     "label": "Nephrostomy (renal anatomy)"
+    }
+   ]
+  },
+  {
+   "id": "discitis",
+   "name": "Vertebral osteomyelitis and discitis",
+   "category": "spine",
+   "title": "Vertebral osteomyelitis and discitis",
+   "desc": "Infection destroys the endplates of two adjacent vertebral bodies and the intervening disc, with a small paraspinal (psoas) collection.",
+   "caption": "Usually hematogenous (S. aureus most often), seeding the vascular endplate and spreading to the disc and the next vertebra. Back pain is the main symptom; fever is often absent. The IDSA 2015 guideline recommends blood cultures and MRI, and biopsy when cultures are negative before antibiotics if the patient is stable.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vbodies",
+     "kind": "organ"
+    },
+    {
+     "base": "discsS",
+     "kind": "wall"
+    },
+    {
+     "base": "canalAnt",
+     "kind": "wall"
+    },
+    {
+     "base": "epidAnt",
+     "kind": "flow"
+    },
+    {
+     "base": "epidPost",
+     "kind": "flow"
+    },
+    {
+     "base": "dura",
+     "kind": "wall"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "cauda",
+     "kind": "bile"
+    },
+    {
+     "base": "lamina",
+     "kind": "organ"
+    },
+    {
+     "base": "spinous",
+     "kind": "organ"
+    },
+    {
+     "base": "skinBack",
+     "kind": "wall"
+    },
+    {
+     "base": "discitis",
+     "kind": "collection"
+    },
+    {
+     "base": "discEndplate",
+     "kind": "collection"
+    },
+    {
+     "base": "psoasS",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Aorta",
+     "x": 150,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "Vertebral body",
+     "x": 240,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "vbodies"
+    },
+    {
+     "text": "Anterior epidural",
+     "x": 320,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "epidAnt"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 359,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (≈ L1–L2)",
+     "x": 354,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 356,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cauda"
+    },
+    {
+     "text": "Dura / thecal sac",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "dura"
+    },
+    {
+     "text": "Posterior epidural",
+     "x": 396,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "epidPost"
+    },
+    {
+     "text": "Lamina",
+     "x": 440,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "lamina"
+    },
+    {
+     "text": "Spinous process",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "spinous"
+    },
+    {
+     "text": "Skin of back",
+     "x": 562,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "skinBack"
+    },
+    {
+     "text": "Infected disc",
+     "x": 240,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "discitis"
+    },
+    {
+     "text": "Paraspinal abscess",
+     "x": 176,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "psoasS"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 280,
+     "y": 280,
+     "zone": "discitis",
+     "title": "Epidural extension",
+     "text": "Posterior extension compresses the cord or cauda equina."
+    },
+    {
+     "t": "p",
+     "x": 120,
+     "y": 240,
+     "zone": "psoasS",
+     "title": "Psoas spread",
+     "text": "Paraspinal and psoas abscesses."
+    }
+   ],
+   "table": {
+    "access": "Blood cultures; image-guided biopsy if cultures negative and stable",
+    "imaging": "MRI with contrast",
+    "follow": "Clinical and inflammatory marker trends; repeat MRI for non-response"
+   },
+   "indication": "Teaching view: native vertebral osteomyelitis.",
+   "implications": {
+    "access": [
+     "Hold antibiotics until cultures or biopsy are obtained only if the patient is stable and neurologically intact (IDSA 2015)"
+    ],
+    "imaging": [
+     "MRI changes can lag clinical improvement; do not chase the image alone"
+    ],
+    "complications": [
+     {
+      "text": "Epidural abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Psoas abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Endocarditis as the source",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Deformity, instability",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New weakness, numbness or bladder dysfunction: emergency MRI and surgical review"
+    ],
+    "tellConsultant": [
+     "Blood culture results, neurological examination, echo findings"
+    ]
+   }
+  },
+  {
+   "id": "epidural-abscess",
+   "name": "Spinal epidural abscess",
+   "category": "spine",
+   "title": "Spinal epidural abscess",
+   "desc": "A posterior epidural collection spans several levels and compresses the thecal sac and cord.",
+   "caption": "Risk factors: injection drug use, diabetes, recent spinal procedures or surgery, bacteremia, vertebral osteomyelitis. The classic triad of back pain, fever and neurological deficit is often incomplete. Neurological outcome depends on the deficit at the time of decompression, so diagnosis must be fast (Darouiche 2006).",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vbodies",
+     "kind": "organ"
+    },
+    {
+     "base": "discsS",
+     "kind": "wall"
+    },
+    {
+     "base": "canalAnt",
+     "kind": "wall"
+    },
+    {
+     "base": "epidAnt",
+     "kind": "flow"
+    },
+    {
+     "base": "epidPost",
+     "kind": "flow"
+    },
+    {
+     "base": "dura",
+     "kind": "wall"
+    },
+    {
+     "base": "cauda",
+     "kind": "bile"
+    },
+    {
+     "base": "lamina",
+     "kind": "organ"
+    },
+    {
+     "base": "spinous",
+     "kind": "organ"
+    },
+    {
+     "base": "skinBack",
+     "kind": "wall"
+    },
+    {
+     "base": "cordComp",
+     "kind": "bile"
+    },
+    {
+     "base": "sea",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Aorta",
+     "x": 150,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "Vertebral body",
+     "x": 240,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "vbodies"
+    },
+    {
+     "text": "Disc",
+     "x": 240,
+     "y": 148,
+     "tx": 124,
+     "ty": 152,
+     "side": "L",
+     "target": "discsS"
+    },
+    {
+     "text": "Anterior epidural",
+     "x": 320,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "epidAnt"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 356,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cauda"
+    },
+    {
+     "text": "Dura / thecal sac",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "dura"
+    },
+    {
+     "text": "Lamina",
+     "x": 440,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "lamina"
+    },
+    {
+     "text": "Spinous process",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "spinous"
+    },
+    {
+     "text": "Skin of back",
+     "x": 562,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "skinBack"
+    },
+    {
+     "text": "Epidural abscess",
+     "x": 394,
+     "y": 220,
+     "tx": 552,
+     "ty": 226,
+     "side": "R",
+     "target": "sea"
+    },
+    {
+     "text": "Compressed cord",
+     "x": 356,
+     "y": 200,
+     "tx": 552,
+     "ty": 207,
+     "side": "R",
+     "target": "cordComp"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 440,
+     "y": 240,
+     "zone": "sea",
+     "title": "Cord compression",
+     "text": "Weakness, sensory level, bowel and bladder dysfunction; ischemia from venous thrombosis."
+    }
+   ],
+   "table": {
+    "access": "Blood cultures; urgent MRI; neurosurgery or spine surgery consultation",
+    "imaging": "MRI with contrast of the whole spine (skip lesions)",
+    "follow": "Serial neurological examinations"
+   },
+   "indication": "Teaching view: spinal emergency.",
+   "implications": {
+    "access": [
+     "Do not perform a lumbar puncture through the region"
+    ],
+    "imaging": [
+     "Image the entire spine: multifocal collections occur"
+    ],
+    "complications": [
+     {
+      "text": "Paralysis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sepsis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Meningitis",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Any new neurological deficit: emergency decompression discussion"
+    ],
+    "tellConsultant": [
+     "Exact neurological findings and their timing"
+    ]
+   }
+  }
+ ]
+}

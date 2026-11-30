@@ -11,7 +11,7 @@
     "serve": "node build/serve.mjs",
     "check": "node build/check.mjs",
     "port:gi": "node build/port/port-gi.mjs",
-    "author": "node content/cardio/physiology.mjs && node content/cardio/anatomy.mjs && node content/pulm/physiology.mjs && node content/pulm/anatomy.mjs && node content/renal/physiology.mjs && node content/renal/anatomy.mjs && node content/endo/physiology.mjs && node content/endo/anatomy.mjs && node content/devices/anatomy.mjs && node content/heme/physiology.mjs && node content/heme/anatomy.mjs"
+    "author": "node content/cardio/physiology.mjs && node content/cardio/anatomy.mjs && node content/pulm/physiology.mjs && node content/pulm/anatomy.mjs && node content/renal/physiology.mjs && node content/renal/anatomy.mjs && node content/endo/physiology.mjs && node content/endo/anatomy.mjs && node content/devices/anatomy.mjs && node content/heme/physiology.mjs && node content/heme/anatomy.mjs && node content/id/physiology.mjs && node content/id/anatomy.mjs"
   },
   "devDependencies": {
     "playwright": "1.63.0"
