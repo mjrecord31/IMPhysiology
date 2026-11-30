@@ -153,3 +153,18 @@ Standard teaching stated without a specific citation:
 | 53 | anatomy minnesota | Gastric balloon confirmed below the diaphragm before full inflation; scissors at the bedside |
 | 54 | anatomy icd | A magnet suspends tachy therapies but not pacing on most ICDs (manufacturer-specific) |
 | 55 | anatomy picc | Avoid PICCs in advanced CKD (vein preservation; KDOQI 2019 cited on the renal page) |
+
+## Phase 6: Hematology
+
+Verified via PubMed on 2026-11-30 and cited in `content/heme/refs.mjs`: Ganz 2013 (PMID 24137020), Cairo & Bishop 2004 (15384972), Brodsky 2014 PNH (25237200), Ortel 2020 ASH VTE treatment (33007077), Zheng 2020 ISTH TTP (32914582), Cuker 2018 ASH HIT (30482768), Kaufman 2020 SIR IVC filters (32919823).
+
+| # | Where | Item |
+|---|---|---|
+| 56 | refs | Hoffman & Monroe 2001 (Thromb Haemost 85:958, PMID 11434702): PubMed lists no DOI, so it is linked by PMID. The candidate DOI 10.1055/s-0037-1615947 did not resolve to it via PubMed. |
+| 57 | physiology heme-tls | Cairo–Bishop laboratory and clinical TLS thresholds are not stated on the page; the page points to the paper. |
+| 58 | physiology heme-hemolysis | RPI maturation factors (1.0 / 1.5 / 2.0 / 2.5 by hematocrit band) are standard teaching |
+| 59 | physiology heme-iron | Ferritin below about 30 ng/mL strongly suggests iron deficiency; dietary absorption about 1–2 mg/day; alternate-day oral iron |
+| 60 | physiology heme-coag, heme-plt | Factor VII half-life about 6 hours; aspirin effect 7–10 days; about a third of platelets pooled in the spleen |
+| 61 | physiology heme-complement | TTP ADAMTS13 "usually below 10%" (ISTH 2020 abstract does not state the threshold) |
+| 62 | anatomy splenectomy | Vaccinate at least 2 weeks before elective splenectomy (CDC/ACIP; linked as guidance, not cited) |
+| 63 | anatomy ivc-filter-comp | Filter tilt "> 15°" as a retrieval-difficulty marker |

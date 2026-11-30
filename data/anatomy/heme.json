@@ -1,0 +1,2834 @@
+{
+ "version": 5,
+ "spec": "heme",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Hematology procedural anatomy diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Physiology & function",
+   "list": "Physiology & function changes",
+   "none": "No major functional change for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & new risks",
+   "none": "No procedure-specific complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Before & during"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging & labs"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Organ or bone"
+  },
+  {
+   "key": "native",
+   "label": "Stomach"
+  },
+  {
+   "key": "pancreas",
+   "label": "Pancreas"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "bile",
+   "label": "Nerve"
+  },
+  {
+   "key": "collection",
+   "label": "Node region, thrombus, infarct or landmark"
+  },
+  {
+   "key": "device",
+   "label": "Filter or needle"
+  },
+  {
+   "key": "cannula",
+   "label": "Catheter"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed tissue"
+  },
+  {
+   "key": "staple",
+   "label": "Clips"
+  },
+  {
+   "key": "wall",
+   "label": "Body outline or bony ridge"
+  },
+  {
+   "key": "anast",
+   "label": "Entry site or device part"
+  },
+  {
+   "key": "phys",
+   "label": "Physiology change"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Abdominal and node views are frontal with the patient's right on your left; the pelvis view is from behind, so the patient's right is on your right. Hover or tap a label to highlight its structure. Not to scale.",
+ "synonyms": {
+  "psis": "posterior superior iliac spine",
+  "bmbx": "bone marrow biopsy",
+  "ivcf": "ivc filter",
+  "opsi": "post-splenectomy infection",
+  "pse": "splenic embolization",
+  "itp": "immune thrombocytopenia",
+  "virchow": "supraclavicular"
+ },
+ "base": {
+  "liverH": {
+   "type": "area",
+   "d": "M150 40 L330 40 L326 120 C290 170 200 172 150 140 Z"
+  },
+  "stomachH": {
+   "type": "area",
+   "d": "M362 64 C406 56 430 88 428 128 C426 166 402 186 376 182 C356 178 346 158 350 128 C352 100 352 80 362 64 Z"
+  },
+  "spleen": {
+   "type": "area",
+   "d": "M444 64 C500 54 528 100 520 146 C512 176 474 178 456 160 C436 142 430 94 444 64 Z"
+  },
+  "spleenBig": {
+   "type": "area",
+   "d": "M428 52 C512 34 546 112 536 222 C526 292 470 300 452 250 C434 204 414 124 428 52 Z"
+  },
+  "aortaH": {
+   "d": "M352 20 L352 386",
+   "w": 14
+  },
+  "celiac": {
+   "d": "M352 140 L366 140",
+   "w": 5
+  },
+  "splenicA": {
+   "d": "M352 140 C390 132 420 126 450 116",
+   "w": 4
+  },
+  "ivcH": {
+   "d": "M318 20 L318 384",
+   "w": 16
+  },
+  "portal": {
+   "d": "M332 202 L292 150",
+   "w": 8
+  },
+  "splenicV": {
+   "d": "M332 202 C372 198 412 188 452 152",
+   "w": 6
+  },
+  "pancreasH": {
+   "d": "M296 206 C348 198 400 188 444 166",
+   "w": 14
+  },
+  "kidneyRH": {
+   "type": "area",
+   "d": "M214 232 C184 240 180 330 214 338 C234 342 248 324 246 306 C240 294 240 276 248 266 C254 248 238 226 214 232 Z"
+  },
+  "kidneyLH": {
+   "type": "area",
+   "d": "M474 224 C504 232 508 322 474 330 C454 334 440 316 442 298 C448 286 448 268 440 258 C434 240 450 218 474 224 Z"
+  },
+  "renalVRH": {
+   "d": "M318 276 L248 280",
+   "w": 7
+  },
+  "renalVLH": {
+   "d": "M318 266 L444 270",
+   "w": 7
+  },
+  "iliacVRH": {
+   "d": "M318 384 C306 404 290 428 280 456",
+   "w": 10
+  },
+  "iliacVLH": {
+   "d": "M318 384 C334 406 350 430 358 456",
+   "w": 10
+  },
+  "filter": {
+   "d": "M318 300 L304 348 M318 300 L311 350 M318 300 L325 350 M318 300 L332 348",
+   "w": 2
+  },
+  "filterHook": {
+   "type": "circle",
+   "x": 318,
+   "y": 298,
+   "r": 3,
+   "w": 2
+  },
+  "filterTilt": {
+   "d": "M330 300 L306 344 M330 300 L312 350 M330 300 L322 352 M330 300 L328 352",
+   "w": 2
+  },
+  "strutOut": {
+   "d": "M318 300 L294 360",
+   "w": 2
+  },
+  "filterClot": {
+   "type": "area",
+   "d": "M308 318 L328 318 L334 362 L302 362 Z"
+  },
+  "clotAbove": {
+   "type": "area",
+   "d": "M310 236 L326 236 L328 300 L308 300 Z"
+  },
+  "spleenGone": {
+   "type": "area",
+   "d": "M444 64 C500 54 528 100 520 146 C512 176 474 178 456 160 C436 142 430 94 444 64 Z"
+  },
+  "hilumClips": {
+   "type": "staple",
+   "d": "M444 112 L454 126 M446 144 L458 152"
+  },
+  "accessory": {
+   "type": "circle",
+   "x": 470,
+   "y": 186,
+   "r": 7
+  },
+  "pseCath": {
+   "d": "M360 460 L356 386 L354 150 C390 132 420 126 446 118",
+   "w": 3
+  },
+  "pseInfarct": {
+   "type": "area",
+   "d": "M454 142 C474 166 512 166 520 146 C514 174 474 180 456 162 Z"
+  },
+  "l4": {
+   "type": "rect",
+   "x": 318,
+   "y": 14,
+   "w": 44,
+   "h": 30,
+   "rx": 5
+  },
+  "l5": {
+   "type": "rect",
+   "x": 316,
+   "y": 50,
+   "w": 48,
+   "h": 32,
+   "rx": 5
+  },
+  "wingL": {
+   "type": "area",
+   "d": "M164 120 C172 62 262 42 318 92 L328 222 C290 244 228 244 192 222 C170 202 158 164 164 120 Z"
+  },
+  "wingR": {
+   "type": "area",
+   "d": "M516 120 C508 62 418 42 362 92 L352 222 C390 244 452 244 488 222 C510 202 522 164 516 120 Z"
+  },
+  "sacrum": {
+   "type": "area",
+   "d": "M318 92 L362 92 C366 160 364 220 350 280 L340 300 L330 280 C316 220 314 160 318 92 Z"
+  },
+  "crestL": {
+   "d": "M168 108 C196 62 268 50 312 94",
+   "w": 4
+  },
+  "crestR": {
+   "d": "M512 108 C484 62 412 50 368 94",
+   "w": 4
+  },
+  "siL": {
+   "d": "M318 108 L326 236",
+   "w": 3
+  },
+  "siR": {
+   "d": "M362 108 L354 236",
+   "w": 3
+  },
+  "psisL": {
+   "type": "circle",
+   "x": 300,
+   "y": 122,
+   "r": 8
+  },
+  "psisR": {
+   "type": "circle",
+   "x": 380,
+   "y": 122,
+   "r": 8
+  },
+  "hipL": {
+   "type": "circle",
+   "x": 232,
+   "y": 300,
+   "r": 30
+  },
+  "hipR": {
+   "type": "circle",
+   "x": 448,
+   "y": 300,
+   "r": 30
+  },
+  "sciaticL": {
+   "d": "M296 252 C288 300 278 360 270 440",
+   "w": 4
+  },
+  "sciaticR": {
+   "d": "M384 252 C392 300 402 360 410 440",
+   "w": 4
+  },
+  "sgaL": {
+   "type": "circle",
+   "x": 300,
+   "y": 240,
+   "r": 5
+  },
+  "sgaR": {
+   "type": "circle",
+   "x": 380,
+   "y": 240,
+   "r": 5
+  },
+  "bmNeedle": {
+   "d": "M432 40 L386 116",
+   "w": 4
+  },
+  "bmCore": {
+   "d": "M386 116 L378 132",
+   "w": 6
+  },
+  "rpHematoma": {
+   "type": "area",
+   "d": "M380 132 C410 150 420 200 400 226 C384 236 370 210 368 180 C366 160 370 140 380 132 Z"
+  },
+  "bodyN": {
+   "d": "M318 96 C318 104 300 108 270 116 C236 126 222 150 216 200 L200 300 L186 360 M362 96 C362 104 380 108 410 116 C444 126 458 150 464 200 L480 300 L494 360 M262 230 L262 300 C262 340 270 380 280 452 M418 230 L418 300 C418 340 410 380 400 452 M282 452 L330 452 L340 360 L350 452 L398 452",
+   "w": 3
+  },
+  "headN": {
+   "type": "circle",
+   "x": 340,
+   "y": 54,
+   "r": 42,
+   "w": 3
+  },
+  "waldeyer": {
+   "type": "circle",
+   "x": 340,
+   "y": 70,
+   "r": 7
+  },
+  "cervR": {
+   "type": "circle",
+   "x": 318,
+   "y": 104,
+   "r": 7
+  },
+  "cervL": {
+   "type": "circle",
+   "x": 362,
+   "y": 104,
+   "r": 7
+  },
+  "supraR": {
+   "type": "circle",
+   "x": 296,
+   "y": 124,
+   "r": 7
+  },
+  "supraL": {
+   "type": "circle",
+   "x": 384,
+   "y": 124,
+   "r": 7
+  },
+  "axR": {
+   "type": "circle",
+   "x": 244,
+   "y": 170,
+   "r": 9
+  },
+  "axL": {
+   "type": "circle",
+   "x": 436,
+   "y": 170,
+   "r": 9
+  },
+  "epiR": {
+   "type": "circle",
+   "x": 210,
+   "y": 262,
+   "r": 6
+  },
+  "epiL": {
+   "type": "circle",
+   "x": 470,
+   "y": 262,
+   "r": 6
+  },
+  "medN": {
+   "type": "area",
+   "d": "M326 150 L354 150 L358 214 L322 214 Z"
+  },
+  "paraAo": {
+   "type": "area",
+   "d": "M330 262 L350 262 L350 330 L330 330 Z"
+  },
+  "mesN": {
+   "type": "circle",
+   "x": 376,
+   "y": 304,
+   "r": 11
+  },
+  "spleenN": {
+   "type": "area",
+   "d": "M392 230 C416 224 430 248 424 270 C418 288 398 288 392 272 C386 258 384 240 392 230 Z"
+  },
+  "iliacR": {
+   "type": "circle",
+   "x": 306,
+   "y": 366,
+   "r": 8
+  },
+  "iliacL": {
+   "type": "circle",
+   "x": 374,
+   "y": 366,
+   "r": 8
+  },
+  "ingR": {
+   "type": "circle",
+   "x": 290,
+   "y": 412,
+   "r": 9
+  },
+  "ingL": {
+   "type": "circle",
+   "x": 390,
+   "y": 412,
+   "r": 9
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "spleen",
+   "name": "Spleen"
+  },
+  {
+   "id": "ivc",
+   "name": "IVC filters"
+  },
+  {
+   "id": "marrow",
+   "name": "Marrow"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-habdo",
+   "name": "Spleen, splenic vessels and IVC",
+   "category": "reference",
+   "title": "Spleen, splenic vessels and IVC",
+   "desc": "Frontal schematic of the liver, stomach, spleen, splenic artery and vein, pancreatic tail, portal vein, kidneys, renal veins, IVC and iliac veins.",
+   "caption": "The spleen lies in the left upper quadrant under ribs 9–11, against the stomach, left kidney, colon and the tail of the pancreas, which reaches the splenic hilum. The splenic artery runs along the upper pancreas from the celiac trunk; the splenic vein runs behind the pancreas to join the superior mesenteric vein as the portal vein. The renal veins enter the IVC at about L1–L2; the iliac veins join at about L5.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Ultrasound or CT for spleen size; CT venography for IVC anatomy",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for splenic procedures and IVC filters.",
+   "implications": {
+    "access": [
+     "The left renal vein is the usual landmark for infrarenal IVC filter placement"
+    ],
+    "imaging": [
+     "Splenomegaly on exam: the tip becomes palpable below the left costal margin and moves down with inspiration"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Left upper quadrant pain with referred left shoulder pain (Kehr sign) after trauma or in infectious mononucleosis: splenic rupture"
+    ]
+   }
+  },
+  {
+   "id": "normal-pelvis",
+   "name": "Posterior pelvis (marrow biopsy landmarks)",
+   "category": "reference",
+   "title": "Posterior pelvis (marrow biopsy landmarks)",
+   "desc": "Posterior view of the lumbar spine, sacrum, iliac wings with iliac crests, posterior superior iliac spines, sacroiliac joints, hips, superior gluteal arteries and sciatic nerves.",
+   "caption": "The posterior superior iliac spine (PSIS) is felt under the skin dimples above the buttocks, at the medial end of the iliac crest. It has thick marrow-rich bone and is away from major vessels and nerves, which run lower through the greater sciatic notch (superior gluteal artery, sciatic nerve). This is why bone marrow aspiration and biopsy are usually done at the PSIS.",
+   "frame": "pelvis",
+   "ref": "normal-pelvis",
+   "svgLayers": [
+    {
+     "base": "l4",
+     "kind": "organ"
+    },
+    {
+     "base": "l5",
+     "kind": "organ"
+    },
+    {
+     "base": "wingL",
+     "kind": "organ"
+    },
+    {
+     "base": "wingR",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "crestL",
+     "kind": "wall"
+    },
+    {
+     "base": "crestR",
+     "kind": "wall"
+    },
+    {
+     "base": "siL",
+     "kind": "wall"
+    },
+    {
+     "base": "siR",
+     "kind": "wall"
+    },
+    {
+     "base": "hipL",
+     "kind": "organ"
+    },
+    {
+     "base": "hipR",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticL",
+     "kind": "bile"
+    },
+    {
+     "base": "sciaticR",
+     "kind": "bile"
+    },
+    {
+     "base": "sgaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sgaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "psisL",
+     "kind": "collection"
+    },
+    {
+     "base": "psisR",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Iliac crest",
+     "x": 230,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "crestL"
+    },
+    {
+     "text": "Left PSIS",
+     "x": 300,
+     "y": 122,
+     "tx": 124,
+     "ty": 126,
+     "side": "L",
+     "target": "psisL"
+    },
+    {
+     "text": "Left SI joint",
+     "x": 322,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "siL"
+    },
+    {
+     "text": "Sup. gluteal artery",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "sgaL"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 284,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "sciaticL"
+    },
+    {
+     "text": "Left hip",
+     "x": 232,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "hipL"
+    },
+    {
+     "text": "L5 vertebra",
+     "x": 340,
+     "y": 66,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "l5"
+    },
+    {
+     "text": "Right PSIS",
+     "x": 380,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "psisR"
+    },
+    {
+     "text": "Sacrum",
+     "x": 340,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "sacrum"
+    },
+    {
+     "text": "Right hip",
+     "x": 448,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "hipR"
+    },
+    {
+     "text": "Right iliac wing",
+     "x": 460,
+     "y": 170,
+     "tx": 552,
+     "ty": 174,
+     "side": "R",
+     "target": "wingR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "—",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for bone marrow sampling.",
+   "implications": {
+    "access": [
+     "Patient lies prone or lateral decubitus; palpate the PSIS before marking"
+    ],
+    "imaging": [
+     "CT guidance for obese patients or when landmarks cannot be felt"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Severe buttock pain or leg weakness after a procedure in this region: hematoma or nerve injury"
+    ]
+   }
+  },
+  {
+   "id": "node-regions",
+   "name": "Lymph node regions",
+   "category": "reference",
+   "title": "Lymph node regions",
+   "desc": "Frontal body outline showing palpable and deep lymph node regions: Waldeyer ring, cervical, supraclavicular, axillary, epitrochlear, mediastinal and hilar, para-aortic, mesenteric, iliac and inguinal, with the spleen.",
+   "caption": "Lymphoma staging counts involved regions above and below the diaphragm. The spleen counts as lymphatic tissue. Left supraclavicular (Virchow) nodes drain the thoracic duct and suggest abdominal malignancy; right supraclavicular nodes drain the mediastinum and lungs. Epitrochlear nodes are rarely enlarged and suggest lymphoma, sarcoidosis or infection of the hand.",
+   "frame": "nodes",
+   "ref": "node-regions",
+   "svgLayers": [
+    {
+     "base": "bodyN",
+     "kind": "wall"
+    },
+    {
+     "base": "headN",
+     "kind": "wall"
+    },
+    {
+     "base": "spleenN",
+     "kind": "organ"
+    },
+    {
+     "base": "waldeyer",
+     "kind": "collection"
+    },
+    {
+     "base": "cervR",
+     "kind": "collection"
+    },
+    {
+     "base": "cervL",
+     "kind": "collection"
+    },
+    {
+     "base": "supraR",
+     "kind": "collection"
+    },
+    {
+     "base": "supraL",
+     "kind": "collection"
+    },
+    {
+     "base": "axR",
+     "kind": "collection"
+    },
+    {
+     "base": "axL",
+     "kind": "collection"
+    },
+    {
+     "base": "epiR",
+     "kind": "collection"
+    },
+    {
+     "base": "epiL",
+     "kind": "collection"
+    },
+    {
+     "base": "medN",
+     "kind": "collection"
+    },
+    {
+     "base": "paraAo",
+     "kind": "collection"
+    },
+    {
+     "base": "mesN",
+     "kind": "collection"
+    },
+    {
+     "base": "iliacR",
+     "kind": "collection"
+    },
+    {
+     "base": "iliacL",
+     "kind": "collection"
+    },
+    {
+     "base": "ingR",
+     "kind": "collection"
+    },
+    {
+     "base": "ingL",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Waldeyer ring",
+     "x": 340,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "waldeyer"
+    },
+    {
+     "text": "Cervical",
+     "x": 318,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "cervR"
+    },
+    {
+     "text": "R supraclavicular",
+     "x": 296,
+     "y": 124,
+     "tx": 124,
+     "ty": 128,
+     "side": "L",
+     "target": "supraR"
+    },
+    {
+     "text": "Axillary",
+     "x": 244,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "axR"
+    },
+    {
+     "text": "Mediastinal / hilar",
+     "x": 330,
+     "y": 182,
+     "tx": 124,
+     "ty": 193,
+     "side": "L",
+     "target": "medN"
+    },
+    {
+     "text": "Epitrochlear",
+     "x": 210,
+     "y": 262,
+     "tx": 124,
+     "ty": 266,
+     "side": "L",
+     "target": "epiR"
+    },
+    {
+     "text": "Iliac",
+     "x": 306,
+     "y": 366,
+     "tx": 124,
+     "ty": 370,
+     "side": "L",
+     "target": "iliacR"
+    },
+    {
+     "text": "Inguinal",
+     "x": 290,
+     "y": 412,
+     "tx": 124,
+     "ty": 416,
+     "side": "L",
+     "target": "ingR"
+    },
+    {
+     "text": "L supraclavicular",
+     "x": 384,
+     "y": 124,
+     "tx": 552,
+     "ty": 128,
+     "side": "R",
+     "target": "supraL"
+    },
+    {
+     "text": "Spleen",
+     "x": 408,
+     "y": 254,
+     "tx": 552,
+     "ty": 258,
+     "side": "R",
+     "target": "spleenN"
+    },
+    {
+     "text": "Para-aortic",
+     "x": 344,
+     "y": 296,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "paraAo"
+    },
+    {
+     "text": "Mesenteric",
+     "x": 376,
+     "y": 304,
+     "tx": 552,
+     "ty": 319,
+     "side": "R",
+     "target": "mesN"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 420,
+     "y": 140,
+     "zone": "supraL",
+     "title": "Virchow node",
+     "text": "Left supraclavicular: abdominal or pelvic malignancy via the thoracic duct."
+    }
+   ],
+   "table": {
+    "access": "Excisional or core biopsy preferred over FNA for suspected lymphoma",
+    "imaging": "PET-CT for staging in most lymphomas",
+    "follow": "—"
+   },
+   "indication": "Reference for lymphadenopathy and lymphoma staging.",
+   "implications": {
+    "access": [
+     "For suspected lymphoma, obtain enough tissue (excisional or core) for architecture and molecular testing"
+    ],
+    "imaging": [
+     "PET-CT stages FDG-avid lymphomas and assesses response"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hard, fixed, enlarging or supraclavicular nodes, or nodes with B symptoms (fever, night sweats, weight loss): biopsy"
+    ]
+   }
+  },
+  {
+   "id": "splenomegaly",
+   "name": "Splenomegaly and hypersplenism",
+   "category": "spleen",
+   "title": "Splenomegaly and hypersplenism",
+   "desc": "An enlarged spleen extends down and across the abdomen toward the right iliac fossa.",
+   "caption": "An enlarged spleen grows down and medially toward the umbilicus and right iliac fossa. Causes: portal hypertension (congestion), hemolysis (work hypertrophy), infection, infiltration (myeloproliferative neoplasms, lymphoma, storage disease). Hypersplenism sequesters platelets first, then white cells and red cells.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "spleenBig",
+     "kind": "organ"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 218,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "Enlarged spleen",
+     "x": 490,
+     "y": 180,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "spleenBig"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 480,
+     "y": 260,
+     "zone": "spleenBig",
+     "title": "Sequestration",
+     "text": "Thrombocytopenia (a third of platelets normally pool in the spleen, more with splenomegaly)."
+    },
+    {
+     "t": "c",
+     "x": 520,
+     "y": 120,
+     "zone": "spleenBig",
+     "title": "Rupture and infarction",
+     "text": "Avoid contact sports with an enlarged spleen (e.g. infectious mononucleosis)."
+    }
+   ],
+   "table": {
+    "access": "Platelet transfusions increment poorly in hypersplenism",
+    "imaging": "Ultrasound measures length; CT shows infiltration",
+    "follow": "Treat the cause"
+   },
+   "indication": "Teaching view: causes and effects of splenic enlargement.",
+   "implications": {
+    "access": [
+     "Avoid left upper quadrant procedures without imaging when the spleen is large"
+    ],
+    "imaging": [
+     "Massive splenomegaly: CML, myelofibrosis, lymphoma, visceral leishmaniasis, malaria, Gaucher disease"
+    ],
+    "complications": [
+     {
+      "text": "Cytopenias from sequestration",
+      "timing": "any time"
+     },
+     {
+      "text": "Splenic infarction (left upper quadrant pain)",
+      "timing": "any time"
+     },
+     {
+      "text": "Rupture",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Sudden left upper quadrant pain with hypotension: rupture"
+    ]
+   }
+  },
+  {
+   "id": "splenectomy",
+   "name": "Splenectomy",
+   "category": "spleen",
+   "title": "Splenectomy",
+   "desc": "The spleen is removed (usually laparoscopically) with the splenic artery and vein divided at the hilum; an accessory spleen is also sought.",
+   "caption": "Splenectomy is done for trauma, refractory immune cytopenias, hereditary spherocytosis, splenic tumors and hypersplenism. The pancreatic tail lies at the hilum and can be injured. Accessory spleens (splenules) are common and, if missed, can cause relapse of ITP. Afterwards, the lifelong risk is overwhelming infection with encapsulated organisms.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "spleenGone",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "hilumClips",
+     "kind": "staple"
+    },
+    {
+     "base": "accessory",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 181,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "Spleen removed",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleenGone"
+    },
+    {
+     "text": "Hilar clips",
+     "x": 448,
+     "y": 130,
+     "tx": 552,
+     "ty": 162,
+     "side": "R",
+     "target": "hilumClips"
+    },
+    {
+     "text": "Accessory spleen",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "accessory"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 520,
+     "y": 200,
+     "zone": "accessory",
+     "title": "Missed accessory spleen",
+     "text": "Persistent splenic function: Howell–Jolly bodies absent, ITP relapse."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 220,
+     "zone": "pancreasH",
+     "title": "Pancreatic tail injury",
+     "text": "Leak or fistula: left upper quadrant collection, high drain amylase."
+    },
+    {
+     "t": "p",
+     "x": 540,
+     "y": 80,
+     "zone": "spleenGone",
+     "title": "Asplenia",
+     "text": "Thrombocytosis after surgery; Howell–Jolly bodies; lifelong infection risk."
+    }
+   ],
+   "table": {
+    "access": "Vaccinate (ideally ≥ 2 weeks before elective surgery): pneumococcal, meningococcal, Hib; standby antibiotics",
+    "imaging": "Howell–Jolly bodies on the smear confirm asplenia",
+    "follow": "Lifelong infection education; vaccine boosters per CDC guidance"
+   },
+   "indication": "Trauma, refractory ITP or AIHA, hereditary spherocytosis, splenic tumors, hypersplenism.",
+   "implications": {
+    "access": [
+     "Follow current CDC/ACIP asplenia vaccine schedules; give an emergency antibiotic supply and education"
+    ],
+    "imaging": [
+     "Look for residual or accessory splenic tissue if cytopenia relapses"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, pancreatic leak, subphrenic abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Reactive thrombocytosis, portal/splenic vein thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Overwhelming post-splenectomy infection (pneumococcus, meningococcus, Hib, Capnocytophaga after dog bites)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Severe malaria and babesiosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever in an asplenic patient: an emergency; blood cultures and immediate antibiotics (sepsis can progress within hours)"
+    ],
+    "tellConsultant": [
+     "Date and indication, vaccination record"
+    ]
+   }
+  },
+  {
+   "id": "pse",
+   "name": "Partial splenic embolization",
+   "category": "spleen",
+   "title": "Partial splenic embolization",
+   "desc": "A catheter from the femoral artery reaches the splenic artery, and particles infarct part of the splenic parenchyma (usually the lower pole) to reduce sequestration.",
+   "caption": "An alternative to splenectomy in hypersplenism (often cirrhosis) or before splenectomy in massive splenomegaly. Infarcting part of the spleen raises platelet counts while preserving immune function. Post-embolization syndrome (pain, fever, ileus) is common; abscess and rupture are uncommon.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "pseCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "pseInfarct",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 446,
+     "y": 118,
+     "name": "Catheter tip in splenic artery",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 208,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 189,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "Embolized pole",
+     "x": 490,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "pseInfarct"
+    },
+    {
+     "text": "Catheter",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "pseCath"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 540,
+     "y": 160,
+     "zone": "pseInfarct",
+     "title": "Platelets rise",
+     "text": "Less sequestration within days."
+    },
+    {
+     "t": "c",
+     "x": 530,
+     "y": 210,
+     "zone": "pseInfarct",
+     "title": "Post-embolization syndrome",
+     "text": "Pain, fever, nausea for days; abscess is uncommon."
+    }
+   ],
+   "table": {
+    "access": "Femoral arterial access; prophylactic antibiotics per protocol",
+    "imaging": "Wedge-shaped infarct on CT",
+    "follow": "Platelet count; imaging if fever persists"
+   },
+   "indication": "Hypersplenism with thrombocytopenia (cirrhosis), bleeding from splenic trauma.",
+   "implications": {
+    "access": [
+     "Groin puncture site checks as for any angiography"
+    ],
+    "imaging": [
+     "Expected: wedge-shaped non-enhancing area; gas within it may be normal early but raises abscess concern later"
+    ],
+    "complications": [
+     {
+      "text": "Post-embolization syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Splenic abscess",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Portal or splenic vein thrombosis",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Persistent fever and pain beyond the first week: abscess"
+    ]
+   }
+  },
+  {
+   "id": "ivc-filter",
+   "name": "Infrarenal IVC filter",
+   "category": "ivc",
+   "title": "Infrarenal IVC filter",
+   "desc": "A conical retrievable filter sits in the infrarenal IVC with its apex just below the renal veins and its legs anchored in the cava wall.",
+   "caption": "Filters trap emboli from the leg and pelvic veins. They are mainly for patients with acute proximal DVT or PE who cannot be anticoagulated. They do not treat the clot and increase later DVT risk; retrievable filters should be removed once anticoagulation is possible (SIR 2020). The apex has a hook for snare retrieval from the jugular approach.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "filter",
+     "kind": "device"
+    },
+    {
+     "base": "filterHook",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 298,
+     "name": "Filter apex and retrieval hook",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "IVC filter",
+     "x": 318,
+     "y": 330,
+     "tx": 124,
+     "ty": 339,
+     "side": "L",
+     "target": "filter"
+    },
+    {
+     "text": "Retrieval hook",
+     "x": 318,
+     "y": 298,
+     "tx": 124,
+     "ty": 320,
+     "side": "L",
+     "target": "filterHook"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ivcH"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 270,
+     "y": 330,
+     "zone": "filter",
+     "title": "Traps emboli",
+     "text": "Prevents large emboli reaching the lungs; does not stop clot formation."
+    },
+    {
+     "t": "c",
+     "x": 370,
+     "y": 340,
+     "zone": "filter",
+     "title": "Long-term risks",
+     "text": "Recurrent DVT, filter thrombosis, strut perforation, migration, fracture."
+    }
+   ],
+   "table": {
+    "access": "Start anticoagulation as soon as the contraindication resolves",
+    "imaging": "Filter below the renal veins on CT or X-ray",
+    "follow": "Plan retrieval: track every filter"
+   },
+   "indication": "Acute VTE with a contraindication to anticoagulation.",
+   "implications": {
+    "access": [
+     "A filter is not a substitute for anticoagulation; restart anticoagulation when safe"
+    ],
+    "imaging": [
+     "Filter apex should point toward the heart, centered in the cava; tilt or strut penetration on CT"
+    ],
+    "complications": [
+     {
+      "text": "Access-site thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent DVT",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Filter thrombosis / IVC occlusion",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Strut perforation, fracture, migration",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Failed retrieval (tilt, embedding)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New bilateral leg swelling with a filter in place: IVC thrombosis"
+    ],
+    "tellConsultant": [
+     "Filter type, date placed, retrieval plan"
+    ]
+   },
+   "links": [
+    {
+     "spec": "devices",
+     "page": "anatomy",
+     "id": "anat-femoral",
+     "label": "Femoral lines (devices)"
+    }
+   ]
+  },
+  {
+   "id": "ivc-filter-comp",
+   "name": "IVC filter complications",
+   "category": "ivc",
+   "title": "IVC filter complications",
+   "desc": "A tilted filter with one strut penetrating the cava wall and thrombus filling the filter cone.",
+   "caption": "Filters left in place accumulate problems: thrombus within the filter, which can extend up to the renal veins or occlude the cava; tilt, which makes retrieval hard; and strut penetration into adjacent structures (aorta, duodenum, vertebra), usually asymptomatic but occasionally painful or bleeding.",
+   "frame": "habdo",
+   "ref": "ivc-filter",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "filterClot",
+     "kind": "collection"
+    },
+    {
+     "base": "filterTilt",
+     "kind": "device"
+    },
+    {
+     "base": "strutOut",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "Thrombus in filter",
+     "x": 318,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "filterClot"
+    },
+    {
+     "text": "Tilted filter",
+     "x": 330,
+     "y": 300,
+     "tx": 124,
+     "ty": 320,
+     "side": "L",
+     "target": "filterTilt"
+    },
+    {
+     "text": "Strut through wall",
+     "x": 296,
+     "y": 358,
+     "tx": 124,
+     "ty": 363,
+     "side": "L",
+     "target": "strutOut"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ivcH"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 360,
+     "zone": "filterClot",
+     "title": "Caval thrombosis",
+     "text": "Bilateral leg swelling; may extend to renal veins (AKI)."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 320,
+     "zone": "strutOut",
+     "title": "Penetration",
+     "text": "Into duodenum, aorta or vertebra; usually silent on CT."
+    }
+   ],
+   "table": {
+    "access": "Anticoagulate if able; specialist retrieval",
+    "imaging": "Tilt > 15° or strut penetration on CT",
+    "follow": "Advanced retrieval at experienced centers"
+   },
+   "indication": "Teaching view: complications of retained filters.",
+   "implications": {
+    "access": [
+     "Ask whether the filter is still needed at every encounter"
+    ],
+    "imaging": [
+     "CT venography for suspected filter thrombosis or penetration"
+    ],
+    "complications": [
+     {
+      "text": "IVC thrombosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Strut penetration",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Filter fracture and embolization",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Flank pain with hematuria or new AKI: thrombus extending into renal veins"
+    ]
+   }
+  },
+  {
+   "id": "bm-biopsy",
+   "name": "Bone marrow aspiration and trephine biopsy",
+   "category": "marrow",
+   "title": "Bone marrow aspiration and trephine biopsy",
+   "desc": "A biopsy needle enters the right posterior superior iliac spine and is directed toward the anterior superior iliac spine within the iliac bone.",
+   "caption": "After local anesthetic to the periosteum, the aspirate (liquid marrow for smears, flow cytometry, cytogenetics, molecular tests) and the trephine core (architecture, cellularity, fibrosis, infiltration) are taken through the same skin site. A \"dry tap\" suggests fibrosis or packed marrow. The sternum is used only for aspiration, never for trephine biopsy.",
+   "frame": "pelvis",
+   "ref": "normal-pelvis",
+   "svgLayers": [
+    {
+     "base": "l4",
+     "kind": "organ"
+    },
+    {
+     "base": "l5",
+     "kind": "organ"
+    },
+    {
+     "base": "wingL",
+     "kind": "organ"
+    },
+    {
+     "base": "wingR",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "crestL",
+     "kind": "wall"
+    },
+    {
+     "base": "crestR",
+     "kind": "wall"
+    },
+    {
+     "base": "siL",
+     "kind": "wall"
+    },
+    {
+     "base": "siR",
+     "kind": "wall"
+    },
+    {
+     "base": "hipL",
+     "kind": "organ"
+    },
+    {
+     "base": "hipR",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticL",
+     "kind": "bile"
+    },
+    {
+     "base": "sciaticR",
+     "kind": "bile"
+    },
+    {
+     "base": "sgaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sgaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "psisL",
+     "kind": "collection"
+    },
+    {
+     "base": "psisR",
+     "kind": "collection"
+    },
+    {
+     "base": "bmNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "bmCore",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 386,
+     "y": 116,
+     "name": "Entry at PSIS",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Iliac crest",
+     "x": 230,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "crestL"
+    },
+    {
+     "text": "Left PSIS",
+     "x": 300,
+     "y": 122,
+     "tx": 124,
+     "ty": 126,
+     "side": "L",
+     "target": "psisL"
+    },
+    {
+     "text": "Left SI joint",
+     "x": 322,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "siL"
+    },
+    {
+     "text": "Sup. gluteal artery",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "sgaL"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 284,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "sciaticL"
+    },
+    {
+     "text": "Left hip",
+     "x": 232,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "hipL"
+    },
+    {
+     "text": "L5 vertebra",
+     "x": 340,
+     "y": 66,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "l5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 340,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "sacrum"
+    },
+    {
+     "text": "Right hip",
+     "x": 448,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "hipR"
+    },
+    {
+     "text": "Right iliac wing",
+     "x": 460,
+     "y": 170,
+     "tx": 552,
+     "ty": 174,
+     "side": "R",
+     "target": "wingR"
+    },
+    {
+     "text": "Biopsy needle",
+     "x": 420,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "bmNeedle"
+    },
+    {
+     "text": "Entry at right PSIS",
+     "x": 380,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "psisR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 420,
+     "y": 200,
+     "zone": "rpHematoma",
+     "title": "Bleeding",
+     "text": "Usually minor; retroperitoneal hematoma is rare (thrombocytopenia, anticoagulation, needle through the inner table)."
+    },
+    {
+     "t": "c",
+     "x": 280,
+     "y": 260,
+     "zone": "sgaL",
+     "title": "Vessel and nerve injury",
+     "text": "Rare when the PSIS is used; risk rises with low, lateral punctures."
+    }
+   ],
+   "table": {
+    "access": "Check platelets and anticoagulants; most can proceed with thrombocytopenia with local pressure",
+    "imaging": "Not routinely imaged",
+    "follow": "Pressure dressing; check the site"
+   },
+   "indication": "Unexplained cytopenias, suspected leukemia, lymphoma or myeloma staging, fever of unknown origin with cytopenias, storage diseases.",
+   "implications": {
+    "access": [
+     "Severe thrombocytopenia is usually not a contraindication with adequate pressure; follow local policy for anticoagulants and platelet thresholds"
+    ],
+    "imaging": [
+     "CT if hip or buttock pain and a falling hemoglobin after the procedure"
+    ],
+    "complications": [
+     {
+      "text": "Local pain, bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retroperitoneal hematoma (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection (rare)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension, falling hemoglobin and back or groin pain after biopsy: retroperitoneal bleeding"
+    ],
+    "tellConsultant": [
+     "Which tests were sent from the aspirate and whether the core was adequate"
+    ]
+   }
+  }
+ ]
+}

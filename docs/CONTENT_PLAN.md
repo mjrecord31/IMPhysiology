@@ -167,7 +167,9 @@ Sources (planned): *Williams Textbook of Endocrinology*; Endocrine Society guide
 
 ---
 
-## 6. Hematology & oncology (Phase 6)
+## 6. Hematology & oncology (Phase 6: built)
+
+**As built:** 8 sections + intro, must-know, sources. Complement is authored here (`heme-complement`) and will be linked from ID rather than duplicated. Reticulocyte production index calculator inline in `heme-hemolysis` (no clinical scoring calculators). Anatomy: 9 views on three frames (upper abdomen/IVC, posterior pelvis, lymph node regions): splenomegaly, splenectomy, partial splenic embolization, IVC filter and its complications, bone marrow biopsy, node regions. Central lines, PICCs and ports live on the devices page and are linked, not duplicated.
 
 ### Physiology
 | id | Section | Figures | Overlays |

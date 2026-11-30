@@ -9,7 +9,7 @@ export const xm = (x, y, r = 10) => `<line x1="${x - r}" y1="${y - r}" x2="${x +
 /** Bottom summary box for an overlay (two lines). */
 export const sumBox = (k, y, l1, l2, w = 640) => g({ 'data-ov': k }, `<rect x="30" y="${y}" width="${w - 60}" height="46" rx="8" class="ovfill"/>` + text(w / 2, y + 19, l1, 'sl acid') + text(w / 2, y + 36, l2, 'ss'));
 /** Bottom step box (hidden while any overlay is shown). */
-export const stepBox = (s, ovk, y, l1, l2, w = 640) => g({ 'data-only': s, 'data-ovhide': ovk }, `<rect x="30" y="${y}" width="${w - 60}" height="46" rx="8" class="box"/>` + text(w / 2, y + 19, l1, 'sl') + text(w / 2, y + 36, l2, 'ss'));
+export const stepBox = (s, ovk, y, l1, l2, w = 640) => g({ 'data-s': s, 'data-only': s, 'data-ovhide': ovk }, `<rect x="30" y="${y}" width="${w - 60}" height="46" rx="8" class="box"/>` + text(w / 2, y + 19, l1, 'sl') + text(w / 2, y + 36, l2, 'ss'));
 
 // ======================= 1. GFR, autoregulation, TGF, RAAS =======================
 function gfrFig() {
