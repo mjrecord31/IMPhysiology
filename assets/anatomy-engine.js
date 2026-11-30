@@ -47,7 +47,7 @@
     '<button type="button" role="switch" aria-checked="false" id="anat-tog-c" class="anat-switch sw-c"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-icon" aria-hidden="true">1</span>'+esc(EL.c.switch)+'</button>\n</div>\n'+
     '<p class="anat-modehint" id="anat-modehint" aria-live="polite"></p>\n'+
     '<div class="anat-stage" id="anat-stage">\n'+fig('-ref')+fig('')+
-    '<div class="anat-legend" role="group" aria-label="Diagram legend"><h4>Legend</h4><ul>'+legendItems+'</ul>'+(DATA.legendHint?'<p class="anat-hint">'+DATA.legendHint+'</p>':'')+'</div>\n</div>';
+    '<div class="anat-legend" role="group" aria-label="Diagram legend"><h4>Legend</h4><ul>'+legendItems+'</ul>'+(DATA.legendHint?'<p class="anat-hint">'+DATA.legendHint+'</p>':'')+'<p class="anat-hint"><b>Test yourself:</b> click or tap a label to hide it, and click the grey bar to show it again. Use Hide labels / Show labels above the diagram for all of them.</p>'+'</div>\n</div>';
 
   // ---------- engine (reference ANAT JS) ----------
   const byId=Object.fromEntries(DATA.views.map(v=>[v.id,v]));
@@ -131,14 +131,28 @@
     el('title',{},m).textContent=e.title+': '+e.text;
   }
   function highlight(c,target,on){c.gL.querySelectorAll('.anat-layer').forEach(g=>g.classList.toggle('hl',on&&g.dataset.id===target));}
+  // labels: hover highlights the structure; click / Enter hides the label (flashcard) and shows it again
+  const HIDDEN={};const hset=id=>HIDDEN[id]||(HIDDEN[id]=new Set());
+  function setHidden(c,g,text,hid){g.classList.toggle('lbl-hid',hid);if(hid)hset(c.view).add(text);else hset(c.view).delete(text);
+    g.setAttribute('aria-label',(hid?'Show label: ':'Hide label: ')+text);g.setAttribute('aria-pressed',String(hid));document.dispatchEvent(new CustomEvent('atlas-labels'));}
   function drawLabel(c,lb,same){
-    const g=el('g',{class:'anat-label'+(same?' same':''),'data-target':lb.target||''},c.gT);
+    const g=el('g',{class:'anat-label'+(same?' same':''),'data-target':lb.target||'',tabindex:'0',role:'button'},c.gT);
     const R=lb.side==='R';const sx=R?lb.tx-4:lb.tx+4;
     el('line',{class:'anat-leader',x1:sx,y1:lb.ty-4,x2:lb.x,y2:lb.y},g);
     const t=el('text',{x:lb.tx,y:lb.ty,'text-anchor':R?'start':'end'},g);t.textContent=lb.text;
-    if(lb.target){g.addEventListener('mouseenter',()=>highlight(c,lb.target,true));g.addEventListener('mouseleave',()=>highlight(c,lb.target,false));
-      g.addEventListener('click',()=>{const on=!g.classList.contains('on');c.gT.querySelectorAll('.anat-label').forEach(x=>x.classList.remove('on'));g.classList.toggle('on',on);highlight(c,lb.target,on);});}
+    const hid=hset(c.view).has(lb.text);g.classList.toggle('lbl-hid',hid);g.setAttribute('aria-pressed',String(hid));g.setAttribute('aria-label',(hid?'Show label: ':'Hide label: ')+lb.text);
+    if(lb.target){g.addEventListener('mouseenter',()=>highlight(c,lb.target,true));g.addEventListener('mouseleave',()=>highlight(c,lb.target,false));}
+    const toggle=()=>{const h=!g.classList.contains('lbl-hid');setHidden(c,g,lb.text,h);
+      if(lb.target){highlight(c,lb.target,true);clearTimeout(g._t);g._t=setTimeout(()=>highlight(c,lb.target,false),700);}};
+    g.addEventListener('click',toggle);
+    g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
   }
+  function visibleCtx(){return [MAIN,REF].filter(c=>c.svg&&c.view&&c.svg.getBoundingClientRect().width>0);}
+  const labelsAPI={
+    hideAll(){visibleCtx().forEach(c=>c.gT.querySelectorAll('.anat-label').forEach(g=>setHidden(c,g,g.querySelector('text').textContent,true)));},
+    showAll(){visibleCtx().forEach(c=>{c.gT.querySelectorAll('.anat-label').forEach(g=>setHidden(c,g,g.querySelector('text').textContent,false));hset(c.view).clear();});},
+    count(){return visibleCtx().reduce((n,c)=>n+c.gT.querySelectorAll('.anat-label.lbl-hid').length,0);}
+  };
   function drawNotes(c,v){
     c.notesEl.innerHTML='';(v.notes||[]).forEach(n=>{
       const h=document.createElement('h4');h.textContent=n.title;c.notesEl.appendChild(h);
@@ -187,6 +201,7 @@
     v.anastomoses.forEach(a=>{const ci=el('circle',{cx:a.x,cy:a.y,r:6,fill:C.anast,style:'stroke:var(--paper)','stroke-width':1.5},c.gA);el('title',{},ci).textContent=a.name;});
     (v.texts||[]).forEach(tx=>{const t=el('text',{x:tx.x,y:tx.y,'text-anchor':tx.anchor||'middle',class:'anat-ptext'},c.gT);t.textContent=tx.text;});
     const layerSame=Object.fromEntries(v.svgLayers.map(l=>[l.base,isSame(l)]));
+    c.view=v.id;
     v.labels.forEach(lb=>drawLabel(c,lb,lb.target&&layerSame[lb.target]));
     ['p','c'].forEach(t=>{if(state[t])(v.effects||[]).filter(e=>e.t===t).forEach((e,i)=>drawMarker(e,i+1,c.gM));});
     c.tEl.textContent=v.title;c.dEl.textContent=v.desc+(v.indication?' Indications: '+v.indication:'')+(state.p||state.c?' Annotations: '+(v.effects||[]).filter(e=>state[e.t]).map(e=>e.title).join('; ')+'.':'');
@@ -267,5 +282,5 @@
   window.addEventListener('hashchange',fromHash);
   document.addEventListener('click',e=>{const l=e.target.closest&&e.target.closest('a[href^="#anat-"]');if(!l||l.closest('.anat-table'))return;const id=decodeURIComponent(l.getAttribute('href').slice(6));if(byId[id])select(id,false);},true);
   select(DATA.views[0].id,false);fromHash();
-  window.AtlasAnatomy={select,data:DATA};
+  window.AtlasAnatomy={select,data:DATA,labels:labelsAPI};
 })();

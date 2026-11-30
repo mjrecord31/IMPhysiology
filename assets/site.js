@@ -429,15 +429,15 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
 (function(){
   function initZoom(){
     const targets=[];
-    document.querySelectorAll('.pfig').forEach(f=>{const w=f.querySelector('.pfig-svgwrap');if(w)targets.push({box:f,before:w,wraps:[w]});});
-    const st=document.getElementById('anat-stage');if(st)targets.push({box:st,before:st.firstElementChild,wraps:[...st.querySelectorAll('.anat-scroll')]});
+    document.querySelectorAll('.pfig').forEach(f=>{const w=f.querySelector('.pfig-svgwrap');if(w)targets.push({box:f,before:w,wraps:[w],kind:'pfig'});});
+    const st=document.getElementById('anat-stage');if(st)targets.push({box:st,before:st.firstElementChild,wraps:[...st.querySelectorAll('.anat-scroll')],kind:'anat'});
     document.querySelectorAll('.xr-case').forEach(c=>{const w=c.querySelector('.xr');if(w)targets.push({box:c,before:w,wraps:[w]});});
     targets.forEach(setup);
   }
   function setup(t){
     if(t.box.dataset.zoom)return;t.box.dataset.zoom='1';
     const bar=document.createElement('div');bar.className='zbar';bar.setAttribute('role','group');bar.setAttribute('aria-label','Figure size');
-    bar.innerHTML='<span class="zlab">Size</span><button type="button" data-z="out" aria-label="Make figure smaller">−</button><span class="zpct" aria-live="polite">100%</span><button type="button" data-z="in" aria-label="Make figure bigger">+</button><button type="button" data-z="fit">Fit to screen</button><button type="button" data-z="full" aria-pressed="false">⛶ Full screen</button>';
+    bar.innerHTML='<span class="zlab">Size</span><button type="button" data-z="out" aria-label="Make figure smaller">−</button><span class="zpct" aria-live="polite">100%</span><button type="button" data-z="in" aria-label="Make figure bigger">+</button><button type="button" data-z="fit">Fit to screen</button><button type="button" data-z="full" aria-pressed="false">⛶ Full screen</button>'+(t.kind?'<span class="zsep" aria-hidden="true"></span><span class="zlab">Labels</span><button type="button" data-z="lhide" title="Hide every label to test yourself">Hide labels</button><button type="button" data-z="lshow" title="Show every hidden label again">Show labels</button>':'');
     t.before.parentNode.insertBefore(bar,t.before);
     let z=null;const pct=bar.querySelector('.zpct'),fullBtn=bar.querySelector('[data-z="full"]');
     const svgs=()=>t.wraps.flatMap(w=>[...w.querySelectorAll('svg')]).filter(s=>s.viewBox&&s.viewBox.baseVal&&s.viewBox.baseVal.width&&s.getBoundingClientRect().width>0);
@@ -457,7 +457,19 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       if(k==='in')apply((z===null?current():z)+0.25);
       else if(k==='out')apply((z===null?current():z)-0.25);
       else if(k==='fit')apply(fitZ());
-      else if(k==='full')toggleFull();});
+      else if(k==='full')toggleFull();
+      else if(k==='lhide')labels.hideAll();
+      else if(k==='lshow')labels.showAll();
+      updLab();});
+    // ---- click-to-hide labels ----
+    const ptexts=()=>t.kind==='pfig'?[...t.box.querySelectorAll('.pfig-svgwrap svg text')].filter(x=>!x.closest('.hot')):[];
+    const labels=t.kind==='anat'?{hideAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.hideAll(),showAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.showAll(),count:()=>window.AtlasAnatomy&&AtlasAnatomy.labels?AtlasAnatomy.labels.count():0}
+      :{hideAll:()=>ptexts().forEach(x=>x.classList.add('lbl-hid')),showAll:()=>ptexts().forEach(x=>x.classList.remove('lbl-hid')),count:()=>ptexts().filter(x=>x.classList.contains('lbl-hid')).length};
+    const lshow=bar.querySelector('[data-z="lshow"]');
+    function updLab(){if(!lshow)return;const n=labels.count()||0;lshow.textContent=n?'Show labels ('+n+')':'Show labels';lshow.disabled=!n;}
+    if(t.kind==='pfig')t.box.querySelector('.pfig-svgwrap').addEventListener('click',e=>{const x=e.target.closest('text');if(!x||x.closest('.hot'))return;x.classList.toggle('lbl-hid');updLab();});
+    if(t.kind==='anat'){document.addEventListener('atlas-labels',updLab);document.getElementById('anat-explorer').addEventListener('click',()=>setTimeout(updLab,0));}
+    updLab();
     function onKey(e){if(e.key==='Escape'&&t.box.classList.contains('zfull')){e.preventDefault();toggleFull();}}
     function toggleFull(){
       const on=!t.box.classList.contains('zfull');

@@ -187,3 +187,11 @@ body.zlock{overflow:hidden}
 .anat-stage.zfull .anat-legend{margin-top:12px}
 .xr-case.zfull .xr{max-width:none}
 @media print{.zbar{display:none}}
+/* ---- click-to-hide labels: hidden labels become a solid bar; click again to reveal ---- */
+.pfig-svgwrap svg text:not(.hot text){cursor:pointer}
+.anat-svg .anat-label:focus-visible{outline:none}
+.anat-svg .anat-label:focus-visible text{text-decoration:underline}
+svg text.lbl-hid,.anat-svg .anat-label.lbl-hid text{fill:transparent!important;stroke:var(--line)!important;stroke-width:10px!important;stroke-linejoin:round;paint-order:stroke}
+.anat-svg .anat-label.lbl-hid .anat-leader{stroke-dasharray:1 4}
+.zbar .zsep{width:1px;align-self:stretch;background:var(--line);margin:0 4px}
+.zbar button:disabled{opacity:.45;cursor:default}

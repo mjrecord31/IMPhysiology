@@ -174,6 +174,15 @@ export async function run({ browser, url, quick = false }) {
       await pg.keyboard.press('Escape');
       if (await pg.$('.zfull')) errors.push(at + ': Escape did not close full screen');
       if (await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errors.push(at + ': horizontal overflow after zoom');
+      // labels: hide all, then show all
+      const lh = await zb.$('[data-z="lhide"]'), ls = await zb.$('[data-z="lshow"]');
+      if (lh && ls) {
+        await lh.click();
+        const hid = await pg.$$eval('.lbl-hid', x => x.length);
+        if (!hid) errors.push(at + ': "Hide labels" hid nothing');
+        await ls.click();
+        if (await pg.$$eval('.lbl-hid', x => x.length)) errors.push(at + ': "Show labels" did not restore labels');
+      }
     }
     // "/" focuses search
     await pg.click('main', { position: { x: 5, y: 5 } }).catch(() => {});
