@@ -103,7 +103,9 @@ Sources (planned): *West's Respiratory Physiology* (12th ed.) and *West's Pulmon
 
 ---
 
-## 4. Nephrology (Phase 4)
+## 4. Nephrology (Phase 4: built)
+
+**As built:** 8 sections + intro, must-know, sources. Tubuloglomerular feedback and the RAAS are merged into `renal-gfr` (one glomerulus figure with TGF and RAAS steps; NSAID, ACE-I/ARB, SGLT2i, renal artery stenosis and obstruction overlays); hepatorenal syndrome appears in that section's "when it goes wrong" table rather than as an overlay. The anion gap / albumin / Δ–Δ / Winters calculator is inline in `renal-acidbase`. Anatomy: 20 views in 7 categories on three frames (abdomen/pelvis, right arm, neck/chest); a neck/chest reference view was added for the tunneled catheter. Osmotic diuretics are covered in text (countercurrent section) rather than as a nephron overlay.
 
 ### Physiology
 | id | Section | Figures | Overlays |

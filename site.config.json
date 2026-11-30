@@ -12,7 +12,7 @@
      "blurb": "Wiggers diagram, pressure–volume loops, action potentials, ECG, coronary flow, PA catheter and shock. CABG, valves, aorta, devices, MCS, LVAD, transplant and congenital repairs."},
     {"id": "pulm", "name": "Pulmonary & critical care", "short": "Pulm", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Hypoxemia and the A–a gradient, O₂–Hb curve, mechanics and loops, PFTs, ventilator waveforms, heart–lung, pleura. Resections, node stations, transplant, tracheostomy, pleural procedures, VV-ECMO."},
-    {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "planned", "pages": ["physiology", "anatomy"],
+    {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Nephron transport and diuretics, GFR, countercurrent, K⁺ and acid–base. Transplant, dialysis access, urinary diversions."},
     {"id": "endo", "name": "Endocrinology", "short": "Endo", "status": "planned", "pages": ["physiology", "anatomy"],
      "blurb": "Pituitary axes, thyroid, steroidogenesis, insulin, DKA vs HHS, calcium. Thyroid, parathyroid, adrenal and pituitary surgery."},

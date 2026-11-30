@@ -87,3 +87,25 @@ Standard teaching stated without a specific citation:
 | 25 | anatomy nodes | EBUS/EUS station reach (varies by operator and center) |
 | 26 | anatomy ebv | Pneumothorax as the most common serious early complication (LIBERATE cited; rate not stated) |
 | 27 | anatomy pleura | Chylothorax triglycerides > 110 mg/dL; serum–pleural albumin gradient > 1.2 g/dL |
+
+## Phase 4: Nephrology
+
+Verified via PubMed on 2026-11-30 (DOI → PMID round-trip) and cited in `content/renal/refs.mjs`: KDIGO 2024 CKD (PMID 38490803), Lok 2020 KDOQI vascular access (32778223), KDIGO 2017 CKD-MBD update (30675420), Crabtree 2019 ISPD catheter (31028108), Chadban 2020 KDIGO transplant candidate (32301874), Adrogué & Madias 2000 (10824078), Palmer 2015 potassium (24721891), Spasovski 2014 hyponatremia (24569125), DAPA-CKD (32970396), CREDENCE (30990260).
+
+Checked against sources: continue ACE-I/ARB unless creatinine rises > 30% within 4 weeks, and consider alkali when HCO₃⁻ is persistently < 18 mmol/L (KDIGO 2024); hyponatremia thresholds of urine osmolality ≤ 100 mOsm/kg and urine Na⁺ > 30 mmol/L, and correction limits of 10 mmol/L in the first 24 h and 8 mmol/L per later 24 h (Spasovski); infusate formula (Adrogué–Madias).
+
+Standard teaching stated without a specific citation (worded with "about"; add references if wanted):
+
+| # | Where | Statement |
+|---|---|---|
+| 28 | physiology renal-nephron | Share of filtered Na⁺ by segment (≈ 65 / 25 / 5 / 2–3%) |
+| 29 | physiology renal-cc | Maximal urine osmolality ≈ 1200, minimal ≈ 50–100 mOsm/kg; urea ≈ half of inner medullary osmolality; polyuria > 3 L/day |
+| 30 | physiology renal-nawater | Glucose correction 1.6–2.4 mmol/L per 100 mg/dL; TBW fractions; (UNa + UK)/PNa > 1 rule |
+| 31 | physiology renal-acidbase | Albumin correction 2.5 per g/dL; Winters 1.5 × HCO₃⁻ + 8 ± 2; metabolic alkalosis 0.7 per 1 mmol/L; Δ/Δ cut-offs; urine Cl⁻ < 20; net acid ≈ 1 mmol/kg/day |
+| 32 | physiology renal-k | 98% of K⁺ intracellular; hold insulin below K⁺ about 3.3 in DKA |
+| 33 | physiology renal-mineral | Corrected Ca = Ca + 0.8 × (4 − albumin); 40–45% albumin-bound |
+| 34 | physiology renal-dialysis, anatomy pd-cath | PD peritonitis: effluent WBC > 100/µL with > 50% neutrophils (ISPD peritonitis guideline, not yet cited) |
+| 35 | anatomy kidney-tx | Graft usually right iliac fossa; ureteric stent removed after a few weeks; pancreas thrombosis the main cause of early pancreas graft loss (spk) |
+| 36 | anatomy rc-avf, bc-avf | Steal more common with brachial-based access, diabetes, PAD; juxta-anastomotic stenosis as commonest cause of RC non-maturation |
+| 37 | anatomy tunneled-cvc | Tip at the cavoatrial junction or upper RA (check exact KDOQI wording) |
+| 38 | anatomy spc | Mature track can begin to close within hours of dislodgement |

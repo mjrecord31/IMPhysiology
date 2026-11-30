@@ -1,0 +1,6511 @@
+{
+ "version": 5,
+ "spec": "renal",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Renal and urologic anatomy diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Physiology & function",
+   "list": "Physiology & function changes",
+   "none": "No major functional change for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & new risks",
+   "none": "No procedure-specific complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Lines, BP & handling"
+   },
+   {
+    "key": "imaging",
+    "label": "Expected imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Kidney / organ"
+  },
+  {
+   "key": "native",
+   "label": "Native kidney, bowel or duodenum"
+  },
+  {
+   "key": "urine",
+   "label": "Collecting system, ureter, bladder"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery / arterial inflow"
+  },
+  {
+   "key": "venous",
+   "label": "Vein / fistula outflow"
+  },
+  {
+   "key": "graft",
+   "label": "Synthetic (PTFE) graft"
+  },
+  {
+   "key": "pancreas",
+   "label": "Pancreas graft"
+  },
+  {
+   "key": "roux",
+   "label": "Bowel used as conduit or pouch"
+  },
+  {
+   "key": "cannula",
+   "label": "Catheter or drain"
+  },
+  {
+   "key": "device",
+   "label": "Stent, cuff, balloon or stoma"
+  },
+  {
+   "key": "fluid",
+   "label": "Dialysate"
+  },
+  {
+   "key": "collection",
+   "label": "Stone, stenosis or tumor"
+  },
+  {
+   "key": "wall",
+   "label": "Skin, bone, peritoneum or landmark"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed tissue or former course"
+  },
+  {
+   "key": "staple",
+   "label": "Suture line or ligated stump"
+  },
+  {
+   "key": "anast",
+   "label": "Anastomosis, port or tip"
+  },
+  {
+   "key": "phys",
+   "label": "Physiology change"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Hover or tap a label to highlight its structure; hover a numbered marker for its note. Abdominal views are frontal with the patient's right on your left; the arm is a right arm seen from the front. Not to scale.",
+ "synonyms": {
+  "avf": "arteriovenous fistula",
+  "avg": "arteriovenous graft",
+  "ptfe": "graft",
+  "spk": "pancreas kidney",
+  "pd": "peritoneal dialysis",
+  "hd": "hemodialysis",
+  "cvc": "catheter",
+  "tdc": "tunneled dialysis catheter",
+  "pcn": "nephrostomy",
+  "dj": "double-j",
+  "spc": "suprapubic",
+  "capd": "peritoneal dialysis",
+  "apd": "peritoneal dialysis",
+  "esrd": "kidney failure",
+  "eskd": "kidney failure",
+  "ckd": "chronic kidney disease",
+  "rcc": "renal cell carcinoma",
+  "cni": "calcineurin",
+  "bk": "bk virus",
+  "cmv": "cytomegalovirus",
+  "ptld": "lymphoproliferative",
+  "bricker": "ileal conduit",
+  "cimino": "radiocephalic",
+  "tenckhoff": "peritoneal dialysis catheter"
+ },
+ "base": {
+  "skinR": {
+   "d": "M160 20 C150 140 146 280 160 420",
+   "w": 3
+  },
+  "skinL": {
+   "d": "M520 20 C530 140 534 280 520 420",
+   "w": 3
+  },
+  "peritoneum": {
+   "d": "M176 200 C172 290 190 380 240 430 L440 430 C490 380 508 290 504 200",
+   "w": 2
+  },
+  "aorta": {
+   "d": "M350 30 L350 290",
+   "w": 14
+  },
+  "iliacAR": {
+   "d": "M350 290 C330 310 300 330 286 360 L274 424",
+   "w": 8
+  },
+  "iliacAL": {
+   "d": "M350 290 C370 310 398 330 410 360 L420 424",
+   "w": 8
+  },
+  "renalAR": {
+   "d": "M350 146 L246 158",
+   "w": 5
+  },
+  "renalAL": {
+   "d": "M350 130 L440 138",
+   "w": 5
+  },
+  "ivc": {
+   "d": "M316 30 L316 290",
+   "w": 16
+  },
+  "iliacVR": {
+   "d": "M316 290 C300 312 278 334 264 362 L252 424",
+   "w": 9
+  },
+  "iliacVL": {
+   "d": "M316 290 C340 318 372 340 390 366 L400 424",
+   "w": 9
+  },
+  "renalVR": {
+   "d": "M316 170 L246 174",
+   "w": 6
+  },
+  "renalVL": {
+   "d": "M316 154 L440 156",
+   "w": 6
+  },
+  "renalVLStub": {
+   "d": "M316 154 L372 155",
+   "w": 6
+  },
+  "kidneyR": {
+   "type": "area",
+   "d": "M206 92 C172 100 166 204 204 218 C228 226 248 204 244 184 C236 170 236 146 246 132 C254 110 236 84 206 92 Z"
+  },
+  "kidneyL": {
+   "type": "area",
+   "d": "M474 80 C508 88 514 192 476 206 C452 214 432 192 436 172 C444 158 444 134 434 120 C426 98 444 72 474 80 Z"
+  },
+  "adrenalR": {
+   "type": "area",
+   "d": "M200 94 C204 72 230 70 240 92 C226 86 212 88 200 94 Z"
+  },
+  "adrenalL": {
+   "type": "area",
+   "d": "M440 82 C450 60 476 60 482 80 C468 76 452 76 440 82 Z"
+  },
+  "pelvisR": {
+   "type": "area",
+   "d": "M236 150 L258 166 L238 184 C230 176 230 160 236 150 Z"
+  },
+  "pelvisL": {
+   "type": "area",
+   "d": "M444 138 L422 154 L442 172 C450 164 450 148 444 138 Z"
+  },
+  "ureterR": {
+   "d": "M254 172 C258 230 262 300 270 330 C276 356 296 378 312 390",
+   "w": 4
+  },
+  "ureterL": {
+   "d": "M426 160 C422 230 416 300 410 330 C404 356 384 378 368 390",
+   "w": 4
+  },
+  "bladder": {
+   "type": "area",
+   "d": "M300 384 C300 364 380 364 380 384 C384 412 370 436 340 438 C310 436 296 412 300 384 Z"
+  },
+  "urethra": {
+   "d": "M340 438 L340 458",
+   "w": 4
+  },
+  "pubis": {
+   "type": "rect",
+   "x": 304,
+   "y": 446,
+   "w": 72,
+   "h": 10,
+   "rx": 4
+  },
+  "txKidney": {
+   "type": "area",
+   "d": "M184 300 C152 310 150 398 184 408 C204 414 220 398 218 382 C212 370 212 346 220 336 C226 316 212 296 184 300 Z"
+  },
+  "txArtery": {
+   "d": "M216 350 C240 356 260 366 280 374",
+   "w": 5
+  },
+  "txVein": {
+   "d": "M214 366 C230 376 244 388 258 394",
+   "w": 6
+  },
+  "txUreter": {
+   "d": "M206 396 C228 420 274 420 302 404",
+   "w": 4
+  },
+  "txStent": {
+   "d": "M210 398 C230 416 272 416 304 402",
+   "w": 2
+  },
+  "txStentCoil": {
+   "type": "circle",
+   "x": 318,
+   "y": 404,
+   "r": 6,
+   "w": 2
+  },
+  "biopsyPath": {
+   "d": "M150 340 L196 352",
+   "w": 3
+  },
+  "lymphocele": {
+   "type": "area",
+   "d": "M212 410 C222 400 252 404 256 418 C258 432 230 438 216 430 C208 424 206 416 212 410 Z"
+  },
+  "nativeAtrR": {
+   "type": "area",
+   "d": "M210 112 C188 118 184 192 208 202 C224 206 236 192 234 178 C230 168 230 152 236 142 C240 126 228 108 210 112 Z"
+  },
+  "nativeAtrL": {
+   "type": "area",
+   "d": "M470 100 C492 106 496 180 472 190 C456 194 444 180 446 166 C450 156 450 140 444 130 C440 114 452 96 470 100 Z"
+  },
+  "pxGraft": {
+   "type": "area",
+   "d": "M176 286 C196 270 232 272 246 292 C256 308 248 330 232 334 C214 338 200 322 186 322 C170 322 162 302 176 286 Z"
+  },
+  "pxDuod": {
+   "type": "area",
+   "d": "M232 334 C244 346 246 366 234 378 C222 384 210 376 212 364 C214 352 222 344 232 334 Z"
+  },
+  "ileumSPK": {
+   "d": "M150 400 C176 384 206 380 224 376 C250 372 262 356 266 340",
+   "w": 12
+  },
+  "pxArtery": {
+   "d": "M210 290 C236 300 262 330 280 352",
+   "w": 4
+  },
+  "pxVein": {
+   "d": "M200 300 C220 318 246 344 262 362",
+   "w": 5
+  },
+  "txKidneyL": {
+   "type": "area",
+   "d": "M496 300 C528 310 530 398 496 408 C476 414 460 398 462 382 C468 370 468 346 460 336 C454 316 468 296 496 300 Z"
+  },
+  "txArteryL": {
+   "d": "M464 350 C440 356 424 364 414 372",
+   "w": 5
+  },
+  "txVeinL": {
+   "d": "M466 366 C448 376 410 386 396 392",
+   "w": 6
+  },
+  "txUreterL": {
+   "d": "M474 396 C452 420 406 420 378 404",
+   "w": 4
+  },
+  "partialDefect": {
+   "type": "area",
+   "d": "M474 80 C496 84 506 110 508 132 L462 128 C456 110 456 96 474 80 Z"
+  },
+  "partialSuture": {
+   "type": "staple",
+   "d": "M508 132 L462 128"
+  },
+  "radicalBed": {
+   "type": "area",
+   "d": "M474 62 C520 70 530 200 478 222 C446 230 424 198 428 168 C432 140 428 110 432 96 C440 70 452 58 474 62 Z"
+  },
+  "renalAStump": {
+   "type": "staple",
+   "d": "M378 126 L380 142"
+  },
+  "renalVStump": {
+   "type": "staple",
+   "d": "M372 148 L374 164"
+  },
+  "ureterLStump": {
+   "type": "staple",
+   "d": "M418 300 L430 302"
+  },
+  "ureterLRest": {
+   "d": "M416 300 C410 330 404 356 384 378 L368 390",
+   "w": 4
+  },
+  "pelvisDilR": {
+   "type": "area",
+   "d": "M230 140 L264 162 L234 194 C218 180 218 154 230 140 Z"
+  },
+  "calycesR": {
+   "d": "M232 150 L212 128 M228 166 L204 166 M232 182 L212 204",
+   "w": 5
+  },
+  "stoneR": {
+   "type": "circle",
+   "x": 258,
+   "y": 236,
+   "r": 7
+  },
+  "nephTube": {
+   "d": "M146 196 L176 186 C200 178 220 172 238 168",
+   "w": 4
+  },
+  "nephCurl": {
+   "type": "circle",
+   "x": 244,
+   "y": 168,
+   "r": 7,
+   "w": 2
+  },
+  "nephBag": {
+   "type": "rect",
+   "x": 132,
+   "y": 232,
+   "w": 24,
+   "h": 40,
+   "rx": 6
+  },
+  "nephTubeExt": {
+   "d": "M146 196 L144 232",
+   "w": 3
+  },
+  "djStent": {
+   "d": "M430 156 C422 230 416 300 410 330 C404 356 384 376 362 392",
+   "w": 2
+  },
+  "djUpper": {
+   "type": "circle",
+   "x": 438,
+   "y": 152,
+   "r": 7,
+   "w": 2
+  },
+  "djLower": {
+   "type": "circle",
+   "x": 354,
+   "y": 396,
+   "r": 7,
+   "w": 2
+  },
+  "ureterObstL": {
+   "type": "circle",
+   "x": 412,
+   "y": 318,
+   "r": 8
+  },
+  "spcTube": {
+   "d": "M340 318 L340 394",
+   "w": 5
+  },
+  "spcBalloon": {
+   "type": "circle",
+   "x": 340,
+   "y": 400,
+   "r": 8,
+   "w": 2
+  },
+  "spcSkin": {
+   "d": "M296 318 L384 318",
+   "w": 3
+  },
+  "urethraCath": {
+   "d": "M340 458 L340 404",
+   "w": 4
+  },
+  "bladderGone": {
+   "type": "area",
+   "d": "M300 384 C300 364 380 364 380 384 C384 412 370 436 340 438 C310 436 296 412 300 384 Z"
+  },
+  "ureterRDiv": {
+   "d": "M254 172 C258 230 262 290 272 316 L288 330",
+   "w": 4
+  },
+  "ureterLDiv": {
+   "d": "M426 160 C422 230 416 290 404 312 C380 330 330 334 300 332",
+   "w": 4
+  },
+  "conduit": {
+   "d": "M300 334 C270 340 230 348 190 352",
+   "w": 18
+  },
+  "stomaConduit": {
+   "type": "circle",
+   "x": 172,
+   "y": 352,
+   "r": 11,
+   "w": 3
+  },
+  "ileoileal": {
+   "d": "M188 274 C230 262 280 266 320 286",
+   "w": 10
+  },
+  "neobladder": {
+   "type": "area",
+   "d": "M290 380 C290 350 390 350 390 380 C396 414 378 438 340 440 C302 438 284 414 290 380 Z"
+  },
+  "ureterRNeo": {
+   "d": "M254 172 C258 230 262 300 270 330 C276 350 288 362 300 366",
+   "w": 4
+  },
+  "ureterLNeo": {
+   "d": "M426 160 C422 230 416 300 410 330 C404 350 392 362 380 366",
+   "w": 4
+  },
+  "pouchIndiana": {
+   "type": "area",
+   "d": "M200 272 C240 262 274 280 276 314 C278 346 248 360 218 356 C190 352 178 330 180 304 C182 288 188 276 200 272 Z"
+  },
+  "efferent": {
+   "d": "M190 330 C180 340 176 346 172 352",
+   "w": 7
+  },
+  "stomaUmb": {
+   "type": "circle",
+   "x": 168,
+   "y": 356,
+   "r": 7,
+   "w": 3
+  },
+  "ureterRInd": {
+   "d": "M254 172 C256 220 250 250 236 270",
+   "w": 4
+  },
+  "ureterLInd": {
+   "d": "M426 160 C420 220 400 260 340 280 C310 290 290 296 274 300",
+   "w": 4
+  },
+  "colonGone": {
+   "d": "M190 300 C186 250 190 200 196 150",
+   "w": 18
+  },
+  "ileocolic": {
+   "d": "M160 380 C210 360 260 330 300 230 C310 200 330 180 360 176",
+   "w": 10
+  },
+  "pdTunnel": {
+   "d": "M150 300 L196 288 C222 282 244 284 256 292",
+   "w": 5
+  },
+  "pdIntra": {
+   "d": "M256 292 C276 312 294 346 300 372",
+   "w": 5
+  },
+  "pdCoil": {
+   "type": "circle",
+   "x": 308,
+   "y": 380,
+   "r": 9,
+   "w": 3
+  },
+  "cuffSup": {
+   "type": "circle",
+   "x": 182,
+   "y": 292,
+   "r": 6
+  },
+  "cuffDeep": {
+   "type": "circle",
+   "x": 246,
+   "y": 288,
+   "r": 6
+  },
+  "pdFluid": {
+   "type": "area",
+   "d": "M190 330 C210 300 470 300 490 330 C496 370 470 410 440 424 L240 424 C210 410 184 370 190 330 Z"
+  },
+  "rectus": {
+   "d": "M236 230 L236 330 M444 230 L444 330",
+   "w": 5
+  },
+  "armOut": {
+   "type": "area",
+   "d": "M236 10 C224 80 218 160 222 220 C226 300 236 360 246 410 L258 452 L424 452 L434 410 C442 360 450 300 452 220 C454 160 450 80 438 10 Z"
+  },
+  "elbow": {
+   "d": "M224 222 L450 222",
+   "w": 1.5
+  },
+  "wrist": {
+   "d": "M246 408 L434 408",
+   "w": 1.5
+  },
+  "brachA": {
+   "d": "M352 14 C354 100 350 170 340 224",
+   "w": 7
+  },
+  "radialA": {
+   "d": "M340 224 C320 280 300 340 292 412",
+   "w": 5
+  },
+  "ulnarA": {
+   "d": "M340 224 C356 280 372 340 384 412",
+   "w": 5
+  },
+  "axV": {
+   "d": "M372 10 L388 54",
+   "w": 10
+  },
+  "cephV": {
+   "d": "M262 412 C254 340 250 260 256 212 C262 150 270 80 304 12",
+   "w": 5
+  },
+  "basV": {
+   "d": "M412 412 C414 330 410 260 400 212 C396 160 392 100 388 54",
+   "w": 5
+  },
+  "medCub": {
+   "d": "M258 238 C300 228 360 216 402 208",
+   "w": 4
+  },
+  "rcAnast": {
+   "d": "M292 386 C282 384 272 382 262 380",
+   "w": 5
+  },
+  "cephFistF": {
+   "d": "M262 380 C254 320 250 260 256 212 C262 150 270 80 304 12",
+   "w": 10
+  },
+  "bcAnast": {
+   "d": "M338 220 C312 216 284 214 256 212",
+   "w": 5
+  },
+  "cephFistU": {
+   "d": "M256 212 C262 150 270 80 304 12",
+   "w": 10
+  },
+  "basTrans": {
+   "d": "M340 222 C318 186 312 126 324 82 C334 50 360 34 382 44",
+   "w": 10
+  },
+  "basGhost": {
+   "d": "M400 212 C396 160 392 100 388 54",
+   "w": 5
+  },
+  "avgLoop": {
+   "d": "M338 232 C328 296 296 336 318 370 C340 394 384 372 374 330 C366 292 382 250 402 214",
+   "w": 8
+  },
+  "avgUpper": {
+   "d": "M340 226 C300 186 294 108 334 64 C350 48 368 44 384 46",
+   "w": 8
+  },
+  "stealHand": {
+   "type": "area",
+   "d": "M258 412 L424 412 L420 452 L262 452 Z"
+  },
+  "centralStenosis": {
+   "type": "circle",
+   "x": 378,
+   "y": 22,
+   "r": 9
+  },
+  "outflowSten": {
+   "type": "circle",
+   "x": 382,
+   "y": 46,
+   "r": 8
+  },
+  "neckOut": {
+   "d": "M250 10 C246 60 230 100 170 130 M430 10 C434 60 450 100 510 130",
+   "w": 3
+  },
+  "clavR": {
+   "d": "M190 136 C230 126 280 128 318 140",
+   "w": 7
+  },
+  "clavL": {
+   "d": "M362 140 C400 128 450 126 490 136",
+   "w": 7
+  },
+  "rij": {
+   "d": "M296 14 L300 120 L304 168",
+   "w": 10
+  },
+  "lij": {
+   "d": "M386 14 L382 120 L378 150",
+   "w": 9
+  },
+  "subVR": {
+   "d": "M200 150 C240 150 280 156 302 164",
+   "w": 8
+  },
+  "subVL": {
+   "d": "M480 150 C440 150 404 150 378 150",
+   "w": 8
+  },
+  "bcvL": {
+   "d": "M378 150 C356 156 330 164 306 170",
+   "w": 9
+  },
+  "svc": {
+   "d": "M306 168 L314 252",
+   "w": 14
+  },
+  "ra": {
+   "type": "area",
+   "d": "M300 248 C280 262 282 316 314 326 C340 332 356 306 350 278 C346 258 330 244 300 248 Z"
+  },
+  "heartC": {
+   "type": "area",
+   "d": "M318 250 C360 236 430 254 446 306 C456 352 412 400 360 392 C326 386 300 360 300 320 Z"
+  },
+  "carotidR": {
+   "d": "M318 14 L320 150",
+   "w": 6
+  },
+  "carotidL": {
+   "d": "M366 14 L364 150",
+   "w": 6
+  },
+  "hdCath": {
+   "d": "M372 232 C356 196 320 130 300 100 L302 170 L312 248 L318 272",
+   "w": 6
+  },
+  "hdCuff": {
+   "type": "circle",
+   "x": 358,
+   "y": 204,
+   "r": 6
+  },
+  "hdExit": {
+   "type": "circle",
+   "x": 374,
+   "y": 236,
+   "r": 5,
+   "w": 2
+  },
+  "hdTip": {
+   "type": "circle",
+   "x": 318,
+   "y": 276,
+   "r": 6,
+   "w": 2
+  },
+  "hdLimbs": {
+   "d": "M374 236 L392 268 M374 236 L404 258",
+   "w": 4
+  },
+  "fibrinSheath": {
+   "type": "area",
+   "d": "M306 236 L326 236 L328 286 L308 286 Z"
+  },
+  "svcStenosis": {
+   "type": "circle",
+   "x": 310,
+   "y": 206,
+   "r": 9
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "transplant",
+   "name": "Transplant"
+  },
+  {
+   "id": "hd",
+   "name": "Hemodialysis access"
+  },
+  {
+   "id": "pd",
+   "name": "Peritoneal dialysis"
+  },
+  {
+   "id": "nephrectomy",
+   "name": "Nephrectomy"
+  },
+  {
+   "id": "diversion",
+   "name": "Urinary diversion"
+  },
+  {
+   "id": "drainage",
+   "name": "Drains and stents"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-kidneys",
+   "name": "Kidneys, ureters and great vessels",
+   "category": "reference",
+   "title": "Kidneys, ureters and great vessels",
+   "desc": "Frontal schematic of both kidneys and adrenals, renal arteries and veins, aorta, IVC, ureters, iliac vessels and bladder.",
+   "caption": "The kidneys lie retroperitoneally at about T12–L3, the right a little lower than the left (liver above it). At each hilum the vein is in front, the artery behind and the pelvis most posterior. The left renal vein is long and crosses in front of the aorta below the superior mesenteric artery; the right renal vein is short. The ureters run down over psoas and cross the iliac vessels near the bifurcation at the pelvic brim before entering the bladder base. Common narrow points where stones lodge are the pelviureteric junction, the pelvic brim and the vesicoureteric junction.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    }
+   ],
+   "texts": [],
+   "notes": [
+    {
+     "title": "Where stones stop",
+     "head": [
+      "Site",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Pelviureteric junction",
+       "Funnel from pelvis to ureter"
+      ],
+      [
+       "Pelvic brim",
+       "Ureter angles over the iliac vessels"
+      ],
+      [
+       "Vesicoureteric junction",
+       "Narrowest point, intramural course"
+      ]
+     ]
+    }
+   ],
+   "effects": [],
+   "table": {
+    "access": "Native kidney biopsy is done prone, through the back, usually into the lower pole",
+    "imaging": "Ultrasound: size, cortical thickness, hydronephrosis",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for transplant, nephrectomy, diversion and drainage views.",
+   "implications": {
+    "access": [
+     "Native kidneys lie posteriorly: native biopsy and nephrostomy go through the back or flank"
+    ],
+    "imaging": [
+     "Ultrasound first for unexplained AKI: hydronephrosis, kidney size (small kidneys suggest chronic disease) and bladder volume"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Flank pain with fever and hydronephrosis: an obstructed infected kidney needs urgent decompression"
+    ]
+   }
+  },
+  {
+   "id": "normal-arm",
+   "name": "Arm arteries and veins for access",
+   "category": "reference",
+   "title": "Arm arteries and veins for access",
+   "desc": "Anterior schematic of a right arm with the brachial, radial and ulnar arteries and the cephalic, basilic, median cubital and axillary veins.",
+   "caption": "The brachial artery divides just below the elbow into radial (thumb side) and ulnar arteries. The cephalic vein runs on the radial side of the forearm and lateral upper arm to the deltopectoral groove, staying superficial throughout. The basilic vein runs on the ulnar side and dives deep to the fascia in the upper arm to join the brachial veins as the axillary vein. These superficial veins are the raw material for fistulas, which is why vein preservation matters long before dialysis.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Cephalic vein",
+     "x": 258,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "cephV"
+    },
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Peripheral IVs in the dorsal hand preserve forearm veins",
+    "imaging": "Vein mapping ultrasound before access surgery",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for arteriovenous fistulas and grafts.",
+   "implications": {
+    "access": [
+     "In anyone with CKD who may need dialysis, protect arm veins: avoid PICCs and use hand veins for blood draws where possible",
+     "KDOQI 2019 favors planning access around the patient's \"life plan\" (ESKD Life-Plan) rather than one access type for everyone"
+    ],
+    "imaging": [
+     "Duplex vein and artery mapping guides the choice and site of access"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Repeated PICCs or subclavian lines in CKD: future access and central veins at risk"
+    ]
+   }
+  },
+  {
+   "id": "normal-chest",
+   "name": "Neck and chest veins",
+   "category": "reference",
+   "title": "Neck and chest veins",
+   "desc": "Frontal schematic of the internal jugular, subclavian and brachiocephalic veins, the SVC, right atrium and common carotid arteries.",
+   "caption": "The right internal jugular vein runs almost straight down into the right brachiocephalic vein, SVC and right atrium: the shortest, most direct route to the heart and the preferred site for dialysis catheters. The left-sided route is longer and turns across the mediastinum through the left brachiocephalic vein. Subclavian catheters carry the highest risk of central vein stenosis, which can later ruin an arm fistula on the same side.",
+   "frame": "chest",
+   "ref": "normal-chest",
+   "svgLayers": [
+    {
+     "base": "neckOut",
+     "kind": "wall"
+    },
+    {
+     "base": "heartC",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 298,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 230,
+     "y": 152,
+     "tx": 124,
+     "ty": 157,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 210,
+     "y": 134,
+     "tx": 124,
+     "ty": 138,
+     "side": "L",
+     "target": "clavR"
+    },
+    {
+     "text": "SVC",
+     "x": 310,
+     "y": 210,
+     "tx": 124,
+     "ty": 214,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Left int. jugular",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "lij"
+    },
+    {
+     "text": "Common carotid",
+     "x": 364,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left brachiocephalic",
+     "x": 360,
+     "y": 158,
+     "tx": 552,
+     "ty": 173,
+     "side": "R",
+     "target": "bcvL"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 450,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Heart",
+     "x": 420,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "heartC"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "Right internal jugular is first choice for dialysis catheters",
+    "imaging": "CXR confirms tip position",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for dialysis catheters.",
+   "implications": {
+    "access": [
+     "Avoid subclavian venous catheters in anyone with CKD who may need an arm access"
+    ],
+    "imaging": [
+     "Central vein patency on venography or CT venography before access in patients with many previous lines"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Arm, face or breast swelling with dilated chest wall veins: central vein stenosis or occlusion"
+    ]
+   }
+  },
+  {
+   "id": "kidney-tx",
+   "name": "Kidney transplant",
+   "category": "transplant",
+   "title": "Kidney transplant",
+   "desc": "A donor kidney placed extraperitoneally in the right iliac fossa, with its artery and vein joined to the external iliac vessels and its ureter implanted into the bladder over a temporary stent; the native kidneys stay in place.",
+   "caption": "The graft usually goes in the right iliac fossa (the iliac vein is more superficial) through a curved lower-quadrant incision, staying outside the peritoneum. The donor renal artery is joined end-to-side to the external iliac artery and the vein to the external iliac vein. The ureter is tunnelled into the bladder dome (extravesical ureteroneocystostomy) over a double-J stent that is removed cystoscopically after a few weeks. Native kidneys are normally left unless they cause infection, bleeding, pain or (in polycystic disease) space problems. The graft sits just under the abdominal wall: easy to examine, scan and biopsy.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "native"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "native"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "txKidney",
+     "kind": "organ"
+    },
+    {
+     "base": "txArtery",
+     "kind": "arterial"
+    },
+    {
+     "base": "txVein",
+     "kind": "venous"
+    },
+    {
+     "base": "txUreter",
+     "kind": "urine"
+    },
+    {
+     "base": "txStent",
+     "kind": "device"
+    },
+    {
+     "base": "txStentCoil",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 278,
+     "y": 374,
+     "name": "Arterial anastomosis (to external iliac artery)"
+    },
+    {
+     "x": 258,
+     "y": 394,
+     "name": "Venous anastomosis (to external iliac vein)"
+    },
+    {
+     "x": 302,
+     "y": 404,
+     "name": "Ureteroneocystostomy"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Transplant kidney",
+     "x": 180,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "txKidney"
+    },
+    {
+     "text": "Graft artery",
+     "x": 250,
+     "y": 362,
+     "tx": 124,
+     "ty": 373,
+     "side": "L",
+     "target": "txArtery"
+    },
+    {
+     "text": "Graft ureter",
+     "x": 260,
+     "y": 418,
+     "tx": 124,
+     "ty": 435,
+     "side": "L",
+     "target": "txUreter"
+    },
+    {
+     "text": "Ureteric stent",
+     "x": 236,
+     "y": 412,
+     "tx": 124,
+     "ty": 416,
+     "side": "L",
+     "target": "txStent"
+    },
+    {
+     "text": "Native right kidney",
+     "x": 208,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "kidneyR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 160,
+     "y": 370,
+     "zone": "txKidney",
+     "title": "Superficial graft",
+     "text": "Palpable in the iliac fossa; Doppler ultrasound and biopsy are done from the front with the patient supine."
+    },
+    {
+     "t": "c",
+     "x": 292,
+     "y": 356,
+     "zone": "txArtery",
+     "title": "Transplant renal artery stenosis",
+     "text": "Months after transplant: resistant hypertension, rising creatinine, a new bruit over the graft, AKI on an ACE-I/ARB."
+    },
+    {
+     "t": "c",
+     "x": 236,
+     "y": 430,
+     "zone": "txUreter",
+     "title": "Urine leak or ureteric stricture",
+     "text": "Leak early (falling output, fluid collection, pain); stricture later (hydronephrosis on ultrasound)."
+    },
+    {
+     "t": "c",
+     "x": 196,
+     "y": 300,
+     "zone": "txKidney",
+     "title": "Rejection and infection",
+     "text": "Rejection usually presents only as a rising creatinine; BK virus, CMV and urinary infection mimic it."
+    }
+   ],
+   "table": {
+    "access": "Avoid femoral lines and compression on the graft side; keep the bladder catheter until the team removes it",
+    "imaging": "Doppler ultrasound: perfusion, resistive indices, hydronephrosis, collections",
+    "follow": "Creatinine, CNI levels, BK and CMV monitoring per the transplant center"
+   },
+   "indication": "Kidney failure (CKD G5); pre-emptive transplant before dialysis gives the best outcomes.",
+   "implications": {
+    "access": [
+     "Call the transplant team before starting or stopping any drug: azoles, macrolides, diltiazem and grapefruit raise tacrolimus and cyclosporine levels; rifampin and many anticonvulsants lower them",
+     "Avoid NSAIDs; check K⁺ (calcineurin inhibitors, trimethoprim prophylaxis)"
+    ],
+    "imaging": [
+     "Doppler ultrasound is first-line for any graft dysfunction: obstruction, collections, arterial and venous flow",
+     "A collection near the graft weeks after surgery is often a lymphocele"
+    ],
+    "complications": [
+     {
+      "text": "Delayed graft function (needs dialysis in week 1)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Renal artery or vein thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Urine leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Lymphocele",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Acute rejection",
+      "timing": "any time"
+     },
+     {
+      "text": "BK virus nephropathy, CMV",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Transplant renal artery stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Skin cancer, post-transplant lymphoproliferative disorder",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Post-transplant diabetes",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden anuria or graft pain in the first days: vascular thrombosis, urgent Doppler",
+     "Any rise in creatinine: call the transplant center the same day",
+     "Fever in a transplant recipient: low threshold for cultures and imaging; steroids blunt signs"
+    ],
+    "tellConsultant": [
+     "Transplant date, donor type, baseline creatinine, immunosuppression and last tacrolimus level"
+    ]
+   }
+  },
+  {
+   "id": "spk",
+   "name": "Simultaneous pancreas–kidney (SPK)",
+   "category": "transplant",
+   "title": "Simultaneous pancreas–kidney (SPK)",
+   "desc": "A pancreas graft with a segment of donor duodenum in the right iliac fossa, drained into the small bowel, and a kidney graft in the left iliac fossa.",
+   "caption": "For type 1 diabetes with kidney failure. The whole pancreas comes with a short cuff of donor duodenum; its vessels are reconstructed with a donor iliac Y-graft and joined to the recipient iliac artery, with venous drainage to the iliac vein or IVC (systemic) or, in some centers, the superior mesenteric vein (portal). Exocrine secretions drain through the duodenal segment into recipient small bowel (enteric drainage, now usual) or, in older grafts, into the bladder. The kidney goes on the other side. Pancreas graft thrombosis is the main cause of early graft loss.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "native"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "native"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "ileumSPK",
+     "kind": "native"
+    },
+    {
+     "base": "pxGraft",
+     "kind": "pancreas"
+    },
+    {
+     "base": "pxDuod",
+     "kind": "native"
+    },
+    {
+     "base": "pxArtery",
+     "kind": "arterial"
+    },
+    {
+     "base": "pxVein",
+     "kind": "venous"
+    },
+    {
+     "base": "txKidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "txArteryL",
+     "kind": "arterial"
+    },
+    {
+     "base": "txVeinL",
+     "kind": "venous"
+    },
+    {
+     "base": "txUreterL",
+     "kind": "urine"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 236,
+     "y": 372,
+     "name": "Duodenoenterostomy (enteric drainage)"
+    },
+    {
+     "x": 280,
+     "y": 352,
+     "name": "Y-graft to recipient iliac artery"
+    },
+    {
+     "x": 414,
+     "y": 372,
+     "name": "Kidney artery to left external iliac"
+    },
+    {
+     "x": 380,
+     "y": 404,
+     "name": "Ureteroneocystostomy"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Pancreas graft",
+     "x": 196,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "pxGraft"
+    },
+    {
+     "text": "Donor duodenum",
+     "x": 228,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "pxDuod"
+    },
+    {
+     "text": "Recipient ileum",
+     "x": 180,
+     "y": 388,
+     "tx": 124,
+     "ty": 392,
+     "side": "L",
+     "target": "ileumSPK"
+    },
+    {
+     "text": "Kidney graft",
+     "x": 498,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "txKidneyL"
+    },
+    {
+     "text": "Graft ureter",
+     "x": 430,
+     "y": 416,
+     "tx": 552,
+     "ty": 433,
+     "side": "R",
+     "target": "txUreterL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 168,
+     "y": 270,
+     "zone": "pxGraft",
+     "title": "Pancreas graft thrombosis",
+     "text": "Early (first days to weeks): sudden hyperglycemia, rising lipase, graft pain; urgent Doppler or CT."
+    },
+    {
+     "t": "c",
+     "x": 252,
+     "y": 392,
+     "zone": "pxDuod",
+     "title": "Duodenal leak",
+     "text": "Peritonitis, sepsis or GI bleeding from the anastomosis; early or months later."
+    },
+    {
+     "t": "p",
+     "x": 222,
+     "y": 258,
+     "zone": "pxGraft",
+     "title": "Insulin independence",
+     "text": "Glucose control from the graft; rising glucose or lipase may be rejection and is often accompanied by kidney graft rejection."
+    }
+   ],
+   "table": {
+    "access": "As for kidney transplant; avoid lines and compression over either graft",
+    "imaging": "Doppler or CT angiography of both grafts",
+    "follow": "Glucose, lipase/amylase, creatinine, immunosuppressant levels"
+   },
+   "indication": "Type 1 diabetes (and selected insulin-deficient type 2) with kidney failure.",
+   "implications": {
+    "access": [
+     "As for kidney transplant; involve the transplant team before abdominal procedures"
+    ],
+    "imaging": [
+     "Doppler ultrasound or contrast CT for graft perfusion, peripancreatic collections and leaks"
+    ],
+    "complications": [
+     {
+      "text": "Pancreas graft thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Graft pancreatitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Duodenal anastomotic leak",
+      "timing": "any time"
+     },
+     {
+      "text": "Rejection of either graft",
+      "timing": "any time"
+     },
+     {
+      "text": "Bladder-drained grafts: bicarbonate loss (non-gap acidosis), dehydration, cystitis, hematuria",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New hyperglycemia after SPK: graft thrombosis or rejection until proven otherwise",
+     "GI bleeding or peritonitis: duodenal segment leak"
+    ],
+    "tellConsultant": [
+     "Drainage type (enteric or bladder), venous drainage, latest lipase and glucose trend"
+    ]
+   }
+  },
+  {
+   "id": "rc-avf",
+   "name": "Radiocephalic fistula (wrist)",
+   "category": "hd",
+   "title": "Radiocephalic fistula (wrist)",
+   "desc": "The cephalic vein is joined to the side of the radial artery at the wrist; arterial flow dilates and thickens the forearm cephalic vein for needling.",
+   "caption": "The classic distal fistula (often called a Brescia–Cimino fistula). The vein end is usually sewn to the side of the radial artery just above the wrist. High-pressure arterial flow makes the vein dilate and its wall thicken (\"maturation\") over weeks to months before it can be cannulated. Distal fistulas preserve the upper arm for later access and have the lowest rates of steal and high-output failure, but fail to mature more often, especially with small or diseased arteries.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephFistF",
+     "kind": "venous"
+    },
+    {
+     "base": "rcAnast",
+     "kind": "arterial"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 264,
+     "y": 380,
+     "name": "Radial artery–cephalic vein anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Arterialized vein",
+     "x": 256,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "cephFistF"
+    },
+    {
+     "text": "Anastomosis",
+     "x": 276,
+     "y": 384,
+     "tx": 124,
+     "ty": 388,
+     "side": "L",
+     "target": "rcAnast"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 252,
+     "y": 360,
+     "zone": "rcAnast",
+     "title": "Juxta-anastomotic stenosis",
+     "text": "The commonest cause of non-maturation: a weak thrill that stops just above the anastomosis."
+    },
+    {
+     "t": "p",
+     "x": 236,
+     "y": 260,
+     "zone": "cephFistF",
+     "title": "Maturation",
+     "text": "Vein dilates and thickens over weeks to months; check for a thrill along its length."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 430,
+     "zone": "stealHand",
+     "title": "Hand ischemia (steal)",
+     "text": "Uncommon with distal fistulas; cold, painful or numb fingers during dialysis."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Duplex for maturation and stenosis; fistulogram for intervention",
+    "follow": "Daily thrill check by the patient; access surveillance by the dialysis unit"
+   },
+   "indication": "First-choice access when wrist vessels are adequate on mapping.",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+     "Feel for a continuous thrill and listen for a continuous low-pitched bruit; a pulsatile, water-hammer feel suggests outflow stenosis"
+    ],
+    "imaging": [
+     "Duplex ultrasound shows flow volume, vein diameter and depth and stenoses"
+    ],
+    "complications": [
+     {
+      "text": "Failure to mature",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Stenosis (juxta-anastomotic, outflow)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Aneurysm or pseudoaneurysm at needle sites",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bleeding after needle removal",
+      "timing": "any time"
+     },
+     {
+      "text": "Infection (less than grafts or catheters)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Loss of thrill or bruit: thrombosis, contact the access team the same day (early declotting saves the access)",
+     "Shiny, thin or ulcerated skin over an aneurysm, or bleeding from it: risk of rupture, urgent surgical review"
+    ],
+    "tellConsultant": [
+     "Access type and side, date created, last intervention"
+    ]
+   }
+  },
+  {
+   "id": "bc-avf",
+   "name": "Brachiocephalic fistula (elbow)",
+   "category": "hd",
+   "title": "Brachiocephalic fistula (elbow)",
+   "desc": "The cephalic vein is joined to the brachial artery at the elbow; the upper-arm cephalic vein becomes the needling segment.",
+   "caption": "Used when forearm vessels are unsuitable or a wrist fistula has failed. Higher flow than a wrist fistula: matures more reliably but with more risk of steal, high-output heart failure and arm swelling. The cephalic arch, where the vein turns to join the axillary vein, is a common site of stenosis.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephFistU",
+     "kind": "venous"
+    },
+    {
+     "base": "bcAnast",
+     "kind": "arterial"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 260,
+     "y": 212,
+     "name": "Brachial artery–cephalic vein anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 237,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 256,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Arterialized vein",
+     "x": 262,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "cephFistU"
+    },
+    {
+     "text": "Anastomosis",
+     "x": 296,
+     "y": 214,
+     "tx": 124,
+     "ty": 218,
+     "side": "L",
+     "target": "bcAnast"
+    },
+    {
+     "text": "Cephalic arch",
+     "x": 298,
+     "y": 16,
+     "tx": 124,
+     "ty": 20,
+     "side": "L",
+     "target": "cephFistU"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 290,
+     "y": 30,
+     "zone": "cephFistU",
+     "title": "Cephalic arch stenosis",
+     "text": "High venous pressures, prolonged bleeding, arm swelling; treated by angioplasty."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 430,
+     "zone": "stealHand",
+     "title": "Steal / hand ischemia",
+     "text": "More common with brachial-based access, diabetes and peripheral arterial disease."
+    },
+    {
+     "t": "p",
+     "x": 400,
+     "y": 120,
+     "zone": "brachA",
+     "title": "High access flow",
+     "text": "Very high flow can cause or worsen high-output heart failure and pulmonary hypertension."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Duplex flow volume; fistulogram for cephalic arch disease",
+    "follow": "Access flow surveillance; echo if high-output failure suspected"
+   },
+   "indication": "Second-line fistula, or first-line when forearm vessels are poor.",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+     "Feel for a continuous thrill and listen for a continuous low-pitched bruit; a pulsatile, water-hammer feel suggests outflow stenosis"
+    ],
+    "imaging": [
+     "Duplex flow volume; venography for central or cephalic arch stenosis"
+    ],
+    "complications": [
+     {
+      "text": "Failure to mature",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Steal syndrome (hand ischemia)",
+      "timing": "any time"
+     },
+     {
+      "text": "Cephalic arch stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "High-output heart failure",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Aneurysm",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Cold, pale, painful or numb hand, or finger ulcers: steal, urgent vascular review",
+     "Loss of thrill: thrombosis"
+    ],
+    "tellConsultant": [
+     "Access history, flow measurements, symptoms during dialysis"
+    ]
+   }
+  },
+  {
+   "id": "bb-avf",
+   "name": "Transposed brachiobasilic fistula",
+   "category": "hd",
+   "title": "Transposed brachiobasilic fistula",
+   "desc": "The upper-arm basilic vein is joined to the brachial artery, then mobilized from its deep position and moved to a superficial, lateral tunnel for needling.",
+   "caption": "The basilic vein is often preserved (it lies deep to the fascia, away from venipuncture) but is too deep and medial to needle. It is connected to the brachial artery and then transposed or superficialized, in one or two stages. A long upper-arm incision is needed. Steal and arm swelling are more common than with distal access.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "basGhost",
+     "kind": "ghost"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "basTrans",
+     "kind": "venous"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 222,
+     "name": "Brachial artery–basilic vein anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Cephalic vein",
+     "x": 258,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "cephV"
+    },
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 353,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Transposed basilic",
+     "x": 316,
+     "y": 130,
+     "tx": 124,
+     "ty": 134,
+     "side": "L",
+     "target": "basTrans"
+    },
+    {
+     "text": "Original course",
+     "x": 396,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "basGhost"
+    },
+    {
+     "text": "Forearm basilic",
+     "x": 412,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "basV"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 90,
+     "zone": "basTrans",
+     "title": "Wound complications",
+     "text": "Long incision: hematoma, seroma, infection, arm swelling early."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 430,
+     "zone": "stealHand",
+     "title": "Steal",
+     "text": "Brachial-artery inflow raises the steal risk."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Duplex for maturation and stenosis",
+    "follow": "As for other fistulas; second-stage surgery in two-stage procedures"
+   },
+   "indication": "When cephalic options are exhausted or unsuitable.",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+     "Feel for a continuous thrill and listen for a continuous low-pitched bruit; a pulsatile, water-hammer feel suggests outflow stenosis"
+    ],
+    "imaging": [
+     "Duplex ultrasound; the transposed vein lies in an unusual lateral tunnel"
+    ],
+    "complications": [
+     {
+      "text": "Hematoma, seroma, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Arm swelling",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Failure to mature",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Steal syndrome",
+      "timing": "any time"
+     },
+     {
+      "text": "Stenosis at the swing point",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Thrombosis",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Expanding swelling under the long incision: hematoma",
+     "Hand ischemia symptoms"
+    ],
+    "tellConsultant": [
+     "One- or two-stage procedure and date of each stage"
+    ]
+   }
+  },
+  {
+   "id": "avg-forearm",
+   "name": "Forearm loop graft (AVG)",
+   "category": "hd",
+   "title": "Forearm loop graft (AVG)",
+   "desc": "A synthetic (PTFE) tube is tunnelled in a loop under the forearm skin from the brachial artery to an antecubital vein.",
+   "caption": "Grafts are used when veins are unsuitable for a fistula. A synthetic tube is needled directly, so it can usually be used within a few weeks (some early-cannulation grafts within days). The price is more thrombosis and infection than a fistula, mostly from stenosis at the venous anastomosis (neointimal hyperplasia).",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "avgLoop",
+     "kind": "graft"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 338,
+     "y": 234,
+     "name": "Arterial anastomosis (brachial artery)"
+    },
+    {
+     "x": 400,
+     "y": 216,
+     "name": "Venous anastomosis (antecubital or basilic vein)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Cephalic vein",
+     "x": 258,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "cephV"
+    },
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Loop graft (PTFE)",
+     "x": 330,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "avgLoop"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 420,
+     "y": 230,
+     "zone": "avgLoop",
+     "title": "Venous anastomotic stenosis",
+     "text": "High venous pressures, prolonged bleeding, falling flow; precedes most thromboses."
+    },
+    {
+     "t": "c",
+     "x": 286,
+     "y": 330,
+     "zone": "avgLoop",
+     "title": "Graft infection",
+     "text": "Erythema, pain, purulence over the graft; often needs partial or complete excision."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Duplex or fistulogram for stenosis",
+    "follow": "Surveillance by the dialysis unit; prompt angioplasty of significant stenosis"
+   },
+   "indication": "Inadequate veins for a fistula; need for access within weeks.",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+     "A graft has a pulse and a thrill; it should not be compressed"
+    ],
+    "imaging": [
+     "Duplex or angiography; the graft wall is visible on ultrasound"
+    ],
+    "complications": [
+     {
+      "text": "Seroma or perigraft hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Venous anastomotic stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Graft infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Pseudoaneurysm at needle sites",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Steal",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever in a patient with a graft: consider graft infection even without local signs (an old, thrombosed graft can be the source)",
+     "Loss of thrill"
+    ],
+    "tellConsultant": [
+     "Graft type and configuration, date placed, previous thromboses or interventions"
+    ]
+   }
+  },
+  {
+   "id": "avg-upper",
+   "name": "Upper-arm straight graft (AVG)",
+   "category": "hd",
+   "title": "Upper-arm straight graft (AVG)",
+   "desc": "A PTFE graft runs from the brachial artery at the elbow up the upper arm to the axillary vein.",
+   "caption": "An upper-arm graft uses the axillary vein as outflow when more distal veins are exhausted. The venous anastomosis near the axilla is the usual site of stenosis; central vein stenosis from previous catheters reduces outflow and causes arm swelling.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "avgUpper",
+     "kind": "graft"
+    },
+    {
+     "base": "outflowSten",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 226,
+     "name": "Arterial anastomosis (brachial artery)"
+    },
+    {
+     "x": 384,
+     "y": 46,
+     "name": "Venous anastomosis (axillary vein)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Cephalic vein",
+     "x": 258,
+     "y": 150,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "cephV"
+    },
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Straight graft",
+     "x": 300,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "avgUpper"
+    },
+    {
+     "text": "Outflow stenosis",
+     "x": 382,
+     "y": 46,
+     "tx": 552,
+     "ty": 50,
+     "side": "R",
+     "target": "outflowSten"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 378,
+     "y": 20,
+     "tx": 552,
+     "ty": 24,
+     "side": "R",
+     "target": "axV"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 410,
+     "y": 60,
+     "zone": "outflowSten",
+     "title": "Venous outflow stenosis",
+     "text": "Commonest cause of graft dysfunction and thrombosis."
+    },
+    {
+     "t": "c",
+     "x": 366,
+     "y": 12,
+     "zone": "centralStenosis",
+     "title": "Central vein stenosis",
+     "text": "From previous subclavian or jugular catheters: arm, face or breast swelling."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Fistulogram including central veins",
+    "follow": "Surveillance; angioplasty or stenting of stenoses"
+   },
+   "indication": "Exhausted forearm and upper-arm superficial veins.",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm"
+    ],
+    "imaging": [
+     "Venography should include the central veins in a swollen access arm"
+    ],
+    "complications": [
+     {
+      "text": "Thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Venous outflow stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Central vein stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Steal",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Swollen arm with chest wall collaterals: central stenosis",
+     "Loss of thrill"
+    ],
+    "tellConsultant": [
+     "Previous central lines on that side"
+    ]
+   }
+  },
+  {
+   "id": "tunneled-cvc",
+   "name": "Tunneled dialysis catheter (right IJ)",
+   "category": "hd",
+   "title": "Tunneled dialysis catheter (right IJ)",
+   "desc": "A cuffed, dual-lumen catheter enters the right internal jugular vein low in the neck, is tunnelled under the skin to an exit site on the upper chest, and has its tip at the cavoatrial junction or upper right atrium.",
+   "caption": "Tunneled cuffed catheters are a bridge to a fistula, graft, PD or transplant, or the long-term access when no other option is possible. The Dacron cuff sits in the tunnel near the exit site, anchoring the catheter and blocking bacterial tracking. The tip lies at the cavoatrial junction or in the upper right atrium for adequate flow. Catheters carry the highest infection and mortality risk of any access, and can cause central vein stenosis.",
+   "frame": "chest",
+   "ref": "normal-chest",
+   "svgLayers": [
+    {
+     "base": "neckOut",
+     "kind": "wall"
+    },
+    {
+     "base": "heartC",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "hdCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "hdCuff",
+     "kind": "device"
+    },
+    {
+     "base": "hdExit",
+     "kind": "device"
+    },
+    {
+     "base": "hdTip",
+     "kind": "device"
+    },
+    {
+     "base": "hdLimbs",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 100,
+     "name": "Venotomy in the low right internal jugular",
+     "type": "port"
+    },
+    {
+     "x": 374,
+     "y": 236,
+     "name": "Exit site",
+     "type": "port"
+    },
+    {
+     "x": 318,
+     "y": 276,
+     "name": "Catheter tips",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 298,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 230,
+     "y": 152,
+     "tx": 124,
+     "ty": 157,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 210,
+     "y": 134,
+     "tx": 124,
+     "ty": 138,
+     "side": "L",
+     "target": "clavR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Left int. jugular",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "lij"
+    },
+    {
+     "text": "Common carotid",
+     "x": 364,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left brachiocephalic",
+     "x": 360,
+     "y": 158,
+     "tx": 552,
+     "ty": 173,
+     "side": "R",
+     "target": "bcvL"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 450,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Heart",
+     "x": 420,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "heartC"
+    },
+    {
+     "text": "Subcutaneous tunnel",
+     "x": 340,
+     "y": 170,
+     "tx": 552,
+     "ty": 192,
+     "side": "R",
+     "target": "hdCath"
+    },
+    {
+     "text": "Dacron cuff",
+     "x": 358,
+     "y": 204,
+     "tx": 552,
+     "ty": 211,
+     "side": "R",
+     "target": "hdCuff"
+    },
+    {
+     "text": "Exit site",
+     "x": 374,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "hdExit"
+    },
+    {
+     "text": "Catheter tips",
+     "x": 318,
+     "y": 276,
+     "tx": 124,
+     "ty": 280,
+     "side": "L",
+     "target": "hdTip"
+    },
+    {
+     "text": "Arterial/venous limbs",
+     "x": 396,
+     "y": 262,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "hdLimbs"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 290,
+     "y": 270,
+     "zone": "fibrinSheath",
+     "title": "Fibrin sheath or thrombus",
+     "text": "Poor flows, especially aspiration; managed with lytic lock, exchange or sheath disruption."
+    },
+    {
+     "t": "c",
+     "x": 390,
+     "y": 220,
+     "zone": "hdExit",
+     "title": "Exit-site and tunnel infection",
+     "text": "Redness or pus at the exit (exit site); tenderness along the tunnel (tunnel infection, needs removal)."
+    },
+    {
+     "t": "c",
+     "x": 282,
+     "y": 206,
+     "zone": "svcStenosis",
+     "title": "Central vein stenosis",
+     "text": "Long-term catheters injure the vein wall; later causes arm and face swelling."
+    }
+   ],
+   "table": {
+    "access": "Not for routine blood draws or infusions; locked with heparin or citrate, so aspirate and discard the lock before use",
+    "imaging": "CXR: tip at cavoatrial junction or upper RA",
+    "follow": "Plan for permanent access; daily exit-site check"
+   },
+   "indication": "Urgent dialysis without mature access; bridge to permanent access; no other option.",
+   "implications": {
+    "access": [
+     "Only dialysis staff (or trained staff in emergencies) should access the catheter; the lock solution must be withdrawn first, because a heparin lock can anticoagulate the patient",
+     "Keep the dressing dry; no swimming"
+    ],
+    "imaging": [
+     "CXR: catheter enters the right IJ, curves over the clavicle in its tunnel, tip at the cavoatrial junction or upper right atrium"
+    ],
+    "complications": [
+     {
+      "text": "Pneumothorax, arterial puncture, malposition",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Catheter-related bloodstream infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Exit-site and tunnel infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Dysfunction: thrombus, fibrin sheath",
+      "timing": "any time"
+     },
+     {
+      "text": "Central vein stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Air embolism at insertion or removal",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever or rigors, especially during or after dialysis: catheter-related bloodstream infection; take blood cultures (catheter and peripheral) and start empiric antibiotics per local protocol",
+     "Sudden dyspnea and hypotension when a catheter is opened or removed: air embolism, place patient left side down and head down"
+    ],
+    "tellConsultant": [
+     "Date placed, last lock solution, recent flow problems"
+    ]
+   }
+  },
+  {
+   "id": "pd-cath",
+   "name": "Peritoneal dialysis catheter",
+   "category": "pd",
+   "title": "Peritoneal dialysis catheter",
+   "desc": "A silicone catheter with two Dacron cuffs is tunnelled under the abdominal wall; the deep cuff sits in the rectus muscle and the coiled tip lies deep in the pelvis.",
+   "caption": "The catheter (Tenckhoff type) enters the peritoneum through the rectus sheath, where the deep cuff anchors it; the superficial cuff sits in the subcutaneous tunnel a short distance from the exit site. The exit site points downward or sideways to let fluid and debris drain away. The coiled intraperitoneal segment rests in the pelvis, where gravity keeps it during drainage. PD usually starts after a short healing period; urgent start with low volumes is possible.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "peritoneum",
+     "kind": "wall"
+    },
+    {
+     "base": "rectus",
+     "kind": "wall"
+    },
+    {
+     "base": "pdFluid",
+     "kind": "fluid"
+    },
+    {
+     "base": "pdTunnel",
+     "kind": "cannula"
+    },
+    {
+     "base": "pdIntra",
+     "kind": "cannula"
+    },
+    {
+     "base": "pdCoil",
+     "kind": "cannula"
+    },
+    {
+     "base": "cuffSup",
+     "kind": "device"
+    },
+    {
+     "base": "cuffDeep",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 150,
+     "y": 300,
+     "name": "Exit site",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Exit site",
+     "x": 152,
+     "y": 302,
+     "tx": 124,
+     "ty": 330,
+     "side": "L",
+     "target": "pdTunnel"
+    },
+    {
+     "text": "Superficial cuff",
+     "x": 182,
+     "y": 292,
+     "tx": 124,
+     "ty": 311,
+     "side": "L",
+     "target": "cuffSup"
+    },
+    {
+     "text": "Deep cuff (rectus)",
+     "x": 246,
+     "y": 288,
+     "tx": 124,
+     "ty": 292,
+     "side": "L",
+     "target": "cuffDeep"
+    },
+    {
+     "text": "Coiled tip (pelvis)",
+     "x": 308,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "pdCoil"
+    },
+    {
+     "text": "Peritoneum",
+     "x": 182,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "peritoneum"
+    },
+    {
+     "text": "Dialysate",
+     "x": 450,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "pdFluid"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 172,
+     "y": 320,
+     "zone": "pdTunnel",
+     "title": "Exit-site and tunnel infection",
+     "text": "Redness, crusting or discharge at the exit; may track to peritonitis."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 350,
+     "zone": "pdFluid",
+     "title": "Peritonitis",
+     "text": "Cloudy effluent with or without abdominal pain: send effluent cell count, Gram stain and culture."
+    },
+    {
+     "t": "c",
+     "x": 282,
+     "y": 352,
+     "zone": "pdIntra",
+     "title": "Outflow failure",
+     "text": "Constipation is the commonest cause (bowel displaces the catheter); also migration, omental wrap, fibrin."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 260,
+     "zone": "peritoneum",
+     "title": "Leaks and hernias",
+     "text": "Raised intra-abdominal pressure: pericatheter leak, inguinal or umbilical hernia, scrotal or labial edema, hydrothorax."
+    }
+   ],
+   "table": {
+    "access": "Drain the abdomen before most abdominal imaging only if the radiologist asks; avoid constipation",
+    "imaging": "Catheter coil in the pelvis on abdominal X-ray",
+    "follow": "Monthly PD clinic: adequacy, fluid status, residual function"
+   },
+   "indication": "Kidney failure in patients choosing home dialysis; preserves residual function and vascular access.",
+   "implications": {
+    "access": [
+     "Ask the PD unit how to drain or connect; never use the catheter for drugs except intraperitoneal antibiotics per protocol",
+     "Treat constipation early: it is the commonest cause of drainage failure"
+    ],
+    "imaging": [
+     "Abdominal X-ray shows the coil in the true pelvis; a coil migrated to the upper abdomen often drains poorly",
+     "A right-sided pleural effusion with very high glucose suggests a pleuroperitoneal leak"
+    ],
+    "complications": [
+     {
+      "text": "Pericatheter leak, bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Peritonitis",
+      "timing": "any time"
+     },
+     {
+      "text": "Exit-site and tunnel infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Outflow failure (constipation, migration, omental wrap)",
+      "timing": "any time"
+     },
+     {
+      "text": "Hernia, hydrothorax",
+      "timing": "any time"
+     },
+     {
+      "text": "Encapsulating peritoneal sclerosis (rare)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Cloudy effluent: peritonitis until proven otherwise; contact the PD unit the same day",
+     "Polymicrobial or fungal peritonitis: think bowel perforation"
+    ],
+    "tellConsultant": [
+     "PD modality (CAPD or APD), last peritonitis episode, effluent appearance"
+    ]
+   }
+  },
+  {
+   "id": "partial-neph",
+   "name": "Partial nephrectomy",
+   "category": "nephrectomy",
+   "title": "Partial nephrectomy",
+   "desc": "A small tumor is excised from the upper pole of the left kidney with a margin of normal tissue, and the defect is closed (renorrhaphy).",
+   "caption": "Nephron-sparing surgery for small renal masses, solitary kidneys, bilateral tumors or CKD. The renal artery is often clamped briefly (warm ischemia) while the tumor is excised; the collecting system and vessels in the bed are oversewn. Most of the kidney, and so most of its function, is preserved. Specific risks are urine leak and delayed bleeding from a pseudoaneurysm or arteriovenous fistula in the resection bed.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "partialDefect",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "partialSuture",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 153,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 172,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Excised tumor bed",
+     "x": 482,
+     "y": 104,
+     "tx": 552,
+     "ty": 108,
+     "side": "R",
+     "target": "partialDefect"
+    },
+    {
+     "text": "Renorrhaphy",
+     "x": 486,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "partialSuture"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 520,
+     "y": 120,
+     "zone": "partialSuture",
+     "title": "Delayed hemorrhage",
+     "text": "Pseudoaneurysm or AV fistula: gross hematuria or a falling hemoglobin days to weeks later; CT angiography and embolization."
+    },
+    {
+     "t": "c",
+     "x": 500,
+     "y": 170,
+     "zone": "kidneyL",
+     "title": "Urine leak",
+     "text": "Prolonged drain output, perinephric urinoma; usually managed with a ureteric stent."
+    },
+    {
+     "t": "p",
+     "x": 456,
+     "y": 190,
+     "zone": "kidneyL",
+     "title": "Nephron preservation",
+     "text": "Less long-term CKD than radical nephrectomy for comparable tumors."
+    }
+   ],
+   "table": {
+    "access": "Standard",
+    "imaging": "CT: resection bed, hemostatic material can mimic a collection or recurrence early",
+    "follow": "Creatinine, BP, proteinuria; oncologic imaging per pathology"
+   },
+   "indication": "Small renal masses (cT1); solitary kidney; bilateral tumors; CKD.",
+   "implications": {
+    "access": [
+     "Standard; dose drugs to the post-operative eGFR"
+    ],
+    "imaging": [
+     "Early CT: resection bed with hemostatic agents and small fluid; compare with later scans before calling recurrence"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Urine leak / urinoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pseudoaneurysm or AV fistula (delayed hematuria)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "AKI from warm ischemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "CKD progression",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Local recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New gross hematuria or a hemoglobin drop in the weeks after partial nephrectomy: pseudoaneurysm, urgent CT angiography"
+    ],
+    "tellConsultant": [
+     "Side, pole, pathology, warm ischemia time and baseline eGFR"
+    ]
+   }
+  },
+  {
+   "id": "radical-neph",
+   "name": "Radical nephrectomy",
+   "category": "nephrectomy",
+   "title": "Radical nephrectomy",
+   "desc": "The left kidney is removed with its surrounding fat inside Gerota's fascia; the renal artery, renal vein and ureter are ligated.",
+   "caption": "For larger or central renal tumors. The kidney, perinephric fat and Gerota's fascia are removed en bloc after ligating the artery first, then the vein. The adrenal is preserved unless involved. The ureter is divided low. On the left, the renal vein stump sits in front of the aorta; the gonadal and adrenal veins drain into it and are ligated. The remaining kidney hyperfiltrates; long-term CKD risk depends on its health.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "renalVLStub",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "radicalBed",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "renalAStump",
+     "kind": "staple"
+    },
+    {
+     "base": "renalVStump",
+     "kind": "staple"
+    },
+    {
+     "base": "ureterLStump",
+     "kind": "staple"
+    },
+    {
+     "base": "ureterLRest",
+     "kind": "ghost"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 340,
+     "y": 154,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "renalVLStub"
+    },
+    {
+     "text": "Removed kidney + fat",
+     "x": 490,
+     "y": 150,
+     "tx": 552,
+     "ty": 157,
+     "side": "R",
+     "target": "radicalBed"
+    },
+    {
+     "text": "Renal artery stump",
+     "x": 380,
+     "y": 134,
+     "tx": 552,
+     "ty": 138,
+     "side": "R",
+     "target": "renalAStump"
+    },
+    {
+     "text": "Renal vein stump",
+     "x": 372,
+     "y": 162,
+     "tx": 552,
+     "ty": 195,
+     "side": "R",
+     "target": "renalVStump"
+    },
+    {
+     "text": "Ureter ligated",
+     "x": 424,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterLStump"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 230,
+     "y": 220,
+     "zone": "kidneyR",
+     "title": "Solitary kidney",
+     "text": "Compensatory hyperfiltration of the remaining kidney; eGFR settles lower than before surgery."
+    },
+    {
+     "t": "c",
+     "x": 500,
+     "y": 230,
+     "zone": "radicalBed",
+     "title": "Adjacent organ injury",
+     "text": "Left: spleen, pancreatic tail (pancreatic leak); right: duodenum, liver, IVC."
+    },
+    {
+     "t": "c",
+     "x": 400,
+     "y": 200,
+     "zone": "renalVLStub",
+     "title": "Chylous ascites (rare)",
+     "text": "Lymphatic injury near the aorta: milky drain or paracentesis fluid with high triglycerides."
+    }
+   ],
+   "table": {
+    "access": "Standard; treat as a single-kidney patient for drugs and contrast",
+    "imaging": "Empty renal fossa, surgical clips at the hilum",
+    "follow": "eGFR, BP and proteinuria; oncologic surveillance"
+   },
+   "indication": "Renal cell carcinoma not suitable for partial nephrectomy; non-functioning infected or bleeding kidney (simple nephrectomy); living donation (donor nephrectomy).",
+   "implications": {
+    "access": [
+     "Dose renally cleared drugs to the new eGFR; avoid NSAIDs in a solitary kidney"
+    ],
+    "imaging": [
+     "Empty renal fossa filled by bowel, spleen or pancreas; clips at the hilum"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Adjacent organ injury (spleen, pancreas, bowel)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "AKI in the remaining kidney",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Incisional hernia or flank bulge",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "CKD",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrence or metastasis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rising creatinine after nephrectomy with a solitary kidney: look for obstruction, drugs and hypovolemia promptly",
+     "Fever and left upper quadrant collection: pancreatic leak"
+    ],
+    "tellConsultant": [
+     "Side, indication and pathology; baseline eGFR before surgery"
+    ]
+   }
+  },
+  {
+   "id": "ileal-conduit",
+   "name": "Ileal conduit",
+   "category": "diversion",
+   "title": "Ileal conduit",
+   "desc": "After cystectomy, both ureters are joined to an isolated segment of terminal ileum whose other end is brought out as a stoma in the right lower quadrant; bowel continuity is restored.",
+   "caption": "The commonest urinary diversion (Bricker). A short segment of ileum with its blood supply is isolated; the ureters are anastomosed to its proximal end and the distal end forms a spouted stoma. The conduit is a pipe, not a reservoir: urine drains continuously into a bag. The left ureter is passed behind the sigmoid mesentery to reach the right side. Short contact time means metabolic problems are less frequent than with continent reservoirs, but bacteriuria and mucus in the urine are normal.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderGone",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ileoileal",
+     "kind": "native"
+    },
+    {
+     "base": "ureterRDiv",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterLDiv",
+     "kind": "urine"
+    },
+    {
+     "base": "conduit",
+     "kind": "roux"
+    },
+    {
+     "base": "stomaConduit",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 292,
+     "y": 332,
+     "name": "Ureteroileal anastomoses"
+    },
+    {
+     "x": 330,
+     "y": 284,
+     "name": "Ileoileal anastomosis (bowel continuity)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Ileal conduit",
+     "x": 240,
+     "y": 346,
+     "tx": 124,
+     "ty": 350,
+     "side": "L",
+     "target": "conduit"
+    },
+    {
+     "text": "Stoma (RLQ)",
+     "x": 172,
+     "y": 352,
+     "tx": 124,
+     "ty": 369,
+     "side": "L",
+     "target": "stomaConduit"
+    },
+    {
+     "text": "Left ureter crossing",
+     "x": 360,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "ureterLDiv"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterRDiv"
+    },
+    {
+     "text": "Bowel rejoined",
+     "x": 250,
+     "y": 266,
+     "tx": 124,
+     "ty": 270,
+     "side": "L",
+     "target": "ileoileal"
+    },
+    {
+     "text": "Bladder removed",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladderGone"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 360,
+     "zone": "ureterLDiv",
+     "title": "Ureteroileal stricture",
+     "text": "Months to years later: hydronephrosis and rising creatinine; the left side is more often affected."
+    },
+    {
+     "t": "c",
+     "x": 196,
+     "y": 376,
+     "zone": "stomaConduit",
+     "title": "Stomal problems",
+     "text": "Stenosis, retraction, parastomal hernia, peristomal skin irritation."
+    },
+    {
+     "t": "p",
+     "x": 210,
+     "y": 320,
+     "zone": "conduit",
+     "title": "Bowel in the urinary tract",
+     "text": "Mucus in urine, bacteriuria and sometimes hyperchloremic acidosis; B₁₂ deficiency over years after terminal ileum use."
+    }
+   ],
+   "table": {
+    "access": "Urine samples by catheterizing the stoma, not from the bag",
+    "imaging": "Loopogram or CT urogram for strictures and leaks",
+    "follow": "Creatinine, HCO₃⁻, B₁₂, upper-tract imaging"
+   },
+   "indication": "Radical cystectomy for bladder cancer; neurogenic bladder or other bladder failure.",
+   "implications": {
+    "access": [
+     "Collect urine for culture by sterile catheterization of the stoma; bag urine is always contaminated",
+     "Do not treat asymptomatic bacteriuria"
+    ],
+    "imaging": [
+     "Mild upper-tract dilation can be normal; increasing hydronephrosis suggests stricture or stomal stenosis"
+    ],
+    "complications": [
+     {
+      "text": "Urine leak at the ureteroileal anastomosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ileus, bowel anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ureteroileal stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stomal stenosis, parastomal hernia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Pyelonephritis, stones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Hyperchloremic acidosis, B₁₂ deficiency",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and flank pain with a conduit: pyelonephritis or obstruction; image the kidneys",
+     "Falling urine output from the stoma with a rising creatinine"
+    ],
+    "tellConsultant": [
+     "Type of diversion and year, stomal appearance, latest imaging"
+    ]
+   }
+  },
+  {
+   "id": "neobladder",
+   "name": "Orthotopic neobladder",
+   "category": "diversion",
+   "title": "Orthotopic neobladder",
+   "desc": "A reservoir made from detubularized ileum sits in the pelvis where the bladder was, joined to both ureters and to the urethra.",
+   "caption": "A longer ileal segment is opened along its length and folded into a low-pressure sphere (detubularization stops peristaltic contractions), then sewn to the urethra. Patients void by relaxing the pelvic floor and straining; some need intermittent self-catheterization. Night-time incontinence is common, especially early. Longer contact between urine and bowel mucosa makes metabolic acidosis more likely than with a conduit.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterRNeo",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterLNeo",
+     "kind": "urine"
+    },
+    {
+     "base": "neobladder",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "ileoileal",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 438,
+     "name": "Neobladder–urethral anastomosis"
+    },
+    {
+     "x": 300,
+     "y": 366,
+     "name": "Ureteric implants"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Ileal neobladder",
+     "x": 352,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "neobladder"
+    },
+    {
+     "text": "Urethral anastomosis",
+     "x": 340,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "urethra"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterRNeo"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterLNeo"
+    },
+    {
+     "text": "Bowel rejoined",
+     "x": 250,
+     "y": 266,
+     "tx": 124,
+     "ty": 270,
+     "side": "L",
+     "target": "ileoileal"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 400,
+     "y": 420,
+     "zone": "neobladder",
+     "title": "Metabolic changes",
+     "text": "Absorption of NH₄⁺, H⁺ and Cl⁻ with secretion of HCO₃⁻: hyperchloremic metabolic acidosis; check HCO₃⁻ regularly."
+    },
+    {
+     "t": "c",
+     "x": 296,
+     "y": 420,
+     "zone": "neobladder",
+     "title": "Retention and mucus",
+     "text": "Incomplete emptying and mucus plugs; retention raises infection and rupture risk."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 452,
+     "zone": "urethra",
+     "title": "Anastomotic stricture",
+     "text": "Poor stream and retention months later."
+    }
+   ],
+   "table": {
+    "access": "Catheterize gently with the urology plan; avoid overdistension",
+    "imaging": "CT cystogram for leak or rupture",
+    "follow": "HCO₃⁻, B₁₂, creatinine, post-void residual"
+   },
+   "indication": "Radical cystectomy when the urethra is free of tumor and the patient can manage voiding and possible self-catheterization.",
+   "implications": {
+    "access": [
+     "If retention develops, a gentle urethral catheter is appropriate, ideally with urology advice; flush mucus as instructed"
+    ],
+    "imaging": [
+     "CT cystogram (retrograde contrast) if leak or rupture is suspected"
+    ],
+    "complications": [
+     {
+      "text": "Urine leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Urinary retention, mucus plugs",
+      "timing": "any time"
+     },
+     {
+      "text": "Night-time incontinence",
+      "timing": "any time"
+     },
+     {
+      "text": "Metabolic acidosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Urethral anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stones, pyelonephritis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "B₁₂ deficiency",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden abdominal pain and peritonism in a neobladder patient, especially after trauma or retention: spontaneous rupture",
+     "Confusion with metabolic acidosis: check ammonia and HCO₃⁻"
+    ],
+    "tellConsultant": [
+     "Voiding pattern, self-catheterization routine, last HCO₃⁻"
+    ]
+   }
+  },
+  {
+   "id": "indiana",
+   "name": "Indiana pouch (continent cutaneous)",
+   "category": "diversion",
+   "title": "Indiana pouch (continent cutaneous)",
+   "desc": "A reservoir made from detubularized right colon receives both ureters; the terminal ileum, tapered and with a reinforced ileocecal valve, forms a catheterizable channel to a small stoma.",
+   "caption": "For patients who cannot have a neobladder but want to avoid an external bag. The right colon is opened and refashioned into a low-pressure pouch; the ileocecal valve, plicated to make it competent, provides continence, and the tapered terminal ileum is brought to a small skin stoma. The patient empties the pouch with a catheter every few hours. Bowel continuity is restored by an ileocolic anastomosis. Loss of the ileocecal valve and terminal ileum can cause diarrhea and B₁₂ deficiency.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderGone",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "colonGone",
+     "kind": "ghost"
+    },
+    {
+     "base": "ileocolic",
+     "kind": "native"
+    },
+    {
+     "base": "ureterRInd",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterLInd",
+     "kind": "urine"
+    },
+    {
+     "base": "pouchIndiana",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "efferent",
+     "kind": "roux"
+    },
+    {
+     "base": "stomaUmb",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 230,
+     "name": "Ileocolic anastomosis (bowel continuity)"
+    },
+    {
+     "x": 236,
+     "y": 272,
+     "name": "Ureterocolonic implants"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Colonic pouch",
+     "x": 230,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "pouchIndiana"
+    },
+    {
+     "text": "Catheterizable stoma",
+     "x": 168,
+     "y": 356,
+     "tx": 124,
+     "ty": 363,
+     "side": "L",
+     "target": "stomaUmb"
+    },
+    {
+     "text": "Ileal efferent limb",
+     "x": 182,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "efferent"
+    },
+    {
+     "text": "Left ureter",
+     "x": 380,
+     "y": 266,
+     "tx": 552,
+     "ty": 270,
+     "side": "R",
+     "target": "ureterLInd"
+    },
+    {
+     "text": "Bowel rejoined",
+     "x": 270,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "ileocolic"
+    },
+    {
+     "text": "Right colon used",
+     "x": 190,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "colonGone"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 150,
+     "y": 330,
+     "zone": "stomaUmb",
+     "title": "Difficult catheterization",
+     "text": "Stomal stenosis or a kinked channel: a full pouch that cannot be emptied is an emergency (rupture risk)."
+    },
+    {
+     "t": "p",
+     "x": 250,
+     "y": 340,
+     "zone": "pouchIndiana",
+     "title": "Metabolic and bowel effects",
+     "text": "Hyperchloremic acidosis; diarrhea and B₁₂ or bile acid malabsorption after loss of the ileocecal valve and terminal ileum."
+    },
+    {
+     "t": "c",
+     "x": 262,
+     "y": 252,
+     "zone": "ureterRInd",
+     "title": "Ureteral stricture",
+     "text": "Hydronephrosis and pyelonephritis months to years later."
+    }
+   ],
+   "table": {
+    "access": "Patient catheterizes every few hours; never force a catheter",
+    "imaging": "Pouchogram or CT for leak, stones and strictures",
+    "follow": "HCO₃⁻, B₁₂, creatinine, upper-tract imaging"
+   },
+   "indication": "Cystectomy or bladder failure when an orthotopic neobladder is unsuitable (urethral involvement, incontinent sphincter) and the patient can self-catheterize.",
+   "implications": {
+    "access": [
+     "Ask the patient about their catheter size and schedule; continue it in hospital",
+     "If unable to catheterize, call urology urgently rather than forcing"
+    ],
+    "imaging": [
+     "Stones in the pouch are common; pouchogram or CT for leak"
+    ],
+    "complications": [
+     {
+      "text": "Pouch or anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stomal stenosis, difficult catheterization",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Incontinence from the stoma",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Pouch stones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Hyperchloremic acidosis, B₁₂ deficiency, diarrhea",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Ureteral stricture",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Unable to catheterize a full pouch, or abdominal pain with a distended pouch: urgent urology (decompression, rupture risk)"
+    ],
+    "tellConsultant": [
+     "Pouch type, catheter size and schedule, last stone or stricture treatment"
+    ]
+   }
+  },
+  {
+   "id": "nephrostomy",
+   "name": "Percutaneous nephrostomy",
+   "category": "drainage",
+   "title": "Percutaneous nephrostomy",
+   "desc": "A pigtail catheter is placed through the flank into a dilated right renal collecting system above an obstructing ureteric stone, draining to an external bag.",
+   "caption": "Inserted under ultrasound and fluoroscopic guidance with the patient prone or oblique, usually through a posterior lower- or mid-pole calyx (approaching along a relatively avascular plane reduces bleeding). The pigtail curls in the renal pelvis and drains externally. Nephrostomy decompresses an obstructed, especially infected, kidney when a retrograde ureteric stent is not possible or not safe, and gives antegrade access for later stenting or stone treatment.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "pelvisDilR",
+     "kind": "urine"
+    },
+    {
+     "base": "calycesR",
+     "kind": "urine"
+    },
+    {
+     "base": "stoneR",
+     "kind": "mass"
+    },
+    {
+     "base": "nephTube",
+     "kind": "cannula"
+    },
+    {
+     "base": "nephCurl",
+     "kind": "cannula"
+    },
+    {
+     "base": "nephTubeExt",
+     "kind": "cannula"
+    },
+    {
+     "base": "nephBag",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 146,
+     "y": 196,
+     "name": "Skin entry (flank)",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Dilated pelvis",
+     "x": 238,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "pelvisDilR"
+    },
+    {
+     "text": "Obstructing stone",
+     "x": 258,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "stoneR"
+    },
+    {
+     "text": "Nephrostomy tube",
+     "x": 180,
+     "y": 186,
+     "tx": 124,
+     "ty": 193,
+     "side": "L",
+     "target": "nephTube"
+    },
+    {
+     "text": "Drainage bag",
+     "x": 144,
+     "y": 252,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "nephBag"
+    },
+    {
+     "text": "Right kidney",
+     "x": 200,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "kidneyR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 216,
+     "y": 140,
+     "zone": "calycesR",
+     "title": "Bleeding",
+     "text": "Transient hematuria is common; persistent or heavy bleeding suggests a vascular injury."
+    },
+    {
+     "t": "c",
+     "x": 160,
+     "y": 170,
+     "zone": "nephTube",
+     "title": "Dislodgement or blockage",
+     "text": "Sudden fall in output, leakage around the tube, flank pain: check tube position."
+    },
+    {
+     "t": "p",
+     "x": 270,
+     "y": 210,
+     "zone": "pelvisDilR",
+     "title": "Decompression",
+     "text": "Relief of obstruction; post-obstructive diuresis can follow if both kidneys were blocked."
+    }
+   ],
+   "table": {
+    "access": "Keep the bag below kidney level; do not clamp unless instructed",
+    "imaging": "Nephrostogram confirms position; ultrasound for hydronephrosis",
+    "follow": "Planned exchanges by interventional radiology; definitive treatment of the cause"
+   },
+   "indication": "Obstructed infected kidney (pyonephrosis); obstruction not passable retrogradely; urinary leak or fistula diversion.",
+   "implications": {
+    "access": [
+     "Record output separately from voided urine",
+     "Flush only as instructed by interventional radiology"
+    ],
+    "imaging": [
+     "Nephrostogram (contrast through the tube) shows position and ureteric patency"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, hematuria",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sepsis after insertion in an infected system",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pleural injury with upper-pole access",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dislodgement, blockage, leakage",
+      "timing": "any time"
+     },
+     {
+      "text": "Encrustation (needs periodic exchange)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with falling output: blocked tube and undrained infection",
+     "Heavy bleeding into the bag or a falling hemoglobin: vascular injury, contact IR"
+    ],
+    "tellConsultant": [
+     "Indication, date placed, last exchange, output trend"
+    ]
+   }
+  },
+  {
+   "id": "dj-stent",
+   "name": "Double-J ureteric stent",
+   "category": "drainage",
+   "title": "Double-J ureteric stent",
+   "desc": "A thin internal stent runs the length of the left ureter past an obstruction, with one coil in the renal pelvis and one in the bladder.",
+   "caption": "Placed retrogradely at cystoscopy (or antegradely through a nephrostomy). The two \"J\" coils hold it in place. Stents relieve obstruction from stones, tumors, strictures or extrinsic compression, and protect the ureter after surgery. They must be removed or exchanged on schedule; forgotten stents encrust and can obstruct or fragment. Bladder irritation and flank pain on voiding (reflux up the stent) are common.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "ureterObstL",
+     "kind": "mass"
+    },
+    {
+     "base": "djStent",
+     "kind": "device"
+    },
+    {
+     "base": "djUpper",
+     "kind": "device"
+    },
+    {
+     "base": "djLower",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 422,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Upper coil (pelvis)",
+     "x": 438,
+     "y": 152,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "djUpper"
+    },
+    {
+     "text": "Ureteric stent",
+     "x": 420,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "djStent"
+    },
+    {
+     "text": "Obstruction",
+     "x": 412,
+     "y": 318,
+     "tx": 552,
+     "ty": 322,
+     "side": "R",
+     "target": "ureterObstL"
+    },
+    {
+     "text": "Lower coil (bladder)",
+     "x": 354,
+     "y": 396,
+     "tx": 552,
+     "ty": 403,
+     "side": "R",
+     "target": "djLower"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 450,
+     "y": 330,
+     "zone": "djStent",
+     "title": "Encrustation",
+     "text": "Crystal deposits on a stent left too long: obstruction and difficult removal."
+    },
+    {
+     "t": "c",
+     "x": 370,
+     "y": 420,
+     "zone": "djLower",
+     "title": "Stent symptoms",
+     "text": "Frequency, urgency, suprapubic discomfort, hematuria, flank pain on voiding."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 200,
+     "zone": "kidneyL",
+     "title": "Infection or obstruction",
+     "text": "Fever with flank pain may mean an infected or blocked system despite the stent."
+    }
+   ],
+   "table": {
+    "access": "Note the stent and its planned removal date",
+    "imaging": "KUB X-ray shows both coils; ultrasound for hydronephrosis",
+    "follow": "Removal or exchange on schedule (stent registry)"
+   },
+   "indication": "Ureteric obstruction (stone, tumor, stricture, extrinsic compression); after ureteroscopy or ureteric surgery.",
+   "implications": {
+    "access": [
+     "Foley catheters can be placed with a stent in place; if the stent has a removal string at the urethra, do not pull it"
+    ],
+    "imaging": [
+     "KUB: upper coil in the renal pelvis, lower coil in the bladder; migration if either coil has moved"
+    ],
+    "complications": [
+     {
+      "text": "Stent-related symptoms (frequency, urgency, pain)",
+      "timing": "any time"
+     },
+     {
+      "text": "Hematuria",
+      "timing": "any time"
+     },
+     {
+      "text": "Urinary infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Migration",
+      "timing": "any time"
+     },
+     {
+      "text": "Encrustation and obstruction (forgotten stent)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and flank pain with a stent: obstructed infected system, urgent imaging and urology",
+     "A stent beyond its planned removal date"
+    ],
+    "tellConsultant": [
+     "Reason for stent, date placed, planned removal or exchange date"
+    ]
+   }
+  },
+  {
+   "id": "spc",
+   "name": "Suprapubic catheter",
+   "category": "drainage",
+   "title": "Suprapubic catheter",
+   "desc": "A catheter passes through the lower abdominal wall in the midline just above the pubic symphysis into the bladder, held by a balloon.",
+   "caption": "Inserted into a distended bladder percutaneously (ultrasound-guided) or at open or cystoscopic surgery. It avoids urethral trauma and is often preferred for long-term catheterization, especially in neurogenic bladder or urethral stricture. The track matures over several weeks; the first change is usually done by urology. Bowel interposed between abdominal wall and bladder (previous surgery) raises the risk of bowel injury during insertion.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "spcSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "spcTube",
+     "kind": "cannula"
+    },
+    {
+     "base": "spcBalloon",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 318,
+     "name": "Suprapubic skin entry",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Suprapubic tract",
+     "x": 340,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "spcTube"
+    },
+    {
+     "text": "Balloon in bladder",
+     "x": 350,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "spcBalloon"
+    },
+    {
+     "text": "Lower abdominal skin",
+     "x": 300,
+     "y": 318,
+     "tx": 124,
+     "ty": 322,
+     "side": "L",
+     "target": "spcSkin"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 384,
+     "y": 350,
+     "zone": "spcTube",
+     "title": "Bowel injury (rare)",
+     "text": "At insertion, more likely after previous lower abdominal surgery: peritonitis, feculent drainage."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 360,
+     "zone": "spcTube",
+     "title": "Blockage and leakage",
+     "text": "Encrustation, stones, bladder spasm; urine may also leak per urethra."
+    },
+    {
+     "t": "p",
+     "x": 384,
+     "y": 430,
+     "zone": "bladder",
+     "title": "Urethra spared",
+     "text": "No urethral erosion or stricture; easier hygiene and sexual function."
+    }
+   ],
+   "table": {
+    "access": "A dislodged mature catheter should be replaced promptly, as the track can start to close within hours",
+    "imaging": "Ultrasound for balloon position and bladder volume",
+    "follow": "Catheter changes about every few weeks per local policy"
+   },
+   "indication": "Long-term bladder drainage; urethral stricture or trauma; failed urethral catheterization.",
+   "implications": {
+    "access": [
+     "If it falls out and the track is mature, replace promptly (same day) with a catheter of the same size, or call urology; an immature track (first weeks) needs urology"
+    ],
+    "imaging": [
+     "Ultrasound shows the balloon in the bladder"
+    ],
+    "complications": [
+     {
+      "text": "Bowel injury, bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Blockage, encrustation, bladder stones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Urinary infection (bacteriuria is universal)",
+      "timing": "any time"
+     },
+     {
+      "text": "Hypergranulation at the site",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, abdominal pain or feculent drainage soon after insertion: bowel injury",
+     "No drainage with a full bladder: blocked catheter, flush or change"
+    ],
+    "tellConsultant": [
+     "Date placed, last change, catheter size"
+    ]
+   }
+  }
+ ]
+}
