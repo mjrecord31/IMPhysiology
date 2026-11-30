@@ -1,0 +1,3716 @@
+{
+ "version": 5,
+ "spec": "neuro",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Neurosurgical and neurovascular device diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Function",
+   "list": "Function and physiology",
+   "none": "No functional note for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & risks",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Peri-procedure"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Brain, bone or body outline"
+  },
+  {
+   "key": "wall",
+   "label": "Skull, body wall, muscle or landmark"
+  },
+  {
+   "key": "flow",
+   "label": "CSF space"
+  },
+  {
+   "key": "fluid",
+   "label": "Peritoneal cavity"
+  },
+  {
+   "key": "conduit",
+   "label": "Carotid sinus (baroreceptor)"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery or heart"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "vein",
+   "label": "Venous sinus"
+  },
+  {
+   "key": "bile",
+   "label": "Nerve"
+  },
+  {
+   "key": "airway",
+   "label": "Lung"
+  },
+  {
+   "key": "device",
+   "label": "Catheter, valve, lead, stent or generator"
+  },
+  {
+   "key": "graft",
+   "label": "Patch"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed bone or burr hole"
+  },
+  {
+   "key": "staple",
+   "label": "Incision or zero line"
+  },
+  {
+   "key": "pancreas",
+   "label": "ACA territory"
+  },
+  {
+   "key": "gb",
+   "label": "MCA territory"
+  },
+  {
+   "key": "pduct",
+   "label": "PCA territory"
+  },
+  {
+   "key": "roux",
+   "label": "Deep (lenticulostriate) territory"
+  },
+  {
+   "key": "anast",
+   "label": "Catheter tip or contacts"
+  },
+  {
+   "key": "phys",
+   "label": "Function"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Head views are coronal and the trunk view frontal, so the patient's right is on your left. The carotid view is a lateral view of the right neck (front of the neck on your right). Red-brown shading marks blood, plaque or swollen brain. Not to scale.",
+ "synonyms": {
+  "vps": "ventriculoperitoneal",
+  "vp shunt": "ventriculoperitoneal",
+  "vas": "ventriculoatrial",
+  "evd": "external ventricular drain",
+  "ventriculostomy": "external ventricular drain",
+  "cea": "endarterectomy",
+  "cas": "stenting",
+  "dbs": "deep brain",
+  "vns": "vagus",
+  "hemicraniectomy": "craniectomy",
+  "icp": "ventricular drain"
+ },
+ "base": {
+  "skullA": {
+   "d": "M164 200 C164 100 232 26 340 26",
+   "w": 10
+  },
+  "skullB": {
+   "d": "M340 26 C448 26 516 100 516 200 C516 290 470 346 420 366 L260 366 C210 346 164 290 164 200",
+   "w": 10
+  },
+  "brain": {
+   "type": "area",
+   "d": "M340 42 C438 42 500 112 500 200 C500 268 468 316 410 332 C390 336 372 334 358 328 L322 328 C308 334 290 336 270 332 C212 316 180 268 180 200 C180 112 242 42 340 42 Z"
+  },
+  "falx": {
+   "d": "M340 50 L340 150",
+   "w": 4
+  },
+  "sss": {
+   "type": "circle",
+   "x": 340,
+   "y": 50,
+   "r": 8
+  },
+  "latVentR": {
+   "type": "area",
+   "d": "M332 150 C322 128 292 126 272 140 C262 160 272 186 300 190 C316 190 330 182 332 170 Z"
+  },
+  "latVentL": {
+   "type": "area",
+   "d": "M348 150 C358 128 388 126 408 140 C418 160 408 186 380 190 C364 190 350 182 348 170 Z"
+  },
+  "thirdV": {
+   "type": "rect",
+   "x": 334,
+   "y": 196,
+   "w": 12,
+   "h": 50,
+   "rx": 5
+  },
+  "monro": {
+   "type": "circle",
+   "x": 340,
+   "y": 192,
+   "r": 5
+  },
+  "brainstem": {
+   "type": "area",
+   "d": "M318 330 L362 330 L358 452 L322 452 Z"
+  },
+  "sylvian": {
+   "d": "M190 230 C230 226 260 232 290 250",
+   "w": 3
+  },
+  "mcaH": {
+   "d": "M330 300 C310 270 280 254 250 246 C226 240 206 236 190 236",
+   "w": 5
+  },
+  "acaH": {
+   "d": "M334 300 L336 160",
+   "w": 4
+  },
+  "burrEvd": {
+   "type": "circle",
+   "x": 272,
+   "y": 34,
+   "r": 8
+  },
+  "evdCath": {
+   "d": "M266 14 L274 40 L298 166",
+   "w": 4
+  },
+  "evdTube": {
+   "d": "M266 14 C230 2 180 10 152 64",
+   "w": 4
+  },
+  "evdChamber": {
+   "type": "rect",
+   "x": 136,
+   "y": 64,
+   "w": 30,
+   "h": 58,
+   "rx": 6
+  },
+  "evdBag": {
+   "type": "rect",
+   "x": 136,
+   "y": 260,
+   "w": 30,
+   "h": 70,
+   "rx": 6
+  },
+  "evdLine2": {
+   "d": "M151 122 L151 260",
+   "w": 3
+  },
+  "zeroLine": {
+   "type": "staple",
+   "d": "M132 192 L334 192"
+  },
+  "ventLarge": {
+   "type": "area",
+   "d": "M334 156 C320 112 280 108 250 128 C236 160 254 206 300 212 C318 212 334 198 334 178 Z M346 156 C360 112 400 108 430 128 C444 160 426 206 380 212 C362 212 346 198 346 178 Z"
+  },
+  "ivh": {
+   "type": "area",
+   "d": "M300 180 C296 170 304 160 316 164 C326 170 324 186 312 188 Z"
+  },
+  "flapEdge": {
+   "type": "staple",
+   "d": "M168 212 L196 212 M330 24 L330 44"
+  },
+  "bulge": {
+   "type": "area",
+   "d": "M168 210 C150 110 220 6 336 2 L340 42 C242 42 180 112 180 200 Z"
+  },
+  "sunken": {
+   "d": "M180 210 C210 150 250 100 340 60",
+   "w": 4
+  },
+  "headB": {
+   "type": "circle",
+   "x": 340,
+   "y": 64,
+   "r": 50
+  },
+  "ventB": {
+   "type": "area",
+   "d": "M332 54 C322 40 304 44 302 56 C304 70 322 72 332 64 Z M348 54 C358 40 376 44 378 56 C376 70 358 72 348 64 Z"
+  },
+  "trunk": {
+   "type": "area",
+   "d": "M318 114 L316 138 C264 142 226 152 216 182 L226 452 L454 452 L464 182 C454 152 416 142 364 138 L362 114 Z"
+  },
+  "clav": {
+   "d": "M232 160 C270 150 300 154 330 160 M350 160 C380 154 410 150 448 160",
+   "w": 6
+  },
+  "lungR": {
+   "type": "area",
+   "d": "M250 176 C276 168 310 174 318 190 L316 290 C296 300 262 298 244 288 C236 250 238 200 250 176 Z"
+  },
+  "lungL": {
+   "type": "area",
+   "d": "M430 176 C404 168 370 174 362 190 L364 290 C384 300 418 298 436 288 C444 250 442 200 430 176 Z"
+  },
+  "heartB": {
+   "type": "area",
+   "d": "M320 214 C340 200 380 206 392 230 C400 256 384 284 352 290 C330 292 316 276 314 254 C312 238 314 224 320 214 Z"
+  },
+  "raB": {
+   "type": "circle",
+   "x": 322,
+   "y": 236,
+   "r": 13
+  },
+  "svc": {
+   "d": "M326 130 L324 226",
+   "w": 9
+  },
+  "ijB": {
+   "d": "M318 100 L326 130",
+   "w": 9
+  },
+  "vagusB": {
+   "d": "M356 100 L364 140 L372 220",
+   "w": 3
+  },
+  "carB": {
+   "d": "M346 104 L350 150",
+   "w": 6
+  },
+  "periton": {
+   "type": "area",
+   "d": "M238 318 C300 306 380 306 442 318 L440 444 L240 444 Z"
+  },
+  "thecal": {
+   "d": "M340 112 L340 420",
+   "w": 10
+  },
+  "vpProx": {
+   "d": "M300 30 L318 58",
+   "w": 4
+  },
+  "valve": {
+   "type": "circle",
+   "x": 290,
+   "y": 90,
+   "r": 9
+  },
+  "vpTube1": {
+   "d": "M300 30 C284 40 284 70 290 90",
+   "w": 4
+  },
+  "vpDist": {
+   "d": "M290 99 C286 130 270 160 266 210 C262 270 268 320 292 350 C304 368 318 384 334 396",
+   "w": 4
+  },
+  "vaDist": {
+   "d": "M296 96 C312 106 322 116 324 140 L323 228",
+   "w": 4
+  },
+  "lpCath": {
+   "d": "M340 404 C370 420 410 410 414 380 C416 360 402 350 388 356",
+   "w": 4
+  },
+  "lpValve": {
+   "type": "circle",
+   "x": 410,
+   "y": 396,
+   "r": 8
+  },
+  "dbsLeadR": {
+   "d": "M318 18 L330 66",
+   "w": 3
+  },
+  "dbsLeadL": {
+   "d": "M362 18 L350 66",
+   "w": 3
+  },
+  "dbsExt": {
+   "d": "M318 18 C296 18 284 50 286 90 C288 130 278 160 276 186 M362 18 C340 4 304 6 296 40",
+   "w": 3
+  },
+  "dbsIpg": {
+   "type": "rect",
+   "x": 254,
+   "y": 184,
+   "w": 46,
+   "h": 30,
+   "rx": 9
+  },
+  "vnsGen": {
+   "type": "rect",
+   "x": 390,
+   "y": 176,
+   "w": 46,
+   "h": 30,
+   "rx": 9
+  },
+  "vnsLead": {
+   "d": "M400 178 C392 160 380 148 362 132",
+   "w": 3
+  },
+  "mandible": {
+   "type": "area",
+   "d": "M186 56 C222 138 300 158 470 148 L478 118 C322 128 252 108 222 40 Z"
+  },
+  "scm": {
+   "d": "M176 36 L250 452",
+   "w": 12
+  },
+  "ijvC": {
+   "d": "M282 452 L270 180 L262 20",
+   "w": 22
+  },
+  "vagusC": {
+   "d": "M306 452 L298 20",
+   "w": 4
+  },
+  "cca": {
+   "d": "M342 452 L342 270",
+   "w": 22
+  },
+  "ica": {
+   "d": "M338 272 C326 240 318 200 316 150 L312 20",
+   "w": 16
+  },
+  "eca": {
+   "d": "M348 268 C366 230 380 190 390 140 L400 20",
+   "w": 12
+  },
+  "ecaBr": {
+   "d": "M372 224 L430 214 M384 176 L440 158 M392 126 L450 102",
+   "w": 4
+  },
+  "csinus": {
+   "type": "circle",
+   "x": 330,
+   "y": 262,
+   "r": 16
+  },
+  "hering": {
+   "d": "M326 252 C314 216 300 170 298 120",
+   "w": 2
+  },
+  "xii": {
+   "d": "M236 196 C300 184 360 190 444 214",
+   "w": 4
+  },
+  "plaque": {
+   "type": "area",
+   "d": "M326 280 C316 258 312 238 314 218 L324 220 C324 238 330 254 340 266 Z"
+  },
+  "arteriotomy": {
+   "type": "staple",
+   "d": "M350 304 L320 206"
+  },
+  "patch": {
+   "d": "M352 304 C336 270 326 240 322 206",
+   "w": 7
+  },
+  "stent": {
+   "d": "M330 324 C324 274 310 234 306 176 M354 320 C346 272 330 232 326 176",
+   "w": 3
+  },
+  "filter": {
+   "type": "circle",
+   "x": 314,
+   "y": 110,
+   "r": 10
+  },
+  "hematoma": {
+   "type": "area",
+   "d": "M352 220 C380 200 420 214 424 250 C426 286 392 300 364 290 C348 280 344 240 352 220 Z"
+  },
+  "skullAx": {
+   "d": "M340 20 C450 20 520 110 520 230 C520 360 446 440 340 440 C234 440 160 360 160 230 C160 110 230 20 340 20 Z",
+   "w": 10
+  },
+  "brainAx": {
+   "type": "area",
+   "d": "M340 36 C440 36 504 118 504 230 C504 350 436 424 340 424 C244 424 176 350 176 230 C176 118 240 36 340 36 Z"
+  },
+  "acaTerrR": {
+   "type": "area",
+   "d": "M336 40 C300 42 270 56 256 76 L300 150 L336 160 Z"
+  },
+  "acaTerrL": {
+   "type": "area",
+   "d": "M344 40 C380 42 410 56 424 76 L380 150 L344 160 Z"
+  },
+  "mcaTerrR": {
+   "type": "area",
+   "d": "M252 80 C200 120 178 190 182 250 C186 300 210 340 240 360 L290 300 L296 160 Z"
+  },
+  "mcaTerrL": {
+   "type": "area",
+   "d": "M428 80 C480 120 502 190 498 250 C494 300 470 340 440 360 L390 300 L384 160 Z"
+  },
+  "pcaTerrR": {
+   "type": "area",
+   "d": "M244 364 C270 400 300 418 336 420 L336 300 L292 304 Z"
+  },
+  "pcaTerrL": {
+   "type": "area",
+   "d": "M436 364 C410 400 380 418 344 420 L344 300 L388 304 Z"
+  },
+  "lentic": {
+   "type": "area",
+   "d": "M300 170 L336 172 L336 280 L300 286 Z M380 170 L344 172 L344 280 L380 286 Z"
+  },
+  "midline": {
+   "d": "M340 36 L340 424",
+   "w": 2
+  },
+  "infarctMca": {
+   "type": "area",
+   "d": "M256 100 C214 140 196 200 200 250 C204 290 222 324 244 340 L282 290 L288 170 Z"
+  },
+  "infarctLac": {
+   "type": "circle",
+   "x": 318,
+   "y": 226,
+   "r": 12
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "csf",
+   "name": "CSF diversion"
+  },
+  {
+   "id": "vascular",
+   "name": "Carotid procedures"
+  },
+  {
+   "id": "cranial",
+   "name": "Cranial surgery"
+  },
+  {
+   "id": "neuromod",
+   "name": "Neuromodulation"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-ventricles",
+   "name": "Ventricles and CSF spaces (coronal)",
+   "category": "reference",
+   "title": "Ventricles and CSF spaces (coronal)",
+   "desc": "Coronal schematic of the head: skull, brain, falx, superior sagittal sinus, both lateral ventricles joining the third ventricle at the foramen of Monro, brainstem, Sylvian fissure and the middle and anterior cerebral arteries.",
+   "caption": "The lateral ventricles drain through the foramina of Monro into the third ventricle. The foramen of Monro is the reference point for ICP and EVD leveling (approximated externally by the tragus or external auditory meatus). The superior sagittal sinus receives CSF through arachnoid granulations.",
+   "frame": "head",
+   "ref": "normal-ventricles",
+   "svgLayers": [
+    {
+     "base": "skullA",
+     "kind": "wall"
+    },
+    {
+     "base": "skullB",
+     "kind": "wall"
+    },
+    {
+     "base": "brain",
+     "kind": "organ"
+    },
+    {
+     "base": "falx",
+     "kind": "wall"
+    },
+    {
+     "base": "sss",
+     "kind": "vein"
+    },
+    {
+     "base": "latVentR",
+     "kind": "flow"
+    },
+    {
+     "base": "latVentL",
+     "kind": "flow"
+    },
+    {
+     "base": "thirdV",
+     "kind": "flow"
+    },
+    {
+     "base": "monro",
+     "kind": "flow"
+    },
+    {
+     "base": "brainstem",
+     "kind": "organ"
+    },
+    {
+     "base": "sylvian",
+     "kind": "wall"
+    },
+    {
+     "base": "mcaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "acaH",
+     "kind": "arterial"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Skull",
+     "x": 190,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "skullA"
+    },
+    {
+     "text": "Right lat. ventricle",
+     "x": 280,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "latVentR"
+    },
+    {
+     "text": "Sylvian fissure",
+     "x": 210,
+     "y": 228,
+     "tx": 124,
+     "ty": 232,
+     "side": "L",
+     "target": "sylvian"
+    },
+    {
+     "text": "MCA",
+     "x": 230,
+     "y": 244,
+     "tx": 124,
+     "ty": 251,
+     "side": "L",
+     "target": "mcaH"
+    },
+    {
+     "text": "Brainstem",
+     "x": 330,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "brainstem"
+    },
+    {
+     "text": "Sup. sagittal sinus",
+     "x": 346,
+     "y": 50,
+     "tx": 552,
+     "ty": 54,
+     "side": "R",
+     "target": "sss"
+    },
+    {
+     "text": "Falx cerebri",
+     "x": 340,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "falx"
+    },
+    {
+     "text": "Left lat. ventricle",
+     "x": 400,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "latVentL"
+    },
+    {
+     "text": "Foramen of Monro",
+     "x": 344,
+     "y": 192,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "monro"
+    },
+    {
+     "text": "Third ventricle",
+     "x": 346,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "thirdV"
+    },
+    {
+     "text": "ACA",
+     "x": 336,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "acaH"
+    },
+    {
+     "text": "Brain",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "brain"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "CT: ventricular size, midline shift, effacement of sulci and basal cisterns",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for CSF drains, shunts and craniectomy.",
+   "implications": {
+    "access": [
+     "Image before LP if focal deficit, papilledema, reduced consciousness or immunosuppression"
+    ],
+    "imaging": [
+     "Enlarging temporal horns and rounded third ventricle are early CT signs of hydrocephalus"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Headache with vomiting and drowsiness in a patient with ventricular enlargement: acute hydrocephalus"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    }
+   ]
+  },
+  {
+   "id": "territories",
+   "name": "Arterial territories (axial)",
+   "category": "reference",
+   "title": "Arterial territories (axial)",
+   "desc": "Axial schematic of the brain with the anterior cerebral artery territory medially in front, the middle cerebral artery territory over the lateral hemisphere, the posterior cerebral artery territory at the back and the deep lenticulostriate territory.",
+   "caption": "The ACA supplies the medial frontal and parietal lobes (leg area), the MCA the lateral convexity (face and arm areas, language in the dominant hemisphere), and the PCA the occipital lobe and medial temporal lobe. Small penetrating lenticulostriate branches of the MCA supply the basal ganglia and internal capsule (lacunar strokes). Boundaries vary between people; watershed zones lie between territories.",
+   "frame": "axial",
+   "ref": "territories",
+   "svgLayers": [
+    {
+     "base": "skullAx",
+     "kind": "wall"
+    },
+    {
+     "base": "brainAx",
+     "kind": "organ"
+    },
+    {
+     "base": "acaTerrR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "acaTerrL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "mcaTerrR",
+     "kind": "gb"
+    },
+    {
+     "base": "mcaTerrL",
+     "kind": "gb"
+    },
+    {
+     "base": "pcaTerrR",
+     "kind": "pduct"
+    },
+    {
+     "base": "pcaTerrL",
+     "kind": "pduct"
+    },
+    {
+     "base": "lentic",
+     "kind": "roux"
+    },
+    {
+     "base": "midline",
+     "kind": "wall"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "ACA territory",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "acaTerrR"
+    },
+    {
+     "text": "MCA territory",
+     "x": 220,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "mcaTerrR"
+    },
+    {
+     "text": "PCA territory",
+     "x": 290,
+     "y": 390,
+     "tx": 124,
+     "ty": 394,
+     "side": "L",
+     "target": "pcaTerrR"
+    },
+    {
+     "text": "Lenticulostriate",
+     "x": 360,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lentic"
+    },
+    {
+     "text": "ACA (medial)",
+     "x": 390,
+     "y": 90,
+     "tx": 552,
+     "ty": 94,
+     "side": "R",
+     "target": "acaTerrL"
+    },
+    {
+     "text": "MCA (lateral)",
+     "x": 460,
+     "y": 230,
+     "tx": 552,
+     "ty": 253,
+     "side": "R",
+     "target": "mcaTerrL"
+    },
+    {
+     "text": "PCA (occipital)",
+     "x": 400,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "pcaTerrL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 200,
+     "y": 60,
+     "zone": "acaTerrR",
+     "title": "ACA",
+     "text": "Contralateral leg weakness, abulia, incontinence."
+    },
+    {
+     "t": "p",
+     "x": 480,
+     "y": 110,
+     "zone": "mcaTerrL",
+     "title": "MCA",
+     "text": "Contralateral face/arm weakness, aphasia (dominant) or neglect."
+    },
+    {
+     "t": "p",
+     "x": 480,
+     "y": 400,
+     "zone": "pcaTerrL",
+     "title": "PCA",
+     "text": "Contralateral homonymous hemianopia."
+    },
+    {
+     "t": "p",
+     "x": 200,
+     "y": 300,
+     "zone": "lentic",
+     "title": "Lacunes",
+     "text": "Pure motor or pure sensory syndromes."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "CT may be normal early; diffusion MRI shows acute infarction; CTA for large-vessel occlusion",
+    "follow": "Secondary prevention (AHA/ASA 2021)"
+   },
+   "indication": "Reference anatomy for localizing stroke syndromes.",
+   "implications": {
+    "access": [
+     "Sudden focal deficit: note last-known-well time and activate the stroke pathway"
+    ],
+    "imaging": [
+     "Watershed infarcts after hypotension or cardiac surgery lie between territories"
+    ],
+    "complications": [
+     {
+      "text": "Hemorrhagic transformation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Malignant MCA edema (days 2–5)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Large MCA infarction with declining consciousness: malignant edema, discuss decompression early"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-local",
+     "label": "Localization tracts and syndromes"
+    }
+   ]
+  },
+  {
+   "id": "normal-carotid",
+   "name": "Carotid bifurcation (right, lateral)",
+   "category": "reference",
+   "title": "Carotid bifurcation (right, lateral)",
+   "desc": "Lateral schematic of the right neck: the common carotid artery dividing into the internal carotid behind and the external carotid in front with its branches, the carotid bulb and sinus nerve, internal jugular vein, vagus nerve, hypoglossal nerve crossing above the bifurcation, sternocleidomastoid and mandible.",
+   "caption": "The bifurcation usually lies around the upper border of the thyroid cartilage. Atherosclerosis concentrates at the bulb and ICA origin where flow separates. The carotid sinus baroreceptor signals through the glossopharyngeal (Hering) nerve. The hypoglossal, vagus and recurrent laryngeal nerves and the marginal mandibular branch of the facial nerve are at risk during endarterectomy.",
+   "frame": "carotid",
+   "ref": "normal-carotid",
+   "svgLayers": [
+    {
+     "base": "mandible",
+     "kind": "organ"
+    },
+    {
+     "base": "scm",
+     "kind": "wall"
+    },
+    {
+     "base": "ijvC",
+     "kind": "venous"
+    },
+    {
+     "base": "vagusC",
+     "kind": "bile"
+    },
+    {
+     "base": "cca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ica",
+     "kind": "arterial"
+    },
+    {
+     "base": "eca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ecaBr",
+     "kind": "arterial"
+    },
+    {
+     "base": "csinus",
+     "kind": "conduit"
+    },
+    {
+     "base": "hering",
+     "kind": "bile"
+    },
+    {
+     "base": "xii",
+     "kind": "bile"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Sternocleidomastoid",
+     "x": 230,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "scm"
+    },
+    {
+     "text": "Internal jugular v.",
+     "x": 278,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "ijvC"
+    },
+    {
+     "text": "Vagus nerve (X)",
+     "x": 304,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "vagusC"
+    },
+    {
+     "text": "Hypoglossal n. (XII)",
+     "x": 250,
+     "y": 194,
+     "tx": 124,
+     "ty": 198,
+     "side": "L",
+     "target": "xii"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 314,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "ica"
+    },
+    {
+     "text": "Carotid sinus nerve",
+     "x": 300,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "hering"
+    },
+    {
+     "text": "Mandible",
+     "x": 420,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "mandible"
+    },
+    {
+     "text": "External carotid",
+     "x": 396,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "eca"
+    },
+    {
+     "text": "ECA branches",
+     "x": 436,
+     "y": 210,
+     "tx": 552,
+     "ty": 214,
+     "side": "R",
+     "target": "ecaBr"
+    },
+    {
+     "text": "Carotid sinus/bulb",
+     "x": 340,
+     "y": 262,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "csinus"
+    },
+    {
+     "text": "Common carotid",
+     "x": 346,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cca"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Duplex ultrasound screens; CTA or MRA characterizes stenosis",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for carotid endarterectomy and stenting.",
+   "implications": {
+    "access": [
+     "Carotid sinus massage can cause bradycardia and asystole: avoid with bruit or recent stroke/TIA"
+    ],
+    "imaging": [
+     "Duplex stenosis grading uses velocity criteria; confirm with CTA/MRA before intervention"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Neck pain, Horner syndrome and stroke in a young patient: carotid dissection"
+    ]
+   }
+  },
+  {
+   "id": "normal-trunk",
+   "name": "CSF spaces and trunk landmarks",
+   "category": "reference",
+   "title": "CSF spaces and trunk landmarks",
+   "desc": "Frontal schematic of head, neck and trunk: lateral ventricles, lumbar thecal sac, right internal jugular vein, superior vena cava and right atrium, left carotid and vagus nerve, lungs, heart and peritoneal cavity.",
+   "caption": "Shunts divert CSF from the ventricles (or lumbar thecal sac) to a cavity that absorbs it: the peritoneum most often, the right atrium when the abdomen is unsuitable, occasionally the pleura. Neuromodulation generators sit under the clavicle; the VNS lead wraps the left vagus nerve in the neck.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "fluid"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Right IJ vein",
+     "x": 320,
+     "y": 114,
+     "tx": 124,
+     "ty": 118,
+     "side": "L",
+     "target": "ijB"
+    },
+    {
+     "text": "SVC",
+     "x": 324,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 322,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "raB"
+    },
+    {
+     "text": "Peritoneal cavity",
+     "x": 260,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "periton"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Lumbar thecal sac",
+     "x": 344,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "thecal"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [],
+   "table": {
+    "access": "—",
+    "imaging": "Shunt series traces catheters from skull to abdomen",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for shunts and implanted stimulators.",
+   "implications": {
+    "access": [
+     "Ask about implanted devices before MRI, diathermy or cardioversion"
+    ],
+    "imaging": [
+     "A device card or operative note identifies the implant and MRI conditions"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Any shunted patient with new headache, vomiting or drowsiness: shunt malfunction until proven otherwise"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    }
+   ]
+  },
+  {
+   "id": "vp-shunt",
+   "name": "Ventriculoperitoneal (VP) shunt",
+   "category": "csf",
+   "title": "Ventriculoperitoneal (VP) shunt",
+   "desc": "A ventricular catheter passes through a burr hole into the right lateral ventricle, connects to a valve and reservoir behind the ear, and tubing tunnels under the skin over the neck, chest and abdominal wall into the peritoneal cavity.",
+   "caption": "The commonest shunt. The valve sets the opening pressure (fixed or magnetically programmable); the reservoir can be tapped by neurosurgery. Failure is common over a lifetime: proximal obstruction (choroid plexus, debris), disconnection or fracture (often in the neck), distal problems (pseudocyst, peritoneal adhesions) and infection. Overdrainage causes positional headache, slit ventricles or subdural collections.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "fluid"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "vpTube1",
+     "kind": "device"
+    },
+    {
+     "base": "vpProx",
+     "kind": "device"
+    },
+    {
+     "base": "valve",
+     "kind": "device"
+    },
+    {
+     "base": "vpDist",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 58,
+     "name": "Ventricular tip",
+     "type": "part"
+    },
+    {
+     "x": 334,
+     "y": 396,
+     "name": "Peritoneal tip",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Peritoneal cavity",
+     "x": 260,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "periton"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Lumbar thecal sac",
+     "x": 344,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "thecal"
+    },
+    {
+     "text": "Valve/reservoir",
+     "x": 288,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "valve"
+    },
+    {
+     "text": "Tunneled catheter",
+     "x": 268,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "vpDist"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 180,
+     "y": 80,
+     "zone": "vpProx",
+     "title": "Proximal obstruction",
+     "text": "Commonest failure; ventricles enlarge."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 320,
+     "zone": "vpDist",
+     "title": "Fracture or disconnection",
+     "text": "Calcified tubing in the neck or chest can break."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 400,
+     "zone": "periton",
+     "title": "Pseudocyst / peritonitis",
+     "text": "Abdominal pain or distension; infection tracks both ways."
+    }
+   ],
+   "table": {
+    "access": "Peritonitis or abdominal surgery: tell neurosurgery (the distal catheter may need externalizing)",
+    "imaging": "Shunt series (skull, neck, chest, abdominal X-rays) traces the catheter for breaks or disconnection; CT or rapid MRI for ventricular size compared with previous scans",
+    "follow": "Neurosurgery follow-up; valve setting after MRI"
+   },
+   "indication": "Hydrocephalus (congenital, post-hemorrhagic, post-infective, NPH); sometimes IIH.",
+   "implications": {
+    "access": [
+     "Do not pump or tap a shunt yourself; neurosurgery decides whether to tap the reservoir (sterile technique)",
+     "Programmable valves can be reset by MRI magnets: check the valve setting after MRI (per manufacturer and neurosurgery)"
+    ],
+    "imaging": [
+     "Shunt series (skull, neck, chest, abdominal X-rays) traces the catheter for breaks or disconnection; CT or rapid MRI for ventricular size compared with previous scans"
+    ],
+    "complications": [
+     {
+      "text": "Malfunction (obstruction)",
+      "timing": "any time"
+     },
+     {
+      "text": "Shunt infection: mostly within months of surgery (skin flora: coagulase-negative staphylococci, S. aureus, C. acnes)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Overdrainage, subdural hematoma",
+      "timing": "any time"
+     },
+     {
+      "text": "Abdominal pseudocyst",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Catheter fracture or migration",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Shunt malfunction (obstruction, disconnection, fracture): headache, vomiting, drowsiness, falling GCS; in NPH, return of gait and cognitive decline",
+     "Fever with abdominal pain in a VP shunt patient: consider shunt infection and peritonitis together"
+    ],
+    "tellConsultant": [
+     "Indication, valve type and setting, date of last revision, current and previous scans"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    },
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "va-shunt",
+   "name": "Ventriculoatrial (VA) shunt",
+   "category": "csf",
+   "title": "Ventriculoatrial (VA) shunt",
+   "desc": "The ventricular catheter and valve are as for a VP shunt, but the distal catheter enters the internal jugular vein and ends near the superior vena cava–right atrial junction.",
+   "caption": "Used when the peritoneum cannot absorb CSF (adhesions, peritonitis, obesity). Because the catheter is intravascular, infection presents like a line infection with bacteremia; chronic low-grade infection can cause immune-complex \"shunt nephritis\". Thrombus on the catheter can embolize to the lungs.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "vpTube1",
+     "kind": "device"
+    },
+    {
+     "base": "vpProx",
+     "kind": "device"
+    },
+    {
+     "base": "valve",
+     "kind": "device"
+    },
+    {
+     "base": "vaDist",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 58,
+     "name": "Ventricular tip",
+     "type": "part"
+    },
+    {
+     "x": 323,
+     "y": 228,
+     "name": "Atrial tip",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Right IJ vein",
+     "x": 320,
+     "y": 114,
+     "tx": 124,
+     "ty": 118,
+     "side": "L",
+     "target": "ijB"
+    },
+    {
+     "text": "SVC",
+     "x": 324,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 322,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "raB"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Lumbar thecal sac",
+     "x": 344,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "thecal"
+    },
+    {
+     "text": "Valve/reservoir",
+     "x": 288,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "valve"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 180,
+     "y": 250,
+     "zone": "raB",
+     "title": "Bacteremia / endocarditis",
+     "text": "Treat as an intravascular device infection."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 330,
+     "zone": "heartB",
+     "title": "Shunt nephritis",
+     "text": "Hematuria, proteinuria, low complement."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 150,
+     "zone": "svc",
+     "title": "Thrombosis / emboli",
+     "text": "Catheter-related thrombus; pulmonary emboli."
+    }
+   ],
+   "table": {
+    "access": "Bacteremia: blood cultures and consider the shunt as the source",
+    "imaging": "Chest X-ray: tip near the cavoatrial junction",
+    "follow": "Neurosurgery; urinalysis if unexplained fever"
+   },
+   "indication": "Hydrocephalus when the peritoneal route has failed or is unsuitable.",
+   "implications": {
+    "access": [
+     "Do not pump or tap a shunt yourself; neurosurgery decides whether to tap the reservoir (sterile technique)",
+     "Avoid placing central lines on the side of the VA catheter without discussion"
+    ],
+    "imaging": [
+     "Chest X-ray shows the atrial tip; echo if endocarditis suspected"
+    ],
+    "complications": [
+     {
+      "text": "Shunt infection: mostly within months of surgery (skin flora: coagulase-negative staphylococci, S. aureus, C. acnes)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bacteremia, endocarditis",
+      "timing": "any time"
+     },
+     {
+      "text": "Shunt nephritis (glomerulonephritis)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Catheter thrombosis, pulmonary emboli",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Malfunction",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Persistent bacteremia in a VA shunt patient: the shunt usually needs removal",
+     "Low complement with hematuria: shunt nephritis"
+    ],
+    "tellConsultant": [
+     "Organism, duration of bacteremia, echo findings"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    },
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "lp-shunt",
+   "name": "Lumboperitoneal (LP) shunt",
+   "category": "csf",
+   "title": "Lumboperitoneal (LP) shunt",
+   "desc": "A catheter in the lumbar thecal sac tunnels around the flank, through a valve, into the peritoneal cavity; no intracranial catheter.",
+   "caption": "Used for communicating hydrocephalus and IIH with small ventricles. Avoids brain puncture but overdrains easily (positional headache) and can cause acquired Chiari (tonsillar descent). Not suitable for obstructive hydrocephalus.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "fluid"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "lpCath",
+     "kind": "device"
+    },
+    {
+     "base": "lpValve",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 388,
+     "y": 356,
+     "name": "Peritoneal tip",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Peritoneal cavity",
+     "x": 260,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "periton"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Lumbar thecal sac",
+     "x": 344,
+     "y": 410,
+     "tx": 552,
+     "ty": 422,
+     "side": "R",
+     "target": "thecal"
+    },
+    {
+     "text": "LP catheter",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "lpCath"
+    },
+    {
+     "text": "Valve",
+     "x": 410,
+     "y": 396,
+     "tx": 552,
+     "ty": 403,
+     "side": "R",
+     "target": "lpValve"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 180,
+     "y": 380,
+     "zone": "thecal",
+     "title": "Overdrainage",
+     "text": "Orthostatic headache; acquired tonsillar descent."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 330,
+     "zone": "lpCath",
+     "title": "Radiculopathy",
+     "text": "Lumbar catheter irritation."
+    }
+   ],
+   "table": {
+    "access": "LP and spinal anesthesia: discuss with neurosurgery",
+    "imaging": "Spine and abdominal X-ray trace the catheter",
+    "follow": "Ophthalmology follow-up in IIH (vision)"
+   },
+   "indication": "Idiopathic intracranial hypertension; communicating hydrocephalus.",
+   "implications": {
+    "access": [
+     "Spinal anesthesia or LP near the catheter: neurosurgery input first"
+    ],
+    "imaging": [
+     "Ventricles stay small; vision and papilledema monitor function in IIH"
+    ],
+    "complications": [
+     {
+      "text": "Overdrainage, low-pressure headache",
+      "timing": "any time"
+     },
+     {
+      "text": "Acquired Chiari (tonsillar descent)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Obstruction",
+      "timing": "any time"
+     },
+     {
+      "text": "Shunt infection: mostly within months of surgery (skin flora: coagulase-negative staphylococci, S. aureus, C. acnes)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Lumbar radiculopathy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "IIH patient with LP shunt and worsening vision: shunt failure, urgent ophthalmology and neurosurgery"
+    ],
+    "tellConsultant": [
+     "Visual fields and papilledema status"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    }
+   ]
+  },
+  {
+   "id": "evd",
+   "name": "External ventricular drain (EVD)",
+   "category": "csf",
+   "title": "External ventricular drain (EVD)",
+   "desc": "A catheter passes through a frontal burr hole into the right lateral ventricle near the foramen of Monro; tubing runs to a drip chamber set at a height above a zero line leveled at the tragus, draining into a collection bag. The ventricles are enlarged with intraventricular blood.",
+   "caption": "Drains CSF and measures ICP. The zero point is leveled to the foramen of Monro (externally the tragus or external auditory meatus), and the drip chamber height sets the pressure (in cmH₂O or mmHg) at which CSF drains. Moving the patient without re-leveling or clamping changes drainage: too low risks overdrainage (subdural hematoma, upward herniation); too high allows ICP to rise. Infection risk rises with duration and manipulation (Fried 2016).",
+   "frame": "head",
+   "ref": "normal-ventricles",
+   "svgLayers": [
+    {
+     "base": "skullA",
+     "kind": "wall"
+    },
+    {
+     "base": "skullB",
+     "kind": "wall"
+    },
+    {
+     "base": "brain",
+     "kind": "organ"
+    },
+    {
+     "base": "falx",
+     "kind": "wall"
+    },
+    {
+     "base": "sss",
+     "kind": "vein"
+    },
+    {
+     "base": "thirdV",
+     "kind": "flow"
+    },
+    {
+     "base": "monro",
+     "kind": "flow"
+    },
+    {
+     "base": "brainstem",
+     "kind": "organ"
+    },
+    {
+     "base": "sylvian",
+     "kind": "wall"
+    },
+    {
+     "base": "mcaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "acaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "ventLarge",
+     "kind": "flow"
+    },
+    {
+     "base": "ivh",
+     "kind": "mass"
+    },
+    {
+     "base": "burrEvd",
+     "kind": "ghost"
+    },
+    {
+     "base": "evdCath",
+     "kind": "device"
+    },
+    {
+     "base": "evdTube",
+     "kind": "device"
+    },
+    {
+     "base": "evdChamber",
+     "kind": "device"
+    },
+    {
+     "base": "evdLine2",
+     "kind": "device"
+    },
+    {
+     "base": "evdBag",
+     "kind": "device"
+    },
+    {
+     "base": "zeroLine",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 298,
+     "y": 166,
+     "name": "Catheter tip",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sylvian fissure",
+     "x": 210,
+     "y": 228,
+     "tx": 124,
+     "ty": 232,
+     "side": "L",
+     "target": "sylvian"
+    },
+    {
+     "text": "MCA",
+     "x": 230,
+     "y": 244,
+     "tx": 124,
+     "ty": 251,
+     "side": "L",
+     "target": "mcaH"
+    },
+    {
+     "text": "Brainstem",
+     "x": 330,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "brainstem"
+    },
+    {
+     "text": "Sup. sagittal sinus",
+     "x": 346,
+     "y": 50,
+     "tx": 552,
+     "ty": 54,
+     "side": "R",
+     "target": "sss"
+    },
+    {
+     "text": "Falx cerebri",
+     "x": 340,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "falx"
+    },
+    {
+     "text": "Foramen of Monro",
+     "x": 344,
+     "y": 192,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "monro"
+    },
+    {
+     "text": "Third ventricle",
+     "x": 346,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "thirdV"
+    },
+    {
+     "text": "ACA",
+     "x": 336,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "acaH"
+    },
+    {
+     "text": "Brain",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "brain"
+    },
+    {
+     "text": "Burr hole",
+     "x": 270,
+     "y": 34,
+     "tx": 124,
+     "ty": 38,
+     "side": "L",
+     "target": "burrEvd"
+    },
+    {
+     "text": "EVD catheter",
+     "x": 286,
+     "y": 110,
+     "tx": 124,
+     "ty": 114,
+     "side": "L",
+     "target": "evdCath"
+    },
+    {
+     "text": "Drip chamber",
+     "x": 150,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "evdChamber"
+    },
+    {
+     "text": "Zero: tragus level",
+     "x": 150,
+     "y": 192,
+     "tx": 124,
+     "ty": 203,
+     "side": "L",
+     "target": "zeroLine"
+    },
+    {
+     "text": "Collection bag",
+     "x": 150,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "evdBag"
+    },
+    {
+     "text": "Enlarged ventricles",
+     "x": 420,
+     "y": 170,
+     "tx": 552,
+     "ty": 174,
+     "side": "R",
+     "target": "ventLarge"
+    },
+    {
+     "text": "Intraventricular blood",
+     "x": 306,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "ivh"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 210,
+     "y": 400,
+     "zone": "evdBag",
+     "title": "Overdrainage",
+     "text": "Chamber too low or patient moved without clamping."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 80,
+     "zone": "evdCath",
+     "title": "Ventriculitis",
+     "text": "Fever, falling glucose and rising cells in CSF."
+    },
+    {
+     "t": "p",
+     "x": 200,
+     "y": 150,
+     "zone": "zeroLine",
+     "title": "Level and height",
+     "text": "Re-level the transducer after every position change."
+    }
+   ],
+   "table": {
+    "access": "Clamp or re-level before moving the patient (per local protocol)",
+    "imaging": "CT for ventricular size and catheter position",
+    "follow": "Daily: output, ICP, CSF appearance; samples only per protocol"
+   },
+   "indication": "Acute hydrocephalus (SAH, intraventricular hemorrhage, posterior fossa mass), ICP monitoring.",
+   "implications": {
+    "access": [
+     "Do not adjust the chamber height or clamp without the neurosurgical/ICU plan",
+     "Anticoagulation and antiplatelets around insertion and removal: agree with neurosurgery"
+    ],
+    "imaging": [
+     "CT confirms the tip near the foramen of Monro"
+    ],
+    "complications": [
+     {
+      "text": "Tract hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Overdrainage, subdural collection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ventriculitis (rises with duration)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Obstruction by blood or debris",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Accidental dislodgement",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Sudden stop in output with rising ICP: blocked drain",
+     "Fever, neck stiffness or cloudy CSF: ventriculitis"
+    ],
+    "tellConsultant": [
+     "Hourly output, set height, ICP trend, CSF results"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-auto",
+     "label": "Autoregulation, CPP and ICP"
+    },
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-csf",
+     "label": "CSF flow and hydrocephalus"
+    },
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "cea",
+   "name": "Carotid endarterectomy (CEA)",
+   "category": "vascular",
+   "title": "Carotid endarterectomy (CEA)",
+   "desc": "The carotid bifurcation is opened along an arteriotomy from the common into the internal carotid artery, the plaque is removed, and the artery is closed with a patch.",
+   "caption": "Removes plaque from the bulb and ICA origin. Most benefit is in recently symptomatic, moderate-to-severe stenosis with surgery done early after the event (ESVS 2023; AHA/ASA 2021). Perioperative issues: stroke, myocardial infarction, cranial nerve injury, neck hematoma (airway threat) and hyperperfusion syndrome. Loss of carotid sinus function causes labile blood pressure.",
+   "frame": "carotid",
+   "ref": "normal-carotid",
+   "svgLayers": [
+    {
+     "base": "mandible",
+     "kind": "organ"
+    },
+    {
+     "base": "scm",
+     "kind": "wall"
+    },
+    {
+     "base": "ijvC",
+     "kind": "venous"
+    },
+    {
+     "base": "vagusC",
+     "kind": "bile"
+    },
+    {
+     "base": "cca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ica",
+     "kind": "arterial"
+    },
+    {
+     "base": "eca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ecaBr",
+     "kind": "arterial"
+    },
+    {
+     "base": "csinus",
+     "kind": "conduit"
+    },
+    {
+     "base": "hering",
+     "kind": "bile"
+    },
+    {
+     "base": "xii",
+     "kind": "bile"
+    },
+    {
+     "base": "arteriotomy",
+     "kind": "staple"
+    },
+    {
+     "base": "patch",
+     "kind": "graft"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Sternocleidomastoid",
+     "x": 230,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "scm"
+    },
+    {
+     "text": "Internal jugular v.",
+     "x": 278,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "ijvC"
+    },
+    {
+     "text": "Vagus nerve (X)",
+     "x": 304,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "vagusC"
+    },
+    {
+     "text": "Hypoglossal n. (XII)",
+     "x": 250,
+     "y": 194,
+     "tx": 124,
+     "ty": 198,
+     "side": "L",
+     "target": "xii"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 314,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "ica"
+    },
+    {
+     "text": "Carotid sinus nerve",
+     "x": 300,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "hering"
+    },
+    {
+     "text": "Mandible",
+     "x": 420,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "mandible"
+    },
+    {
+     "text": "External carotid",
+     "x": 396,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "eca"
+    },
+    {
+     "text": "ECA branches",
+     "x": 436,
+     "y": 210,
+     "tx": 552,
+     "ty": 214,
+     "side": "R",
+     "target": "ecaBr"
+    },
+    {
+     "text": "Common carotid",
+     "x": 346,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cca"
+    },
+    {
+     "text": "Arteriotomy + patch",
+     "x": 340,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "patch"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 470,
+     "y": 270,
+     "zone": "patch",
+     "title": "Neck hematoma",
+     "text": "Expanding swelling, stridor: airway emergency."
+    },
+    {
+     "t": "c",
+     "x": 160,
+     "y": 200,
+     "zone": "xii",
+     "title": "Cranial nerve injury",
+     "text": "Tongue deviation (XII), hoarseness (X)."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 380,
+     "zone": "cca",
+     "title": "Hyperperfusion",
+     "text": "Headache, seizures, hemorrhage after severe stenosis."
+    },
+    {
+     "t": "p",
+     "x": 160,
+     "y": 290,
+     "zone": "hering",
+     "title": "Labile BP",
+     "text": "Baroreceptor disturbance after surgery."
+    }
+   ],
+   "table": {
+    "access": "Continue antiplatelet and statin; tight BP control after surgery",
+    "imaging": "Duplex follow-up for restenosis",
+    "follow": "Antiplatelet, statin, risk-factor control"
+   },
+   "indication": "Symptomatic carotid stenosis (selected asymptomatic patients).",
+   "implications": {
+    "access": [
+     "Continue aspirin (antiplatelet) perioperatively unless the surgeon says otherwise"
+    ],
+    "imaging": [
+     "Duplex surveillance for restenosis or contralateral disease"
+    ],
+    "complications": [
+     {
+      "text": "Stroke, TIA",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Myocardial infarction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Neck hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Cranial nerve injury (XII, X, marginal mandibular)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyperperfusion syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Restenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Expanding neck swelling or stridor after CEA: open the wound and secure the airway (surgical emergency)",
+     "Severe ipsilateral headache, seizures or confusion after CEA: hyperperfusion, control BP"
+    ],
+    "tellConsultant": [
+     "BP trend, neurological checks, wound swelling"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-auto",
+     "label": "Autoregulation, CPP and ICP"
+    }
+   ]
+  },
+  {
+   "id": "cas",
+   "name": "Carotid artery stenting (CAS)",
+   "category": "vascular",
+   "title": "Carotid artery stenting (CAS)",
+   "desc": "A self-expanding stent is placed across the bifurcation from the common into the internal carotid artery over the plaque, with an embolic protection filter in the distal internal carotid artery during the procedure.",
+   "caption": "Endovascular alternative to endarterectomy (transfemoral or transcarotid access). Avoids a neck incision and cranial nerve injury; periprocedural stroke risk is higher than CEA in older patients in trials. Stretching the carotid sinus causes bradycardia and hypotension, sometimes for hours. Dual antiplatelet therapy is needed after stenting.",
+   "frame": "carotid",
+   "ref": "normal-carotid",
+   "svgLayers": [
+    {
+     "base": "mandible",
+     "kind": "organ"
+    },
+    {
+     "base": "scm",
+     "kind": "wall"
+    },
+    {
+     "base": "ijvC",
+     "kind": "venous"
+    },
+    {
+     "base": "vagusC",
+     "kind": "bile"
+    },
+    {
+     "base": "cca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ica",
+     "kind": "arterial"
+    },
+    {
+     "base": "eca",
+     "kind": "arterial"
+    },
+    {
+     "base": "ecaBr",
+     "kind": "arterial"
+    },
+    {
+     "base": "csinus",
+     "kind": "conduit"
+    },
+    {
+     "base": "hering",
+     "kind": "bile"
+    },
+    {
+     "base": "xii",
+     "kind": "bile"
+    },
+    {
+     "base": "plaque",
+     "kind": "mass"
+    },
+    {
+     "base": "stent",
+     "kind": "device"
+    },
+    {
+     "base": "filter",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 314,
+     "y": 110,
+     "name": "Embolic protection filter",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sternocleidomastoid",
+     "x": 230,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "scm"
+    },
+    {
+     "text": "Internal jugular v.",
+     "x": 278,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "ijvC"
+    },
+    {
+     "text": "Vagus nerve (X)",
+     "x": 304,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "vagusC"
+    },
+    {
+     "text": "Hypoglossal n. (XII)",
+     "x": 250,
+     "y": 194,
+     "tx": 124,
+     "ty": 198,
+     "side": "L",
+     "target": "xii"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 314,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "ica"
+    },
+    {
+     "text": "Mandible",
+     "x": 420,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "mandible"
+    },
+    {
+     "text": "External carotid",
+     "x": 396,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "eca"
+    },
+    {
+     "text": "ECA branches",
+     "x": 436,
+     "y": 210,
+     "tx": 552,
+     "ty": 214,
+     "side": "R",
+     "target": "ecaBr"
+    },
+    {
+     "text": "Carotid sinus/bulb",
+     "x": 340,
+     "y": 262,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "csinus"
+    },
+    {
+     "text": "Common carotid",
+     "x": 346,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cca"
+    },
+    {
+     "text": "Stent",
+     "x": 330,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "stent"
+    },
+    {
+     "text": "Compressed plaque",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "plaque"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 470,
+     "y": 300,
+     "zone": "csinus",
+     "title": "Bradycardia, hypotension",
+     "text": "Carotid sinus stretch; often transient."
+    },
+    {
+     "t": "c",
+     "x": 160,
+     "y": 120,
+     "zone": "filter",
+     "title": "Embolic stroke",
+     "text": "Debris released during the procedure."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 400,
+     "zone": "stent",
+     "title": "In-stent restenosis",
+     "text": "Duplex surveillance."
+    }
+   ],
+   "table": {
+    "access": "Dual antiplatelet therapy for a period after stenting (per proceduralist)",
+    "imaging": "Duplex surveillance of the stent",
+    "follow": "DAPT then single antiplatelet; statin"
+   },
+   "indication": "Carotid stenosis with hostile neck (radiation, previous surgery, high lesion) or high surgical risk.",
+   "implications": {
+    "access": [
+     "Do not stop dual antiplatelet therapy without discussing with the proceduralist"
+    ],
+    "imaging": [
+     "Stent across the bifurcation is expected on duplex and CTA"
+    ],
+    "complications": [
+     {
+      "text": "Stroke (embolic)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bradycardia, hypotension",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Access-site complications",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyperperfusion syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "In-stent restenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension and bradycardia after CAS: usually carotid sinus reflex, but exclude bleeding and MI"
+    ],
+    "tellConsultant": [
+     "Antiplatelet regimen and start date"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-auto",
+     "label": "Autoregulation, CPP and ICP"
+    }
+   ]
+  },
+  {
+   "id": "craniectomy",
+   "name": "Decompressive craniectomy",
+   "category": "cranial",
+   "title": "Decompressive craniectomy",
+   "desc": "A large bone flap over the right hemisphere has been removed, allowing swollen brain to bulge outward beyond the original skull line; the rest of the skull is intact.",
+   "caption": "Removing a large flap and opening the dura gives swollen brain room to expand outward instead of herniating. Used for malignant MCA infarction and refractory raised ICP after trauma. The bone flap is stored (frozen, or sometimes in the abdominal wall) and replaced weeks to months later (cranioplasty). Without bone, the brain is unprotected; as swelling settles the scalp sinks, and atmospheric pressure can cause \"syndrome of the trephined\" (headache, dizziness, motor or cognitive decline, often positional) which improves after cranioplasty.",
+   "frame": "head",
+   "ref": "normal-ventricles",
+   "svgLayers": [
+    {
+     "base": "skullB",
+     "kind": "wall"
+    },
+    {
+     "base": "brain",
+     "kind": "organ"
+    },
+    {
+     "base": "falx",
+     "kind": "wall"
+    },
+    {
+     "base": "sss",
+     "kind": "vein"
+    },
+    {
+     "base": "latVentR",
+     "kind": "flow"
+    },
+    {
+     "base": "latVentL",
+     "kind": "flow"
+    },
+    {
+     "base": "thirdV",
+     "kind": "flow"
+    },
+    {
+     "base": "monro",
+     "kind": "flow"
+    },
+    {
+     "base": "brainstem",
+     "kind": "organ"
+    },
+    {
+     "base": "sylvian",
+     "kind": "wall"
+    },
+    {
+     "base": "mcaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "acaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "skullA",
+     "kind": "ghost"
+    },
+    {
+     "base": "bulge",
+     "kind": "mass"
+    },
+    {
+     "base": "flapEdge",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right lat. ventricle",
+     "x": 280,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "latVentR"
+    },
+    {
+     "text": "Sylvian fissure",
+     "x": 210,
+     "y": 228,
+     "tx": 124,
+     "ty": 232,
+     "side": "L",
+     "target": "sylvian"
+    },
+    {
+     "text": "MCA",
+     "x": 230,
+     "y": 244,
+     "tx": 124,
+     "ty": 251,
+     "side": "L",
+     "target": "mcaH"
+    },
+    {
+     "text": "Brainstem",
+     "x": 330,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "brainstem"
+    },
+    {
+     "text": "Sup. sagittal sinus",
+     "x": 346,
+     "y": 50,
+     "tx": 552,
+     "ty": 54,
+     "side": "R",
+     "target": "sss"
+    },
+    {
+     "text": "Falx cerebri",
+     "x": 340,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "falx"
+    },
+    {
+     "text": "Left lat. ventricle",
+     "x": 400,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "latVentL"
+    },
+    {
+     "text": "Foramen of Monro",
+     "x": 344,
+     "y": 192,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "monro"
+    },
+    {
+     "text": "Third ventricle",
+     "x": 346,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "thirdV"
+    },
+    {
+     "text": "ACA",
+     "x": 336,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "acaH"
+    },
+    {
+     "text": "Brain",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "brain"
+    },
+    {
+     "text": "Removed bone flap",
+     "x": 200,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "skullA"
+    },
+    {
+     "text": "Brain bulging out",
+     "x": 176,
+     "y": 160,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "bulge"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 200,
+     "y": 400,
+     "zone": "skullA",
+     "title": "Syndrome of the trephined",
+     "text": "Sunken flap: positional headache, neurological decline; better after cranioplasty."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 80,
+     "zone": "bulge",
+     "title": "Hygroma, infection",
+     "text": "Subdural collections, wound infection, hydrocephalus."
+    },
+    {
+     "t": "p",
+     "x": 480,
+     "y": 400,
+     "zone": "brain",
+     "title": "Room to swell",
+     "text": "Pressure lowered at the cost of an unprotected brain."
+    }
+   ],
+   "table": {
+    "access": "Helmet when mobilizing; no pressure on the flap side",
+    "imaging": "CT: subdural hygroma, hydrocephalus, contusion expansion",
+    "follow": "Cranioplasty planned by neurosurgery"
+   },
+   "indication": "Malignant MCA infarction; refractory intracranial hypertension after TBI.",
+   "implications": {
+    "access": [
+     "Avoid lying the patient on the craniectomy side; mark \"no bone flap\" on the head and chart",
+     "Helmet for mobilization and transfers"
+    ],
+    "imaging": [
+     "Brain beyond the skull line is expected early; sinking later"
+    ],
+    "complications": [
+     {
+      "text": "Wound infection, CSF leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Subdural hygroma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hydrocephalus",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Syndrome of the trephined",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Bone flap resorption or infection after cranioplasty",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Tense, bulging flap with declining consciousness: rising ICP or hydrocephalus",
+     "Neurological decline when upright with a sunken flap: syndrome of the trephined"
+    ],
+    "tellConsultant": [
+     "Flap storage site and planned cranioplasty date"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-auto",
+     "label": "Autoregulation, CPP and ICP"
+    },
+    {
+     "spec": "neuro",
+     "page": "physiology",
+     "id": "neuro-herniation",
+     "label": "Herniation syndromes"
+    }
+   ]
+  },
+  {
+   "id": "dbs",
+   "name": "Deep brain stimulation (DBS)",
+   "category": "neuromod",
+   "title": "Deep brain stimulation (DBS)",
+   "desc": "Two leads enter through burr holes and end in deep targets on each side (such as the subthalamic nucleus); extension wires run under the scalp behind the ear and down the neck to a pulse generator under the right clavicle.",
+   "caption": "Stimulates deep nuclei to treat Parkinson disease, essential tremor and dystonia (also epilepsy and OCD in selected cases). Programming is done by the neurology team. MRI is possible only under specific manufacturer conditions; diathermy is contraindicated. Abrupt loss of stimulation (battery depletion, lead fracture, infection requiring removal) can cause severe symptom rebound, rarely a neuroleptic-malignant-like crisis in Parkinson disease.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "dbsExt",
+     "kind": "device"
+    },
+    {
+     "base": "dbsLeadR",
+     "kind": "device"
+    },
+    {
+     "base": "dbsLeadL",
+     "kind": "device"
+    },
+    {
+     "base": "dbsIpg",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 330,
+     "y": 66,
+     "name": "Right lead contacts",
+     "type": "part"
+    },
+    {
+     "x": 350,
+     "y": 66,
+     "name": "Left lead contacts",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Right IJ vein",
+     "x": 320,
+     "y": 114,
+     "tx": 124,
+     "ty": 118,
+     "side": "L",
+     "target": "ijB"
+    },
+    {
+     "text": "SVC",
+     "x": 324,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Extension wire",
+     "x": 282,
+     "y": 130,
+     "tx": 124,
+     "ty": 137,
+     "side": "L",
+     "target": "dbsExt"
+    },
+    {
+     "text": "Pulse generator",
+     "x": 260,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "dbsIpg"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 180,
+     "y": 60,
+     "zone": "dbsLeadR",
+     "title": "Lead hemorrhage",
+     "text": "Early complication of insertion."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 300,
+     "zone": "dbsIpg",
+     "title": "Battery depletion",
+     "text": "Symptom rebound; check device."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 80,
+     "zone": "dbsExt",
+     "title": "Erosion / infection",
+     "text": "Over the connector behind the ear or the generator."
+    }
+   ],
+   "table": {
+    "access": "Turn off stimulation (per device team) before some procedures; bipolar cautery only",
+    "imaging": "MRI only under manufacturer conditions",
+    "follow": "Neurology programming visits; battery checks"
+   },
+   "indication": "Parkinson disease, essential tremor, dystonia.",
+   "implications": {
+    "access": [
+     "Never use diathermy (therapeutic shortwave or microwave) with DBS",
+     "Electrocautery and cardioversion: contact the device team; use bipolar where possible"
+    ],
+    "imaging": [
+     "MRI only if the system and settings meet labeling conditions; check before ordering"
+    ],
+    "complications": [
+     {
+      "text": "Intracerebral hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection, erosion",
+      "timing": "any time"
+     },
+     {
+      "text": "Lead fracture or migration",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Battery depletion: symptom rebound",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Mood or cognitive effects of stimulation",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Sudden severe return of parkinsonism, fever and rigidity: check the stimulator (battery, failure) and treat as a medical emergency"
+    ],
+    "tellConsultant": [
+     "Device manufacturer, target, last programming settings"
+    ]
+   },
+   "links": [
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  },
+  {
+   "id": "vns",
+   "name": "Vagus nerve stimulator (VNS)",
+   "category": "neuromod",
+   "title": "Vagus nerve stimulator (VNS)",
+   "desc": "A helical electrode is wrapped around the left vagus nerve in the neck and connected by a tunneled lead to a generator under the left clavicle.",
+   "caption": "Used for drug-resistant epilepsy (and depression). The left vagus is chosen because the right vagus carries more cardiac (sinoatrial) fibers. Common effects during stimulation are hoarseness, cough and throat discomfort; obstructive sleep apnea can worsen. A magnet held over the generator triggers an extra stimulus (seizure abort) or holds it off.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "vnsLead",
+     "kind": "device"
+    },
+    {
+     "base": "vnsGen",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 362,
+     "y": 132,
+     "name": "Electrode on vagus",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Right IJ vein",
+     "x": 320,
+     "y": 114,
+     "tx": 124,
+     "ty": 118,
+     "side": "L",
+     "target": "ijB"
+    },
+    {
+     "text": "SVC",
+     "x": 324,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 322,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "raB"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "VNS lead",
+     "x": 384,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "vnsLead"
+    },
+    {
+     "text": "Generator",
+     "x": 420,
+     "y": 190,
+     "tx": 552,
+     "ty": 203,
+     "side": "R",
+     "target": "vnsGen"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 480,
+     "y": 60,
+     "zone": "vagusB",
+     "title": "Hoarseness, cough",
+     "text": "During stimulation; recurrent laryngeal fibers."
+    },
+    {
+     "t": "c",
+     "x": 480,
+     "y": 300,
+     "zone": "vnsGen",
+     "title": "Bradycardia (rare)",
+     "text": "Mostly at initial testing."
+    },
+    {
+     "t": "p",
+     "x": 180,
+     "y": 300,
+     "zone": "vnsLead",
+     "title": "Magnet",
+     "text": "Swipe triggers a stimulus; holding stops it."
+    }
+   ],
+   "table": {
+    "access": "Turn off (magnet or programmer) for some procedures; anesthesia aware of possible apnea",
+    "imaging": "MRI only under labeling conditions",
+    "follow": "Neurology programming; battery replacement"
+   },
+   "indication": "Drug-resistant epilepsy; treatment-resistant depression.",
+   "implications": {
+    "access": [
+     "Patients carry a magnet: a swipe triggers stimulation, holding it over the generator stops stimulation"
+    ],
+    "imaging": [
+     "MRI only under labeling conditions (often specific coils)"
+    ],
+    "complications": [
+     {
+      "text": "Hoarseness, cough, dyspnea with stimulation",
+      "timing": "any time"
+     },
+     {
+      "text": "Vocal cord palsy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Worsened obstructive sleep apnea",
+      "timing": "any time"
+     },
+     {
+      "text": "Bradycardia (rare)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Stridor or swallowing difficulty with stimulation: stop with the magnet and contact neurology"
+    ],
+    "tellConsultant": [
+     "Seizure frequency, current settings"
+    ]
+   },
+   "links": [
+    {
+     "spec": "id",
+     "page": "anatomy",
+     "id": "anat-devices",
+     "label": "Device-infection index (ID)"
+    }
+   ]
+  }
+ ]
+}

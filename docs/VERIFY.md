@@ -209,3 +209,8 @@ Standard teaching stated without a specific citation:
 | 75 | physiology rheum-cytokine | Biologic safety signals (TB with anti-TNF, IBD with IL-17, JAK warnings) |
 | 76 | anatomy knee-aspiration | Superolateral approach description; anticoagulation generally acceptable for knee aspiration |
 | 77 | anatomy tha, tka | PJI timing categories (early within about 3 months) |
+| 78 | physiology neuro-auto (pf-mk step 5, body note) | BTF 4th edition: ICP treatment threshold about 22 mmHg, CPP target about 60–70 mmHg (full-text wording) |
+| 79 | physiology neuro-auto | Autoregulation plateau "roughly 50–150 mmHg" (textbook value; varies and is debated) |
+| 80 | physiology neuro-csf | CSF production about 500 mL/day, volume about 150 mL; adult LP opening pressure roughly 10–25 cmH₂O |
+| 81 | anatomy evd, vp-shunt, dbs, vns | EVD leveling at tragus/EAM per Fried 2016; programmable-valve MRI reset and DBS/VNS MRI conditions are manufacturer-specific |
+| 82 | anatomy cas | Higher periprocedural stroke with stenting than CEA in older patients (trial summary per ESVS 2023) |

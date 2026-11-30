@@ -22,8 +22,8 @@
      "blurb": "Immunity, complement, hypersensitivity, antimicrobial targets, sepsis, HIV. Spaces of spread, device infection sites."},
     {"id": "rheum", "name": "Rheumatology", "short": "Rheum", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Joint and synovial fluid, bone remodeling, urate, biologic targets, vasculitis. Hip, knee and shoulder replacements, knee aspiration."},
-    {"id": "neuro", "name": "Neurology for the internist", "short": "Neuro", "status": "planned", "pages": ["physiology", "anatomy"],
-     "blurb": "Autoregulation and ICP, CSF, localization, neuromuscular junction. Shunts, EVD, carotid, DBS and VNS."},
+    {"id": "neuro", "name": "Neurology for the internist", "short": "Neuro", "status": "live", "pages": ["physiology", "anatomy"],
+     "blurb": "Autoregulation and ICP, CSF and hydrocephalus, localization, neuromuscular junction, herniation. Shunts, EVD, carotid endarterectomy and stenting, craniectomy, DBS and VNS."},
     {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
      "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."}
   ]

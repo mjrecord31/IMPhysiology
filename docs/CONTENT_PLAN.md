@@ -267,6 +267,8 @@ Sources (planned): *Kelley & Firestein's Textbook of Rheumatology*; 2020 ACR gou
 
 Sources (planned): *Adams and Victor's Principles of Neurology*; Brain Trauma Foundation guidelines, 4th edition (Carney et al. 2017); Neurocritical Care Society EVD guideline (Fried et al. 2016); 2021 AHA/ASA secondary stroke prevention guideline (Kleindorfer et al.); ESVS 2023 carotid guideline (Naylor et al.) ➕; Guyton & Hall.
 
+**As built:** 5 sections (the 4 planned plus ➕ `neuro-herniation`) + intro, must-know, sources; `neuro-auto` has two figures (autoregulation curve, Monro–Kellie pressure–volume curve). Anatomy: 13 views on four frames (coronal head, frontal trunk, lateral right neck, axial territories): ventricles, arterial territories, carotid bifurcation, trunk landmarks, VP, VA and LP shunts, EVD, CEA, CAS, decompressive craniectomy, DBS, VNS. The ICP waveform is described in a step, not drawn. Sources verified via PubMed (6 DOIs); Mollan 2018 (IIH) and Narayanaswami 2021 (MG) added.
+
 ---
 
 ## 10. Cross-cutting: lines, tubes, drains & devices (Phase 10: built early, on request)
