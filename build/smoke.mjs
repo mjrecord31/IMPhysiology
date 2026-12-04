@@ -164,25 +164,34 @@ export async function run({ browser, url, quick = false }) {
       if (!n) errors.push(at + ': search "' + term + '" returned no results');
       await pg.keyboard.press('Escape');
     }
-    // figure size controls: bigger, fit, full screen, Escape
-    const zbars = await pg.$$('.zbar');
-    if ((figs.length || p.page === 'anatomy') && !zbars.length) errors.push(at + ': no figure size controls');
-    if (zbars.length) {
-      const zb = zbars[0]; await zb.scrollIntoViewIfNeeded();
-      await (await zb.$('[data-z="in"]')).click(); await (await zb.$('[data-z="fit"]')).click(); await (await zb.$('[data-z="full"]')).click();
-      if (!(await pg.$('.zfull'))) errors.push(at + ': full screen did not open');
-      await pg.keyboard.press('Escape');
-      if (await pg.$('.zfull')) errors.push(at + ': Escape did not close full screen');
+    // figure viewer: zoom in, reset, full screen, Escape; labels per figure and page-wide; table cells
+    const bars = await pg.$$('.vz-bar');
+    if ((figs.length || p.page === 'anatomy') && !bars.length) errors.push(at + ': no figure zoom toolbar');
+    if (bars.length) {
+      let zb = bars[0]; for (const x of bars) if (await x.isVisible()) { zb = x; break; } await zb.scrollIntoViewIfNeeded();
+      await (await zb.$('.vz-in')).click();
+      if ((await zb.$eval('.vz-pct', e => e.textContent)) === '100%') errors.push(at + ': zoom in did nothing');
+      await (await zb.$('.vz-reset')).click();
+      await (await zb.$('.vz-full-btn')).click();
+      if (!(await pg.$('.vz-full'))) errors.push(at + ': full screen did not open');
+      await pg.keyboard.press('Escape'); await pg.waitForTimeout(400);
+      if (await pg.$('.vz-full')) errors.push(at + ': Escape did not close full screen');
       if (await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errors.push(at + ': horizontal overflow after zoom');
-      // labels: hide all, then show all
-      const lh = await zb.$('[data-z="lhide"]'), ls = await zb.$('[data-z="lshow"]');
-      if (lh && ls) {
-        await lh.click();
-        const hid = await pg.$$eval('.lbl-hid', x => x.length);
-        if (!hid) errors.push(at + ': "Hide labels" hid nothing');
-        await ls.click();
+      const lb = await zb.$('.lab-btn');
+      if (lb) {
+        await lb.click();
+        if (!(await pg.$$eval('.lbl-hid', x => x.length))) errors.push(at + ': "Hide labels" hid nothing');
+        await lb.click();
         if (await pg.$$eval('.lbl-hid', x => x.length)) errors.push(at + ': "Show labels" did not restore labels');
       }
+    }
+    const glob = await pg.$('.lab-global');
+    if (glob) {
+      await glob.click();
+      const n = await pg.evaluate(() => document.querySelectorAll('.lbl-hid, td.lab-h').length);
+      if (!n) errors.push(at + ': page "Hide labels" hid nothing');
+      await glob.click();
+      if (await pg.evaluate(() => document.querySelectorAll('.lbl-hid, td.lab-h').length)) errors.push(at + ': page "Show all labels" did not restore');
     }
     // "/" focuses search
     await pg.click('main', { position: { x: 5, y: 5 } }).catch(() => {});

@@ -9,6 +9,10 @@ const REF = path.join(ROOT, 'reference/gi-quick-reference');
 // Intentional changes (reference line → why). Anything else missing fails the check.
 const ALLOWED = new Map([
   ['GI QUICK REFERENCE', 'old-site kicker (CSS uppercase) replaced with "Gastroenterology & hepatology"'],
+  ['◀ BACK', 'figure controls restyled to the module-player interface (icon + "Back")'],
+  ['▶ PLAY', 'figure controls restyled to the module-player interface (icon + "Play")'],
+  ['NEXT ▶', 'figure controls restyled to the module-player interface ("Next" + icon)'],
+  ['OVERVIEW', 'step position now shown as "Overview" / "Step n of N" in the controls row (no CSS uppercase)'],
 ]);
 
 async function collect(pg, url, kind) {

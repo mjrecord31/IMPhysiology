@@ -33,16 +33,17 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     h+='<nav class="navspecs" id="navspecs" aria-label="Specialties"'+(SPEC?' hidden':'')+'>'+(M.specs||[]).map(s=>{
       const live=s.status==='live';const href=live?pageHref(s.id+'/'+(s.id===SPEC?PKIND:s.pages[0])):pageHref('hub')+'#spec-'+s.id;
       return '<a href="'+href+'"'+(s.id===SPEC?' aria-current="true"':'')+(live?'':' class="planned"')+'><span class="sdot '+s.id+'" aria-hidden="true"></span>'+escH(s.name)+(live?'':'<small>planned</small>')+'</a>';}).join('')+'</nav>';
-    h+='<div class="navlabel">Theme</div><div class="themeseg" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>';
     h+='<div class="navlabel">Status</div><div class="status">'+escH(M.site.status||'Educational reference. Simplified schematics; verify clinical details against current sources.')+'</div>';
     aside.innerHTML=h;
     const tg=aside.querySelector('.navspecs-toggle'),ns=$('navspecs');
     if(!SPEC&&window.matchMedia&&matchMedia('(max-width:980px)').matches){ns.hidden=true;tg.setAttribute('aria-expanded','false');} // hub on phones: the grid already lists them
     tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));});
   }
+  const TI={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>'};
+  const THEME='<div class="ux-theme" role="group" aria-label="Color theme">'+[['auto','Auto'],['light','Light'],['dark','Dark']].map(([m,l])=>'<button type="button" data-theme-set="'+m+'" title="'+l+' theme">'+TI[m]+'<span>'+l+'</span></button>').join('')+'</div>';
   const top=document.querySelector('[data-shell="topbar"]');
   if(top){
-    top.outerHTML='<!-- GS:START --><div class="gs-wrap"><nav class="pagetabs" aria-label="Site pages">'+tabsHTML()+'</nav><div class="gs" role="search">'+
+    top.outerHTML='<!-- GS:START --><div class="gs-wrap"><nav class="pagetabs" aria-label="Site pages">'+tabsHTML()+THEME+'</nav><div class="gs" role="search">'+
     '<div class="gs-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>'+
     '<input id="gs-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search all specialties: physiology, figures, anatomy…" role="combobox" aria-expanded="false" aria-controls="gs-res" aria-autocomplete="list" aria-label="Search the atlas">'+
     '<button type="button" class="gs-clear" id="gs-clear" aria-label="Clear search" hidden>×</button><span class="gs-kbd" aria-hidden="true">/</span></div>'+
@@ -345,12 +346,105 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
 
 // PHYS JS START
 (function(){
+  // ---- module player (template interface): modes, labels, speed, counter, step list, All-in-one ----
+  const PI={restart:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3a5 5 0 1 1-4.6 3H1.5L4.5 2l3 4H5.6A3.2 3.2 0 1 0 8 4.8z"/></svg>',prev:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6z"/></svg>',
+    next:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6z"/></svg>',play:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>',pause:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg>',
+    full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>'};
+  const E=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;};
+  function seg(cls,label,items,lead){const g=E('div','vp-seg '+cls);g.setAttribute('role','group');g.setAttribute('aria-label',label);if(lead)g.appendChild(E('span','vp-seg-l',lead));
+    items.forEach(([k,t,tip])=>{const b=E('button','',t);b.type='button';b.dataset.k=k;if(tip)b.title=tip;b.setAttribute('aria-pressed','false');g.appendChild(b);});return g;}
+  const press=(g,k)=>g&&g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));
+  function upgrade(fig,svg,steps,P,S){
+    fig.classList.add('vp-lite');
+    const head=fig.querySelector('.pfig-head'),wrap=fig.querySelector('.pfig-svgwrap'),ctrl=fig.querySelector('.pfig-ctrl'),povl=fig.querySelector('.povl'),cap=fig.querySelector('.pcap');
+    const ovBtns=povl?[...povl.querySelectorAll('button[data-ov]')].filter(b=>b.dataset.ov):[];
+    let lastOv=ovBtns.length?ovBtns[0].dataset.ov:'';
+    // header: title block + toggles
+    if(head){const tg=E('div','vp-toggles');
+      let modes=null;
+      if(ovBtns.length){modes=seg('modes','View mode',[['normal','NORMAL'],['disease','DISEASE','Show the selected disease or drug overlay'],['sbs','SIDE-BY-SIDE','Normal and the selected overlay next to each other'],['morph','ALL-IN-ONE','Watch the normal diagram transform into the selected overlay']]);tg.appendChild(modes);
+        modes.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.k);});}
+      const labs=seg('labs','Labels',[['all','All'],['off','Off']],'Labels');tg.appendChild(labs);
+      labs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+        fig.querySelectorAll('.pfig-svgwrap svg text').forEach(x=>{if(!x.closest('.hot'))x.classList.toggle('lbl-hid',b.dataset.k==='off');});
+        document.dispatchEvent(new CustomEvent('atlas-labels'));syncLabs();});
+      const fs=E('button','vp-tg vp-fsbtn',PI.full+'<span>Full screen</span>');fs.type='button';fs.title='Full screen (Esc to exit)';
+      fs.addEventListener('click',()=>{const b=fig.querySelector('.vz-full-btn');if(b)b.click();});tg.appendChild(fs);
+      head.appendChild(tg);
+      function syncLabs(){const tx=[...fig.querySelectorAll('.pfig-svgwrap svg text')].filter(x=>!x.closest('.hot'));const n=tx.filter(x=>x.classList.contains('lbl-hid')).length;
+        labs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k==='off'?(n>0&&n===tx.length):n===0)));}
+      document.addEventListener('atlas-labels',syncLabs);fig.addEventListener('click',()=>setTimeout(syncLabs,0));syncLabs();
+      P.modes=modes;}
+    // controls: Restart, Back, Play, Next, speed, position
+    if(ctrl){ctrl.classList.add('vp-ctrl');ctrl.setAttribute('role','toolbar');ctrl.setAttribute('aria-label','Animation controls');
+      const B=a=>ctrl.querySelector('[data-act="'+a+'"]');
+      const rs=B('reset'),pv=B('prev'),pl=B('play'),nx=B('next');
+      if(rs){rs.innerHTML=PI.restart+'<span class="lbl">Restart</span>';rs.setAttribute('aria-label','Restart (overview)');}
+      if(pv){pv.innerHTML=PI.prev+'<span class="lbl">Back</span>';pv.setAttribute('aria-label','Step back');}
+      if(pl){pl.classList.add('vp-play');pl.innerHTML=PI.play+'<span class="lbl">Play</span>';pl.setAttribute('aria-label','Play');}
+      if(nx){nx.innerHTML='<span class="lbl">Next</span>'+PI.next;nx.setAttribute('aria-label','Step forward');}
+      [rs,pv,pl,nx].filter(Boolean).forEach(b=>ctrl.appendChild(b));
+      const sp=seg('spd','Speed',[['0.5','0.5×'],['1','1×'],['2','2×']]);press(sp,'1');ctrl.appendChild(sp);
+      sp.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P.spd=+b.dataset.k;fig.style.setProperty('--vp-spd',P.spd);press(sp,b.dataset.k);
+});
+      const pos=ctrl.querySelector('.pstep-n');if(pos){pos.classList.remove('pfig-tag');pos.classList.add('vp-pos');ctrl.appendChild(pos);}
+      const dots=ctrl.querySelector('.pdots');if(dots)dots.hidden=true;}
+    // overlay chips: template "paths" row
+    if(povl){povl.classList.add('vp-paths');const l=povl.querySelector('.lab');if(l)l.outerHTML='<b>'+(ovBtns.length?'Overlay':'Show')+'</b>';
+      
+      povl.addEventListener('click',e=>{const b=e.target.closest('button[data-ov]');if(!b)return;
+        if(b.dataset.ov){lastOv=b.dataset.ov;if(P.mode==='normal')P.mode='disease';if(P.mode==='morph'){P.mt=0;morphUI();}}else if(P.mode!=='normal')P.mode='normal';
+        layout();S.draw();});}
+    // figures area (single, or side-by-side with a normal clone)
+    const figs=E('div','vp-figs');wrap.parentNode.insertBefore(figs,wrap);
+    const panel=(w,tag)=>{const p=E('div','vp-panel');const t=E('div','vp-ptag',tag);p.appendChild(t);p.appendChild(w);return p;};
+    const mainP=panel(wrap,'');figs.appendChild(mainP);
+    let cloneP=null;
+    // order: head, overlay chips, controls, figures, morph bar, caption, steps
+    if(povl)head.after(povl);const lg=fig.querySelector('.povl-legend');if(lg&&povl)povl.after(lg);
+    if(ctrl)(lg||povl||head).after(ctrl);
+    (ctrl||lg||povl||head).after(figs);
+    const morph=E('div','vp-morph','<button type="button" class="vp-mplay" aria-label="Play transformation">'+PI.play+'<span>Transform</span></button><span class="vp-mfrom">Normal</span><input type="range" min="0" max="100" step="1" value="0" aria-label="Normal to overlay transformation"><span class="vp-mto"></span><span class="vp-mstat"></span>');
+    morph.hidden=true;figs.after(morph);
+    const rng=morph.querySelector('input'),mpl=morph.querySelector('.vp-mplay');let mt=null;
+    function morphUI(){rng.value=Math.round(P.mt*100);morph.querySelector('.vp-mstat').textContent=Math.round(P.mt*100)+'% '+(P.mt>=1?'overlay':P.mt<=0?'normal':'');
+      const b=povl&&povl.querySelector('button[data-ov="'+lastOv+'"]');morph.querySelector('.vp-mto').textContent=b?b.textContent:'Overlay';}
+    rng.addEventListener('input',()=>{stopMorph();P.mt=rng.value/100;morphUI();S.draw();});
+    function stopMorph(){clearInterval(mt);mt=null;mpl.classList.remove('on');mpl.setAttribute('aria-label','Play transformation');}
+    mpl.addEventListener('click',()=>{if(mt){stopMorph();return;}if(P.mt>=1)P.mt=0;mpl.classList.add('on');mpl.setAttribute('aria-label','Pause transformation');
+      const red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+      mt=setInterval(()=>{P.mt=Math.min(1,P.mt+(red?0.25:0.02)*P.spd);morphUI();S.draw();if(P.mt>=1)stopMorph();},red?400:40);});
+    cap.classList.add('vp-now');figs.after(cap);morph.after(cap);
+    // numbered step list
+    let list=null;
+    if(steps.length){list=E('ol','vp-steps');list.setAttribute('aria-label','Steps');
+      steps.forEach((st,i)=>{const li=E('li');const b=E('button','',st.t.replace(/^\d+\s*·\s*/,''));b.type='button';b.addEventListener('click',()=>{S.stop();S.go(i+1);});li.appendChild(b);list.appendChild(li);});
+      cap.after(list);}
+    const hint=E('p','vp-hint','Tip: <b>Normal</b> shows physiology, <b>Disease</b> the selected overlay, <b>Side-by-side</b> both, and <b>All-in-one</b> transforms one into the other. Click a single label to hide it; Labels <b>Off</b> hides them all for self-testing. <b>Full screen</b> keeps every control.');
+    if(!ovBtns.length)hint.innerHTML='Tip: click a single label to hide it; Labels <b>Off</b> hides them all for self-testing. <b>Full screen</b> keeps every control.';
+    (list||cap).after(hint);
+    const seen=new Set();
+    P.sync=()=>{if(list){const c=S.cur;if(c)seen.add(c);[...list.querySelectorAll('button')].forEach((b,i)=>{b.setAttribute('aria-current',String(i+1===c));b.classList.toggle('seen',seen.has(i+1));});}
+      press(P.modes,P.mode);
+      if(povl)povl.querySelectorAll('button[data-ov]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ov===S.ov)));
+      const b=povl&&povl.querySelector('button[data-ov="'+S.ov+'"]');
+      mainP.querySelector('.vp-ptag').textContent=P.mode==='sbs'?(b?b.textContent:''):'';};
+    function layout(){
+      const want=P.mode==='normal'?'':lastOv;if(S.ov!==want)S.ov=want;
+      if(P.mode==='sbs'&&!cloneP){const w=E('div','pfig-svgwrap');const c=svg.cloneNode(true);c.removeAttribute('id');c.setAttribute('aria-label','Normal physiology for comparison');w.appendChild(c);
+        cloneP=panel(w,'Normal');figs.insertBefore(cloneP,mainP);P.clone=c;if(window.AtlasZoom)AtlasZoom.init();}
+      if(cloneP)cloneP.hidden=P.mode!=='sbs';P.clone=P.mode==='sbs'&&cloneP?cloneP.querySelector('svg'):null;
+      fig.classList.toggle('vp-two',P.mode==='sbs');
+      morph.hidden=P.mode!=='morph';if(P.mode!=='morph')stopMorph();else morphUI();}
+    function setMode(m){if(m!=='normal'&&!lastOv)return;P.mode=m;if(m==='morph'){P.mt=0;}S.setInfo('');layout();S.draw();}
+    layout();
+  }
   const reduce=reduceMotion;
   // ---- figures: steps, overlays, hotspots ----
   document.querySelectorAll('.pfig').forEach(fig=>{
     const svg=fig.querySelector('svg');const cap=fig.querySelector('.pcap');if(!svg)return;
     let steps=[];const sj=fig.querySelector('script.psteps');if(sj){try{steps=JSON.parse(sj.textContent)}catch(e){}}
-    const base=cap?cap.innerHTML:'';let cur=0,ov='',timer=null,info='';
+    const base=cap?cap.innerHTML:'';let cur=0,ov='',timer=null,info='';const P={mode:'normal',mt:1,spd:1,clone:null,sync:null};
     const dots=fig.querySelector('.pdots');
     if(dots)steps.forEach(()=>dots.appendChild(document.createElement('span')));
     // overlay legend row (atlas addition): shows data-legend of the active overlay, if authored
@@ -358,11 +452,15 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(povl&&povl.querySelector('[data-legend]')){leg=document.createElement('div');leg.className='povl-legend';leg.setAttribute('aria-live','polite');povl.after(leg);}
     function ovText(){const b=fig.querySelector('.povl button[aria-pressed="true"]');return b&&b.dataset.ov?'<div class="ovc"><b>'+b.textContent+':</b> '+(b.dataset.cap||'')+'</div>':'';}
     function draw(){
-      svg.classList.toggle('stepping',cur>0);
-      svg.querySelectorAll('[data-s]').forEach(e=>e.classList.toggle('act',cur>0&&e.dataset.s.split(' ').includes(String(cur))));
-      svg.querySelectorAll('[data-only]').forEach(e=>e.classList.toggle('show2',e.dataset.only.split(' ').includes(String(cur))));
-      svg.querySelectorAll('[data-ov]').forEach(e=>e.classList.toggle('show',!!ov&&e.dataset.ov.split(' ').includes(ov)));
-      svg.querySelectorAll('[data-ovhide]').forEach(e=>e.classList.toggle('hid',!!ov&&e.dataset.ovhide.split(' ').includes(ov)));
+      const paint=(sv,o,mt)=>{
+        sv.classList.toggle('stepping',cur>0);
+        sv.querySelectorAll('[data-s]').forEach(e=>e.classList.toggle('act',cur>0&&e.dataset.s.split(' ').includes(String(cur))));
+        sv.querySelectorAll('[data-only]').forEach(e=>e.classList.toggle('show2',e.dataset.only.split(' ').includes(String(cur))));
+        sv.querySelectorAll('[data-ov]').forEach(e=>{const on=!!o&&e.dataset.ov.split(' ').includes(o);e.classList.toggle('show',on);e.style.opacity=(mt!=null&&on)?mt:'';});
+        sv.querySelectorAll('[data-ovhide]').forEach(e=>{const on=!!o&&e.dataset.ovhide.split(' ').includes(o);e.classList.toggle('hid',on&&mt==null);e.style.opacity=(mt!=null&&on)?1-mt:'';});};
+      paint(svg,ov,P.mode==='morph'&&ov?P.mt:null);
+      if(P.clone)paint(P.clone,'',null);
+      if(P.sync)P.sync();
       if(dots)[...dots.children].forEach((d,i)=>d.classList.toggle('on',i+1===cur));
       const st=fig.querySelector('.pstep-n');if(st)st.textContent=cur?('Step '+cur+' of '+steps.length):'Overview';
       let h='';
@@ -376,9 +474,9 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       if(a==='next')go(cur>=steps.length?1:cur+1);
       else if(a==='prev')go(cur<=1?steps.length:cur-1);
       else if(a==='reset'){stop();go(0);}
-      else if(a==='play'){if(timer)stop();else{b.setAttribute('aria-pressed','true');b.textContent='❚❚ Pause';go(cur>=steps.length?1:cur+1);timer=setInterval(()=>{if(cur>=steps.length)stop();else go(cur+1);},reduce?6000:4200);}}
+      else if(a==='play'){if(timer)stop();else{b.setAttribute('aria-pressed','true');b.innerHTML=PI.pause+'<span class="lbl">Pause</span>';go(cur>=steps.length?1:cur+1);timer=setInterval(()=>{if(cur>=steps.length)stop();else go(cur+1);},(reduce?6000:4200)/P.spd);}}
     }));
-    function stop(){clearInterval(timer);timer=null;const b=fig.querySelector('[data-act="play"]');if(b){b.setAttribute('aria-pressed','false');b.textContent='▶ Play';}}
+    function stop(){clearInterval(timer);timer=null;const b=fig.querySelector('[data-act="play"]');if(b){b.setAttribute('aria-pressed','false');b.innerHTML=PI.play+'<span class="lbl">Play</span>';}}
     // keyboard: ←/→ step when the figure itself has focus (atlas addition)
     if(steps.length){fig.setAttribute('tabindex','0');fig.setAttribute('aria-roledescription','interactive figure');fig.setAttribute('aria-label',(fig.querySelector('.pfig-title')||{}).textContent+'. Use left and right arrow keys to step.');
       fig.addEventListener('keydown',e=>{if(e.target!==fig)return;if(e.key==='ArrowRight'){e.preventDefault();stop();go(cur>=steps.length?1:cur+1);}else if(e.key==='ArrowLeft'){e.preventDefault();stop();go(cur<=1?steps.length:cur-1);}else if(e.key==='Home'){e.preventDefault();stop();go(0);}});}
@@ -392,6 +490,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       const k=b.dataset.h;svg.querySelectorAll('[data-h]').forEach(e=>e.classList.toggle('show',e.dataset.h.split(' ').includes(k)));
       svg.querySelectorAll('[data-hdim]').forEach(e=>e.style.opacity=k?'.35':'');
       info=b.dataset.info||'';draw();}));
+    upgrade(fig,svg,steps,P,{get cur(){return cur},get ov(){return ov},set ov(v){ov=v},go,stop,draw,setInfo:v=>{info=v}});
     if(reduce&&svg.pauseAnimations)try{svg.pauseAnimations()}catch(e){}
     draw();
   });
@@ -425,61 +524,98 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   document.addEventListener('click',hide);addEventListener('scroll',()=>{if(tipFor)show(tipFor)},{passive:true});
 })();
 // PHYS JS END
-// ---- figure zoom and full screen (physiology figures, anatomy explorer, X-ray cases) ----
+// ---- figure viewer: zoom, pan, full screen, labels (interface of the GI Quick Reference template) ----
 (function(){
-  function initZoom(){
-    const targets=[];
-    document.querySelectorAll('.pfig').forEach(f=>{const w=f.querySelector('.pfig-svgwrap');if(w)targets.push({box:f,before:w,wraps:[w],kind:'pfig'});});
-    const st=document.getElementById('anat-stage');if(st)targets.push({box:st,before:st.firstElementChild,wraps:[...st.querySelectorAll('.anat-scroll')],kind:'anat'});
-    document.querySelectorAll('.xr-case').forEach(c=>{const w=c.querySelector('.xr');if(w)targets.push({box:c,before:w,wraps:[w]});});
-    targets.forEach(setup);
+  const root=document.documentElement,MIN=0.5,MAX=5;
+  const IC={out:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>',in:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>',
+    full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
+    exit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>',
+    tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.4" fill="currentColor"/></svg>'};
+  const coarse=window.matchMedia&&matchMedia('(pointer: coarse)').matches;
+  const figs=[];let openFig=null;
+  const syncGlobal=()=>document.querySelectorAll('.lab-global').forEach(b=>b.__draw&&b.__draw());
+  // label back-ends: anatomy uses the engine (per-view memory, keyboard); figures toggle .lbl-hid on <text>
+  function labelAPI(t){
+    if(t.closest('#anat-stage'))return {hideAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.hideAll(),showAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.showAll(),count:()=>window.AtlasAnatomy&&AtlasAnatomy.labels?AtlasAnatomy.labels.count():0};
+    if(!t.classList.contains('pfig-svgwrap'))return null;
+    const tx=()=>[...t.querySelectorAll('svg text')].filter(x=>!x.closest('.hot'));
+    t.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('text');if(!x||x.closest('.hot')||t.__moved)return;x.classList.toggle('lbl-hid');syncGlobal();});
+    return {hideAll:()=>tx().forEach(x=>x.classList.add('lbl-hid')),showAll:()=>tx().forEach(x=>x.classList.remove('lbl-hid')),count:()=>tx().filter(x=>x.classList.contains('lbl-hid')).length};
   }
   function setup(t){
-    if(t.box.dataset.zoom)return;t.box.dataset.zoom='1';
-    const bar=document.createElement('div');bar.className='zbar';bar.setAttribute('role','group');bar.setAttribute('aria-label','Figure size');
-    bar.innerHTML='<span class="zlab">Size</span><button type="button" data-z="out" aria-label="Make figure smaller">−</button><span class="zpct" aria-live="polite">100%</span><button type="button" data-z="in" aria-label="Make figure bigger">+</button><button type="button" data-z="fit">Fit to screen</button><button type="button" data-z="full" aria-pressed="false">⛶ Full screen</button>'+(t.kind?'<span class="zsep" aria-hidden="true"></span><span class="zlab">Labels</span><button type="button" data-z="lhide" title="Hide every label to test yourself">Hide labels</button><button type="button" data-z="lshow" title="Show every hidden label again">Show labels</button>':'');
-    t.before.parentNode.insertBefore(bar,t.before);
-    let z=null;const pct=bar.querySelector('.zpct'),fullBtn=bar.querySelector('[data-z="full"]');
-    const svgs=()=>t.wraps.flatMap(w=>[...w.querySelectorAll('svg')]).filter(s=>s.viewBox&&s.viewBox.baseVal&&s.viewBox.baseVal.width&&s.getBoundingClientRect().width>0);
-    const vis=()=>t.wraps.find(w=>w.clientWidth>0)||t.wraps[0];
-    function wrapW(w){return w.clientWidth-(parseFloat(getComputedStyle(w).paddingLeft)||0)-(parseFloat(getComputedStyle(w).paddingRight)||0);}
-    function current(){const s=svgs()[0],w=vis();if(!s||!w)return 1;return s.getBoundingClientRect().width/Math.max(1,wrapW(w));}
-    function fitZ(){ // fit width, and in full screen also fit height
-      const s=svgs()[0],w=vis();if(!s||!w)return 1;
-      if(!t.box.classList.contains('zfull'))return 1;
-      const vb=s.viewBox.baseVal,top=s.getBoundingClientRect().top-t.box.getBoundingClientRect().top+t.box.scrollTop,avail=Math.max(220,innerHeight-top-56);
-      return Math.min(1,(avail*vb.width/vb.height)/Math.max(1,wrapW(w)));
-    }
-    function apply(nz){z=Math.max(0.4,Math.min(4,nz));
-      t.wraps.forEach(w=>{w.style.overflow='auto';w.querySelectorAll('svg').forEach(s=>{s.style.minWidth='0';s.style.width=(z*100)+'%';s.style.marginLeft=s.style.marginRight=z<1?'auto':'';});});
-      pct.textContent=Math.round(z*100)+'%';}
-    bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.z;
-      if(k==='in')apply((z===null?current():z)+0.25);
-      else if(k==='out')apply((z===null?current():z)-0.25);
-      else if(k==='fit')apply(fitZ());
-      else if(k==='full')toggleFull();
-      else if(k==='lhide')labels.hideAll();
-      else if(k==='lshow')labels.showAll();
-      updLab();});
-    // ---- click-to-hide labels ----
-    const ptexts=()=>t.kind==='pfig'?[...t.box.querySelectorAll('.pfig-svgwrap svg text')].filter(x=>!x.closest('.hot')):[];
-    const labels=t.kind==='anat'?{hideAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.hideAll(),showAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.showAll(),count:()=>window.AtlasAnatomy&&AtlasAnatomy.labels?AtlasAnatomy.labels.count():0}
-      :{hideAll:()=>ptexts().forEach(x=>x.classList.add('lbl-hid')),showAll:()=>ptexts().forEach(x=>x.classList.remove('lbl-hid')),count:()=>ptexts().filter(x=>x.classList.contains('lbl-hid')).length};
-    const lshow=bar.querySelector('[data-z="lshow"]');
-    function updLab(){if(!lshow)return;const n=labels.count()||0;lshow.textContent=n?'Show labels ('+n+')':'Show labels';lshow.disabled=!n;}
-    if(t.kind==='pfig')t.box.querySelector('.pfig-svgwrap').addEventListener('click',e=>{const x=e.target.closest('text');if(!x||x.closest('.hot'))return;x.classList.toggle('lbl-hid');updLab();});
-    if(t.kind==='anat'){document.addEventListener('atlas-labels',updLab);document.getElementById('anat-explorer').addEventListener('click',()=>setTimeout(updLab,0));}
-    updLab();
-    function onKey(e){if(e.key==='Escape'&&t.box.classList.contains('zfull')){e.preventDefault();toggleFull();}}
-    function toggleFull(){
-      const on=!t.box.classList.contains('zfull');
-      t.box.classList.toggle('zfull',on);document.body.classList.toggle('zlock',on||!!document.querySelector('.zfull'));
-      fullBtn.setAttribute('aria-pressed',String(on));fullBtn.textContent=on?'✕ Exit full screen':'⛶ Full screen';
-      if(on){document.addEventListener('keydown',onKey);requestAnimationFrame(()=>{apply(fitZ());fullBtn.focus();});}
-      else{document.removeEventListener('keydown',onKey);apply(1);fullBtn.focus();}
-    }
-    addEventListener('resize',()=>{if(t.box.classList.contains('zfull'))apply(fitZ());});
+    if(t.dataset.vz||!t.querySelector(':scope>svg'))return;t.dataset.vz='1';
+    const fig=t.closest('.pfig, .anat-figure, .xr-case')||t.parentElement;
+    t.classList.add('vz-t');let sc=1;
+    const bar=document.createElement('div');bar.className='vz-bar';bar.setAttribute('role','toolbar');bar.setAttribute('aria-label','Diagram zoom');
+    const hint=document.createElement('span');hint.className='vz-hint';hint.textContent=coarse?'Pinch or tap ± to zoom':'Ctrl/⌘ + scroll, pinch or double-click to zoom';bar.appendChild(hint);
+    const mk=(html,label,fn,cls)=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.setAttribute('aria-label',label);b.title=label;if(cls)b.className=cls;b.addEventListener('click',fn);bar.appendChild(b);return b;};
+    const bo=mk(IC.out,'Zoom out',()=>zoomAt(sc/1.25),'vz-out');
+    const pct=document.createElement('span');pct.className='vz-pct';pct.setAttribute('aria-live','polite');bar.appendChild(pct);
+    const bi=mk(IC.in,'Zoom in',()=>zoomAt(sc*1.25),'vz-in');
+    const bf=mk('Reset','Reset zoom to fit',()=>zoomAt(1),'vz-reset');
+    const L=labelAPI(t);let lb=null;
+    if(L){lb=mk('','Hide labels',()=>{L.count()?L.showAll():L.hideAll();drawLab();syncGlobal();},'lab-btn');}
+    const bx=mk(IC.full+'<span>Full screen</span>','Full screen',()=>openFig===fig?close():open(),'vz-full-btn');
+    function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.title=h?'Show every label':'Hide all labels (or click any single label to hide it)';lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
+    t.parentNode.insertBefore(bar,t);
+    function render(){t.style.setProperty('--vz',sc);t.classList.toggle('vz-zoomed',sc>1.001);t.classList.toggle('vz-small',sc<0.999);
+      pct.textContent=Math.round(sc*100)+'%';bo.disabled=sc<=MIN+1e-3;bi.disabled=sc>=MAX-1e-3;bf.disabled=Math.abs(sc-1)<1e-3;}
+    function zoomAt(ns,cx,cy){ns=Math.max(MIN,Math.min(MAX,ns));if(Math.abs(ns-1)<0.04)ns=1;
+      const r=t.getBoundingClientRect();if(cx==null){cx=r.left+t.clientWidth/2;cy=r.top+t.clientHeight/2;}
+      const ox=cx-r.left,oy=cy-r.top,px=t.scrollLeft+ox,py=t.scrollTop+oy,k=ns/sc;
+      sc=ns;render();t.scrollLeft=px*k-ox;t.scrollTop=py*k-oy;}
+    function open(){if(openFig)openFig.__vzClose();openFig=fig;fig.classList.add('vz-full');root.classList.add('vz-lock');
+      bx.innerHTML=IC.exit+'<span>Exit full screen</span>';bx.setAttribute('aria-label','Exit full screen');bx.title='Exit full screen (Esc)';bx.setAttribute('aria-pressed','true');
+      try{if(fig.requestFullscreen&&document.fullscreenEnabled)fig.requestFullscreen().then(()=>{if(openFig!==fig&&document.fullscreenElement===fig)document.exitFullscreen().catch(()=>{});}).catch(()=>{});}catch(e){}
+      bx.focus();}
+    function close(){fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;
+      bx.innerHTML=IC.full+'<span>Full screen</span>';bx.setAttribute('aria-label','Full screen');bx.title='Full screen';bx.setAttribute('aria-pressed','false');
+      try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});}catch(e){}
+      render();fig.scrollIntoView({block:'nearest'});}
+    fig.__vzClose=close;
+    // pointers: drag to pan when zoomed; two-finger pinch to zoom
+    const pts=new Map();let d=null,pinch=null;t.__moved=false;
+    t.addEventListener('pointerdown',e=>{
+      if(e.pointerType==='touch'){pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+        if(pts.size===2){const [a,b]=[...pts.values()];pinch={dist:Math.hypot(a.x-b.x,a.y-b.y)||1,s:sc};}return;}
+      t.__moved=false;if(!t.classList.contains('vz-zoomed')||e.button!==0)return;d={x:e.clientX,y:e.clientY,l:t.scrollLeft,tp:t.scrollTop};});
+    t.addEventListener('pointermove',e=>{
+      if(pts.has(e.pointerId)){pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+        if(pinch&&pts.size===2){const [a,b]=[...pts.values()];const dist=Math.hypot(a.x-b.x,a.y-b.y)||1;t.__moved=true;zoomAt(pinch.s*dist/pinch.dist,(a.x+b.x)/2,(a.y+b.y)/2);e.preventDefault();}
+        return;}
+      if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(!t.__moved&&Math.hypot(dx,dy)<5)return;t.__moved=true;t.classList.add('vz-drag');t.scrollLeft=d.l-dx;t.scrollTop=d.tp-dy;});
+    const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(d){d=null;t.classList.remove('vz-drag');}};
+    t.addEventListener('pointerup',up);t.addEventListener('pointercancel',up);t.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')up(e);});
+    t.addEventListener('click',e=>{if(t.__moved){e.stopPropagation();e.preventDefault();t.__moved=false;}},true);
+    t.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();zoomAt(sc*Math.exp(-e.deltaY*(e.deltaMode===1?0.05:0.0025)),e.clientX,e.clientY);},{passive:false});
+    let gs0=1;t.addEventListener('gesturestart',e=>{e.preventDefault();gs0=sc;});t.addEventListener('gesturechange',e=>{e.preventDefault();zoomAt(gs0*e.scale,e.clientX,e.clientY);});
+    t.addEventListener('dblclick',e=>{if(e.target.closest&&e.target.closest('text,.anat-label,.hot'))return;e.preventDefault();zoomAt(sc>1.4?1:2,e.clientX,e.clientY);});
+    t.tabIndex=0;t.setAttribute('aria-label','Diagram. Use plus and minus keys to zoom, 0 to reset.');
+    t.addEventListener('keydown',e=>{if(e.target!==t)return;if(e.key==='+'||e.key==='='){zoomAt(sc*1.25);e.preventDefault();}else if(e.key==='-'||e.key==='_'){zoomAt(sc/1.25);e.preventDefault();}else if(e.key==='0'){zoomAt(1);e.preventDefault();}});
+    render();drawLab();
+    if(L)figs.push({setAll:h=>{h?L.hideAll():L.showAll();},any:()=>L.count()>0,draw:drawLab});
   }
+  // ---------- tables: click a cell to hide it (self-test), click again to show ----------
+  const cellOK=td=>td&&td.tagName==='TD'&&td.parentElement.parentElement.tagName==='TBODY'&&td!==td.parentElement.firstElementChild&&td.closest('main')&&!td.closest('.anat-table,.calc,.pquiz');
+  const cells=()=>[...document.querySelectorAll('main table tbody td')].filter(cellOK);
+  document.addEventListener('click',e=>{const td=e.target.closest&&e.target.closest('td');if(!cellOK(td))return;
+    if(td.classList.contains('lab-h')){e.preventDefault();e.stopPropagation();td.classList.remove('lab-h');syncGlobal();return;}
+    if(e.target.closest('a,button,input,select,textarea,label,summary,.def'))return;
+    const sel=window.getSelection&&String(window.getSelection());if(sel&&sel.trim())return;
+    td.classList.add('lab-h');syncGlobal();},true);
+  // ---------- page-wide switch next to the page tabs ----------
+  const pageHidden=()=>figs.some(f=>f.any())||!!document.querySelector('td.lab-h');
+  function addGlobal(){document.querySelectorAll('.pagetabs').forEach(nav=>{
+    if(nav.querySelector('.lab-global')||!document.querySelector('.vz-t, main table'))return;
+    const b=document.createElement('button');b.type='button';b.className='lab-global';
+    const draw=()=>{const h=pageHidden();b.innerHTML=IC.tag+'<span class="lab-txt">'+(h?'Show all labels':'Hide labels')+'</span>';b.setAttribute('aria-pressed',String(h));
+      b.title=h?'Show every label and table cell again':'Hide all diagram labels and table answers on this page. Click any label or cell to hide or show just that one.';figs.forEach(f=>f.draw());};
+    b.addEventListener('click',()=>{const h=!pageHidden();figs.forEach(f=>f.setAll(h));cells().forEach(c=>c.classList.toggle('lab-h',h));syncGlobal();});
+    b.__draw=draw;draw();const th=nav.querySelector('.ux-theme');nav.insertBefore(b,th||null);});}
+  document.addEventListener('atlas-labels',syncGlobal);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openFig){openFig.__vzClose();}});
+  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&openFig)openFig.__vzClose();});
+  function initZoom(){document.querySelectorAll('.pfig-svgwrap, .anat-scroll, .xr-case .xr').forEach(setup);addGlobal();}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(initZoom,0));else setTimeout(initZoom,0);
   window.AtlasZoom={init:initZoom};
 })();

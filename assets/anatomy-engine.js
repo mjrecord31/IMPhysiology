@@ -47,7 +47,7 @@
     '<button type="button" role="switch" aria-checked="false" id="anat-tog-c" class="anat-switch sw-c"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-icon" aria-hidden="true">1</span>'+esc(EL.c.switch)+'</button>\n</div>\n'+
     '<p class="anat-modehint" id="anat-modehint" aria-live="polite"></p>\n'+
     '<div class="anat-stage" id="anat-stage">\n'+fig('-ref')+fig('')+
-    '<div class="anat-legend" role="group" aria-label="Diagram legend"><h4>Legend</h4><ul>'+legendItems+'</ul>'+(DATA.legendHint?'<p class="anat-hint">'+DATA.legendHint+'</p>':'')+'<p class="anat-hint"><b>Test yourself:</b> click or tap a label to hide it, and click the grey bar to show it again. Use Hide labels / Show labels above the diagram for all of them.</p>'+'</div>\n</div>';
+    '<div class="anat-legend" role="group" aria-label="Diagram legend"><h4>Legend</h4><ul>'+legendItems+'</ul>'+(DATA.legendHint?'<p class="anat-hint">'+DATA.legendHint+'</p>':'')+'<p class="anat-hint">Hover or tap a label to highlight its structure. <b>Test yourself:</b> click a label to hide it and click its grey bar to show it again; Hide labels above the diagram hides them all. Ctrl/⌘ + scroll, pinch or double-click to zoom.</p>'+'</div>\n</div>';
 
   // ---------- engine (reference ANAT JS) ----------
   const byId=Object.fromEntries(DATA.views.map(v=>[v.id,v]));

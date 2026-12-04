@@ -195,3 +195,13 @@ New specialties are written as data and generated, not hand-written HTML/JSON:
 
 ### Click-to-hide labels
 Anatomy labels (`.anat-label`) and physiology figure text toggle a `lbl-hid` class on click (anatomy labels also on Enter/Space; they are focusable buttons with `aria-pressed`). Hidden labels render as a solid bar (stroke over transparent fill) and reveal on a second click. The Size toolbar adds "Hide labels" / "Show labels (n)" for the whole figure. Anatomy hidden labels are remembered per view while the page is open (`AtlasAnatomy.labels` API: `hideAll`, `showAll`, `count`). Hovering an anatomy label still highlights its structure; clicking also flashes the highlight. The smoke test exercises hide-all and show-all on every page.
+
+## Interface update (template: GI Quick Reference, December 2026)
+
+The viewer and table interface now follows the GI Quick Reference template (same markup conventions as its `UX` and `LAB` modules); no clinical content changed.
+
+- **Diagram toolbar** (`.vz-bar`, above every `.pfig-svgwrap`, `.anat-scroll` and X-ray case): hint text, −/100%/+, Reset, Hide labels, Full screen. Ctrl/⌘ + scroll, trackpad or touch pinch, double-click (zoom in at the point, again to reset), drag to pan when zoomed, +/−/0 keys when the diagram has focus. Full screen uses the Fullscreen API plus a CSS fallback; a pending request is undone if Escape arrives first.
+- **Labels**: click any label to hide it (grey bar, click to show). The toolbar button hides or shows all labels in that diagram; the page-wide **Hide labels** button in the top bar hides every diagram label and every table answer cell.
+- **Tables**: click any body cell except the first column to hide it (hatched) for self-testing; click again to show. The anatomy comparison table and calculators are excluded (their rows are links).
+- **Theme**: Auto / Light / Dark moved from the sidebar to the top bar, next to the page-wide label button.
+- **Physiology figures as module players** (runtime upgrade in `PHYS JS`, no markup change): NORMAL / DISEASE / SIDE-BY-SIDE / ALL-IN-ONE modes (side by side clones the SVG for the normal panel; all-in-one cross-fades `data-ov` and `data-ovhide` layers with a slider and a Transform button), Labels All/Off, Restart, Back, Play, Next, 0.5×/1×/2× speed, a step counter, the caption as a highlighted "now" box and a numbered, clickable step list. Overlay chips are lettered with a CSS counter.
