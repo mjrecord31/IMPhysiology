@@ -600,10 +600,13 @@ aside .status{font-size:12px;opacity:.78;padding:0 10px}
 /* ---- figure zoom and full screen ---- */
 /* ---- click-to-hide labels: hidden labels become a solid bar; click again to reveal ---- */
 .pfig-svgwrap svg text:not(.hot text){cursor:pointer}
-.anat-svg .anat-label:focus-visible{outline:none}
+.anat-svg .anat-label:focus,.anat-svg .anat-label:focus-visible,.pfig-svgwrap svg text:focus{outline:none}
 .anat-svg .anat-label:focus-visible text{text-decoration:underline}
-svg text.lbl-hid,.anat-svg .anat-label.lbl-hid text{fill:transparent!important;stroke:var(--line)!important;stroke-width:10px!important;stroke-linejoin:round;paint-order:stroke}
-.anat-svg .anat-label.lbl-hid .anat-leader{stroke-dasharray:1 4}
+svg text.lbl-hid,.anat-svg .anat-label.lbl-hid text{fill:transparent!important;stroke:transparent!important;paint-order:stroke;pointer-events:all}
+.anat-svg .anat-label.lbl-hid .anat-leader{stroke:transparent!important}
+html.lbl-blanks svg text.lbl-hid,html.lbl-blanks .anat-svg .anat-label.lbl-hid text{stroke:var(--line)!important;stroke-width:10px!important;stroke-linejoin:round}
+html.lbl-blanks .anat-svg .anat-label.lbl-hid .anat-leader{stroke:var(--line)!important;stroke-dasharray:1 4}
+.vz-bar .blank-btn[aria-pressed="true"]{background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg)}
 
 /* ---- figure viewer toolbar, labels and theme (GI Quick Reference template) ---- */
 .vz-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end;margin:4px 0 6px}
@@ -1360,8 +1363,8 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(steps.length){list=E('ol','vp-steps');list.setAttribute('aria-label','Steps');
       steps.forEach((st,i)=>{const li=E('li');const b=E('button','',st.t.replace(/^\d+\s*·\s*/,''));b.type='button';b.addEventListener('click',()=>{S.stop();S.go(i+1);});li.appendChild(b);list.appendChild(li);});
       cap.after(list);}
-    const hint=E('p','vp-hint','Tip: <b>Normal</b> shows physiology, <b>Disease</b> the selected overlay, <b>Side-by-side</b> both, and <b>All-in-one</b> transforms one into the other. Click a single label to hide it; Labels <b>Off</b> hides them all for self-testing. <b>Full screen</b> keeps every control.');
-    if(!ovBtns.length)hint.innerHTML='Tip: click a single label to hide it; Labels <b>Off</b> hides them all for self-testing. <b>Full screen</b> keeps every control.';
+    const hint=E('p','vp-hint','Tip: <b>Normal</b> shows physiology, <b>Disease</b> the selected overlay, <b>Side-by-side</b> both, and <b>All-in-one</b> transforms one into the other. Click a label to hide it (it disappears; click the empty spot to bring it back); Labels <b>Off</b> hides them all. <b>Show blanks</b> marks where hidden labels are. <b>Full screen</b> keeps every control.');
+    if(!ovBtns.length)hint.innerHTML='Tip: click a label to hide it (it disappears; click the empty spot to bring it back); Labels <b>Off</b> hides them all. <b>Show blanks</b> marks where hidden labels are. <b>Full screen</b> keeps every control.';
     (list||cap).after(hint);
     const seen=new Set();
     P.sync=()=>{if(list){const c=S.cur;if(c)seen.add(c);[...list.querySelectorAll('button')].forEach((b,i)=>{b.setAttribute('aria-current',String(i+1===c));b.classList.toggle('seen',seen.has(i+1));});}
@@ -1473,6 +1476,13 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.4" fill="currentColor"/></svg>'};
   const coarse=window.matchMedia&&matchMedia('(pointer: coarse)').matches;
   const figs=[];let openFig=null;
+  // hidden labels are invisible; "Show blanks" marks where they are (grey bar) so they can be clicked back
+  const BK='atlas-blanks',blankBtns=[];
+  const BIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="2" stroke-dasharray="3 3"/></svg>';
+  try{if(localStorage.getItem(BK)==='1')root.classList.add('lbl-blanks');}catch(e){}
+  function drawBlank(b){const on=root.classList.contains('lbl-blanks');b.innerHTML=BIC+'<span>'+(on?'Hide blanks':'Show blanks')+'</span>';b.setAttribute('aria-pressed',String(on));
+    b.title=on?'Hidden labels show as grey bars; click to make them fully invisible':'Hidden labels are invisible; click to mark where they are with grey bars';b.setAttribute('aria-label',on?'Hide blanks':'Show blanks');}
+  function setBlanks(on){root.classList.toggle('lbl-blanks',on);try{on?localStorage.setItem(BK,'1'):localStorage.removeItem(BK);}catch(e){}blankBtns.forEach(drawBlank);}
   const syncGlobal=()=>document.querySelectorAll('.lab-global').forEach(b=>b.__draw&&b.__draw());
   // label back-ends: anatomy uses the engine (per-view memory, keyboard); figures toggle .lbl-hid on <text>
   function labelAPI(t){
@@ -1495,6 +1505,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     const bf=mk('Reset','Reset zoom to fit',()=>zoomAt(1),'vz-reset');
     const L=labelAPI(t);let lb=null;
     if(L){lb=mk('','Hide labels',()=>{L.count()?L.showAll():L.hideAll();drawLab();syncGlobal();},'lab-btn');}
+    if(L){const bb=mk('','Show blanks',()=>setBlanks(!root.classList.contains('lbl-blanks')),'blank-btn');blankBtns.push(bb);drawBlank(bb);}
     const bx=mk(IC.full+'<span>Full screen</span>','Full screen',()=>openFig===fig?close():open(),'vz-full-btn');
     function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.title=h?'Show every label':'Hide all labels (or click any single label to hide it)';lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
     t.parentNode.insertBefore(bar,t);
