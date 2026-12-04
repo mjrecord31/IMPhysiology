@@ -23,7 +23,7 @@ const neuro = {
   },
   compare: { columns: [{ key: 'access', label: 'Peri-procedure' }, { key: 'imaging', label: 'Imaging' }, { key: 'follow', label: 'Follow-up' }] },
   legend,
-  legendHint: 'Head views are coronal and the trunk view frontal, so the patient\'s right is on your left. The carotid view is a lateral view of the right neck (front of the neck on your right). Red-brown shading marks blood, plaque or swollen brain. Not to scale.',
+  legendHint: 'Head views are coronal and the trunk view frontal, so the patient\'s right is on your left. The carotid view is a lateral view of the right neck (front of the neck on your right). Solid grey shading marks blood, plaque or swollen brain. Not to scale.',
   synonyms: { vps: 'ventriculoperitoneal', 'vp shunt': 'ventriculoperitoneal', vas: 'ventriculoatrial', evd: 'external ventricular drain', ventriculostomy: 'external ventricular drain', cea: 'endarterectomy', cas: 'stenting', dbs: 'deep brain', vns: 'vagus', hemicraniectomy: 'craniectomy', icp: 'ventricular drain' },
   base, categories, views
 };

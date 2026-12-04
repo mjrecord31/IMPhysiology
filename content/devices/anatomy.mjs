@@ -6,6 +6,14 @@ import { ROOT } from '../../build/lib.mjs';
 import { page, writeOut, esc } from '../../build/author/html.mjs';
 import { base } from './anat-base.mjs';
 import { views, categories } from './anat-views.mjs';
+import { declutter } from '../../build/author/anat.mjs';
+// each view keeps only the skeletal landmarks its device is judged against
+const CLAV = ['normal-cxr', 'ij-cvc', 'sc-cvc', 'picc', 'picc-ij', 'port', 'ppm', 'icd', 'crt'];
+declutter(views, {
+  ribs: ['normal-cxr', 'chest-tube'],
+  clavR: CLAV, clavL: CLAV,
+  spine: ['normal-cxr', 'ett', 'ett-deep', 'ett-high', 'ng', 'ng-bronchus', 'ng-coiled', 'nj', 'bridle', 'minnesota', 'femoral']
+});
 import * as MCS from '../shared/mcs.mjs';
 import { REF } from './refs.mjs';
 import { REF as PREF } from '../pulm/refs.mjs';

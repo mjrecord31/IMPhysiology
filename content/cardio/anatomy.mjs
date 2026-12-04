@@ -9,6 +9,8 @@ import { views1 } from './anat-views1.mjs';
 import { views2, extraBase } from './anat-views2.mjs';
 import * as MCS from '../shared/mcs.mjs';
 import { REF, TEXTS } from './refs.mjs';
+import { declutter } from '../../build/author/anat.mjs';
+const CL = ['normal-chest', 'pm', 'icd', 'crt', 'csp']; // clavicles only where a generator sits under them
 
 const json = (rel, o) => { const p = path.join(ROOT, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(o, null, 1) + '\n'); console.log('wrote', rel, (fs.statSync(p).size / 1024).toFixed(0) + ' KB'); };
 json('data/anatomy/shared/mcs.json', MCS.lib);
@@ -37,7 +39,7 @@ const cardio = {
     { id: 'aorta', name: 'Aorta' }, { id: 'rhythm', name: 'Rhythm devices' }, { id: 'structural', name: 'Structural' }, { id: 'mcs', name: 'Temporary MCS' },
     { id: 'durable', name: 'LVAD & transplant' }, { id: 'congenital', name: 'Adult congenital' }
   ],
-  views: [...views1, ...views2]
+  views: declutter([...views1, ...views2], { clavR: CL, clavL: CL })
 };
 // order views by category so the explorer lists them grouped
 const order = cardio.categories.map(c => c.id);

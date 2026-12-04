@@ -214,3 +214,9 @@ Standard teaching stated without a specific citation:
 | 80 | physiology neuro-csf | CSF production about 500 mL/day, volume about 150 mL; adult LP opening pressure roughly 10–25 cmH₂O |
 | 81 | anatomy evd, vp-shunt, dbs, vns | EVD leveling at tragus/EAM per Fried 2016; programmable-valve MRI reset and DBS/VNS MRI conditions are manufacturer-specific |
 | 82 | anatomy cas | Higher periprocedural stroke with stenting than CEA in older patients (trial summary per ESVS 2023) |
+| 83 | physiology derm-barrier (pf-skin step 2) | Epidermal transit basal layer to stratum corneum about 4 weeks (textbook value; varies by site) |
+| 84 | physiology derm-wound (pf-heal step 5) | Scar tensile strength plateaus at about 80% of unwounded skin |
+| 85 | physiology derm-burns (pf-burn step 5) | Resuscitation formula wording and urine-output targets per ISBI 2016 full text |
+| 86 | physiology derm-drug (pf-drug) | Latency ranges: AGEP within about 1–2 days, morbilliform 1–2 weeks, SJS/TEN about 4–28 days, DRESS 2–8 weeks; SCORTEN thresholds checked against the abstract |
+| 87 | physiology derm-pressure (pf-press) | Pressure–time curve is schematic (Reswick–Rogers style), not a validated threshold |
+| 88 | anatomy excision, stsg, ftsg, punch | Excisional biopsy margins of 1–3 mm for suspected melanoma; SLNB wording per ASCO/SSO 2018; donor-site healing about 2 weeks; bolster about 1 week; suture removal timing |

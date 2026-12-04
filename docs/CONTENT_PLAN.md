@@ -271,6 +271,12 @@ Sources (planned): *Adams and Victor's Principles of Neurology*; Brain Trauma Fo
 
 ---
 
+## 9b. Dermatology (added on request, December 2026)
+
+**As built:** 5 sections (skin barrier and blistering split levels, wound healing, burns and skin failure, drug eruptions with a latency timeline, pressure injury physiology) + intro, must-know, sources; one figure per section. Anatomy: 14 views on one skin cross-section frame whose tissue bands are generated with procedure-specific defects: skin layers, shave and punch biopsy, elliptical excision, Mohs surgery, split- and full-thickness grafts, abscess incision and drainage, pressure injury stages 1–4, deep tissue injury, NPWT. Sources verified via PubMed (9 DOIs): Bastuji-Garin 2000 (SCORTEN), Kardaun 2007 (DRESS), Murrell 2020 (pemphigus), Gurtner 2008 (wound repair), ISBI 2016 (burns), Edsberg 2016 (NPIAP staging), Stevens 2014 (IDSA SSTI), Wong 2018 (ASCO/SSO SLNB), AAD 2012 Mohs AUC. VERIFY #83–88.
+
+---
+
 ## 10. Cross-cutting: lines, tubes, drains & devices (Phase 10: built early, on request)
 
 **As built:** 21 views on one `cxr` frame (frontal supine chest and abdomen) in 7 categories, correct positions and common malpositions side by side, plus the 6 shared temporary MCS views imported from `shared/mcs`. Tracheostomy, gastrostomy, nephrostomy, dialysis access and LVAD stay on their specialty pages and are linked from the matching device views. "Identify on X-ray" is a separate section: three radiograph-style cases generated from the same geometry, numbered unknowns with native disclosure answers (keyboard-accessible, work without JavaScript) and a reveal-all button; opening an answer highlights the device. Radial arterial lines and nasal bridles are described in text (not visible on a chest film).

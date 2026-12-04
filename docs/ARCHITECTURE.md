@@ -208,3 +208,6 @@ The viewer and table interface now follows the GI Quick Reference template (same
 
 ### Hidden labels and "Show blanks" (December 2026)
 Clicking a label (diagram text, anatomy label or table cell) hides it completely: the text, halo and leader line become transparent, but the spot stays clickable so a second click brings it back. Every diagram toolbar has a **Show blanks / Hide blanks** toggle (`html.lbl-blanks`, remembered in `localStorage` key `atlas-blanks`) that marks hidden labels with grey bars instead. Hide/Show labels, the page-wide label button and the player's Labels All/Off still restore everything. Mouse focus on labels draws no outline; keyboard focus underlines the label.
+
+### Decluttered anatomy frames (December 2026)
+`declutter(views, rules)` in `build/author/anat.mjs` drops landmark layers a view does not need (ribs only on the chest-drain and pleural views, clavicles only where a line or generator is judged against them, spine only for tube position) and removes their labels. Dropped bases are listed in `view.omit`, and the engine's "Normal anatomy" overlay skips them so they do not come back as outlines. Used by the devices and cardiology explorers.

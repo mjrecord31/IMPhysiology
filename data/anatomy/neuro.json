@@ -121,7 +121,7 @@
    "label": "Normal anatomy (overlay)"
   }
  ],
- "legendHint": "Head views are coronal and the trunk view frontal, so the patient's right is on your left. The carotid view is a lateral view of the right neck (front of the neck on your right). Red-brown shading marks blood, plaque or swollen brain. Not to scale.",
+ "legendHint": "Head views are coronal and the trunk view frontal, so the patient's right is on your left. The carotid view is a lateral view of the right neck (front of the neck on your right). Solid grey shading marks blood, plaque or swollen brain. Not to scale.",
  "synonyms": {
   "vps": "ventriculoperitoneal",
   "vp shunt": "ventriculoperitoneal",

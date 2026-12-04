@@ -1084,7 +1084,11 @@
     "redFlags": [
      "Any prior cardiac surgery or device: check the operative note and imaging before a procedure"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "normal-coronary",
@@ -1248,7 +1252,11 @@
     "redFlags": [
      "Inferior STEMI: check right-sided leads (V4R) for RV involvement before giving nitrates"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "coronary-left",
@@ -1407,7 +1415,11 @@
     "redFlags": [
      "ST depression in V1–V3 with tall R waves: posterior MI (often circumflex), not just ischemia"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "normal-chest",
@@ -1745,7 +1757,11 @@
     "redFlags": [
      "Tearing chest or back pain with pulse or BP differences between arms: aortic dissection (CT angiography now)"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "normal-cong",
@@ -1961,7 +1977,11 @@
     "redFlags": [
      "Any adult with complex congenital heart disease admitted acutely: contact their ACHD team early"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "lima-lad",
@@ -2186,7 +2206,11 @@
     "tellConsultant": [
      "Number and type of grafts and targets (operative note), last angiography"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "svg",
@@ -2407,7 +2431,11 @@
     "tellConsultant": [
      "Operative note with each graft and target"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "radial-graft",
@@ -2623,7 +2651,11 @@
     "tellConsultant": [
      "Which arm was harvested"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "seq-graft",
@@ -2826,7 +2858,11 @@
     "tellConsultant": [
      "Graft map"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "pci-access",
@@ -3047,7 +3083,11 @@
     "tellConsultant": [
      "Access site, closure device used, antithrombotic regimen"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "savr",
@@ -3314,7 +3354,11 @@
     "tellConsultant": [
      "Valve type, size, position and date; INR goal if mechanical"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "tavr",
@@ -3594,7 +3638,11 @@
     "tellConsultant": [
      "Valve type and size, access route, conduction findings"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "tavr-access",
@@ -3831,7 +3879,11 @@
     "tellConsultant": [
      "Access route used"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "viv",
@@ -4092,7 +4144,11 @@
     "tellConsultant": [
      "Original surgical valve model and size"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "ross",
@@ -4351,7 +4407,11 @@
     "tellConsultant": [
      "That two valves are involved"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "mv-repair",
@@ -4603,7 +4663,11 @@
     "tellConsultant": [
      "Repair technique and ring size"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "mvr",
@@ -4868,7 +4932,11 @@
     "tellConsultant": [
      "Valve type, INR goal"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "teer",
@@ -5174,7 +5242,11 @@
     "tellConsultant": [
      "Number and position of clips, residual MR grade"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "tmvr",
@@ -5458,7 +5530,11 @@
     "tellConsultant": [
      "What the valve was implanted into (ring, bioprosthesis, native)"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "bentall",
@@ -5703,7 +5779,11 @@
     "tellConsultant": [
      "Valve type in the conduit and extent of aortic replacement"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "vsrr",
@@ -5922,7 +6002,11 @@
     "tellConsultant": [
      "Underlying genetic aortopathy and family screening"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "arch",
@@ -6124,7 +6208,11 @@
     "tellConsultant": [
      "Extent of repair and residual dissection"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "fet",
@@ -6301,7 +6389,11 @@
     "tellConsultant": [
      "Spinal drain plan and BP targets"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "tevar",
@@ -6548,7 +6640,11 @@
     "tellConsultant": [
      "Whether the left subclavian is covered or revascularized"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "evar",
@@ -6773,7 +6869,11 @@
     "tellConsultant": [
      "Graft type and last sac diameter"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "pm",
@@ -7504,14 +7604,6 @@
      "kind": "organ"
     },
     {
-     "base": "clavR",
-     "kind": "wall"
-    },
-    {
-     "base": "clavL",
-     "kind": "wall"
-    },
-    {
      "base": "cardiac",
      "kind": "organ"
     },
@@ -7676,7 +7768,11 @@
     "tellConsultant": [
      "Device model (retrieval and MRI rules differ)"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "sicd",
@@ -7691,14 +7787,6 @@
     {
      "base": "thorax",
      "kind": "organ"
-    },
-    {
-     "base": "clavR",
-     "kind": "wall"
-    },
-    {
-     "base": "clavL",
-     "kind": "wall"
     },
     {
      "base": "cardiac",
@@ -7887,7 +7975,11 @@
     "tellConsultant": [
      "That there is no pacing capability"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "csp",
@@ -8434,7 +8526,11 @@
     "tellConsultant": [
      "Device type and current antithrombotic stage"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "pfo-asd",
@@ -8703,7 +8799,11 @@
     "tellConsultant": [
      "Device type and date of closure"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "septal-reduction",
@@ -8989,7 +9089,11 @@
     "tellConsultant": [
      "Which procedure and post-procedure gradient"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "lvad",
@@ -9318,7 +9422,11 @@
     "tellConsultant": [
      "Device type, pump speed, flow, power and pulsatility index, INR target"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "oht-biatrial",
@@ -9650,7 +9758,11 @@
     "tellConsultant": [
      "Transplant date, immunosuppression levels, last biopsy result"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "oht-bicaval",
@@ -9996,7 +10108,11 @@
     "tellConsultant": [
      "Transplant center contact, immunosuppressant levels"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "tof",
@@ -10269,7 +10385,11 @@
     "tellConsultant": [
      "Type of repair, last MRI, prior pulmonary valve replacement"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "switch",
@@ -10529,7 +10649,11 @@
     "tellConsultant": [
      "Original diagnosis and operation"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "atrial-switch",
@@ -10785,7 +10909,11 @@
     "tellConsultant": [
      "Mustard vs Senning, baffle status, device history"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "glenn",
@@ -11026,7 +11154,11 @@
     "tellConsultant": [
      "Single-ventricle anatomy and stage"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "fontan",
@@ -11318,7 +11450,11 @@
     "tellConsultant": [
      "Fontan type, fenestration, baseline saturation and CVP"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "rastelli",
@@ -11586,7 +11722,11 @@
     "tellConsultant": [
      "Conduit type and last intervention"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   },
   {
    "id": "coarct",
@@ -11841,7 +11981,11 @@
     "tellConsultant": [
      "Type of repair and last imaging"
     ]
-   }
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ]
   }
  ]
 }

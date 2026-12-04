@@ -42,3 +42,20 @@ export function v(o) {
 }
 /** effect helper: ef('p'|'c', x, y, zone, title, text) */
 export const ef = (t, x, y, zone, title, text) => ({ t, x, y, zone: zone || null, title, text });
+
+/** declutter(views, rules): drop landmark layers a view does not need.
+ *  rules = { baseId: [view ids that keep it] }. Labels pointing at a dropped layer go too (the rest are re-laid out),
+ *  and the dropped bases are listed in view.omit so the engine never redraws them from the reference overlay. */
+export function declutter(views, rules) {
+  for (const vw of views) {
+    const drop = Object.keys(rules).filter(b => !rules[b].includes(vw.id) && vw.svgLayers.some(l => l.base === b));
+    const omit = Object.keys(rules).filter(b => !rules[b].includes(vw.id));
+    if (!omit.length) continue;
+    vw.omit = omit;
+    if (!drop.length) continue;
+    vw.svgLayers = vw.svgLayers.filter(l => !drop.includes(l.base));
+    vw.labels = layoutLabels(vw.labels.filter(l => !drop.includes(l.target)).map(l => [l.text, l.target, l.x, l.y, l.side]));
+    vw.effects = vw.effects.map(e => drop.includes(e.zone) ? { ...e, zone: null } : e);
+  }
+  return views;
+}

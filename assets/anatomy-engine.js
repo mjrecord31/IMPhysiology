@@ -197,7 +197,7 @@
     c.svg.classList.toggle('diff',!!sameKeys);
     ['p','c'].forEach(t=>{if(state[t])(v.effects||[]).filter(e=>e.t===t).forEach(e=>drawZone(e,v,c.gZ));});
     v.svgLayers.forEach(l=>drawLayer(l,c.gL,isSame(l)));
-    if(opt.overlayRef){const cur=new Set(v.svgLayers.map(l=>l.base+'|'+l.kind));opt.overlayRef.svgLayers.filter(l=>!cur.has(l.base+'|'+l.kind)&&l.kind!=='ghost'&&l.kind!=='ghostOutline').forEach(l=>drawOutline(l,c.gO));}
+    if(opt.overlayRef){const cur=new Set(v.svgLayers.map(l=>l.base+'|'+l.kind));const om=new Set(v.omit||[]);opt.overlayRef.svgLayers.filter(l=>!cur.has(l.base+'|'+l.kind)&&!om.has(l.base)&&l.kind!=='ghost'&&l.kind!=='ghostOutline').forEach(l=>drawOutline(l,c.gO));}
     v.anastomoses.forEach(a=>{const ci=el('circle',{cx:a.x,cy:a.y,r:6,fill:C.anast,style:'stroke:var(--paper)','stroke-width':1.5},c.gA);el('title',{},ci).textContent=a.name;});
     (v.texts||[]).forEach(tx=>{const t=el('text',{x:tx.x,y:tx.y,'text-anchor':tx.anchor||'middle',class:'anat-ptext'},c.gT);t.textContent=tx.text;});
     const layerSame=Object.fromEntries(v.svgLayers.map(l=>[l.base,isSame(l)]));
