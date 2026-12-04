@@ -168,10 +168,13 @@ aside .status{font-size:12px;opacity:.78;padding:0 10px}
 /* ---- figure zoom and full screen ---- */
 /* ---- click-to-hide labels: hidden labels become a solid bar; click again to reveal ---- */
 .pfig-svgwrap svg text:not(.hot text){cursor:pointer}
-.anat-svg .anat-label:focus-visible{outline:none}
+.anat-svg .anat-label:focus,.anat-svg .anat-label:focus-visible,.pfig-svgwrap svg text:focus{outline:none}
 .anat-svg .anat-label:focus-visible text{text-decoration:underline}
-svg text.lbl-hid,.anat-svg .anat-label.lbl-hid text{fill:transparent!important;stroke:var(--line)!important;stroke-width:10px!important;stroke-linejoin:round;paint-order:stroke}
-.anat-svg .anat-label.lbl-hid .anat-leader{stroke-dasharray:1 4}
+svg text.lbl-hid,.anat-svg .anat-label.lbl-hid text{fill:transparent!important;stroke:transparent!important;paint-order:stroke;pointer-events:all}
+.anat-svg .anat-label.lbl-hid .anat-leader{stroke:transparent!important}
+html.lbl-blanks svg text.lbl-hid,html.lbl-blanks .anat-svg .anat-label.lbl-hid text{stroke:var(--line)!important;stroke-width:10px!important;stroke-linejoin:round}
+html.lbl-blanks .anat-svg .anat-label.lbl-hid .anat-leader{stroke:var(--line)!important;stroke-dasharray:1 4}
+.vz-bar .blank-btn[aria-pressed="true"]{background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg)}
 
 /* ---- figure viewer toolbar, labels and theme (GI Quick Reference template) ---- */
 .vz-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end;margin:4px 0 6px}

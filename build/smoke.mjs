@@ -184,6 +184,16 @@ export async function run({ browser, url, quick = false }) {
         await lb.click();
         if (await pg.$$eval('.lbl-hid', x => x.length)) errors.push(at + ': "Show labels" did not restore labels');
       }
+      const bb = await zb.$('.blank-btn');
+      if (bb) {
+        const vis = () => pg.evaluate(() => { const t = document.querySelector('svg text.lbl-hid, .anat-label.lbl-hid text'); if (!t) return null; const c = getComputedStyle(t); return c.fill + '|' + c.stroke; });
+        await lb.click();
+        const off = await vis(); if (off && !/rgba\(0, 0, 0, 0\)|transparent/.test(off.split('|')[0])) errors.push(at + ': hidden label still visible: ' + off);
+        await bb.click();
+        if (!(await pg.evaluate(() => document.documentElement.classList.contains('lbl-blanks')))) errors.push(at + ': Show blanks did not turn on');
+        await bb.click(); await lb.click();
+        if (await pg.evaluate(() => document.documentElement.classList.contains('lbl-blanks'))) errors.push(at + ': Show blanks did not turn off');
+      }
     }
     const glob = await pg.$('.lab-global');
     if (glob) {
