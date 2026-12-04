@@ -712,6 +712,27 @@ main tbody td.lab-h *{visibility:hidden}
 .vp-morph .vp-mplay svg{width:11px!important;height:11px!important}
 .vp-lite .pdots{display:none!important}
 @media(max-width:600px){.vp-seg{flex-wrap:wrap;border-radius:12px}.vp-seg button{padding:6px 9px}.vp-tg.vp-fsbtn span{display:none}}
+
+/* ---- home page (hub): black and white ---------------------------------
+   Neutral greys only; the specialty pages keep their own palettes. Specialty dots on the cards keep their colours. */
+body[data-page="hub"]{
+  --blue:#1f1f1f;--blue2:#111;--teal:#3a3a3a;--ink:#1a1a1a;--muted:#5e5e5e;--line:#e0e0e0;--paper:#fff;--wash:#f5f5f5;--soft:#efefef;
+  --ok:#f2f2f2;--okline:#c4c4c4;--h3:#2a2a2a;--sub:#555;--body2:#3a3a3a;--note:#5a5a5a;--th:#eee;--thfg:#222;--chip:#ebebeb;--chipfg:#222;
+  --btn:#fafafa;--btnline:#c9c9c9;--btnfg:#1f1f1f;--hover:#eee;--pill:#fafafa;--pillact:#ececec;--pillactline:#bdbdbd;--pillactfg:#111;
+  --formula:#f4f4f4;--inputline:#c8c8c8;--side:#161616;--sidefg:#e8e8e8;--divider:#222;--arrow:#8f8f8f;--rowalt:#f6f6f6;--rowline:#d4d4d4;
+  --heroA:#fff;--heroB:#f3f3f3;--shadow:0 8px 28px rgba(0,0,0,.07)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body[data-page="hub"]{
+  --blue:#e8e8e8;--blue2:#fff;--teal:#cfcfcf;--ink:#ececec;--muted:#a8a8a8;--line:#333;--paper:#1b1b1b;--wash:#121212;--soft:#222;
+  --ok:#202020;--okline:#555;--h3:#f0f0f0;--sub:#b5b5b5;--body2:#d0d0d0;--note:#adadad;--th:#262626;--thfg:#eee;--chip:#2a2a2a;--chipfg:#eee;
+  --btn:#1f1f1f;--btnline:#444;--btnfg:#eee;--hover:#2a2a2a;--pill:#1e1e1e;--pillact:#2c2c2c;--pillactline:#555;--pillactfg:#fff;
+  --formula:#1f1f1f;--inputline:#444;--side:#0d0d0d;--sidefg:#e6e6e6;--divider:#0a0a0a;--arrow:#777;--rowalt:#1e1e1e;--rowline:#3a3a3a;
+  --heroA:#1b1b1b;--heroB:#202020;--shadow:0 8px 28px rgba(0,0,0,.4)}}
+:root[data-theme="dark"] body[data-page="hub"]{
+  --blue:#e8e8e8;--blue2:#fff;--teal:#cfcfcf;--ink:#ececec;--muted:#a8a8a8;--line:#333;--paper:#1b1b1b;--wash:#121212;--soft:#222;
+  --ok:#202020;--okline:#555;--h3:#f0f0f0;--sub:#b5b5b5;--body2:#d0d0d0;--note:#adadad;--th:#262626;--thfg:#eee;--chip:#2a2a2a;--chipfg:#eee;
+  --btn:#1f1f1f;--btnline:#444;--btnfg:#eee;--hover:#2a2a2a;--pill:#1e1e1e;--pillact:#2c2c2c;--pillactline:#555;--pillactfg:#fff;
+  --formula:#1f1f1f;--inputline:#444;--side:#0d0d0d;--sidefg:#e6e6e6;--divider:#0a0a0a;--arrow:#777;--rowalt:#1e1e1e;--rowline:#3a3a3a;
+  --heroA:#1b1b1b;--heroB:#202020;--shadow:0 8px 28px rgba(0,0,0,.4)}
 </style>
 </head><body data-spec="gi" data-page="anatomy" data-root="../">
 <div class="shell"><aside data-shell="aside"></aside><main>
