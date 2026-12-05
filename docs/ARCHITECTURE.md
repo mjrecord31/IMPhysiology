@@ -211,3 +211,16 @@ Clicking a label (diagram text, anatomy label or table cell) hides it completely
 
 ### Decluttered anatomy frames (December 2026)
 `declutter(views, rules)` in `build/author/anat.mjs` drops landmark layers a view does not need (ribs only on the chest-drain and pleural views, clavicles only where a line or generator is judged against them, spine only for tube position) and removes their labels. Dropped bases are listed in `view.omit`, and the engine's "Normal anatomy" overlay skips them so they do not come back as outlines. Used by the devices and cardiology explorers.
+
+## Patient Education Diagrams (`patient-diagrams.html`)
+
+Black-and-white anatomy diagrams for counseling and teaching. Anatomy only (no flowcharts or worksheets). Each printed sheet is the title plus the figure filling a Letter page; orientation follows the figure's shape.
+
+- **Source:** `content/patient/catalog.mjs` lists every diagram (id, title, category, description, keywords, topics) and points to a drawing in `d-crr.mjs`, `d-gien.mjs` or `d-nrm.mjs`. Drawings either trace an atlas anatomy view in line art (`fromAtlas`) or are original SVG built with the primitives in `lib.mjs` / `body.mjs`.
+- **Generate:** `npm run patient-diagrams` (`build/patient-diagrams.mjs`; `--force`, `--only=id,id`, `--preview` → `qa/patient/`). Writes to `assets/patient-diagrams/`:
+  `pdf/<id>.pdf` and `pdf/<id>-unlabeled.pdf`, `thumbnails/<id>.png`, `svg/<id>.js` (vector source for the label editor, a script so it loads from `file://`), `metadata/diagrams.js` (`const patientDiagrams`), `categories/categories.js` (categories, collections, featured topics). Re-rendering is skipped when a diagram's page HTML is unchanged.
+- **Adding a diagram without code:** PDF + thumbnail + one object in `metadata/custom-diagrams.js` (never overwritten; same id replaces a built-in). No HTML edits.
+- **Page:** `assets/patient-diagrams.js` builds everything from the data arrays: category chips + Favorites, condition chips, collections, instant AND search over title/category/system/keywords/description/topics, per-card Labels on/off for the PDF actions, Open / Download / Print, favorites and the last 10 used (localStorage, guarded), URL hash state (`#cat=…&view=id`).
+- **Label editor:** opening a diagram shows the SVG with one checkbox per label (or click the label in the figure). Hidden labels are removed or left as blank write-in lines. "Print this version" prints only that figure, full page, via a print stylesheet.
+- **Extension points for the roadmap:** `PatientDiagrams.registerAction({id,label,order,isAvailable,run})` adds a card button; `PatientDiagrams.on('use', fn)` and the DOM event `patientdiagram:use` report opens, downloads and prints. A future "Draw online" annotation layer can sit on the same `svg/<id>.js` source and export PNG/PDF without changing the gallery; physiology worksheets can return as a separate catalog type with their own filter.
+- **Build:** `pages()` includes the page (smoke, links and weights cover it, plus a gallery smoke test). The data scripts carry `data-external`, so single-file builds keep them, and the asset folder, as files next to the HTML.

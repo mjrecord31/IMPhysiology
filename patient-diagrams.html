@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Patient Education Diagrams · IM Physiology &amp; Anatomy Atlas</title>
+<script>try{var t=localStorage.getItem('atlas-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css">
+</head><body data-page="patient" data-root="" data-filter-ph="Filter this page">
+<div class="shell"><aside data-shell="aside"></aside><main id="pd-main">
+<div data-shell="topbar"></div>
+
+<section class="hero" id="pd-home">
+<div class="kicker">Patient education</div>
+<h1>Patient Education Diagrams</h1>
+<p>Printable anatomy and physiology templates for patient counseling, medical education, and bedside teaching.</p>
+<p class="pd-howto">Open any diagram to choose which labels to keep, then print that version full-page. Every diagram also comes as a ready-made PDF with or without labels.</p>
+<div class="callout warn pd-disclaimer" role="note"><b>For education and communication.</b> These diagrams are intended for educational use and patient communication. They are simplified medical illustrations and are not intended to replace diagnostic imaging, formal anatomical references, or clinical documentation.</div>
+</section>
+
+<div class="section" id="pd-recent-sec" hidden>
+<div class="clinical-label">Recently used</div>
+<h2>Recently used</h2>
+<div class="pd-recent" id="pd-recent" role="list"></div>
+</div>
+
+<section class="section" id="pd-browse">
+<div class="clinical-label">Browse</div>
+<h2>Find a diagram</h2>
+<div class="pd-search"><label for="pd-q" class="vh">Search diagrams</label>
+<input id="pd-q" type="search" autocomplete="off" placeholder="Search by title, body system, condition or keyword" aria-describedby="pd-count">
+</div>
+<div class="pd-filters">
+<div class="pd-chiprow" role="group" aria-label="Filter by category" id="pd-cats"></div>
+<details class="pd-more" id="pd-topics-wrap"><summary>Explain a condition</summary><div class="pd-chiprow" role="group" aria-label="Featured patient-education topics" id="pd-topics"></div></details>
+<details class="pd-more" id="pd-colls-wrap"><summary>Featured collections</summary><div class="pd-colls" id="pd-colls"></div></details>
+</div>
+<div class="pd-status"><p id="pd-count" role="status" aria-live="polite"></p><button type="button" class="btn" id="pd-reset" hidden>Clear filters</button></div>
+<div class="pd-grid" id="pd-grid" role="list"></div>
+<p class="pd-empty" id="pd-empty" hidden>No diagrams match. Try a shorter search or clear the filters.</p>
+<noscript><p>The gallery needs JavaScript. The PDFs are in <code>assets/patient-diagrams/pdf/</code>.</p></noscript>
+</section>
+
+<div class="pd-addnote" id="pd-add"><p><b>Adding diagrams.</b> The gallery is built from data files. To add your own, put the PDF in <code>assets/patient-diagrams/pdf/</code> and a thumbnail in <code>assets/patient-diagrams/thumbnails/</code>, then add one entry to <code>assets/patient-diagrams/metadata/custom-diagrams.js</code>. No page edits are needed.</p></div>
+
+<div class="footer" data-shell="footer"></div>
+</main></div>
+
+<div class="pd-viewer" id="pd-viewer" role="dialog" aria-modal="true" aria-labelledby="pd-v-title" hidden>
+<div class="pd-v-bar">
+<h2 id="pd-v-title"></h2>
+<div class="pd-v-actions">
+<button type="button" class="btn primary" id="pd-v-print">Print this version</button>
+<button type="button" class="btn" id="pd-v-close" aria-label="Close diagram">Close</button>
+</div></div>
+<div class="pd-v-body">
+<div class="pd-v-fig" id="pd-v-fig" role="img"></div>
+<div class="pd-v-side">
+<div class="pd-v-group" role="group" aria-labelledby="pd-v-lt">
+<h3 id="pd-v-lt">Labels</h3>
+<div class="pd-v-row"><button type="button" class="btn" id="pd-v-all">Show all</button><button type="button" class="btn" id="pd-v-none">Hide all</button></div>
+<fieldset class="pd-v-mode"><legend>Hidden labels</legend>
+<label><input type="radio" name="pd-mode" value="remove" checked> Remove completely</label>
+<label><input type="radio" name="pd-mode" value="blank"> Leave a blank line to write on</label></fieldset>
+<ul class="pd-v-list" id="pd-v-list"></ul>
+<p class="pd-v-none" id="pd-v-nolabels" hidden>This diagram has no separate labels.</p>
+</div>
+<div class="pd-v-group"><h3>Ready-made PDFs</h3><div class="pd-v-row" id="pd-v-pdfs"></div></div>
+</div></div></div>
+<div class="pd-print" id="pd-print" aria-hidden="true"></div>
+
+<script src="assets/manifest.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/patient-diagrams/categories/categories.js" data-external></script>
+<script src="assets/patient-diagrams/metadata/diagrams.js" data-external></script>
+<script src="assets/patient-diagrams/metadata/custom-diagrams.js" data-external></script>
+<script src="assets/patient-diagrams.js"></script>
+</body></html>

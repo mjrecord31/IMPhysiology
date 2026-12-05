@@ -24,6 +24,21 @@ export async function run({ browser, url, quick = false }) {
       const at = p.rel + ' @' + w + ' ' + theme;
       await pg.goto(url + p.rel, { waitUntil: 'load' });
       await pg.waitForTimeout(150);
+      // patient education gallery: cards render, search filters, the label editor opens and hides a label
+      if (p.key === 'patient') {
+        const n = await pg.locator('.pd-card').count();
+        if (!n) errors.push(at + ': patient gallery rendered no cards');
+        await pg.fill('#pd-q', 'kidney'); await pg.waitForTimeout(150);
+        const k = await pg.locator('.pd-card').count();
+        if (!k || k >= n) errors.push(at + ': patient gallery search did not filter (' + k + ' of ' + n + ')');
+        await pg.fill('#pd-q', ''); await pg.waitForTimeout(150);
+        await pg.locator('.pd-card [data-act="edit"]').first().click(); await pg.waitForTimeout(300);
+        const boxes = pg.locator('#pd-v-list input');
+        if (!(await boxes.count())) errors.push(at + ': label editor shows no labels');
+        else { await boxes.first().uncheck(); if (!(await pg.locator('#pd-v-fig .pdl-off').count())) errors.push(at + ': unchecking a label did not hide it'); }
+        await pg.keyboard.press('Escape'); await pg.waitForTimeout(100);
+        if (!(await pg.locator('#pd-viewer').isHidden())) errors.push(at + ': label editor did not close on Escape');
+      }
       // layout: no horizontal page scroll
       const ov = await pg.evaluate(() => document.scrollingElement.scrollWidth - window.innerWidth);
       if (ov > 1) errors.push(at + ': horizontal page overflow ' + ov + ' px');

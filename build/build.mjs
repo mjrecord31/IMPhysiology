@@ -20,6 +20,10 @@ const cfg = config();
 wr('assets/site.css', rd('assets/site.base.css') + '\n' + rd('assets/site.atlas.css'));
 wr('assets/site.js', rd('assets/site.js'));
 wr('assets/anatomy-engine.js', rd('assets/anatomy-engine.js'));
+wr('assets/patient-diagrams.js', rd('assets/patient-diagrams.js'));
+// patient education diagrams: PDFs, thumbnails, label-editor sources and data files are copied as files (never inlined)
+const PD = path.join(ROOT, 'assets/patient-diagrams');
+if (fs.existsSync(PD)) fs.cpSync(PD, path.join(DIST, 'assets/patient-diagrams'), { recursive: true, filter: f => !path.basename(f).startsWith('.') });
 const synonyms = {};
 for (const s of liveSpecs()) {
   const D = loadAnatomy(s.id);
@@ -85,6 +89,8 @@ if (args.has('--inline')) {
     fs.writeFileSync(path.join(DIST_INLINE, flat(p.rel)), h);
     void prefix;
   }
+  // data scripts marked data-external stay as files next to the single-file pages
+  if (fs.existsSync(path.join(DIST, 'assets/patient-diagrams'))) fs.cpSync(path.join(DIST, 'assets/patient-diagrams'), path.join(DIST_INLINE, 'assets/patient-diagrams'), { recursive: true });
   console.log('build: dist-inline/ written');
 }
 console.log('build: done in ' + ((Date.now() - t0) / 1000).toFixed(1) + ' s');

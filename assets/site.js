@@ -11,11 +11,12 @@ const BODY=document.body;
 const SPEC=BODY.dataset.spec||'';                 // '' on the hub
 const PKIND=BODY.dataset.page||'hub';             // physiology | anatomy | hub
 const ROOT=BODY.dataset.root||'';
-const PAGE=SPEC?SPEC+'/'+PKIND:'hub';             // page key used by search entries
+const PAGE=SPEC?SPEC+'/'+PKIND:(PKIND==='patient'?'patient':'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
 const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy'};
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
+  if(key==='patient')return M.inline?'patient-diagrams.html':ROOT+'patient-diagrams.html';
   const [s,p]=key.split('/');return M.inline?s+'-'+p+'.html':ROOT+s+'/'+p+'.html';
 }
 const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -55,7 +56,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');
     if(cur)cur.pages.forEach(p=>{t+=a(cur.id+'/'+p,cur.short+' '+PAGE_NAMES[p]);});
-    return t;
+    return t+a('patient','Patient education diagrams');
   }
   function navHTML(){
     const sec=root=>[...root.querySelectorAll('section.section[id]')].filter(s=>s.querySelector('h2')&&!/-sources$/.test(s.id))
