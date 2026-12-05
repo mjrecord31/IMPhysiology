@@ -1223,5 +1223,609 @@ const patientDiagrams = [
   "pdf": "assets/patient-diagrams/pdf/symptom-map.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/symptom-map-unlabeled.pdf",
   "source": "assets/patient-diagrams/svg/symptom-map.js"
+ },
+ {
+  "id": "breathing-tube",
+  "title": "Breathing Tube (Endotracheal Tube)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Breathing tube through the mouth into the windpipe, with its balloon cuff and tip above where the airway splits.",
+  "keywords": [
+   "ETT",
+   "intubation",
+   "ventilator",
+   "breathing tube",
+   "endotracheal"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 8,
+  "thumbnail": "assets/patient-diagrams/thumbnails/breathing-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/breathing-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/breathing-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/breathing-tube.js"
+ },
+ {
+  "id": "tracheostomy",
+  "title": "Tracheostomy Tube",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Tracheostomy tube in the windpipe below the voice box, with neck plate and cuff (side view).",
+  "keywords": [
+   "tracheostomy",
+   "trach",
+   "airway",
+   "ventilator"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/tracheostomy.png",
+  "pdf": "assets/patient-diagrams/pdf/tracheostomy.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/tracheostomy-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/tracheostomy.js"
+ },
+ {
+  "id": "ng-tube",
+  "title": "Nasogastric (NG) Tube",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Tube from the nose down the esophagus into the stomach, for feeding, medicines or drainage.",
+  "keywords": [
+   "NG tube",
+   "nasogastric",
+   "feeding tube",
+   "Dobhoff",
+   "suction"
+  ],
+  "topics": [
+   "feeding"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/ng-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/ng-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/ng-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/ng-tube.js"
+ },
+ {
+  "id": "nj-tube",
+  "title": "Nasojejunal (NJ) Tube",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Feeding tube from the nose through the stomach and duodenum into the small bowel.",
+  "keywords": [
+   "NJ tube",
+   "nasojejunal",
+   "post-pyloric",
+   "feeding tube"
+  ],
+  "topics": [
+   "feeding"
+  ],
+  "starter": false,
+  "labels": 8,
+  "thumbnail": "assets/patient-diagrams/thumbnails/nj-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/nj-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/nj-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/nj-tube.js"
+ },
+ {
+  "id": "g-tube",
+  "title": "Gastrostomy Tube (G-tube / PEG)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Feeding tube through the belly wall into the stomach, held by inner and outer bumpers.",
+  "keywords": [
+   "PEG",
+   "G-tube",
+   "gastrostomy",
+   "feeding tube"
+  ],
+  "topics": [
+   "feeding"
+  ],
+  "starter": false,
+  "labels": 9,
+  "thumbnail": "assets/patient-diagrams/thumbnails/g-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/g-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/g-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/g-tube.js"
+ },
+ {
+  "id": "gj-tube",
+  "title": "Gastrojejunostomy Tube (GJ / PEG-J)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Stomach tube with an extension into the small bowel: one port vents the stomach, the other feeds.",
+  "keywords": [
+   "GJ tube",
+   "PEG-J",
+   "jejunal extension",
+   "feeding tube"
+  ],
+  "topics": [
+   "feeding"
+  ],
+  "starter": false,
+  "labels": 9,
+  "thumbnail": "assets/patient-diagrams/thumbnails/gj-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/gj-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/gj-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/gj-tube.js"
+ },
+ {
+  "id": "j-tube",
+  "title": "Jejunostomy Tube (J-tube)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Feeding tube placed directly into the small bowel through the belly wall.",
+  "keywords": [
+   "J-tube",
+   "jejunostomy",
+   "feeding tube"
+  ],
+  "topics": [
+   "feeding"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/j-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/j-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/j-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/j-tube.js"
+ },
+ {
+  "id": "ostomy",
+  "title": "Ostomies (Ileostomy and Colostomy)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "End ileostomy, loop ileostomy, end colostomy and continent ileostomy, showing how the bowel meets the skin.",
+  "keywords": [
+   "ostomy",
+   "stoma",
+   "ileostomy",
+   "colostomy",
+   "bag"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 10,
+  "thumbnail": "assets/patient-diagrams/thumbnails/ostomy.png",
+  "pdf": "assets/patient-diagrams/pdf/ostomy.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/ostomy-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/ostomy.js"
+ },
+ {
+  "id": "tips",
+  "title": "TIPS Shunt",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Stent through the liver connecting the portal vein to a hepatic vein to lower portal pressure.",
+  "keywords": [
+   "TIPS",
+   "shunt",
+   "portal hypertension",
+   "cirrhosis",
+   "stent"
+  ],
+  "topics": [
+   "cirrhosis"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/tips.png",
+  "pdf": "assets/patient-diagrams/pdf/tips.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/tips-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/tips.js"
+ },
+ {
+  "id": "central-line-ij",
+  "title": "Central Line (Neck)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Central venous catheter entering the jugular vein in the neck, with its tip near the heart.",
+  "keywords": [
+   "central line",
+   "CVC",
+   "internal jugular",
+   "triple lumen"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/central-line-ij.png",
+  "pdf": "assets/patient-diagrams/pdf/central-line-ij.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/central-line-ij-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/central-line-ij.js"
+ },
+ {
+  "id": "picc-line",
+  "title": "PICC Line",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Peripherally inserted central catheter running from an arm vein to near the heart.",
+  "keywords": [
+   "PICC",
+   "IV",
+   "long-term antibiotics",
+   "central line"
+  ],
+  "topics": [
+   "iv-access"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/picc-line.png",
+  "pdf": "assets/patient-diagrams/pdf/picc-line.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/picc-line-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/picc-line.js"
+ },
+ {
+  "id": "port",
+  "title": "Implanted Port (Port-a-Cath)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Port under the chest skin with a catheter into the large vein near the heart.",
+  "keywords": [
+   "port",
+   "port-a-cath",
+   "chemotherapy",
+   "mediport"
+  ],
+  "topics": [
+   "iv-access"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/port.png",
+  "pdf": "assets/patient-diagrams/pdf/port.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/port-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/port.js"
+ },
+ {
+  "id": "femoral-lines",
+  "title": "Femoral Lines (Groin)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Central line in the groin vein and arterial line in the groin artery.",
+  "keywords": [
+   "femoral line",
+   "arterial line",
+   "groin",
+   "central line"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 5,
+  "thumbnail": "assets/patient-diagrams/thumbnails/femoral-lines.png",
+  "pdf": "assets/patient-diagrams/pdf/femoral-lines.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/femoral-lines-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/femoral-lines.js"
+ },
+ {
+  "id": "dialysis-catheter",
+  "title": "Tunneled Dialysis Catheter",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Dialysis catheter tunneled under the chest skin into the jugular vein, with cuff and exit site.",
+  "keywords": [
+   "dialysis catheter",
+   "tunneled catheter",
+   "permcath",
+   "hemodialysis"
+  ],
+  "topics": [
+   "dialysis"
+  ],
+  "starter": false,
+  "labels": 9,
+  "thumbnail": "assets/patient-diagrams/thumbnails/dialysis-catheter.png",
+  "pdf": "assets/patient-diagrams/pdf/dialysis-catheter.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/dialysis-catheter-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/dialysis-catheter.js"
+ },
+ {
+  "id": "av-fistula",
+  "title": "AV Fistula (Dialysis Access)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Wrist fistula joining the radial artery to a vein, which grows into the needle site for dialysis.",
+  "keywords": [
+   "fistula",
+   "AV fistula",
+   "dialysis access",
+   "thrill"
+  ],
+  "topics": [
+   "dialysis"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/av-fistula.png",
+  "pdf": "assets/patient-diagrams/pdf/av-fistula.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/av-fistula-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/av-fistula.js"
+ },
+ {
+  "id": "pd-catheter",
+  "title": "Peritoneal Dialysis Catheter",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Catheter through the belly wall into the abdominal cavity, with cuffs and a coiled tip.",
+  "keywords": [
+   "peritoneal dialysis",
+   "PD catheter",
+   "Tenckhoff"
+  ],
+  "topics": [
+   "dialysis"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/pd-catheter.png",
+  "pdf": "assets/patient-diagrams/pdf/pd-catheter.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/pd-catheter-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/pd-catheter.js"
+ },
+ {
+  "id": "chest-tube",
+  "title": "Chest Tube",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Tube between the ribs into the space around the lung to drain air or fluid.",
+  "keywords": [
+   "chest tube",
+   "pneumothorax",
+   "pleural drain",
+   "thoracostomy"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/chest-tube.png",
+  "pdf": "assets/patient-diagrams/pdf/chest-tube.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/chest-tube-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/chest-tube.js"
+ },
+ {
+  "id": "pleural-catheter",
+  "title": "Indwelling Pleural Catheter (PleurX)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Tunneled catheter for draining fluid around the lung at home.",
+  "keywords": [
+   "PleurX",
+   "indwelling pleural catheter",
+   "pleural effusion",
+   "drain"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/pleural-catheter.png",
+  "pdf": "assets/patient-diagrams/pdf/pleural-catheter.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/pleural-catheter-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/pleural-catheter.js"
+ },
+ {
+  "id": "foley-catheter",
+  "title": "Urinary (Foley) Catheter",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Catheter through the urethra into the bladder, held in place by a small balloon.",
+  "keywords": [
+   "Foley",
+   "urinary catheter",
+   "bladder",
+   "catheter"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 10,
+  "thumbnail": "assets/patient-diagrams/thumbnails/foley-catheter.png",
+  "pdf": "assets/patient-diagrams/pdf/foley-catheter.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/foley-catheter-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/foley-catheter.js"
+ },
+ {
+  "id": "suprapubic-catheter",
+  "title": "Suprapubic Catheter",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Bladder catheter placed through the lower belly wall.",
+  "keywords": [
+   "suprapubic catheter",
+   "SPC",
+   "bladder"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 5,
+  "thumbnail": "assets/patient-diagrams/thumbnails/suprapubic-catheter.png",
+  "pdf": "assets/patient-diagrams/pdf/suprapubic-catheter.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/suprapubic-catheter-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/suprapubic-catheter.js"
+ },
+ {
+  "id": "nephrostomy",
+  "title": "Nephrostomy Tube",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Tube through the back into a blocked kidney, draining urine to a bag.",
+  "keywords": [
+   "nephrostomy",
+   "kidney drain",
+   "blocked kidney",
+   "stone"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 8,
+  "thumbnail": "assets/patient-diagrams/thumbnails/nephrostomy.png",
+  "pdf": "assets/patient-diagrams/pdf/nephrostomy.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/nephrostomy-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/nephrostomy.js"
+ },
+ {
+  "id": "ureteral-stent",
+  "title": "Ureteral (Double-J) Stent",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Soft tube inside the ureter from kidney to bladder, curled at both ends, to bypass a blockage.",
+  "keywords": [
+   "ureteral stent",
+   "double J",
+   "JJ stent",
+   "kidney stone"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/ureteral-stent.png",
+  "pdf": "assets/patient-diagrams/pdf/ureteral-stent.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/ureteral-stent-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/ureteral-stent.js"
+ },
+ {
+  "id": "pacemaker",
+  "title": "Pacemaker",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Pacemaker under the collarbone skin with leads in the right atrium and right ventricle.",
+  "keywords": [
+   "pacemaker",
+   "leads",
+   "heart block",
+   "device"
+  ],
+  "topics": [
+   "atrial-fibrillation"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/pacemaker.png",
+  "pdf": "assets/patient-diagrams/pdf/pacemaker.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/pacemaker-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/pacemaker.js"
+ },
+ {
+  "id": "icd",
+  "title": "Implantable Defibrillator (ICD)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Defibrillator with a shock coil in the right ventricle.",
+  "keywords": [
+   "ICD",
+   "defibrillator",
+   "shock",
+   "device"
+  ],
+  "topics": [
+   "heart-failure"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/icd.png",
+  "pdf": "assets/patient-diagrams/pdf/icd.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/icd-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/icd.js"
+ },
+ {
+  "id": "lvad",
+  "title": "LVAD (Heart Pump)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Left ventricular assist device: pump at the heart tip, outflow tube to the aorta and driveline out through the skin.",
+  "keywords": [
+   "LVAD",
+   "heart pump",
+   "driveline",
+   "heart failure"
+  ],
+  "topics": [
+   "heart-failure"
+  ],
+  "starter": false,
+  "labels": 8,
+  "thumbnail": "assets/patient-diagrams/thumbnails/lvad.png",
+  "pdf": "assets/patient-diagrams/pdf/lvad.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/lvad-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/lvad.js"
+ },
+ {
+  "id": "ecmo",
+  "title": "ECMO (Lung Bypass)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "VV-ECMO with a drainage cannula from the groin, pump and oxygenator, and return cannula in the neck.",
+  "keywords": [
+   "ECMO",
+   "VV-ECMO",
+   "cannula",
+   "oxygenator"
+  ],
+  "topics": [
+   "icu"
+  ],
+  "starter": false,
+  "labels": 6,
+  "thumbnail": "assets/patient-diagrams/thumbnails/ecmo.png",
+  "pdf": "assets/patient-diagrams/pdf/ecmo.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/ecmo-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/ecmo.js"
+ },
+ {
+  "id": "vp-shunt",
+  "title": "VP Shunt",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Shunt from the brain’s fluid spaces through a valve and under-skin tubing to the belly.",
+  "keywords": [
+   "VP shunt",
+   "hydrocephalus",
+   "shunt",
+   "NPH"
+  ],
+  "topics": [],
+  "starter": false,
+  "labels": 5,
+  "thumbnail": "assets/patient-diagrams/thumbnails/vp-shunt.png",
+  "pdf": "assets/patient-diagrams/pdf/vp-shunt.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/vp-shunt-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/vp-shunt.js"
+ },
+ {
+  "id": "evd",
+  "title": "External Ventricular Drain (EVD)",
+  "category": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Drain from the brain’s fluid spaces to a collection system levelled at the ear.",
+  "keywords": [
+   "EVD",
+   "ventriculostomy",
+   "brain drain",
+   "hydrocephalus"
+  ],
+  "topics": [
+   "icu",
+   "stroke"
+  ],
+  "starter": false,
+  "labels": 7,
+  "thumbnail": "assets/patient-diagrams/thumbnails/evd.png",
+  "pdf": "assets/patient-diagrams/pdf/evd.pdf",
+  "pdfUnlabeled": "assets/patient-diagrams/pdf/evd-unlabeled.pdf",
+  "source": "assets/patient-diagrams/svg/evd.js"
  }
 ];

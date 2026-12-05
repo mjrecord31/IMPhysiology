@@ -59,6 +59,11 @@ const patientDiagramCategories = [
   "name": "General Internal Medicine",
   "system": "Whole body",
   "description": "Whole-body anatomy, organ systems and body outlines."
+ },
+ {
+  "name": "Lines, Tubes & Drains",
+  "system": "Lines, tubes, drains and devices",
+  "description": "Where IV lines, feeding and breathing tubes, drains, catheters, shunts and implanted devices sit in the body."
  }
 ];
 const patientDiagramCollections = [
@@ -77,10 +82,35 @@ const patientDiagramCollections = [
   ]
  },
  {
+  "id": "lines-tubes",
+  "name": "Lines, Tubes & Drains",
+  "description": "Explaining the lines, tubes, drains and devices patients have in hospital and at home.",
+  "diagrams": [
+   "picc-line",
+   "central-line-ij",
+   "port",
+   "ng-tube",
+   "g-tube",
+   "j-tube",
+   "foley-catheter",
+   "chest-tube",
+   "nephrostomy",
+   "dialysis-catheter",
+   "tracheostomy",
+   "pacemaker"
+  ]
+ },
+ {
   "id": "hospital",
   "name": "Hospital Medicine",
   "description": "Admissions, discharge teaching and inpatient conditions.",
   "diagrams": [
+   "picc-line",
+   "central-line-ij",
+   "foley-catheter",
+   "ng-tube",
+   "chest-tube",
+   "breathing-tube",
    "gi-bleeding",
    "dvt",
    "pressure-injury-stages",
@@ -166,7 +196,9 @@ const patientEducationTopics = [
   "name": "Heart failure",
   "diagrams": [
    "heart-anatomy",
-   "cardiac-chambers"
+   "cardiac-chambers",
+   "lvad",
+   "icd"
   ]
  },
  {
@@ -191,6 +223,7 @@ const patientEducationTopics = [
   "diagrams": [
    "cardiac-conduction",
    "heart-anatomy",
+   "pacemaker",
    "stroke-localization"
   ]
  },
@@ -241,7 +274,46 @@ const patientEducationTopics = [
   "id": "dialysis",
   "name": "Dialysis",
   "diagrams": [
-   "dialysis-overview"
+   "dialysis-overview",
+   "dialysis-catheter",
+   "av-fistula",
+   "pd-catheter",
+   "kidney-anatomy"
+  ]
+ },
+ {
+  "id": "feeding",
+  "name": "Feeding tubes",
+  "diagrams": [
+   "ng-tube",
+   "nj-tube",
+   "g-tube",
+   "gj-tube",
+   "j-tube",
+   "stomach"
+  ]
+ },
+ {
+  "id": "iv-access",
+  "name": "IV lines and ports",
+  "diagrams": [
+   "picc-line",
+   "port",
+   "central-line-ij",
+   "venous-circulation"
+  ]
+ },
+ {
+  "id": "icu",
+  "name": "ICU lines and tubes",
+  "diagrams": [
+   "breathing-tube",
+   "central-line-ij",
+   "femoral-lines",
+   "chest-tube",
+   "ecmo",
+   "evd",
+   "tracheostomy"
   ]
  },
  {
@@ -249,7 +321,8 @@ const patientEducationTopics = [
   "name": "Cirrhosis",
   "diagrams": [
    "liver-anatomy",
-   "portal-hypertension"
+   "portal-hypertension",
+   "tips"
   ]
  },
  {
