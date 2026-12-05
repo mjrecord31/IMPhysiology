@@ -3,6 +3,7 @@
 import * as X from './d-crr.mjs';
 import * as G from './d-gien.mjs';
 import * as N from './d-nrm.mjs';
+import * as L from './d-ltd.mjs';
 
 export const SITE = 'IM Physiology & Anatomy Atlas';
 
@@ -18,7 +19,8 @@ export const categories = [
   { name: 'Rheumatology', system: 'Joints and autoimmune disease', description: 'Joints, synovium, rheumatoid arthritis and autoimmune inflammation.' },
   { name: 'Musculoskeletal', system: 'Bones and muscles', description: 'Skeleton, muscles, spine, osteoporosis and fracture healing.' },
   { name: 'Dermatology', system: 'Skin', description: 'Skin layers, pressure injuries and melanoma warning signs.' },
-  { name: 'General Internal Medicine', system: 'Whole body', description: 'Whole-body anatomy, organ systems and body outlines.' }
+  { name: 'General Internal Medicine', system: 'Whole body', description: 'Whole-body anatomy, organ systems and body outlines.' },
+  { name: 'Lines, Tubes & Drains', system: 'Lines, tubes, drains and devices', description: 'Where IV lines, feeding and breathing tubes, drains, catheters, shunts and implanted devices sit in the body.' }
 ];
 const SYS = Object.fromEntries(categories.map(c => [c.name, c.system]));
 
@@ -96,22 +98,56 @@ D('general-anatomy', 'General Human Anatomy', 'General Internal Medicine', N.gen
 D('organ-systems', 'Organ Systems Overview', 'General Internal Medicine', N.organSystems, 'Six organ systems shown on small body outlines.', ['organ systems', 'body systems'], {});
 D('symptom-map', 'Body Outline (Front and Back)', 'General Internal Medicine', N.symptomMap, 'Front and back body outlines for marking symptoms, pain or rashes.', ['symptoms', 'pain map', 'body outline'], {});
 
+// ---- Lines, Tubes & Drains (28)
+const LTD = 'Lines, Tubes & Drains';
+D('breathing-tube', 'Breathing Tube (Endotracheal Tube)', LTD, L.ett, 'Breathing tube through the mouth into the windpipe, with its balloon cuff and tip above where the airway splits.', ['ETT', 'intubation', 'ventilator', 'breathing tube', 'endotracheal'], { topics: ['icu'] });
+D('tracheostomy', 'Tracheostomy Tube', LTD, L.trach, 'Tracheostomy tube in the windpipe below the voice box, with neck plate and cuff (side view).', ['tracheostomy', 'trach', 'airway', 'ventilator'], { topics: ['icu'] });
+D('ng-tube', 'Nasogastric (NG) Tube', LTD, L.ng, 'Tube from the nose down the esophagus into the stomach, for feeding, medicines or drainage.', ['NG tube', 'nasogastric', 'feeding tube', 'Dobhoff', 'suction'], { topics: ['feeding'] });
+D('nj-tube', 'Nasojejunal (NJ) Tube', LTD, L.nj, 'Feeding tube from the nose through the stomach and duodenum into the small bowel.', ['NJ tube', 'nasojejunal', 'post-pyloric', 'feeding tube'], { topics: ['feeding'] });
+D('g-tube', 'Gastrostomy Tube (G-tube / PEG)', LTD, L.gtube, 'Feeding tube through the belly wall into the stomach, held by inner and outer bumpers.', ['PEG', 'G-tube', 'gastrostomy', 'feeding tube'], { topics: ['feeding'] });
+D('gj-tube', 'Gastrojejunostomy Tube (GJ / PEG-J)', LTD, L.gjtube, 'Stomach tube with an extension into the small bowel: one port vents the stomach, the other feeds.', ['GJ tube', 'PEG-J', 'jejunal extension', 'feeding tube'], { topics: ['feeding'] });
+D('j-tube', 'Jejunostomy Tube (J-tube)', LTD, L.jtube, 'Feeding tube placed directly into the small bowel through the belly wall.', ['J-tube', 'jejunostomy', 'feeding tube'], { topics: ['feeding'] });
+D('ostomy', 'Ostomies (Ileostomy and Colostomy)', LTD, L.ostomy, 'End ileostomy, loop ileostomy, end colostomy and continent ileostomy, showing how the bowel meets the skin.', ['ostomy', 'stoma', 'ileostomy', 'colostomy', 'bag'], {});
+D('tips', 'TIPS Shunt', LTD, L.tips, 'Stent through the liver connecting the portal vein to a hepatic vein to lower portal pressure.', ['TIPS', 'shunt', 'portal hypertension', 'cirrhosis', 'stent'], { topics: ['cirrhosis'] });
+D('central-line-ij', 'Central Line (Neck)', LTD, L.ijLine, 'Central venous catheter entering the jugular vein in the neck, with its tip near the heart.', ['central line', 'CVC', 'internal jugular', 'triple lumen'], { topics: ['icu'] });
+D('picc-line', 'PICC Line', LTD, L.picc, 'Peripherally inserted central catheter running from an arm vein to near the heart.', ['PICC', 'IV', 'long-term antibiotics', 'central line'], { topics: ['iv-access'] });
+D('port', 'Implanted Port (Port-a-Cath)', LTD, L.port, 'Port under the chest skin with a catheter into the large vein near the heart.', ['port', 'port-a-cath', 'chemotherapy', 'mediport'], { topics: ['iv-access'] });
+D('femoral-lines', 'Femoral Lines (Groin)', LTD, L.femoral, 'Central line in the groin vein and arterial line in the groin artery.', ['femoral line', 'arterial line', 'groin', 'central line'], { topics: ['icu'] });
+D('dialysis-catheter', 'Tunneled Dialysis Catheter', LTD, L.hdCath, 'Dialysis catheter tunneled under the chest skin into the jugular vein, with cuff and exit site.', ['dialysis catheter', 'tunneled catheter', 'permcath', 'hemodialysis'], { topics: ['dialysis'] });
+D('av-fistula', 'AV Fistula (Dialysis Access)', LTD, L.fistula, 'Wrist fistula joining the radial artery to a vein, which grows into the needle site for dialysis.', ['fistula', 'AV fistula', 'dialysis access', 'thrill'], { topics: ['dialysis'] });
+D('pd-catheter', 'Peritoneal Dialysis Catheter', LTD, L.pdCath, 'Catheter through the belly wall into the abdominal cavity, with cuffs and a coiled tip.', ['peritoneal dialysis', 'PD catheter', 'Tenckhoff'], { topics: ['dialysis'] });
+D('chest-tube', 'Chest Tube', LTD, L.chestTube, 'Tube between the ribs into the space around the lung to drain air or fluid.', ['chest tube', 'pneumothorax', 'pleural drain', 'thoracostomy'], { topics: ['icu'] });
+D('pleural-catheter', 'Indwelling Pleural Catheter (PleurX)', LTD, L.ipc, 'Tunneled catheter for draining fluid around the lung at home.', ['PleurX', 'indwelling pleural catheter', 'pleural effusion', 'drain'], {});
+D('foley-catheter', 'Urinary (Foley) Catheter', LTD, L.foley, 'Catheter through the urethra into the bladder, held in place by a small balloon.', ['Foley', 'urinary catheter', 'bladder', 'catheter'], {});
+D('suprapubic-catheter', 'Suprapubic Catheter', LTD, L.spc, 'Bladder catheter placed through the lower belly wall.', ['suprapubic catheter', 'SPC', 'bladder'], {});
+D('nephrostomy', 'Nephrostomy Tube', LTD, L.nephrostomy, 'Tube through the back into a blocked kidney, draining urine to a bag.', ['nephrostomy', 'kidney drain', 'blocked kidney', 'stone'], {});
+D('ureteral-stent', 'Ureteral (Double-J) Stent', LTD, L.stent, 'Soft tube inside the ureter from kidney to bladder, curled at both ends, to bypass a blockage.', ['ureteral stent', 'double J', 'JJ stent', 'kidney stone'], {});
+D('pacemaker', 'Pacemaker', LTD, L.ppm, 'Pacemaker under the collarbone skin with leads in the right atrium and right ventricle.', ['pacemaker', 'leads', 'heart block', 'device'], { topics: ['atrial-fibrillation'] });
+D('icd', 'Implantable Defibrillator (ICD)', LTD, L.icd, 'Defibrillator with a shock coil in the right ventricle.', ['ICD', 'defibrillator', 'shock', 'device'], { topics: ['heart-failure'] });
+D('lvad', 'LVAD (Heart Pump)', LTD, L.lvad, 'Left ventricular assist device: pump at the heart tip, outflow tube to the aorta and driveline out through the skin.', ['LVAD', 'heart pump', 'driveline', 'heart failure'], { topics: ['heart-failure'] });
+D('ecmo', 'ECMO (Lung Bypass)', LTD, L.ecmo, 'VV-ECMO with a drainage cannula from the groin, pump and oxygenator, and return cannula in the neck.', ['ECMO', 'VV-ECMO', 'cannula', 'oxygenator'], { topics: ['icu'] });
+D('vp-shunt', 'VP Shunt', LTD, L.vpShunt, 'Shunt from the brain’s fluid spaces through a valve and under-skin tubing to the belly.', ['VP shunt', 'hydrocephalus', 'shunt', 'NPH'], {});
+D('evd', 'External Ventricular Drain (EVD)', LTD, L.evd, 'Drain from the brain’s fluid spaces to a collection system levelled at the ear.', ['EVD', 'ventriculostomy', 'brain drain', 'hydrocephalus'], { topics: ['icu', 'stroke'] });
+
 export const diagrams = list;
 
 // Featured patient-education topics: condition → diagrams that explain it (ordered).
 const T = (id, name, ids) => ({ id, name, diagrams: ids });
 export const topics = [
-  T('heart-failure', 'Heart failure', ['heart-failure-pathway', 'heart-anatomy', 'cardiac-chambers', 'raas', 'fluid-balance']),
+  T('heart-failure', 'Heart failure', ['heart-failure-pathway', 'heart-anatomy', 'cardiac-chambers', 'lvad', 'icd']),
   T('hypertension', 'Hypertension', ['blood-pressure', 'raas', 'peripheral-arteries', 'kidney-anatomy']),
   T('cad', 'Coronary artery disease', ['coronary-circulation', 'heart-anatomy', 'blood-pressure']),
-  T('atrial-fibrillation', 'Atrial fibrillation', ['cardiac-conduction', 'heart-anatomy', 'clotting-cascade', 'stroke-localization']),
+  T('atrial-fibrillation', 'Atrial fibrillation', ['cardiac-conduction', 'heart-anatomy', 'pacemaker', 'stroke-localization']),
   T('copd', 'COPD', ['copd', 'lung-anatomy', 'gas-exchange', 'vaccine-response']),
   T('asthma', 'Asthma', ['asthma', 'lung-anatomy', 'bronchial-tree']),
   T('pneumonia', 'Pneumonia', ['lung-anatomy', 'alveolus', 'inflammation', 'sepsis', 'pleura']),
   T('diabetes', 'Diabetes', ['diabetes-physiology', 'insulin-regulation', 'pancreas', 'peripheral-nervous-system']),
   T('ckd', 'Chronic kidney disease', ['ckd-template', 'kidney-anatomy', 'nephron', 'electrolytes', 'anemia-evaluation']),
-  T('dialysis', 'Dialysis', ['dialysis-overview', 'ckd-template', 'fluid-balance']),
-  T('cirrhosis', 'Cirrhosis', ['cirrhosis', 'liver-anatomy', 'portal-hypertension']),
+  T('dialysis', 'Dialysis', ['dialysis-overview', 'dialysis-catheter', 'av-fistula', 'pd-catheter', 'kidney-anatomy']),
+  T('feeding', 'Feeding tubes', ['ng-tube', 'nj-tube', 'g-tube', 'gj-tube', 'j-tube', 'stomach']),
+  T('iv-access', 'IV lines and ports', ['picc-line', 'port', 'central-line-ij', 'venous-circulation']),
+  T('icu', 'ICU lines and tubes', ['breathing-tube', 'central-line-ij', 'femoral-lines', 'chest-tube', 'ecmo', 'evd', 'tracheostomy']),
+  T('cirrhosis', 'Cirrhosis', ['cirrhosis', 'liver-anatomy', 'portal-hypertension', 'tips']),
   T('gi-bleeding', 'GI bleeding', ['gi-bleeding', 'stomach', 'colon', 'portal-hypertension']),
   T('stroke', 'Stroke', ['stroke-localization', 'brain-anatomy', 'cerebral-circulation']),
   T('dementia', 'Dementia', ['brain-anatomy', 'synapse', 'functional-status', 'falls-physiology']),
@@ -122,7 +158,8 @@ export const topics = [
 
 export const collections = [
   { id: 'most-common', name: 'Most Common Patient Explanations', description: 'The diagrams used most often at the bedside and in clinic.', diagrams: ['heart-anatomy', 'heart-failure-pathway', 'blood-pressure', 'lung-anatomy', 'copd', 'kidney-anatomy', 'ckd-template', 'diabetes-physiology', 'liver-anatomy', 'brain-anatomy', 'dvt', 'medication-schedule'] },
-  { id: 'hospital', name: 'Hospital Medicine', description: 'Admissions, discharge teaching and inpatient conditions.', diagrams: ['hospital-course', 'patient-questions', 'medication-schedule', 'heart-failure-pathway', 'sepsis', 'gi-bleeding', 'dvt', 'pressure-injury-stages', 'fluid-balance', 'electrolytes', 'stroke-localization', 'falls-physiology'] },
+  { id: 'lines-tubes', name: 'Lines, Tubes & Drains', description: 'Explaining the lines, tubes, drains and devices patients have in hospital and at home.', diagrams: ['picc-line', 'central-line-ij', 'port', 'ng-tube', 'g-tube', 'j-tube', 'foley-catheter', 'chest-tube', 'nephrostomy', 'dialysis-catheter', 'tracheostomy', 'pacemaker'] },
+  { id: 'hospital', name: 'Hospital Medicine', description: 'Admissions, discharge teaching and inpatient conditions.', diagrams: ['picc-line', 'central-line-ij', 'foley-catheter', 'ng-tube', 'chest-tube', 'breathing-tube', 'hospital-course', 'patient-questions', 'medication-schedule', 'heart-failure-pathway', 'sepsis', 'gi-bleeding', 'dvt', 'pressure-injury-stages', 'fluid-balance', 'electrolytes', 'stroke-localization', 'falls-physiology'] },
   { id: 'outpatient', name: 'Outpatient Internal Medicine', description: 'Chronic disease counseling for clinic visits.', diagrams: ['blood-pressure', 'diabetes-physiology', 'ckd-template', 'thyroid-regulation', 'osteoporosis', 'copd', 'asthma', 'anemia-evaluation', 'polypharmacy', 'vaccine-response', 'melanoma-abcde', 'patient-questions'] },
   { id: 'cardiology', name: 'Cardiology Essentials', description: 'Heart structure, rhythm, vessels and heart failure.', diagrams: ['heart-anatomy', 'coronary-circulation', 'cardiac-chambers', 'cardiac-conduction', 'heart-failure-pathway', 'blood-pressure', 'aortic-anatomy', 'peripheral-arteries', 'dvt'] },
   { id: 'pulmonary', name: 'Pulmonary Essentials', description: 'Lungs, airways and gas exchange.', diagrams: ['lung-anatomy', 'bronchial-tree', 'alveolus', 'gas-exchange', 'copd', 'asthma', 'pleura', 'pulmonary-circulation'] },

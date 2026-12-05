@@ -214,7 +214,7 @@ Clicking a label (diagram text, anatomy label or table cell) hides it completely
 
 ## Patient Education Diagrams (`patient-diagrams.html`)
 
-Black-and-white anatomy diagrams for counseling and teaching. Anatomy only (no flowcharts or worksheets). Each printed sheet is the title plus the figure filling a Letter page; orientation follows the figure's shape.
+Black-and-white anatomy diagrams for counseling and teaching. Anatomy only (no flowcharts or worksheets), plus a Lines, Tubes & Drains category traced from the device views of the atlas (`d-ltd.mjs`, labels reworded in plain language). Each printed sheet is the title plus the figure filling a Letter page; orientation follows the figure's shape.
 
 - **Source:** `content/patient/catalog.mjs` lists every diagram (id, title, category, description, keywords, topics) and points to a drawing in `d-crr.mjs`, `d-gien.mjs` or `d-nrm.mjs`. Drawings either trace an atlas anatomy view in line art (`fromAtlas`) or are original SVG built with the primitives in `lib.mjs` / `body.mjs`.
 - **Generate:** `npm run patient-diagrams` (`build/patient-diagrams.mjs`; `--force`, `--only=id,id`, `--preview` → `qa/patient/`). Writes to `assets/patient-diagrams/`:

@@ -89,7 +89,7 @@ function drawBase(b, kind) {
   if (w >= 6 && !THIN.has(kind)) return tube(b.d, w);
   return P(b.d, { sw: Math.max(1.3, Math.min(w, 2.4)), dash: ['flow', 'graft'].includes(kind) ? '6 4' : null });
 }
-/** Trace an atlas anatomy view. opts: only/drop (base ids), keepLabels/dropLabels (targets), relabel {old: new}, add (labels), extra (svg) */
+/** Trace an atlas anatomy view. opts: only/drop (base ids), keepLabels/dropLabels (targets), keepText/dropText (label text), relabel {old: new}, add (labels), extra (svg) */
 export function fromAtlas(spec, viewId, opts = {}) {
   const D = loadAnatomy(spec);
   const v = D.views.find(x => x.id === viewId);
@@ -101,6 +101,8 @@ export function fromAtlas(spec, viewId, opts = {}) {
   let labels = v.labels.filter(l => !l.target || used.has(l.target));
   if (opts.keepLabels) labels = labels.filter(l => opts.keepLabels.includes(l.target));
   if (opts.dropLabels) labels = labels.filter(l => !opts.dropLabels.includes(l.target));
+  if (opts.keepText) labels = labels.filter(l => opts.keepText.includes(l.text));
+  if (opts.dropText) labels = labels.filter(l => !opts.dropText.includes(l.text));
   const rel = opts.relabel || {};
   const [, , W, H] = (D.viewBox || '0 0 680 460').split(' ').map(Number);
   return {
