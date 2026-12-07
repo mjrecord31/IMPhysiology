@@ -645,3 +645,14 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(initZoom,0));else setTimeout(initZoom,0);
   window.AtlasZoom={init:initZoom};
 })();
+// ---- no plain browser tooltips on diagrams: a root <title> becomes the SVG's aria-label (same accessible name) ----
+(function(){
+  function untitle(svg){const t=svg.querySelector(':scope>title');if(!t)return;
+    const lb=svg.getAttribute('aria-labelledby');
+    if(lb&&t.id&&lb.split(/\s+/).includes(t.id)){const sp=document.createElement('span');sp.className='vh';sp.id=t.id;sp.textContent=t.textContent;t.remove();svg.after(sp);return;}
+    if(!svg.hasAttribute('aria-label')&&!lb)svg.setAttribute('aria-label',t.textContent.trim());
+    t.remove();}
+  const scan=r=>{if(r.matches&&r.matches('svg'))untitle(r);if(r.querySelectorAll)r.querySelectorAll('svg').forEach(untitle);};
+  const go=()=>{scan(document.body);new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1)scan(n);}))).observe(document.body,{childList:true,subtree:true});};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();

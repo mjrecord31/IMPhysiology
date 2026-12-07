@@ -32,6 +32,7 @@ async function collect(pg, url, kind) {
         f.querySelectorAll('[data-cap]').forEach(b => push(b.dataset.cap));
         f.querySelectorAll('[data-info]').forEach(b => push(strip(b.dataset.info).replace('|', ' ')));
         f.querySelectorAll('svg text, svg title, svg desc').forEach(t => push(t.textContent));
+        f.querySelectorAll('svg[aria-label]').forEach(t => push(t.getAttribute('aria-label')));
       });
       document.querySelectorAll('.def').forEach(d => push(d.dataset.def));
     } else {
@@ -44,6 +45,7 @@ async function collect(pg, url, kind) {
         b.click();
         push(document.getElementById('anat-fig').querySelector('figcaption').innerText);
         document.querySelectorAll('#anat-svg text, #anat-svg title').forEach(t => push(t.textContent));
+        const st = document.getElementById('anat-svg-title'); if (st) push(st.textContent);
         // the port shows marker text in a hover/focus tooltip instead of a native <title>
         document.querySelectorAll('#anat-svg .anat-mark').forEach(m => { if (m.__tip) push(m.__tip.title + ': ' + m.__tip.text); });
       }

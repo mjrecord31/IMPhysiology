@@ -34,8 +34,9 @@
   // ---------- skeleton (reference markup) ----------
   const fig=s=>'<figure class="anat-figure" id="anat-fig'+s+'"'+(s?' hidden':'')+'>\n<div class="anat-panel-tag" id="anat-tag'+s+'"></div>\n<div class="anat-scroll">\n'+
     '<svg id="anat-svg'+s+'" class="anat-svg" viewBox="'+VB+'" role="img" aria-labelledby="anat-svg-title'+s+' anat-svg-desc'+s+'" preserveAspectRatio="xMidYMid meet">\n'+
-    '<title id="anat-svg-title'+s+'">'+LBL+'</title><desc id="anat-svg-desc'+s+'"></desc>\n'+
-    '<g id="anat-zones'+s+'"></g><g id="anat-layers'+s+'"></g><g id="anat-over'+s+'"></g><g id="anat-anast'+s+'"></g><g id="anat-labels'+s+'"></g><g id="anat-marks'+s+'"></g>\n</svg>\n</div>\n'+
+    '<g id="anat-zones'+s+'"></g><g id="anat-layers'+s+'"></g><g id="anat-over'+s+'"></g><g id="anat-anast'+s+'"></g><g id="anat-labels'+s+'"></g><g id="anat-marks'+s+'"></g>\n</svg>\n'+
+    // name/description live outside the SVG so the browser never shows them as a plain hover tooltip
+    '<span class="vh" id="anat-svg-title'+s+'">'+LBL+'</span><span class="vh" id="anat-svg-desc'+s+'"></span>\n</div>\n'+
     '<p class="anat-scrollhint">Scroll sideways to see the whole diagram.</p>\n'+
     '<figcaption><div class="anat-name" id="anat-name'+s+'"></div><p class="anat-ind" id="anat-ind'+s+'"></p><p class="anat-caption" id="anat-caption'+s+'"'+(s?'':' aria-live="polite"')+'></p><div class="anat-effects" id="anat-effects'+s+'" hidden></div><div class="anat-impl" id="anat-impl'+s+'" hidden></div><div class="anat-notes" id="anat-notes'+s+'" hidden></div><div class="anat-xlinks" id="anat-xlinks'+s+'"></div></figcaption>\n</figure>\n';
   const legendItems=(DATA.legend||[]).filter(l=>SW[l.key]).map(l=>'<li data-key="'+l.key+'">'+SW[l.key]+esc(l.label)+'</li>').join('');

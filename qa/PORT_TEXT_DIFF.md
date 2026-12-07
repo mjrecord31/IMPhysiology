@@ -96,7 +96,7 @@ Added in the port:
 
 ## gi/anatomy.html
 
-Reference lines: 1549 · Port lines: 2149 · Missing: 0
+Reference lines: 1549 · Port lines: 2150 · Missing: 0
 
 Intentional changes:
 - "GI QUICK REFERENCE": old-site kicker (CSS uppercase) replaced with "Gastroenterology & hepatology"
@@ -109,6 +109,7 @@ Added in the port:
 - Hide labels
 - Show blanks
 - Full screen
+- Esophagus, stomach, duodenal C-loop around the pancreatic head, common bile duct draining at the major papilla, and jejunum beyond the ligament of Treitz. Indic
 - Implications for the internist
 - Access
 - Standard EGD and side-viewing duodenoscope (ERCP) reach every structure shown
