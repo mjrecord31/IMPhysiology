@@ -533,7 +533,8 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     exit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>',
     tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.4" fill="currentColor"/></svg>'};
   const coarse=window.matchMedia&&matchMedia('(pointer: coarse)').matches;
-  const figs=[];let openFig=null;
+  const figs=[],fitters=[];let openFig=null;
+  const refit=()=>{if(openFig)fitters.forEach(f=>{if(f.fig===openFig)f.fit();});};
   // hidden labels are invisible; "Show blanks" marks where they are (grey bar) so they can be clicked back
   const BK='atlas-blanks',blankBtns=[];
   const BIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="2" stroke-dasharray="3 3"/></svg>';
@@ -567,7 +568,20 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     const bx=mk(IC.full+'<span>Full screen</span>','Full screen',()=>openFig===fig?close():open(),'vz-full-btn');
     function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.title=h?'Show every label':'Hide all labels (or click any single label to hide it)';lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
     t.parentNode.insertBefore(bar,t);
-    function render(){t.style.setProperty('--vz',sc);t.classList.toggle('vz-zoomed',sc>1.001);t.classList.toggle('vz-small',sc<0.999);
+    // full screen: the diagram box fills the rest of the screen; 100% = whole drawing fitted, zoom scales from there
+    const IMP='important';
+    function fit(){const svg=t.querySelector(':scope>svg');if(!svg)return;
+      if(openFig!==fig){['height','min-height'].forEach(k=>t.style.removeProperty(k));['width','height','min-width','max-width','max-height','margin'].forEach(k=>svg.style.removeProperty(k));return;}
+      t.style.setProperty('height','0px',IMP);
+      const fr=fig.getBoundingClientRect(),tr=t.getBoundingClientRect(),pb=parseFloat(getComputedStyle(fig).paddingBottom)||10;
+      const H=Math.max(260,Math.floor(fig.clientHeight-(tr.top-fr.top+fig.scrollTop)-pb-2));
+      t.style.setProperty('height',H+'px',IMP);t.style.setProperty('min-height',H+'px',IMP);
+      const vb=svg.viewBox&&svg.viewBox.baseVal;const ar=vb&&vb.width&&vb.height?vb.width/vb.height:1.5;
+      const cs=getComputedStyle(t),W=t.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-1,Hc=t.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-1;let fw=Math.min(W,Hc*ar),fh=fw/ar;
+      svg.style.setProperty('width',(fw*sc)+'px',IMP);svg.style.setProperty('height',(fh*sc)+'px',IMP);
+      svg.style.setProperty('min-width','0',IMP);svg.style.setProperty('max-width','none',IMP);svg.style.setProperty('max-height','none',IMP);svg.style.setProperty('margin','auto',IMP);}
+    fitters.push({fig,fit});
+    function render(){t.style.setProperty('--vz',sc);fit();t.classList.toggle('vz-zoomed',sc>1.001);t.classList.toggle('vz-small',sc<0.999);
       pct.textContent=Math.round(sc*100)+'%';bo.disabled=sc<=MIN+1e-3;bi.disabled=sc>=MAX-1e-3;bf.disabled=Math.abs(sc-1)<1e-3;}
     function zoomAt(ns,cx,cy){ns=Math.max(MIN,Math.min(MAX,ns));if(Math.abs(ns-1)<0.04)ns=1;
       const r=t.getBoundingClientRect();if(cx==null){cx=r.left+t.clientWidth/2;cy=r.top+t.clientHeight/2;}
@@ -575,9 +589,9 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       sc=ns;render();t.scrollLeft=px*k-ox;t.scrollTop=py*k-oy;}
     function open(){if(openFig)openFig.__vzClose();openFig=fig;fig.classList.add('vz-full');root.classList.add('vz-lock');
       bx.innerHTML=IC.exit+'<span>Exit full screen</span>';bx.setAttribute('aria-label','Exit full screen');bx.title='Exit full screen (Esc)';bx.setAttribute('aria-pressed','true');
-      try{if(fig.requestFullscreen&&document.fullscreenEnabled)fig.requestFullscreen().then(()=>{if(openFig!==fig&&document.fullscreenElement===fig)document.exitFullscreen().catch(()=>{});}).catch(()=>{});}catch(e){}
-      bx.focus();}
-    function close(){fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;
+      try{if(fig.requestFullscreen&&document.fullscreenEnabled)fig.requestFullscreen().then(()=>{if(openFig!==fig&&document.fullscreenElement===fig)document.exitFullscreen().catch(()=>{});refit();}).catch(()=>{});}catch(e){}
+      sc=1;render();refit();fig.scrollTop=0;bx.focus();}
+    function close(){fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;sc=1;fitters.forEach(f=>{if(f.fig===fig)f.fit();});
       bx.innerHTML=IC.full+'<span>Full screen</span>';bx.setAttribute('aria-label','Full screen');bx.title='Full screen';bx.setAttribute('aria-pressed','false');
       try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});}catch(e){}
       render();fig.scrollIntoView({block:'nearest'});}
@@ -623,7 +637,10 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     b.__draw=draw;draw();const th=nav.querySelector('.ux-theme');nav.insertBefore(b,th||null);});}
   document.addEventListener('atlas-labels',syncGlobal);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openFig){openFig.__vzClose();}});
-  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&openFig)openFig.__vzClose();});
+  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&openFig)openFig.__vzClose();else refit();});
+  addEventListener('resize',refit);
+  // anything that changes the layout above the diagram (mode, overlay, wrapped toolbar) re-fits it
+  document.addEventListener('click',e=>{if(openFig&&openFig.contains(e.target))requestAnimationFrame(refit);});
   function initZoom(){document.querySelectorAll('.pfig-svgwrap, .anat-scroll, .xr-case .xr').forEach(setup);addGlobal();}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(initZoom,0));else setTimeout(initZoom,0);
   window.AtlasZoom={init:initZoom};

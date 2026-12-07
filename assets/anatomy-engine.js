@@ -128,8 +128,30 @@
     if(e.t==='p')el('circle',{cx:e.x,cy:e.y,r:9,fill:C.phys,style:'stroke:var(--paper)','stroke-width':1.5},m);
     else el('rect',{x:e.x-9,y:e.y-9,width:18,height:18,rx:3,fill:C.comp,style:'stroke:var(--paper)','stroke-width':1.5},m);
     const t=el('text',{x:e.x,y:e.y+3.6,'text-anchor':'middle',class:'anat-mtext'},m);t.textContent=n;
-    el('title',{},m).textContent=e.title+': '+e.text;
+    const kind=e.t==='p'?'Physiology change':'Complication';
+    m.setAttribute('tabindex','0');m.setAttribute('role','img');m.setAttribute('aria-label',kind+' '+n+': '+e.title+'. '+e.text);
+    m.__tip={t:e.t,kind:kind+' '+n,title:e.title,text:e.text};
+    m.addEventListener('mouseenter',()=>showTip(m));m.addEventListener('mouseleave',hideTip);
+    m.addEventListener('focus',()=>showTip(m));m.addEventListener('blur',hideTip);
+    m.addEventListener('click',ev=>{ev.stopPropagation();tipFor===m?hideTip():showTip(m);});
   }
+  // marker tooltip: coloured card (replaces the browser's plain title tooltip)
+  let TIP=null,tipFor=null;
+  function showTip(m){
+    if(!TIP){TIP=document.createElement('div');TIP.className='anat-tip';TIP.setAttribute('role','tooltip');
+      document.addEventListener('click',hideTip);addEventListener('scroll',()=>{if(tipFor)place();},{passive:true,capture:true});
+      document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&tipFor)hideTip();});}
+    const d=m.__tip;tipFor=m;
+    (document.fullscreenElement||document.body).appendChild(TIP);
+    TIP.className='anat-tip anat-tip-'+d.t;TIP.innerHTML='';
+    const k=document.createElement('span');k.className='anat-tip-k';k.textContent=d.kind;
+    const b=document.createElement('b');b.textContent=d.title;
+    const p=document.createElement('span');p.textContent=d.text;
+    TIP.append(k,b,p);TIP.classList.add('on');place();}
+  function place(){if(!tipFor||!TIP)return;const r=tipFor.getBoundingClientRect();const tw=TIP.offsetWidth,th=TIP.offsetHeight;
+    const x=Math.min(Math.max(8,r.left+r.width/2-tw/2),innerWidth-tw-8);let y=r.top-th-10;if(y<8)y=r.bottom+10;
+    TIP.style.left=x+'px';TIP.style.top=y+'px';}
+  function hideTip(){tipFor=null;if(TIP)TIP.classList.remove('on');}
   function highlight(c,target,on){c.gL.querySelectorAll('.anat-layer').forEach(g=>g.classList.toggle('hl',on&&g.dataset.id===target));}
   // labels: hover highlights the structure; click / Enter hides the label (flashcard) and shows it again
   const HIDDEN={};const hset=id=>HIDDEN[id]||(HIDDEN[id]=new Set());

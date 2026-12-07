@@ -44,6 +44,8 @@ async function collect(pg, url, kind) {
         b.click();
         push(document.getElementById('anat-fig').querySelector('figcaption').innerText);
         document.querySelectorAll('#anat-svg text, #anat-svg title').forEach(t => push(t.textContent));
+        // the port shows marker text in a hover/focus tooltip instead of a native <title>
+        document.querySelectorAll('#anat-svg .anat-mark').forEach(m => { if (m.__tip) push(m.__tip.title + ': ' + m.__tip.text); });
       }
     }
     return out;
