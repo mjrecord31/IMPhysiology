@@ -235,3 +235,8 @@ Standard teaching stated without a specific citation:
 | 101 | tools lytes-misc | Corrected calcium 0.8 × (4 − albumin); urine anion gap interpretation limits |
 | 102 | physiology ecg-paper | QTc limits ≥450 (men) / ≥460 (women), ≤390 short (Rautaharju 2009 full text); QRS-adjusted QT formula (QT − (QRS − 100)) is one of several published adjustments |
 | 103 | physiology ecg-patterns, ecg-leads | STEMI J-point thresholds per Thygesen 2018; Sokolow–Lyon ≥35 mm and Cornell >28/>20 mm (Hancock 2009); V4R ≥1 mm; V7–V9 ≥0.5 mm; Brugada type 1 ≥2 mm coved (Antzelevitch 2016) |
+| 104 | physiology onc-tls | Cairo–Bishop adult thresholds (uric acid ≥8, K ≥6, phosphate ≥4.5 mg/dL, Ca ≤7 mg/dL), 25% change rule and Howard 2011 modification; venetoclax ramp-up; allopurinol start 1–2 days before therapy |
+| 105 | physiology onc-mscc | Thoracic predominance; ~20% present with MSCC as first cancer sign; dexamethasone 10 mg then 4 mg q6h; >48 h paraplegia unlikely to recover (Lawton 2019 full text) |
+| 106 | physiology onc-irae | ASCO 2021 grade-based steroid doses (grade 2: 0.5–1 mg/kg/day; grade 3: 1–2 mg/kg/day), taper ≥4–6 weeks, colitis grade 3 = ≥7 stools over baseline; infliximab avoided in hepatitis |
+| 107 | physiology onc-hcm | Stewart 2005 proportions (PTHrP ~80%, osteolytic ~20%); calcitonin tachyphylaxis ~48 h; zoledronic acid nadir 2–4 days |
+| 108 | physiology onc-fn | G-CSF primary prophylaxis at ~20% FN risk; stop vancomycin at 48 h if cultures negative; empiric antifungal at 4–7 days; vancomycin indications list (Freifeld 2011) |
