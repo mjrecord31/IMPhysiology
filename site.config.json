@@ -28,6 +28,8 @@
      "blurb": "Skin barrier and blistering, wound healing, burns and skin failure, severe drug eruptions, pressure injury. Biopsy, excision and Mohs, skin grafts, abscess drainage, pressure injury stages and NPWT."},
     {"id": "icu", "name": "Critical care", "short": "ICU", "status": "live", "pages": ["physiology"],
      "blurb": "Shock as failed oxygen delivery, vasopressor and inotrope choice, ventilator modes and asynchrony waveforms, and the first six hours of sepsis."},
+    {"id": "lytes", "name": "Electrolytes & acid–base", "short": "Lytes", "status": "live", "pages": ["tools"],
+     "blurb": "Calculators that show their working: stepwise ABG with anion gap, delta-delta, Winters and osmolal gap; sodium correction limits and per-liter infusate change; free-water deficit; corrected calcium; urine anion gap."},
     {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
      "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."},
     {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["anatomy"],

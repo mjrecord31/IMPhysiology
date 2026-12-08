@@ -230,3 +230,6 @@ Standard teaching stated without a specific citation:
 | 96 | physiology icu-sepsis (pf-sepbundle) | SSC 2021 wording: antibiotics ≤1 h for possible shock or high likelihood of sepsis, ≤3 h for possible sepsis without shock; 30 mL/kg within 3 h (weak recommendation); vasopressin at NE 0.25–0.5 µg/kg/min; hydrocortisone 200 mg/day at NE ≥0.25 µg/kg/min for ≥4 h; peripheral vasopressor start |
 | 97 | physiology icu-shock | Passive leg raise transfers about 300 mL; fluid-response threshold about 10–15% stroke-volume rise; about half of unstable patients respond (Monnet 2015 full text) |
 | 98 | physiology icu-vent | Pressure support cycles at about 25% of peak flow (default varies by ventilator) |
+| 99 | tools lytes-ab | Compensation rules: metabolic alkalosis PaCO₂ +0.7 per HCO₃⁻; respiratory acidosis HCO₃⁻ +1 acute / +3.5–4 chronic per 10 mmHg; respiratory alkalosis −2 acute / −4–5 chronic per 10 mmHg (Berend 2014 full text); osmolal gap threshold about 10 |
+| 100 | tools lytes-na | Correction limits (Verbalis 2013: 4–8 minimum, 10–12 limit, 8 high risk; Spasovski 2014: 10 first 24 h then 8); 3% saline bolus regimens; hypernatremia ≤10 mmol/L/day and 0.5 mmol/L/h; TBW fractions 0.6/0.5/0.5/0.45 |
+| 101 | tools lytes-misc | Corrected calcium 0.8 × (4 − albumin); urine anion gap interpretation limits |

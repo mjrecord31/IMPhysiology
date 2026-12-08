@@ -13,7 +13,7 @@ const PKIND=BODY.dataset.page||'hub';             // physiology | anatomy | hub
 const ROOT=BODY.dataset.root||'';
 const PAGE=SPEC?SPEC+'/'+PKIND:(PKIND==='patient'?'patient':'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
-const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy'};
+const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators'};
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
   if(key==='patient')return M.inline?'patient-diagrams.html':ROOT+'patient-diagrams.html';

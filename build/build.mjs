@@ -38,7 +38,7 @@ wr('assets/manifest.js', 'window.ATLAS_MANIFEST=' + JSON.stringify(manifest) + '
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const grid = '<div class="spec-grid">' + cfg.specs.map(s => {
   const live = s.status === 'live';
-  const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + (p === 'physiology' ? 'Physiology' : 'Surgical anatomy') + '</a>').join('') : '';
+  const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + ({ physiology: 'Physiology', anatomy: 'Surgical anatomy', tools: 'Calculators' }[p] || p) + '</a>').join('') : '';
   return '<div class="spec-card ' + s.id + (live ? '' : ' planned') + '" id="spec-' + s.id + '"><h3><span class="sdot ' + s.id + '" aria-hidden="true"></span>' + esc(s.name) + '</h3>' +
     (live ? '' : '<span class="chip">Planned</span>') + '<p>' + esc(s.blurb) + '</p><div class="links">' + links + '</div></div>';
 }).join('') + '</div>';
