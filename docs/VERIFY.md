@@ -233,3 +233,5 @@ Standard teaching stated without a specific citation:
 | 99 | tools lytes-ab | Compensation rules: metabolic alkalosis PaCO₂ +0.7 per HCO₃⁻; respiratory acidosis HCO₃⁻ +1 acute / +3.5–4 chronic per 10 mmHg; respiratory alkalosis −2 acute / −4–5 chronic per 10 mmHg (Berend 2014 full text); osmolal gap threshold about 10 |
 | 100 | tools lytes-na | Correction limits (Verbalis 2013: 4–8 minimum, 10–12 limit, 8 high risk; Spasovski 2014: 10 first 24 h then 8); 3% saline bolus regimens; hypernatremia ≤10 mmol/L/day and 0.5 mmol/L/h; TBW fractions 0.6/0.5/0.5/0.45 |
 | 101 | tools lytes-misc | Corrected calcium 0.8 × (4 − albumin); urine anion gap interpretation limits |
+| 102 | physiology ecg-paper | QTc limits ≥450 (men) / ≥460 (women), ≤390 short (Rautaharju 2009 full text); QRS-adjusted QT formula (QT − (QRS − 100)) is one of several published adjustments |
+| 103 | physiology ecg-patterns, ecg-leads | STEMI J-point thresholds per Thygesen 2018; Sokolow–Lyon ≥35 mm and Cornell >28/>20 mm (Hancock 2009); V4R ≥1 mm; V7–V9 ≥0.5 mm; Brugada type 1 ≥2 mm coved (Antzelevitch 2016) |

@@ -30,6 +30,8 @@
      "blurb": "Shock as failed oxygen delivery, vasopressor and inotrope choice, ventilator modes and asynchrony waveforms, and the first six hours of sepsis."},
     {"id": "lytes", "name": "Electrolytes & acid–base", "short": "Lytes", "status": "live", "pages": ["tools"],
      "blurb": "Calculators that show their working: stepwise ABG with anion gap, delta-delta, Winters and osmolal gap; sodium correction limits and per-liter infusate change; free-water deficit; corrected calcium; urine anion gap."},
+    {"id": "ecg", "name": "ECG", "short": "ECG", "status": "live", "pages": ["physiology"],
+     "blurb": "The practical 12-lead: paper, rate and intervals with QTc, lead placement and territories, axis, and the main patterns from STEMI and its mimics to potassium, LVH and bundle branch blocks."},
     {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
      "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."},
     {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["anatomy"],
