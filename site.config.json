@@ -26,6 +26,8 @@
      "blurb": "Autoregulation and ICP, CSF and hydrocephalus, localization, neuromuscular junction, herniation. Shunts, EVD, carotid endarterectomy and stenting, craniectomy, DBS and VNS."},
     {"id": "derm", "name": "Dermatology", "short": "Derm", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Skin barrier and blistering, wound healing, burns and skin failure, severe drug eruptions, pressure injury. Biopsy, excision and Mohs, skin grafts, abscess drainage, pressure injury stages and NPWT."},
+    {"id": "icu", "name": "Critical care", "short": "ICU", "status": "live", "pages": ["physiology"],
+     "blurb": "Shock as failed oxygen delivery, vasopressor and inotrope choice, ventilator modes and asynchrony waveforms, and the first six hours of sepsis."},
     {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
      "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."},
     {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["anatomy"],

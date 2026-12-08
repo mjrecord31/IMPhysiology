@@ -1,0 +1,21 @@
+// Critical care references. Every DOI was resolved to its PubMed record (PMID noted) on 2026-12-08.
+import { doi } from '../../build/author/html.mjs';
+import { REF as CARDIO } from '../cardio/refs.mjs';
+import { REF as PULM } from '../pulm/refs.mjs';
+import { REF as ID } from '../id/refs.mjs';
+import { REF as PHARM } from '../pharm/refs.mjs';
+const R = (d, t) => doi(d, t);
+export const REF = {
+  vincent: CARDIO.vincent, monnet: CARDIO.monnet, naidu: CARDIO.naidu,
+  ardsnet: PULM.ardsnet, amato: PULM.amato, singer: ID.singer, evans: PHARM.evans,
+  soap2: R('10.1056/NEJMoa0907118', 'De Backer D, et al. Comparison of dopamine and norepinephrine in the treatment of shock (SOAP II). N Engl J Med 2010;362:779'), // 20200382
+  vasst: R('10.1056/NEJMoa067373', 'Russell JA, et al. Vasopressin versus norepinephrine infusion in patients with septic shock (VASST). N Engl J Med 2008;358:877'), // 18305265
+  athos: R('10.1056/NEJMoa1704154', 'Khanna A, et al. Angiotensin II for the treatment of vasodilatory shock (ATHOS-3). N Engl J Med 2017;377:419'), // 28528561
+  vandiepen: R('10.1161/CIR.0000000000000525', 'van Diepen S, et al. Contemporary management of cardiogenic shock: a scientific statement from the American Heart Association. Circulation 2017;136:e232'), // 28923988
+  thille: R('10.1007/s00134-006-0301-8', 'Thille AW, et al. Patient–ventilator asynchrony during assisted mechanical ventilation. Intensive Care Med 2006;32:1515'), // 16896854
+  andromeda: R('10.1001/jama.2019.0071', 'Hernández G, et al. Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels on 28-day mortality among patients with septic shock: the ANDROMEDA-SHOCK randomized clinical trial. JAMA 2019;321:654') // 30772908
+};
+export const TEXTS = {
+  marino: 'Marino PL. <i>Marino’s The ICU Book</i>.',
+  tobin: 'Tobin MJ (ed). <i>Principles and Practice of Mechanical Ventilation</i>.'
+};

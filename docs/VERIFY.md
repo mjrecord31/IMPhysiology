@@ -226,3 +226,7 @@ Standard teaching stated without a specific citation:
 | 92 | anatomy pharm diabetes | Insulin onset/peak/duration ranges in the insulin profile table (labeling values) |
 | 93 | anatomy pharm anticoag | DOAC renal-clearance percentages (dabigatran ~80%, rivaroxaban ~33%, apixaban ~27%, edoxaban ~50%) and renal dose-reduction cut-offs per labeling |
 | 94 | anatomy pharm pressors | Vasopressin add-on and hydrocortisone at norepinephrine ≥0.25 µg/kg/min for ≥4 h (SSC 2021 full-text wording) |
+| 95 | physiology icu-pressors | Typical adult starting doses for norepinephrine, vasopressin, epinephrine, phenylephrine, dobutamine and milrinone (labeling / ICU references) |
+| 96 | physiology icu-sepsis (pf-sepbundle) | SSC 2021 wording: antibiotics ≤1 h for possible shock or high likelihood of sepsis, ≤3 h for possible sepsis without shock; 30 mL/kg within 3 h (weak recommendation); vasopressin at NE 0.25–0.5 µg/kg/min; hydrocortisone 200 mg/day at NE ≥0.25 µg/kg/min for ≥4 h; peripheral vasopressor start |
+| 97 | physiology icu-shock | Passive leg raise transfers about 300 mL; fluid-response threshold about 10–15% stroke-volume rise; about half of unstable patients respond (Monnet 2015 full text) |
+| 98 | physiology icu-vent | Pressure support cycles at about 25% of peak flow (default varies by ventilator) |
