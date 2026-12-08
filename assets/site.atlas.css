@@ -17,7 +17,8 @@ body[data-spec="rheum"]{--acc:#8a4b32;--acc2:#5a2f1f;--acc3:#7a6234}
 body[data-spec="neuro"]{--acc:#3f4a7a;--acc2:#28304f;--acc3:#4a6680}
 body[data-spec="derm"]{--acc:#8e3d5c;--acc2:#5c2539;--acc3:#7a5a3e}
 body[data-spec="devices"]{--acc:#4a5158;--acc2:#2c3136;--acc3:#4d6660}
-body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"]{
+body[data-spec="pharm"]{--acc:#2b6a6a;--acc2:#1b4343;--acc3:#5a6a2e}
+body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"]{
   --blue:var(--acc);--blue2:var(--acc2);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc2) 70%,var(--acc));--sub:color-mix(in srgb,var(--acc) 60%,#6b6b6b);
   --th:color-mix(in srgb,var(--acc) 7%,#fff);--thfg:var(--acc2);
@@ -41,7 +42,8 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
 :root:not([data-theme="light"]) body[data-spec="rheum"]{--acc:#e0a58b;--acc3:#d3bf8a}
 :root:not([data-theme="light"]) body[data-spec="neuro"]{--acc:#a6b0e0;--acc3:#9cbcd6}
 :root:not([data-theme="light"]) body[data-spec="derm"]{--acc:#e2a3bb;--acc3:#d6b48f}
-:root:not([data-theme="light"]) body[data-spec="devices"]{--acc:#b4bcc4;--acc3:#a3c4bb}}
+:root:not([data-theme="light"]) body[data-spec="devices"]{--acc:#b4bcc4;--acc3:#a3c4bb}
+:root:not([data-theme="light"]) body[data-spec="pharm"]{--acc:#8cc9c6;--acc3:#c3cf8a}}
 :root[data-theme="dark"] body[data-spec="cardio"]{--acc:#d79aa5;--acc3:#d9ad7e}
 :root[data-theme="dark"] body[data-spec="renal"]{--acc:#8ec4cc;--acc3:#8fc7ae}
 :root[data-theme="dark"] body[data-spec="endo"]{--acc:#d8b878;--acc3:#c9c77f}
@@ -51,8 +53,9 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
 :root[data-theme="dark"] body[data-spec="neuro"]{--acc:#a6b0e0;--acc3:#9cbcd6}
 :root[data-theme="dark"] body[data-spec="derm"]{--acc:#e2a3bb;--acc3:#d6b48f}
 :root[data-theme="dark"] body[data-spec="devices"]{--acc:#b4bcc4;--acc3:#a3c4bb}
+:root[data-theme="dark"] body[data-spec="pharm"]{--acc:#8cc9c6;--acc3:#c3cf8a}
 /* dark derivation (written twice: auto-dark and forced-dark, as in the reference) */
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"]){
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"]){
   --blue:var(--acc);--blue2:color-mix(in srgb,var(--acc) 35%,#fff);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc) 70%,#fff);--sub:color-mix(in srgb,var(--acc) 60%,#a0a0a0);
   --th:color-mix(in srgb,var(--acc) 12%,#1a1d20);--thfg:color-mix(in srgb,var(--acc) 50%,#fff);
@@ -65,7 +68,7 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
   --line:color-mix(in srgb,var(--acc) 15%,#2a2e31);--formula:color-mix(in srgb,var(--acc) 8%,#1a1d20);
   --inputline:color-mix(in srgb,var(--acc) 30%,#2a2e31);--arrow:color-mix(in srgb,var(--acc) 45%,#707070);
   --ok:color-mix(in srgb,var(--acc3) 10%,#1a1d20);--okline:color-mix(in srgb,var(--acc3) 40%,#1a1d20);--shadow:0 8px 28px rgba(0,0,0,.35)}}
-:root[data-theme="dark"] :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"]){
+:root[data-theme="dark"] :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"]){
   --blue:var(--acc);--blue2:color-mix(in srgb,var(--acc) 35%,#fff);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc) 70%,#fff);--sub:color-mix(in srgb,var(--acc) 60%,#a0a0a0);
   --th:color-mix(in srgb,var(--acc) 12%,#1a1d20);--thfg:color-mix(in srgb,var(--acc) 50%,#fff);
@@ -87,7 +90,7 @@ body[data-spec="pulm"]{--blue:#0b4f8a; --blue2:#123a63; --teal:#0f766e; --h3:#23
 .sdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;flex:none}
 .sdot.gi{background:#a9c7a4}.sdot.cardio{background:#d29aa4}.sdot.pulm{background:#8fb6d6}.sdot.renal{background:#8ec0c7}
 .sdot.endo{background:#d6b572}.sdot.heme{background:#b59bc8}.sdot.id{background:#bcc282}.sdot.rheum{background:#d9a087}
-.sdot.neuro{background:#a3acd9}.sdot.derm{background:#d99ab2}.sdot.devices{background:#aeb6be}
+.sdot.neuro{background:#a3acd9}.sdot.derm{background:#d99ab2}.sdot.devices{background:#aeb6be}.sdot.pharm{background:#8ec9c4}
 
 /* ---- shell additions -------------------------------------------------- */
 .brand a{color:inherit;text-decoration:none}
@@ -153,7 +156,7 @@ aside .status{font-size:12px;opacity:.78;padding:0 10px}
 .spec-card.planned{opacity:.72}
 .spec-card .chip{align-self:flex-start}
 .spec-card.gi{--sc:#4a6b5d}.spec-card.cardio{--sc:#7a3b47}.spec-card.pulm{--sc:#0b4f8a}.spec-card.renal{--sc:#2f6670}.spec-card.endo{--sc:#7a5a22}
-.spec-card.heme{--sc:#5e3f6e}.spec-card.id{--sc:#5a6328}.spec-card.rheum{--sc:#8a4b32}.spec-card.neuro{--sc:#3f4a7a}.spec-card.derm{--sc:#8e3d5c}.spec-card.devices{--sc:#4a5158}
+.spec-card.heme{--sc:#5e3f6e}.spec-card.id{--sc:#5a6328}.spec-card.rheum{--sc:#8a4b32}.spec-card.neuro{--sc:#3f4a7a}.spec-card.derm{--sc:#8e3d5c}.spec-card.devices{--sc:#4a5158}.spec-card.pharm{--sc:#2b6a6a}
 
 @media print{aside,.gs-wrap,.pfig-ctrl,.povl{display:none!important}.shell{display:block}}
 /* ---- Identify on X-ray (devices page): radiograph panels stay dark in both themes ---- */

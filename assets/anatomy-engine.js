@@ -129,9 +129,10 @@
     if(e.t==='p')el('circle',{cx:e.x,cy:e.y,r:9,fill:C.phys,style:'stroke:var(--paper)','stroke-width':1.5},m);
     else el('rect',{x:e.x-9,y:e.y-9,width:18,height:18,rx:3,fill:C.comp,style:'stroke:var(--paper)','stroke-width':1.5},m);
     const t=el('text',{x:e.x,y:e.y+3.6,'text-anchor':'middle',class:'anat-mtext'},m);t.textContent=n;
-    const kind=e.t==='p'?'Physiology change':'Complication';
+    const kind=(EL[e.t]&&EL[e.t].tip)||(e.t==='p'?'Physiology change':'Complication');
     m.setAttribute('tabindex','0');m.setAttribute('role','img');m.setAttribute('aria-label',kind+' '+n+': '+e.title+'. '+e.text);
-    m.__tip={t:e.t,kind:kind+' '+n,title:e.title,text:e.text};
+    if(e.rows)m.setAttribute('aria-label',kind+' '+n+': '+e.title+'. '+e.text+' '+e.rows.map(r=>r[0]+': '+r[1]+'.').join(' '));
+    m.__tip={t:e.t,kind:kind+' '+n,title:e.title,text:e.text,rows:e.rows||null};
     m.addEventListener('mouseenter',()=>showTip(m));m.addEventListener('mouseleave',hideTip);
     m.addEventListener('focus',()=>showTip(m));m.addEventListener('blur',hideTip);
     m.addEventListener('click',ev=>{ev.stopPropagation();tipFor===m?hideTip():showTip(m);});
@@ -148,7 +149,9 @@
     const k=document.createElement('span');k.className='anat-tip-k';k.textContent=d.kind;
     const b=document.createElement('b');b.textContent=d.title;
     const p=document.createElement('span');p.textContent=d.text;
-    TIP.append(k,b,p);TIP.classList.add('on');place();}
+    TIP.append(k,b,p);
+    if(d.rows){const dl=document.createElement('dl');d.rows.forEach(([a,v])=>{const dt=document.createElement('dt');dt.textContent=a;const dd=document.createElement('dd');dd.textContent=v;dl.append(dt,dd);});TIP.appendChild(dl);TIP.classList.add('wide');}else TIP.classList.remove('wide');
+    TIP.classList.add('on');place();}
   function place(){if(!tipFor||!TIP)return;const r=tipFor.getBoundingClientRect();const tw=TIP.offsetWidth,th=TIP.offsetHeight;
     const x=Math.min(Math.max(8,r.left+r.width/2-tw/2),innerWidth-tw-8);let y=r.top-th-10;if(y<8)y=r.bottom+10;
     TIP.style.left=x+'px';TIP.style.top=y+'px';}
@@ -195,16 +198,19 @@
       if(!items.length){const pEl=document.createElement('p');pEl.className='note';pEl.textContent=EL[t].none;box.appendChild(pEl);}
       else{const ol=document.createElement('ol');items.forEach((e,i)=>{const li=document.createElement('li');
         const bd=document.createElement('span');bd.className='anat-badge anat-badge-'+t;bd.textContent=i+1;bd.setAttribute('aria-hidden','true');
-        const b=document.createElement('b');b.textContent=e.title+'. ';li.appendChild(bd);li.appendChild(b);li.appendChild(document.createTextNode(e.text));ol.appendChild(li);});box.appendChild(ol);}
+        const b=document.createElement('b');b.textContent=e.title+'. ';li.appendChild(bd);li.appendChild(b);li.appendChild(document.createTextNode(e.text));
+        if(e.rows){const rr=document.createElement('span');rr.className='anat-eff-rows';e.rows.forEach(([a,x])=>{const q=document.createElement('span');const k=document.createElement('i');k.textContent=a+': ';q.append(k,document.createTextNode(x));rr.appendChild(q);});li.appendChild(rr);}
+        ol.appendChild(li);});box.appendChild(ol);}
       c.effEl.appendChild(box);});
     c.effEl.hidden=false;
   }
   function drawImplications(c,v){ // atlas addition
     const im=v.implications;c.implEl.innerHTML='';
     if(!im){c.implEl.hidden=true;return;}
-    const rows=[['Access',im.access],['Imaging',im.imaging],['Complications',(im.complications||[]).map(x=>esc(x.text)+(x.timing?'<span class="tm">'+esc(x.timing)+'</span>':''))],['Red flags',im.redFlags],['Tell the consultant',im.tellConsultant]];
-    let h='<h4>Implications for the internist</h4><dl>';
-    rows.forEach(([k,arr],i)=>{if(!arr||!arr.length)return;h+='<dt>'+k+'</dt><dd'+(k==='Red flags'?' class="rf"':'')+'><ul>'+arr.map(x=>'<li>'+(i===2?x:esc(x))+'</li>').join('')+'</ul></dd>';});
+    const IL=Object.assign({heading:'Implications for the internist',access:'Access',imaging:'Imaging',complications:'Complications',redFlags:'Red flags',tell:'Tell the consultant'},DATA.implLabels||{});
+    const rows=[[IL.access,im.access],[IL.imaging,im.imaging],[IL.complications,(im.complications||[]).map(x=>esc(x.text)+(x.timing?'<span class="tm">'+esc(x.timing)+'</span>':''))],[IL.redFlags,im.redFlags,'rf'],[IL.tell,im.tellConsultant]];
+    let h='<h4>'+esc(IL.heading)+'</h4><dl>';
+    rows.forEach(([k,arr,cls],i)=>{if(!arr||!arr.length)return;h+='<dt>'+esc(k)+'</dt><dd'+(cls?' class="'+cls+'"':'')+'><ul>'+arr.map(x=>'<li>'+(i===2?x:esc(x))+'</li>').join('')+'</ul></dd>';});
     c.implEl.innerHTML=h+'</dl>';c.implEl.hidden=false;
   }
   function drawLinks(c,v){
@@ -233,7 +239,7 @@
   }
   // ---------- state ----------
   const STORE='atlas-anat-'+SPECID;
-  const state={mode:'single',p:false,c:false,refChoice:''};
+  const state={mode:'single',p:!!DATA.effectsOn,c:!!DATA.effectsOn,refChoice:''};
   try{Object.assign(state,JSON.parse(localStorage.getItem(STORE)||'{}'));}catch(e){}
   function save(){try{localStorage.setItem(STORE,JSON.stringify({mode:state.mode,p:state.p,c:state.c}))}catch(e){}}
   let current=DATA.views[0].id,currentCat=null,showAll=false;

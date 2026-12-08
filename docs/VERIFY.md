@@ -220,3 +220,9 @@ Standard teaching stated without a specific citation:
 | 86 | physiology derm-drug (pf-drug) | Latency ranges: AGEP within about 1–2 days, morbilliform 1–2 weeks, SJS/TEN about 4–28 days, DRESS 2–8 weeks; SCORTEN thresholds checked against the abstract |
 | 87 | physiology derm-pressure (pf-press) | Pressure–time curve is schematic (Reswick–Rogers style), not a validated threshold |
 | 88 | anatomy excision, stsg, ftsg, punch | Excisional biopsy margins of 1–3 mm for suspected melanoma; SLNB wording per ASCO/SSO 2018; donor-site healing about 2 weeks; bolster about 1 week; suture removal timing |
+| 89 | anatomy pharm steroids | PJP prophylaxis threshold (prednisone ≥20 mg/day for ≥4 weeks with another immunosuppressant); HPA-axis suppression after about ≥20 mg/day for ≥3 weeks; bone protection at ≥2.5 mg/day for ≥3 months (ACR GIOP 2022 full text) |
+| 90 | anatomy pharm analgesia | Acetaminophen maximum daily dose (4 g; about 2–3 g in liver disease, heavy alcohol use or low weight) per current labeling |
+| 91 | anatomy pharm diuretics | Loop equivalence (furosemide 40 mg PO ≈ 20 mg IV ≈ torsemide 20 mg ≈ bumetanide 1 mg) and oral furosemide bioavailability about 50% (variable 10–100%); spot urine Na <50–70 mEq/L at 2 h as poor response (HFA 2019 position statement wording) |
+| 92 | anatomy pharm diabetes | Insulin onset/peak/duration ranges in the insulin profile table (labeling values) |
+| 93 | anatomy pharm anticoag | DOAC renal-clearance percentages (dabigatran ~80%, rivaroxaban ~33%, apixaban ~27%, edoxaban ~50%) and renal dose-reduction cut-offs per labeling |
+| 94 | anatomy pharm pressors | Vasopressin add-on and hydrocortisone at norepinephrine ≥0.25 µg/kg/min for ≥4 h (SSC 2021 full-text wording) |

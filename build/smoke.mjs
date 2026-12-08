@@ -5,7 +5,7 @@ import path from 'node:path';
 import { ROOT, pages, liveSpecs } from './lib.mjs';
 
 const SHOTS = path.join(ROOT, 'qa/screenshots');
-const SAMPLE = { gi: 'secretin', cardio: 'wedge', pulm: 'auto-PEEP', renal: 'anion gap', endo: 'cortisol', devices: 'PICC', heme: 'hepcidin', id: 'sepsis', rheum: 'urate', neuro: 'Monro', derm: 'filaggrin' };            // one search term per specialty (add as specialties go live)
+const SAMPLE = { gi: 'secretin', cardio: 'wedge', pulm: 'auto-PEEP', renal: 'anion gap', endo: 'cortisol', devices: 'PICC', heme: 'hepcidin', id: 'sepsis', rheum: 'urate', neuro: 'Monro', derm: 'filaggrin', pharm: 'warfarin' };            // one search term per specialty (add as specialties go live)
 const WIDTHS = [390, 1440], THEMES = ['light', 'dark'];
 
 export async function run({ browser, url, quick = false }) {
@@ -158,7 +158,7 @@ export async function run({ browser, url, quick = false }) {
         for (const m of ['side', 'overlay', 'diff', 'single']) { document.querySelector('.anat-mode[data-mode="' + m + '"]').click();
           if (document.querySelector('.anat-mode[data-mode="' + m + '"]').getAttribute('aria-pressed') !== 'true') out.push('mode ' + m + ' not pressed'); }
         document.getElementById('anat-' + A.data.views.find(v => v.category !== 'reference').id).click();
-        ['anat-tog-p', 'anat-tog-c'].forEach(id => document.getElementById(id).click());
+        ['anat-tog-p', 'anat-tog-c'].forEach(id => { const b = document.getElementById(id); if (b.getAttribute('aria-checked') !== 'true') b.click(); });
         if (!document.querySelectorAll('#anat-marks .anat-mark').length) out.push('effect markers not drawn with switches on');
         ['anat-tog-p', 'anat-tog-c'].forEach(id => document.getElementById(id).click());
         return { out, n: A.data.views.length };

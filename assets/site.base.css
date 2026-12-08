@@ -252,6 +252,13 @@ button.btn{cursor:pointer;font:inherit;font-size:13px;font-weight:650}
 .anat-tip b{display:block;margin:3px 0 2px;font-size:14px}
 .anat-tip-k{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--k-comp);border-radius:999px;padding:1px 8px}
 .anat-tip-p .anat-tip-k{background:var(--k-phys)}
+.anat-tip.wide{max-width:min(380px,92vw)}
+.anat-tip dl{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;margin:7px 0 0;padding-top:6px;border-top:1px solid var(--line)}
+.anat-tip dt{font-weight:800;font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);padding-top:1px}
+.anat-tip dd{margin:0}
+.anat-eff-rows{display:block;margin:3px 0 2px;font-size:.93em}
+.anat-eff-rows>span{display:block}
+.anat-eff-rows i{font-style:normal;font-weight:700}
 @media(prefers-reduced-motion:reduce){.anat-tip{transition:none}}
 .anat-svg.diff .anat-layer.same{opacity:.16}
 .anat-svg.diff .anat-label.same{opacity:.45}
