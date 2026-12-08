@@ -240,3 +240,8 @@ Standard teaching stated without a specific citation:
 | 106 | physiology onc-irae | ASCO 2021 grade-based steroid doses (grade 2: 0.5–1 mg/kg/day; grade 3: 1–2 mg/kg/day), taper ≥4–6 weeks, colitis grade 3 = ≥7 stools over baseline; infliximab avoided in hepatitis |
 | 107 | physiology onc-hcm | Stewart 2005 proportions (PTHrP ~80%, osteolytic ~20%); calcitonin tachyphylaxis ~48 h; zoledronic acid nadir 2–4 days |
 | 108 | physiology onc-fn | G-CSF primary prophylaxis at ~20% FN risk; stop vancomycin at 48 h if cultures negative; empiric antifungal at 4–7 days; vancomycin indications list (Freifeld 2011) |
+| 109 | physiology tox-apap | US treatment line 150 µg/mL at 4 h with 4-h half-life and 25% margin below the original Rumack–Matthew line; Dart 2023 high-risk line drawn at 300 µg/mL at 4 h; NAC most effective within 8 h; µmol/L conversion 6.62 |
+| 110 | physiology all-ana | IM epinephrine 0.01 mg/kg of 1 mg/mL, max 0.5 mg adult, repeat every 5–15 min; tryptase peak ~1–2 h |
+| 111 | physiology all-drug | Latency windows (SJS/TEN 4–28 days, DRESS 2–8 weeks, serum sickness 1–3 weeks); cephalosporin cross-reactivity depends on side-chain similarity; PEN-FAST moderate/high split at 3/4+ |
+| 112 | physiology all-angio | ACE-inhibitor angioedema can start years into therapy; acquired C1-INH deficiency with low C1q; HAE attack duration 2–5 days; icatibant evidence in ACE-inhibitor angioedema mixed |
+| 113 | physiology geri-* | Orthostatic hypotension definition (≥20/≥10 within 3 min); Fried weight-loss threshold 10 lb; specific Beers 2023 drug examples (nitrofurantoin, glyburide, PPIs); hip fracture one-year mortality statement |

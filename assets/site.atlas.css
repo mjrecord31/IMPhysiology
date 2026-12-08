@@ -21,8 +21,11 @@ body[data-spec="icu"]{--acc:#1f5a8a;--acc2:#143a5a;--acc3:#8a5a1f}
 body[data-spec="lytes"]{--acc:#6a4a8a;--acc2:#45305a;--acc3:#2f6a5a}
 body[data-spec="ecg"]{--acc:#2e6b3a;--acc2:#1d4526;--acc3:#7a4a8a}
 body[data-spec="onc"]{--acc:#8a3a2c;--acc2:#5a2419;--acc3:#2f5a6a}
+body[data-spec="tox"]{--acc:#6d2e46;--acc2:#45182b;--acc3:#2f5a6a}
+body[data-spec="allergy"]{--acc:#7a4a1a;--acc2:#4e2f10;--acc3:#2f4a7a}
+body[data-spec="geri"]{--acc:#5a4a5a;--acc2:#3a2e3a;--acc3:#2f6a5a}
 body[data-spec="pharm"]{--acc:#2b6a6a;--acc2:#1b4343;--acc3:#5a6a2e}
-body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"]{
+body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"],body[data-spec="tox"],body[data-spec="allergy"],body[data-spec="geri"]{
   --blue:var(--acc);--blue2:var(--acc2);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc2) 70%,var(--acc));--sub:color-mix(in srgb,var(--acc) 60%,#6b6b6b);
   --th:color-mix(in srgb,var(--acc) 7%,#fff);--thfg:var(--acc2);
@@ -51,7 +54,10 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
 :root:not([data-theme="light"]) body[data-spec="icu"]{--acc:#8fbfe6;--acc3:#e0b878}
 :root:not([data-theme="light"]) body[data-spec="lytes"]{--acc:#c3a8e0;--acc3:#8fd0bf}
 :root:not([data-theme="light"]) body[data-spec="ecg"]{--acc:#92d1a0;--acc3:#c9a8e0}
-:root:not([data-theme="light"]) body[data-spec="onc"]{--acc:#e6a594;--acc3:#9fd0e0}}
+:root:not([data-theme="light"]) body[data-spec="onc"]{--acc:#e6a594;--acc3:#9fd0e0}
+:root:not([data-theme="light"]) body[data-spec="tox"]{--acc:#e6a8bf;--acc3:#9fd0e0}
+:root:not([data-theme="light"]) body[data-spec="allergy"]{--acc:#e6b98a;--acc3:#a8b8e6}
+:root:not([data-theme="light"]) body[data-spec="geri"]{--acc:#d0b8d0;--acc3:#9fd6c4}}
 :root[data-theme="dark"] body[data-spec="cardio"]{--acc:#d79aa5;--acc3:#d9ad7e}
 :root[data-theme="dark"] body[data-spec="renal"]{--acc:#8ec4cc;--acc3:#8fc7ae}
 :root[data-theme="dark"] body[data-spec="endo"]{--acc:#d8b878;--acc3:#c9c77f}
@@ -65,9 +71,12 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
 :root[data-theme="dark"] body[data-spec="lytes"]{--acc:#c3a8e0;--acc3:#8fd0bf}
 :root[data-theme="dark"] body[data-spec="ecg"]{--acc:#92d1a0;--acc3:#c9a8e0}
 :root[data-theme="dark"] body[data-spec="onc"]{--acc:#e6a594;--acc3:#9fd0e0}
+:root[data-theme="dark"] body[data-spec="tox"]{--acc:#e6a8bf;--acc3:#9fd0e0}
+:root[data-theme="dark"] body[data-spec="allergy"]{--acc:#e6b98a;--acc3:#a8b8e6}
+:root[data-theme="dark"] body[data-spec="geri"]{--acc:#d0b8d0;--acc3:#9fd6c4}
 :root[data-theme="dark"] body[data-spec="pharm"]{--acc:#8cc9c6;--acc3:#c3cf8a}
 /* dark derivation (written twice: auto-dark and forced-dark, as in the reference) */
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"]){
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"],body[data-spec="tox"],body[data-spec="allergy"],body[data-spec="geri"]){
   --blue:var(--acc);--blue2:color-mix(in srgb,var(--acc) 35%,#fff);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc) 70%,#fff);--sub:color-mix(in srgb,var(--acc) 60%,#a0a0a0);
   --th:color-mix(in srgb,var(--acc) 12%,#1a1d20);--thfg:color-mix(in srgb,var(--acc) 50%,#fff);
@@ -80,7 +89,7 @@ body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[dat
   --line:color-mix(in srgb,var(--acc) 15%,#2a2e31);--formula:color-mix(in srgb,var(--acc) 8%,#1a1d20);
   --inputline:color-mix(in srgb,var(--acc) 30%,#2a2e31);--arrow:color-mix(in srgb,var(--acc) 45%,#707070);
   --ok:color-mix(in srgb,var(--acc3) 10%,#1a1d20);--okline:color-mix(in srgb,var(--acc3) 40%,#1a1d20);--shadow:0 8px 28px rgba(0,0,0,.35)}}
-:root[data-theme="dark"] :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"]){
+:root[data-theme="dark"] :is(body[data-spec="cardio"],body[data-spec="renal"],body[data-spec="endo"],body[data-spec="heme"],body[data-spec="id"],body[data-spec="rheum"],body[data-spec="neuro"],body[data-spec="derm"],body[data-spec="devices"],body[data-spec="pharm"],body[data-spec="icu"],body[data-spec="lytes"],body[data-spec="ecg"],body[data-spec="onc"],body[data-spec="tox"],body[data-spec="allergy"],body[data-spec="geri"]){
   --blue:var(--acc);--blue2:color-mix(in srgb,var(--acc) 35%,#fff);--teal:var(--acc3);
   --h3:color-mix(in srgb,var(--acc) 70%,#fff);--sub:color-mix(in srgb,var(--acc) 60%,#a0a0a0);
   --th:color-mix(in srgb,var(--acc) 12%,#1a1d20);--thfg:color-mix(in srgb,var(--acc) 50%,#fff);
@@ -102,7 +111,7 @@ body[data-spec="pulm"]{--blue:#0b4f8a; --blue2:#123a63; --teal:#0f766e; --h3:#23
 .sdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;flex:none}
 .sdot.gi{background:#a9c7a4}.sdot.cardio{background:#d29aa4}.sdot.pulm{background:#8fb6d6}.sdot.renal{background:#8ec0c7}
 .sdot.endo{background:#d6b572}.sdot.heme{background:#b59bc8}.sdot.id{background:#bcc282}.sdot.rheum{background:#d9a087}
-.sdot.neuro{background:#a3acd9}.sdot.derm{background:#d99ab2}.sdot.devices{background:#aeb6be}.sdot.onc{background:#b4553f}.sdot.ecg{background:#92d1a0}.sdot.lytes{background:#c3a8e0}.sdot.icu{background:#8fbfe6}.sdot.pharm{background:#8ec9c4}
+.sdot.neuro{background:#a3acd9}.sdot.derm{background:#d99ab2}.sdot.devices{background:#aeb6be}.sdot.geri{background:#b09ab0}.sdot.allergy{background:#d09a5a}.sdot.tox{background:#c77a98}.sdot.onc{background:#b4553f}.sdot.ecg{background:#92d1a0}.sdot.lytes{background:#c3a8e0}.sdot.icu{background:#8fbfe6}.sdot.pharm{background:#8ec9c4}
 
 /* ---- shell additions -------------------------------------------------- */
 .brand a{color:inherit;text-decoration:none}
@@ -168,7 +177,7 @@ aside .status{font-size:12px;opacity:.78;padding:0 10px}
 .spec-card.planned{opacity:.72}
 .spec-card .chip{align-self:flex-start}
 .spec-card.gi{--sc:#4a6b5d}.spec-card.cardio{--sc:#7a3b47}.spec-card.pulm{--sc:#0b4f8a}.spec-card.renal{--sc:#2f6670}.spec-card.endo{--sc:#7a5a22}
-.spec-card.heme{--sc:#5e3f6e}.spec-card.id{--sc:#5a6328}.spec-card.rheum{--sc:#8a4b32}.spec-card.neuro{--sc:#3f4a7a}.spec-card.derm{--sc:#8e3d5c}.spec-card.devices{--sc:#4a5158}.spec-card.onc{--sc:#8a3a2c}.spec-card.ecg{--sc:#2e6b3a}.spec-card.lytes{--sc:#6a4a8a}.spec-card.icu{--sc:#1f5a8a}.spec-card.pharm{--sc:#2b6a6a}
+.spec-card.heme{--sc:#5e3f6e}.spec-card.id{--sc:#5a6328}.spec-card.rheum{--sc:#8a4b32}.spec-card.neuro{--sc:#3f4a7a}.spec-card.derm{--sc:#8e3d5c}.spec-card.devices{--sc:#4a5158}.spec-card.geri{--sc:#5a4a5a}.spec-card.allergy{--sc:#7a4a1a}.spec-card.tox{--sc:#6d2e46}.spec-card.onc{--sc:#8a3a2c}.spec-card.ecg{--sc:#2e6b3a}.spec-card.lytes{--sc:#6a4a8a}.spec-card.icu{--sc:#1f5a8a}.spec-card.pharm{--sc:#2b6a6a}
 
 @media print{aside,.gs-wrap,.pfig-ctrl,.povl{display:none!important}.shell{display:block}}
 /* ---- Identify on X-ray (devices page): radiograph panels stay dark in both themes ---- */
