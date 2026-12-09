@@ -1,6 +1,6 @@
 // Cardiovascular, pulmonary and renal patient diagrams.
-import { fromAtlas, flow, table, P, A, C, E, R, Ln, T, Tm, tube, arrow, carrow, blank, rules, box, smooth, INK, MID, LIGHT, esc } from './lib.mjs';
-import { outline, ARTERIES, VEINS, lines, ORG } from './body.mjs';
+import { fromAtlas, flow, table, P, A, C, E, R, Ln, T, Tm, tube, tubes, arrow, carrow, blank, rules, box, smooth, INK, MID, LIGHT, esc } from './lib.mjs';
+import { outline, ORG } from './body.mjs';
 
 const panelTitle = (x, y, s) => T(x, y, esc(s), { size: 15, weight: 700 });
 
@@ -18,25 +18,49 @@ export const conduction = () => fromAtlas('cardio', 'normal', {
   add: [['Sinus (SA) node', 240, 112], ['AV node', 326, 242], ['His bundle', 338, 280], ['Right bundle branch', 336, 360], ['Left bundle branch', 372, 380]]
 });
 export const aorta = () => fromAtlas('cardio', 'normal-arch');
-export const arteries = () => ({ w: 680, h: 880, body: outline() + lines(ARTERIES, 2.6), labels: [
-  ['Carotid artery', 330, 160], ['Aortic arch', 330, 232], ['Brachial artery', 232, 300], ['Radial artery', 210, 420], ['Aorta', 340, 360, 'R'], ['Renal artery', 374, 384],
-  ['Iliac artery', 322, 462], ['Femoral artery', 300, 560], ['Popliteal artery', 298, 640, 'L'], ['Tibial arteries', 286, 760], ['Dorsalis pedis / foot pulses', 398, 790]] });
-export const veins = () => ({ w: 680, h: 880, body: outline() + lines(VEINS, 2.6, { dash: null }), labels: [
-  ['Jugular vein', 320, 160], ['Superior vena cava', 334, 260, 'L'], ['Arm veins', 238, 300], ['Inferior vena cava', 334, 380, 'R'], ['Iliac vein', 316, 464],
-  ['Femoral vein', 294, 560], ['Great saphenous (superficial)', 280, 520, 'L'], ['Popliteal vein', 292, 640, 'R'], ['Calf veins', 286, 740]] });
+// arteries and veins as hollow, tapering tubes (aorta widest, foot and wrist vessels narrowest) so narrowing, clots or aneurysms can be drawn inside
+const side = (segs, f) => segs.map(([d, w]) => [d.replace(/(-?\d+\.?\d*) (-?\d+\.?\d*)/g, (m, x, y) => `${f(+x)} ${y}`), w]);
+const both = segs => [...segs, ...side(segs, x => 680 - x)];
+const ART = [
+  ['M334 266 L334 242 C334 218 362 218 362 242 L350 446', 16],                       // ascending aorta, arch, descending aorta
+  ['M338 226 L328 212', 10], ['M328 214 L326 160 L324 116', 8], ['M352 226 L354 160 L356 116', 8],     // brachiocephalic, carotids
+  ['M360 232 C380 214 410 210 428 224 L448 300 L458 346', 7], ['M458 346 L472 420 L484 462', 5], ['M458 346 L458 420 L466 462', 5],   // left subclavian → brachial → radial / ulnar
+  ['M328 214 C300 206 270 210 252 224 L232 300 L222 346', 7], ['M222 346 L208 420 L196 462', 5], ['M222 346 L222 420 L214 462', 5],  // right
+  ['M348 340 L328 352', 6], ['M348 382 L304 386', 6], ['M348 382 L378 386', 6],                        // gut artery, renal arteries
+  ...both([['M348 444 L306 482', 11], ['M306 482 L300 560 L298 640', 9], ['M298 640 L292 700 L282 792', 5], ['M298 640 L304 700 L304 792', 5]]).map(([d, w]) => [d.replace(/^M332 444/, 'M348 444'), w])
+];
+const VEN = [
+  ['M332 232 L332 300', 14], ['M332 300 L332 446', 16],                                              // superior and inferior vena cava
+  ['M330 232 L320 150 L318 112', 8], ['M336 232 L350 150 L354 112', 8],                                // jugular veins
+  ['M332 232 C304 218 274 212 256 222 L238 300 L228 346 L214 420 L202 462', 7], ['M334 232 C366 218 404 212 424 222 L442 300 L452 346 L466 420 L478 462', 7],
+  ['M228 346 C236 320 244 300 252 270', 5],
+  ...both([['M332 444 L298 484', 12], ['M298 484 L294 560 L292 640', 10], ['M292 640 L286 700 L276 792', 6], ['M292 640 L298 700 L300 792', 6], ['M300 500 C306 560 312 640 314 720 L312 790', 5]]).map(([d, w]) => [d.replace(/^M348 444/, 'M332 444'), w])
+];
+export const arteries = () => ({ w: 680, h: 880, body: outline() + tubes(ART, { wall: 1.5 }), labels: [
+  ['Carotid artery', 326, 160], ['Aortic arch', 346, 226], ['Brachial artery', 232, 300], ['Radial artery', 208, 420], ['Aorta', 348, 330, 'R'], ['Renal artery', 374, 386],
+  ['Iliac artery', 320, 470], ['Femoral artery', 300, 560], ['Popliteal artery', 298, 640, 'L'], ['Tibial arteries', 286, 760], ['Foot pulses (dorsalis pedis)', 396, 780]] });
+export const veins = () => ({ w: 680, h: 880, body: outline() + tubes(VEN, { wall: 1.5 }), labels: [
+  ['Jugular vein', 320, 160], ['Superior vena cava', 332, 262, 'L'], ['Arm veins', 238, 300], ['Inferior vena cava', 332, 380, 'R'], ['Iliac vein', 312, 470],
+  ['Femoral vein (deep)', 294, 560], ['Great saphenous (superficial)', 380, 600, 'R'], ['Popliteal vein', 292, 640, 'L'], ['Calf veins', 286, 740]] });
 export function dvt() {
+  const Y = 180;
   const legR = 'M232 40 C226 140 232 240 246 330 C252 380 248 420 254 470 C258 520 262 560 266 590 C254 610 240 628 248 646 L318 650 C322 630 312 610 310 590 C312 520 318 440 316 380 C318 300 320 200 324 40';
   const legL = 'M448 40 C454 140 448 240 434 330 C428 380 432 420 426 470 C422 520 418 560 414 590 C426 610 440 628 432 646 L362 650 C358 630 368 610 370 590 C368 520 362 440 364 380 C362 300 360 200 356 40';
-  let s = A(legR, { sw: 2.2, fill: 'none' }) + A(legL, { sw: 2.2, fill: 'none' });
-  const deep = x => `M${x} 44 C${x - 2} 140 ${x + 2} 240 ${x + 4} 330 C${x + 6} 400 ${x + 4} 480 ${x + 6} 580`;
-  s += tube(deep(282), 9) + tube(deep(398).replace(/M398/, 'M398'), 9);
-  s += P('M300 44 C304 160 300 300 304 420 C306 500 300 560 300 610', { sw: 1.6, dash: '6 4' });
-  s += E(288, 440, 9, 34, { sw: 2.2, dash: '3 3' });
-  s += R(470, 40, 130, 120, { rx: 10, sw: 1.4 }) + P('M535 58 L535 84 M535 84 L520 96 M535 84 L550 96', { sw: 2 }) + A('M528 70 C510 66 492 84 492 112 C492 136 500 146 512 146 C522 146 530 136 530 120 Z', { sw: 1.6 }) + A('M542 70 C560 66 578 84 578 112 C578 136 570 146 558 146 C548 146 540 136 540 120 Z', { sw: 1.6 });
-  s += carrow(296, 410, 420, 200, 498, 132, { dash: '6 5' }) + T(535, 178, 'Lungs', { size: 12, weight: 600 });
-  s += T(282, 678, 'Right leg', { size: 12, fill: MID }) + T(398, 678, 'Left leg', { size: 12, fill: MID });
-  return { w: 680, h: 700, body: s, labels: [['Deep vein (femoral)', 282, 200], ['Superficial vein', 302, 300, 'L'], ['Deep vein (popliteal)', 286, 360], ['Clot (thrombus)', 288, 440], ['Calf muscle veins', 290, 540],
-    ['Where a clot can travel', 420, 230, 'R'], ['Pulmonary embolism', 512, 120, 'R'], ['Swelling, pain, warmth', 420, 470, 'R']] };
+  const deep = x => [[`M${x} 30 C${x - 2} 140 ${x + 2} 240 ${x + 4} 330`, 15], [`M${x + 4} 330 C${x + 6} 380 ${x + 4} 420 ${x + 2} 460 C${x} 500 ${x - 4} 540 ${x - 6} 590`, 10],
+    [`M${x + 4} 440 C${x + 10} 480 ${x + 14} 530 ${x + 14} 590`, 8]];
+  let legs = A(legR, { sw: 2.2, fill: 'none' }) + A(legL, { sw: 2.2, fill: 'none' });
+  legs += tubes([...deep(276), ['M306 30 C308 160 302 300 306 420 C308 500 302 560 300 610', 5]], { wall: 1.5 });
+  legs += tubes([...deep(392).map(([d, w]) => [d.replace(/(-?\d+\.?\d*) (-?\d+\.?\d*)/g, (m, x, y) => `${784 - x} ${y}`), w]), ['M374 30 C372 160 378 300 374 420 C372 500 378 560 380 610', 5]], { wall: 1.5 });
+  let s = `<g transform="translate(0 ${Y})">${legs}</g>`;
+  // lungs with the pulmonary arteries, where a clot from the leg lodges
+  s += A('M330 40 C300 30 268 54 264 100 C260 140 268 158 288 160 C310 162 328 150 330 130 Z', { sw: 1.8 }) + A('M350 40 C380 30 412 54 416 100 C420 140 412 158 392 160 C370 162 352 150 350 130 Z', { sw: 1.8 });
+  s += tubes([['M340 176 L340 120', 12], ['M340 122 C326 112 312 104 300 100', 8], ['M340 122 C354 112 368 104 380 100', 8], ['M302 100 C292 92 284 80 280 66', 5], ['M302 100 C292 112 286 126 284 140', 5],
+    ['M378 100 C388 92 396 80 400 66', 5], ['M378 100 C388 112 394 126 396 140', 5]]);
+  s += carrow(268, Y + 420, 190, Y + 160, 280, 150, { dash: '6 5' });
+  s += T(276, Y + 678, 'Right leg', { size: 12, fill: MID }) + T(404, Y + 678, 'Left leg', { size: 12, fill: MID });
+  return { w: 680, h: Y + 700, body: s, labels: [['Lungs', 268, 110, 'L'], ['Lung arteries (embolism lodges here)', 396, 130, 'R'], ['Path a clot can travel', 196, Y + 200, 'L'],
+    ['Deep vein (femoral)', 278, Y + 200], ['Superficial vein', 306, Y + 300, 'R'], ['Deep vein (popliteal)', 282, Y + 360, 'L'], ['Calf veins (clots often start here)', 276, Y + 520, 'L'],
+    ['Pulmonary artery', 340, 160, 'R'], ['Swelling, pain, warmth', 430, Y + 470, 'R']] };
 }
 export const hfPathway = () => flow([
   { id: 'cause', x: 60, y: 30, w: 560, h: 92, title: 'What weakened or stiffened my heart' },
@@ -140,13 +164,16 @@ export function kidney() {
   return { w: 680, h: 480, body: s, labels: [['Capsule', 170, 250], ['Cortex (outer layer)', 192, 190], ['Medulla (pyramids)', 200, 220], ['Calyx', 300, 220, 'L'], ['Renal pelvis', 330, 250, 'R'], ['Renal artery', 470, 204], ['Renal vein', 470, 298], ['Ureter (to bladder)', 446, 400]] };
 }
 export function nephron() {
-  let s = Ln(60, 230, 620, 230, { sw: 1.2, dash: '6 5', stroke: MID }) + T(70, 220, 'Cortex', { size: 12, fill: MID, anchor: 'start' }) + T(70, 250, 'Medulla', { size: 12, fill: MID, anchor: 'start' });
-  s += C(200, 120, 40, { sw: 2.2 }) + P('M180 110 C190 90 210 130 220 110 C226 100 206 140 196 128', { sw: 1.6 });
-  s += tube('M110 120 L162 120', 6) + tube('M238 108 L280 70', 5);
-  const pct = 'M232 140 C270 150 280 110 300 130 C320 150 290 170 320 180 C340 190 340 150 360 170 L360 200';
-  s += tube(pct, 10) + tube('M360 200 L360 430 C360 460 400 460 400 430 L400 200', 10) + tube('M400 200 C410 170 440 180 450 160 C460 140 430 120 460 110 C480 104 500 120 510 110', 10);
-  s += tube('M510 60 L510 470', 14);
-  return { w: 680, h: 490, body: s, labels: [['Afferent arteriole (in)', 136, 120], ['Glomerulus (filter)', 200, 120], ["Bowman's capsule", 200, 82], ['Efferent arteriole (out)', 258, 90], ['Proximal tubule', 300, 140], ['Loop of Henle', 380, 450], ['Distal tubule', 450, 160], ['Collecting duct (to ureter)', 510, 400]] };
+  // one continuous hollow tubule from Bowman's capsule to the collecting duct; the glomerular tuft is drawn inside the capsule
+  let s = Ln(60, 236, 620, 236, { sw: 1.2, dash: '6 5', stroke: MID }) + T(70, 226, 'Cortex', { size: 12, fill: MID, anchor: 'start' }) + T(70, 256, 'Medulla', { size: 12, fill: MID, anchor: 'start' });
+  s += tubes([['area', 'M150 132 A50 50 0 1 0 250 132 A50 50 0 1 0 150 132 Z'],
+    ['M236 168 C272 186 292 130 318 150 C344 170 306 198 336 208 C360 216 368 190 374 210 L374 236', 16],
+    ['M374 234 L374 430 C374 454 384 464 398 464', 10], ['M396 464 C412 464 424 452 424 430 L424 236', 14],
+    ['M424 238 C428 198 458 202 464 178 C470 154 442 136 468 120 C488 108 508 120 528 112', 16],
+    ['M532 50 L532 480', 24]], { wall: 2 });
+  s += tubes([['M138 100 L182 104', 10], ['M182 104 C154 118 156 152 178 152 C198 152 192 124 200 124 C208 124 204 160 224 158 C246 156 246 118 218 104', 6], ['M218 104 C238 80 258 60 282 42', 8]]);
+  return { w: 680, h: 500, body: s, labels: [['Afferent arteriole (blood in)', 150, 101, 'L'], ['Glomerulus (filter)', 178, 150, 'L'], ["Bowman's capsule", 160, 168, 'L'], ["Bowman's space (filtrate)", 230, 170, 'L'], ['Efferent arteriole (out)', 262, 52, 'R'],
+    ['Proximal tubule', 318, 150, 'R'], ['Loop of Henle', 398, 464, 'R'], ['Thin descending limb', 374, 360, 'L'], ['Thick ascending limb', 424, 360, 'R'], ['Distal tubule', 466, 120, 'R'], ['Collecting duct (to ureter)', 532, 420, 'R']] };
 }
 export function glomerulus() {
   let s = C(260, 220, 140, { sw: 2.4 }) + C(260, 220, 126, { sw: 1, dash: '3 3', stroke: MID });

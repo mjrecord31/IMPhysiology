@@ -66,7 +66,6 @@ export const gtube = dev('gi', 'gtube', ['Internal bumper', 'Gastrostomy tube', 
 export const gjtube = dev('gi', 'pegj', ['Internal bumper', 'Gastric port (venting)', 'External bumper', 'Abdominal wall', 'Jejunal extension', 'Jejunum', 'Duodenum', 'Esophagus', 'Liver']);
 export const jtube = dev('gi', 'surgj', ['Catheter (tunneled)', 'Jejunopexy sutures', 'Jejunum', 'Abdominal wall', 'Stomach (not used)', 'Duodenum', 'Liver'], { relabel: { 'Stomach (not used)': 'Stomach' } });
 export const ostomy = dev('gi', 'ostomy', null);
-export const tips = dev('gi', 'tips', ['Liver', 'TIPS stent', 'Right hepatic vein', 'Portal vein', 'IVC', 'Spleen', 'Splenic vein']);
 // ---- airway and chest
 export const trach = dev('pulm', 'trach-surgical', ['Flange', 'Tube', 'Cuff', 'Trachea', 'Larynx', 'Esophagus', 'Anterior skin'], { relabel: { Larynx: 'Voice box (larynx)', 'Anterior skin': 'Skin of neck' } });
 export const ipc = dev('pulm', 'ipc', null);

@@ -11,7 +11,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 export { esc };
 
 // ---------- primitives ----------
-export const P = (d, o = {}) => `<path d="${d}" fill="${o.fill || 'none'}" stroke="${o.stroke || INK}" stroke-width="${o.sw ?? 1.8}" stroke-linecap="round" stroke-linejoin="round"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}${o.extra || ''}/>`;
+export const P = (d, o = {}) => `<path d="${d}" fill="${o.fill || 'none'}" stroke="${o.stroke || INK}" stroke-width="${o.sw ?? 1.8}" stroke-linecap="${o.cap || 'round'}" stroke-linejoin="round"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}${o.extra || ''}/>`;
 export const A = (d, o = {}) => P(d, { fill: PAPER, ...o });                                  // closed outline with white fill
 export const C = (x, y, r, o = {}) => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${o.fill || PAPER}" stroke="${o.stroke || INK}" stroke-width="${o.sw ?? 1.8}"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}/>`;
 export const E = (x, y, rx, ry, o = {}) => `<ellipse cx="${r1(x)}" cy="${r1(y)}" rx="${r1(rx)}" ry="${r1(ry)}" fill="${o.fill || PAPER}" stroke="${o.stroke || INK}" stroke-width="${o.sw ?? 1.8}"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}${o.rot ? ` transform="rotate(${o.rot} ${r1(x)} ${r1(y)})"` : ''}/>`;
@@ -20,6 +20,13 @@ export const Ln = (x1, y1, x2, y2, o = {}) => P(`M${r1(x1)} ${r1(y1)} L${r1(x2)}
 export const T = (x, y, s, o = {}) => `<text x="${r1(x)}" y="${r1(y)}" font-size="${o.size || 13}" font-weight="${o.weight || 400}" fill="${o.fill || INK}" text-anchor="${o.anchor || 'middle'}"${o.italic ? ' font-style="italic"' : ''}>${s}</text>`;
 /** hollow tube along a path (vessel, bowel, airway) */
 export const tube = (d, w, o = {}) => P(d, { sw: w + 1.6, stroke: o.stroke || INK }) + P(d, { sw: Math.max(w - 1.6, 0.8), stroke: PAPER });
+/** connected hollow tubes: every wall is drawn before every lumen, so branches and junctions open into one another.
+ *  segs: [[d, width, cap?]] for a tube, or ['area', d] for a closed sac (gallbladder, bladder) that opens into the tubes.
+ *  o.wall = wall thickness (default 1.8) */
+export const tubes = (segs, o = {}) => { const wl = o.wall ?? 1.8, ink = o.stroke || INK;
+  const outer = ([d, w, cap]) => d === 'area' ? `<path d="${w}" fill="${ink}" stroke="${ink}" stroke-width="${wl * 2}" stroke-linejoin="round"/>` : P(d, { sw: w + wl * 2, stroke: ink, cap });
+  const inner = ([d, w, cap]) => d === 'area' ? `<path d="${w}" fill="${PAPER}" stroke="none"/>` : P(d, { sw: Math.max(w, 0.8), stroke: PAPER, cap });
+  return segs.map(outer).join('') + segs.map(inner).join(''); };
 /** arrow with a filled head */
 export function arrow(x1, y1, x2, y2, o = {}) {
   const a = Math.atan2(y2 - y1, x2 - x1), L = o.head || 9, s = o.sw ?? 1.8;
@@ -151,4 +158,25 @@ export function table(x, y, cols, rowH, nRows, header = [], cells = []) {
   if (header.length) { let hx = x; header.forEach((t, i) => { s += Tm(hx + cols[i] / 2, y + rowH / 2 + 4 - (t.length > cols[i] / 7 ? 6 : 0), t, Math.floor(cols[i] / 7), { size: 12, weight: 600, lh: 13 }); hx += cols[i]; }); }
   cells.forEach(([r, c, t, o = {}]) => { const tx = x + cols.slice(0, c).reduce((a, b) => a + b, 0); const ty = y + (r + (header.length ? 1 : 0)) * rowH; s += T(tx + (o.center ? cols[c] / 2 : 8), ty + rowH / 2 + 4, esc(t), { size: o.size || 12, anchor: o.center ? 'middle' : 'start', weight: o.weight || 400 }); });
   return s;
+}
+
+// ---------- path sampling (absolute M / L / C only) ----------
+/** points [{x, y, nx, ny}] every `step` units along a path, with the unit normal at each point */
+export function along(d, step = 20) {
+  const tok = d.match(/[MLC]|-?\d*\.?\d+/g); let i = 0, cur = [0, 0], cmd = 'M'; const segs = [];
+  const num = () => +tok[i++];
+  while (i < tok.length) {
+    if (/[MLC]/.test(tok[i])) cmd = tok[i++];
+    if (cmd === 'M') { cur = [num(), num()]; cmd = 'L'; continue; }
+    if (cmd === 'L') { const a = cur, p = [num(), num()]; segs.push(t => [a[0] + (p[0] - a[0]) * t, a[1] + (p[1] - a[1]) * t]); cur = p; continue; }
+    if (cmd === 'C') { const a = cur, c1 = [num(), num()], c2 = [num(), num()], b = [num(), num()];
+      segs.push(t => { const u = 1 - t; return [0, 1].map(k => u * u * u * a[k] + 3 * u * u * t * c1[k] + 3 * u * t * t * c2[k] + t * t * t * b[k]); }); cur = b; }
+  }
+  const pts = []; segs.forEach(f => { for (let k = 0; k < 60; k++) pts.push(f(k / 60)); }); if (segs.length) pts.push(segs[segs.length - 1](1));
+  const out = []; let acc = 0;
+  for (let k = 1; k < pts.length; k++) {
+    const [x0, y0] = pts[k - 1], [x1, y1] = pts[k], L = Math.hypot(x1 - x0, y1 - y0); if (!L) continue;
+    acc += L; if (acc >= step) { acc = 0; out.push({ x: x1, y: y1, nx: -(y1 - y0) / L, ny: (x1 - x0) / L }); }
+  }
+  return out;
 }

@@ -6,29 +6,8 @@ const panel = (x, y, s) => T(x, y, esc(s), { size: 15, weight: 700 });
 const noteBox = (x, y, w, h, title, n = 3) => R(x, y, w, h, { rx: 10, sw: 1.4 }) + T(x + 20, y + 26, esc(title), { size: 13, weight: 600, anchor: 'start' }) + rules(x + 20, y + 58, w - 40, n, 26);
 
 // ======================= GASTROENTEROLOGY =======================
-export const esophagus = () => fromAtlas('gi', 'normal', { only: ['esophagus', 'stomach'], keepLabels: ['esophagus', 'stomach'],
-  add: [['Upper sphincter (throat)', 340, 18], ['Lower sphincter (LES)', 340, 92], ['Diaphragm', 300, 84, 'L']],
-  extra: Ln(250, 84, 430, 84, { sw: 1.6, dash: '8 5', stroke: MID }) });
-export const stomach = () => fromAtlas('gi', 'normal', { only: ['esophagus', 'stomach', 'duodenalCLoop'], keepLabels: ['esophagus', 'stomach', 'duodenalCLoop'],
-  add: [['Fundus', 410, 110], ['Body of stomach', 440, 180], ['Antrum', 380, 240]] });
-export const liver = () => fromAtlas('gi', 'normal-portal', { dropLabels: ['kidneyL', 'lrv'], drop: ['kidneyL', 'lrv'] });
-export const biliary = () => fromAtlas('gi', 'normal', { only: ['liver', 'cbd', 'papilla', 'duodenalCLoop', 'pancreas'], keepLabels: ['liver', 'cbd', 'papilla', 'duodenalCLoop', 'pancreas'],
-  extra: A('M262 146 C286 140 300 160 296 186 C292 206 276 214 266 206 C256 196 252 166 262 146 Z', { sw: 1.8 }) + P('M266 206 C258 210 252 200 248 196', { sw: 2.2 }) + P('M246 128 L230 100 M246 128 L262 102', { sw: 2.2 }),
-  add: [['Gallbladder', 280, 176, 'R'], ['Cystic duct', 254, 200], ['Hepatic ducts', 246, 112]] });
-export const pancreas = () => fromAtlas('gi', 'normal', { only: ['pancreas', 'duodenalCLoop', 'cbd', 'papilla', 'stomach'], keepLabels: ['pancreas', 'duodenalCLoop', 'papilla', 'cbd'],
-  extra: P('M490 286 C440 290 360 292 300 296 C276 296 256 290 240 284', { sw: 1.8, dash: '6 4' }),
-  add: [['Pancreatic duct', 380, 292, 'R'], ['Head', 270, 300, 'L'], ['Tail', 480, 284]] });
-export const smallBowel = () => fromAtlas('gi', 'normal', { only: ['stomach', 'duodenalCLoop', 'jejunum', 'pancreas'], keepLabels: ['duodenalCLoop', 'jejunum', 'stomach'],
-  add: [['Ileum (end of small bowel)', 400, 420]] });
-export const colon = () => fromAtlas('gi', 'normal-lower');
-export function giBleed() {
-  const b = fromAtlas('gi', 'normal', { only: ['esophagus', 'stomach', 'duodenalCLoop', 'jejunum', 'liver', 'pancreas'], keepLabels: [] });
-  const lw = fromAtlas('gi', 'normal-lower', { keepLabels: [] });
-  let s = `<g transform="translate(70 30) scale(0.8)">${b.body}</g>` + `<g transform="translate(70 440) scale(0.8)">${lw.body}</g>`;
-  s += Ln(80, 360, 620, 360, { sw: 1.8, dash: '10 6' }) + T(600, 350, 'Upper GI', { size: 13, weight: 700, anchor: 'end' }) + T(600, 380, 'Lower GI', { size: 13, weight: 700, anchor: 'end' });
-  s += T(340, 410, 'Ligament of Treitz (dividing line)', { size: 11, fill: MID, italic: true });
-  return { w: 680, h: 800, body: s, labels: [['Esophagus', 342, 50], ['Stomach', 390, 160], ['Duodenum', 230, 230, 'L'], ['Colon', 300, 560, 'R'], ['Rectum', 360, 760]] };
-}
+// Esophagus, stomach, liver, biliary tree, pancreas, small bowel, colon, GI bleeding and portal hypertension
+// are drawn by hand in d-gi.mjs (hollow, connected tubes).
 export const cirrhosis = () => flow([
   { id: 'cause', x: 40, y: 30, w: 600, h: 90, title: 'What injured my liver', note: 'alcohol, fatty liver, hepatitis B/C, other: ________' },
   { id: 'scar', x: 180, y: 160, w: 320, h: 92, title: 'Scarring (fibrosis → cirrhosis)', bold: true, lines: 1 },
@@ -37,10 +16,6 @@ export const cirrhosis = () => flow([
   { id: 'plan', x: 40, y: 500, w: 600, h: 120, title: 'My plan', note: 'no alcohol, salt limit, medicines, liver cancer and varices screening' },
   { id: 'warn', x: 40, y: 660, w: 600, h: 130, title: 'Call right away if', note: 'vomiting blood, black stool, fever with belly pain, confusion', dashed: true }
 ], [['cause', 'scar'], ['scar', 'func'], ['scar', 'press']]);
-export const portalHtn = () => fromAtlas('gi', 'normal-portal', { drop: ['kidneyL', 'lrv'], dropLabels: ['kidneyL', 'lrv'],
-  relabel: { Spleen: 'Spleen (enlarges)', Liver: 'Scarred liver (blocks flow)' },
-  extra: P('M470 336 C458 318 482 306 470 288 C458 270 482 258 470 240 C460 224 478 214 470 200', { sw: 3.2 }) + P('M180 444 C220 436 240 452 280 444 C320 436 340 452 380 444 C420 436 440 452 480 444', { sw: 1.6, dash: '6 4' }),
-  add: [['Varices (swollen veins)', 470, 260, 'R'], ['Ascites (fluid in belly)', 230, 444, 'L']] });
 
 // ======================= ENDOCRINE =======================
 export const thyroid = () => fromAtlas('endo', 'normal-neck', { keepLabels: ['lobeR', 'lobeL', 'isthmus', 'trachea', 'thyCart', 'cricoid', 'carotidL', 'ijR', 'ptSR', 'ptIR', 'rlnR'],

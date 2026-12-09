@@ -4,6 +4,7 @@ import * as X from './d-crr.mjs';
 import * as G from './d-gien.mjs';
 import * as N from './d-nrm.mjs';
 import * as L from './d-ltd.mjs';
+import * as GI from './d-gi.mjs';
 
 export const SITE = 'IM Physiology & Anatomy Atlas';
 
@@ -51,15 +52,15 @@ D('nephron', 'Nephron Anatomy', 'Renal', X.nephron, 'The kidney’s filtering un
 D('glomerulus', 'Glomerulus Structure', 'Renal', X.glomerulus, 'Capillary loops inside Bowman’s capsule and the three-layer filtration barrier.', ['glomerulus', 'podocyte', 'proteinuria', 'glomerulonephritis'], {});
 D('dialysis-overview', 'Dialysis Overview', 'Renal', X.dialysis, 'Hemodialysis and peritoneal dialysis side by side.', ['dialysis', 'hemodialysis', 'peritoneal', 'fistula', 'ESKD'], { topics: ['dialysis', 'ckd'] });
 // ---- Gastroenterology (10)
-D('esophagus', 'Esophagus', 'Gastroenterology', G.esophagus, 'The swallowing tube, its two sphincters and the diaphragm.', ['esophagus', 'reflux', 'GERD', 'swallowing', 'dysphagia'], {});
-D('stomach', 'Stomach', 'Gastroenterology', G.stomach, 'Regions of the stomach and its connection to the duodenum.', ['stomach', 'ulcer', 'gastritis', 'pylorus'], { topics: ['gi-bleeding'] });
-D('liver-anatomy', 'Liver Anatomy', 'Gastroenterology', G.liver, 'Liver with the portal vein, hepatic veins and spleen.', ['liver', 'portal vein', 'hepatic vein', 'hepatitis'], { starter: true, topics: ['cirrhosis'] });
-D('biliary-tree', 'Biliary Tree', 'Gastroenterology', G.biliary, 'Bile ducts, gallbladder and the opening into the duodenum.', ['bile duct', 'gallbladder', 'gallstones', 'ERCP', 'jaundice'], {});
-D('pancreas', 'Pancreas', 'Gastroenterology', G.pancreas, 'Head, body and tail of the pancreas with the pancreatic and bile ducts.', ['pancreas', 'pancreatitis', 'insulin'], { topics: ['diabetes'] });
-D('small-bowel', 'Small Bowel', 'Gastroenterology', G.smallBowel, 'Duodenum, jejunum and ileum, where most digestion and absorption happen.', ['small intestine', 'duodenum', 'jejunum', 'ileum'], {});
-D('colon', 'Colon', 'Gastroenterology', G.colon, 'Large intestine from cecum to rectum.', ['colon', 'large intestine', 'colonoscopy', 'rectum'], { topics: ['gi-bleeding'] });
-D('gi-bleeding', 'GI Bleeding Localization', 'Gastroenterology', G.giBleed, 'Upper versus lower GI tract, divided at the ligament of Treitz.', ['GI bleed', 'melena', 'hematochezia', 'endoscopy'], { topics: ['gi-bleeding'] });
-D('portal-hypertension', 'Portal Hypertension', 'Gastroenterology', G.portalHtn, 'Portal venous system with the effects of raised pressure: varices, ascites and a large spleen.', ['portal hypertension', 'varices', 'ascites', 'TIPS', 'splenomegaly'], { topics: ['cirrhosis', 'gi-bleeding'] });
+D('esophagus', 'Esophagus', 'Gastroenterology', GI.esophagusFull, 'The swallowing tube, its two sphincters and the diaphragm.', ['esophagus', 'reflux', 'GERD', 'swallowing', 'dysphagia'], {});
+D('stomach', 'Stomach', 'Gastroenterology', GI.stomachFull, 'Regions of the stomach and its connection to the duodenum.', ['stomach', 'ulcer', 'gastritis', 'pylorus'], { topics: ['gi-bleeding'] });
+D('liver-anatomy', 'Liver Anatomy', 'Gastroenterology', GI.liverFull, 'Liver with the portal vein, hepatic veins and spleen.', ['liver', 'portal vein', 'hepatic vein', 'hepatitis'], { starter: true, topics: ['cirrhosis'] });
+D('biliary-tree', 'Biliary Tree', 'Gastroenterology', GI.biliary, 'Bile ducts, gallbladder and the opening into the duodenum.', ['bile duct', 'gallbladder', 'gallstones', 'ERCP', 'jaundice'], {});
+D('pancreas', 'Pancreas', 'Gastroenterology', GI.pancreasFull, 'Head, body and tail of the pancreas with the pancreatic and bile ducts.', ['pancreas', 'pancreatitis', 'insulin'], { topics: ['diabetes'] });
+D('small-bowel', 'Small Bowel', 'Gastroenterology', GI.smallBowelFull, 'Duodenum, jejunum and ileum, where most digestion and absorption happen.', ['small intestine', 'duodenum', 'jejunum', 'ileum'], {});
+D('colon', 'Colon', 'Gastroenterology', GI.colonFull, 'Large intestine from cecum to rectum.', ['colon', 'large intestine', 'colonoscopy', 'rectum'], { topics: ['gi-bleeding'] });
+D('gi-bleeding', 'GI Bleeding Localization', 'Gastroenterology', GI.giBleedFull, 'Upper versus lower GI tract, divided at the ligament of Treitz.', ['GI bleed', 'melena', 'hematochezia', 'endoscopy'], { topics: ['gi-bleeding'] });
+D('portal-hypertension', 'Portal Hypertension', 'Gastroenterology', GI.portalFull, 'Portal venous system with the effects of raised pressure: varices, ascites and a large spleen.', ['portal hypertension', 'varices', 'ascites', 'TIPS', 'splenomegaly'], { topics: ['cirrhosis', 'gi-bleeding'] });
 // ---- Endocrine (8)
 D('thyroid-anatomy', 'Thyroid Anatomy', 'Endocrine', G.thyroid, 'Thyroid lobes and isthmus, parathyroid glands, voice nerve and neck landmarks.', ['thyroid', 'parathyroid', 'goiter', 'nodule', 'thyroidectomy'], { starter: true });
 D('pituitary', 'Pituitary Gland', 'Endocrine', G.pituitary, 'Pituitary in the sella with the hypothalamus and optic chiasm.', ['pituitary', 'hypothalamus', 'sella', 'adenoma'], {});
@@ -108,7 +109,7 @@ D('g-tube', 'Gastrostomy Tube (G-tube / PEG)', LTD, L.gtube, 'Feeding tube throu
 D('gj-tube', 'Gastrojejunostomy Tube (GJ / PEG-J)', LTD, L.gjtube, 'Stomach tube with an extension into the small bowel: one port vents the stomach, the other feeds.', ['GJ tube', 'PEG-J', 'jejunal extension', 'feeding tube'], { topics: ['feeding'] });
 D('j-tube', 'Jejunostomy Tube (J-tube)', LTD, L.jtube, 'Feeding tube placed directly into the small bowel through the belly wall.', ['J-tube', 'jejunostomy', 'feeding tube'], { topics: ['feeding'] });
 D('ostomy', 'Ostomies (Ileostomy and Colostomy)', LTD, L.ostomy, 'End ileostomy, loop ileostomy, end colostomy and continent ileostomy, showing how the bowel meets the skin.', ['ostomy', 'stoma', 'ileostomy', 'colostomy', 'bag'], {});
-D('tips', 'TIPS Shunt', LTD, L.tips, 'Stent through the liver connecting the portal vein to a hepatic vein to lower portal pressure.', ['TIPS', 'shunt', 'portal hypertension', 'cirrhosis', 'stent'], { topics: ['cirrhosis'] });
+D('tips', 'TIPS Shunt', LTD, GI.tipsFull, 'Stent through the liver connecting the portal vein to a hepatic vein to lower portal pressure.', ['TIPS', 'shunt', 'portal hypertension', 'cirrhosis', 'stent'], { topics: ['cirrhosis'] });
 D('central-line-ij', 'Central Line (Neck)', LTD, L.ijLine, 'Central venous catheter entering the jugular vein in the neck, with its tip near the heart.', ['central line', 'CVC', 'internal jugular', 'triple lumen'], { topics: ['icu'] });
 D('picc-line', 'PICC Line', LTD, L.picc, 'Peripherally inserted central catheter running from an arm vein to near the heart.', ['PICC', 'IV', 'long-term antibiotics', 'central line'], { topics: ['iv-access'] });
 D('port', 'Implanted Port (Port-a-Cath)', LTD, L.port, 'Port under the chest skin with a catheter into the large vein near the heart.', ['port', 'port-a-cath', 'chemotherapy', 'mediport'], { topics: ['iv-access'] });
