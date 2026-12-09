@@ -177,7 +177,7 @@ const patientDiagrams = [
    "pe"
   ],
   "starter": false,
-  "labels": 8,
+  "labels": 9,
   "thumbnail": "assets/patient-diagrams/thumbnails/dvt.png",
   "pdf": "assets/patient-diagrams/pdf/dvt.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/dvt-unlabeled.pdf",
@@ -378,7 +378,7 @@ const patientDiagrams = [
    "ckd"
   ],
   "starter": true,
-  "labels": 8,
+  "labels": 11,
   "thumbnail": "assets/patient-diagrams/thumbnails/nephron.png",
   "pdf": "assets/patient-diagrams/pdf/nephron.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/nephron-unlabeled.pdf",
@@ -443,7 +443,7 @@ const patientDiagrams = [
   ],
   "topics": [],
   "starter": false,
-  "labels": 6,
+  "labels": 9,
   "thumbnail": "assets/patient-diagrams/thumbnails/esophagus.png",
   "pdf": "assets/patient-diagrams/pdf/esophagus.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/esophagus-unlabeled.pdf",
@@ -465,7 +465,7 @@ const patientDiagrams = [
    "gi-bleeding"
   ],
   "starter": false,
-  "labels": 7,
+  "labels": 12,
   "thumbnail": "assets/patient-diagrams/thumbnails/stomach.png",
   "pdf": "assets/patient-diagrams/pdf/stomach.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/stomach-unlabeled.pdf",
@@ -487,7 +487,7 @@ const patientDiagrams = [
    "cirrhosis"
   ],
   "starter": true,
-  "labels": 9,
+  "labels": 10,
   "thumbnail": "assets/patient-diagrams/thumbnails/liver-anatomy.png",
   "pdf": "assets/patient-diagrams/pdf/liver-anatomy.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/liver-anatomy-unlabeled.pdf",
@@ -508,7 +508,7 @@ const patientDiagrams = [
   ],
   "topics": [],
   "starter": false,
-  "labels": 8,
+  "labels": 13,
   "thumbnail": "assets/patient-diagrams/thumbnails/biliary-tree.png",
   "pdf": "assets/patient-diagrams/pdf/biliary-tree.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/biliary-tree-unlabeled.pdf",
@@ -529,7 +529,7 @@ const patientDiagrams = [
    "diabetes"
   ],
   "starter": false,
-  "labels": 7,
+  "labels": 10,
   "thumbnail": "assets/patient-diagrams/thumbnails/pancreas.png",
   "pdf": "assets/patient-diagrams/pdf/pancreas.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/pancreas-unlabeled.pdf",
@@ -549,7 +549,7 @@ const patientDiagrams = [
   ],
   "topics": [],
   "starter": false,
-  "labels": 6,
+  "labels": 10,
   "thumbnail": "assets/patient-diagrams/thumbnails/small-bowel.png",
   "pdf": "assets/patient-diagrams/pdf/small-bowel.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/small-bowel-unlabeled.pdf",
@@ -571,7 +571,7 @@ const patientDiagrams = [
    "gi-bleeding"
   ],
   "starter": false,
-  "labels": 10,
+  "labels": 13,
   "thumbnail": "assets/patient-diagrams/thumbnails/colon.png",
   "pdf": "assets/patient-diagrams/pdf/colon.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/colon-unlabeled.pdf",
@@ -593,7 +593,7 @@ const patientDiagrams = [
    "gi-bleeding"
   ],
   "starter": false,
-  "labels": 5,
+  "labels": 10,
   "thumbnail": "assets/patient-diagrams/thumbnails/gi-bleeding.png",
   "pdf": "assets/patient-diagrams/pdf/gi-bleeding.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/gi-bleeding-unlabeled.pdf",
@@ -617,7 +617,7 @@ const patientDiagrams = [
    "gi-bleeding"
   ],
   "starter": false,
-  "labels": 11,
+  "labels": 12,
   "thumbnail": "assets/patient-diagrams/thumbnails/portal-hypertension.png",
   "pdf": "assets/patient-diagrams/pdf/portal-hypertension.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/portal-hypertension-unlabeled.pdf",
@@ -1417,7 +1417,7 @@ const patientDiagrams = [
    "cirrhosis"
   ],
   "starter": false,
-  "labels": 7,
+  "labels": 8,
   "thumbnail": "assets/patient-diagrams/thumbnails/tips.png",
   "pdf": "assets/patient-diagrams/pdf/tips.pdf",
   "pdfUnlabeled": "assets/patient-diagrams/pdf/tips-unlabeled.pdf",
