@@ -49,6 +49,10 @@ const R = {
     ett: [4], 'ett-deep': [3], 'ett-high': [2], ng: [4], 'ng-bronchus': [2, 'Uncommon but dangerous; why every blind tube needs a check X-ray'], 'ng-coiled': [3], nj: [3], bridle: [2], minnesota: [1],
     'ij-cvc': [4], 'sc-cvc': [3], picc: [4], 'picc-ij': [2], port: [4], femoral: [3], 'chest-tube': [4], ppm: [4], icd: [3], crt: [3], foley: [4],
     'tvp': [3, 'Bridge to a permanent pacemaker or until a reversible cause settles'], 'lij-cvc': [3], ilr: [3], 'pa-cath': [2, 'Now used selectively: shock, pulmonary hypertension, advanced heart failure']
+  },
+  surg: {
+    lumpectomy: [4], slnb: [4], mastectomy: [3], alnd: [3], expander: [3], diep: [2], 'aaa-open': [2, 'Most elective AAA repairs are now endovascular (EVAR)'], abf: [2],
+    'fem-pop': [3], 'sfa-stent': [4], amputation: [4], evlt: [3], pseudoaneurysm: [3]
   }
 };
 

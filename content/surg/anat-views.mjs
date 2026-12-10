@@ -1,0 +1,226 @@
+// Breast and vascular surgery anatomy views.
+import { v, ef } from '../../build/author/anat.mjs';
+
+const without = (set, ...ids) => set.filter(l => !ids.includes(l[0]));
+const keep = (labels, ...targets) => labels.filter(l => !targets.includes(l[1]));
+const T = (access, imaging, follow) => ({ access, imaging, follow });
+const L = (spec, page, id, label) => ({ spec, page, id, label });
+
+// ---------- breast frame ----------
+const BR = [['torsoB', 'organ'], ['armB', 'organ'], ['ribsB', 'wall'], ['clavB', 'wall'], ['sternumB', 'wall'], ['pecL', 'wall'], ['pecMinor', 'wall'],
+  ['breastR', 'organ'], ['breastL', 'organ'], ['nippleR', 'wall'], ['nippleL', 'wall'], ['ima', 'arterial'], ['axA', 'arterial'], ['axV', 'venous'],
+  ['nodesI', 'pancreas'], ['nodesII', 'pancreas'], ['nodesIII', 'pancreas']];
+const brLabels = [['Right breast', 'breastR', 200, 250], ['Clavicle', 'clavB', 240, 68], ['Sternum', 'sternumB', 340, 200], ['Int. mammary vessels', 'ima', 362, 290],
+  ['Axillary vein', 'axV', 590, 190], ['Axillary artery', 'axA', 600, 222], ['Level III nodes', 'nodesIII', 446, 156], ['Level II nodes', 'nodesII', 484, 186],
+  ['Level I nodes', 'nodesI', 534, 214], ['Pectoralis minor', 'pecMinor', 490, 170], ['Pectoralis major', 'pecL', 410, 110], ['Left breast', 'breastL', 470, 280], ['Nipple', 'nippleL', 434, 248]];
+const brNoNodes = keep(brLabels, 'nodesI', 'nodesII', 'nodesIII');
+
+// ---------- legs frame ----------
+const ART = s => [['cia' + s, 'arterial'], ['iia' + s, 'arterial'], ['eia' + s, 'arterial'], ['cfa' + s, 'arterial'], ['pfa' + s, 'arterial'], ['sfa' + s, 'arterial'], ['popl' + s, 'arterial'], ['tib' + s, 'arterial']];
+const VEN = s => [['cfv' + s, 'venous'], ['fv' + s, 'venous'], ['gsv' + s, 'venous']];
+const LEGS = [['legR', 'organ'], ['legL', 'organ'], ['pelvisV', 'wall'], ['inguinalR', 'wall'], ['inguinalL', 'wall'], ['kneeLine', 'wall'], ['renalsV', 'arterial'], ['aortaV', 'arterial'],
+  ...VEN('R'), ...VEN('L'), ...ART('R'), ...ART('L')];
+const legLabels = [['Common iliac a.', 'ciaR', 320, 144], ['Internal iliac a.', 'iiaR', 310, 190], ['External iliac a.', 'eiaR', 296, 186], ['Common femoral a.', 'cfaR', 288, 218],
+  ['Profunda femoris', 'pfaR', 262, 270], ['Superficial fem. a.', 'sfaR', 280, 300], ['Popliteal a.', 'poplR', 271, 360], ['Tibial arteries', 'tibR', 268, 420],
+  ['Infrarenal aorta', 'aortaV', 340, 80], ['Renal arteries', 'renalsV', 384, 30], ['Inguinal ligament', 'inguinalL', 420, 196], ['Common femoral v.', 'cfvL', 380, 214],
+  ['Femoral vein', 'fvL', 394, 300], ['Great saphenous v.', 'gsvL', 362, 330], ['Knee joint line', 'kneeLine', 430, 356]];
+
+export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'breast', name: 'Breast surgery' }, { id: 'aortic', name: 'Aorto-iliac' }, { id: 'limb', name: 'Lower limb arterial' }, { id: 'venous', name: 'Venous and access-site' }];
+
+const LYMPH = ['Lymphedema of the arm: risk mainly with axillary dissection and regional nodal radiation', 'L'];
+const SEROMA = ['Seroma, hematoma, wound infection', 'E'];
+const ARM_ACCESS = 'Ipsilateral arm BP, venipuncture and IV: Ferguson 2016 found no association with arm swelling; many centres still prefer the other arm after axillary dissection, so follow local policy and the patient\'s wishes';
+
+export const views = [
+  // ======================= BREAST =======================
+  v({ id: 'normal-breast', name: 'Breast, chest wall and axilla', category: 'reference', frame: 'breast', ref: 'normal-breast',
+    desc: 'Frontal schematic of the upper torso: both breasts over pectoralis major, pectoralis minor, the axillary artery and vein, internal mammary vessels beside the sternum and the axillary lymph node levels on the left.',
+    caption: 'Breast tissue lies on pectoralis major. Most lymph drains to the axilla, whose nodes are grouped by their relation to pectoralis minor: level I lateral (below), level II behind, level III medial. Medial tumours can also drain to internal mammary nodes beside the sternum. The internal mammary vessels are the usual recipient vessels for free-flap reconstruction.',
+    indication: 'Reference anatomy for breast surgery.', layers: BR, labels: brLabels,
+    effects: [ef('p', 500, 200, 'nodesI', 'Lymphatic drainage', 'Most of the breast drains to axillary level I first, then II and III; the first node to receive drainage is the sentinel node.')],
+    table: T('—', 'Mammography, ultrasound; MRI in selected cases', '—'),
+    impl: { access: ['Ask about breast surgery or axillary dissection before choosing an arm for lines and cuffs'], imaging: ['New breast lump: triple assessment (exam, imaging, core biopsy); do not reassure on a normal mammogram alone'],
+      complications: [['Baseline anatomy', 'A']], redFlags: ['Skin tethering, peau d\'orange, nipple retraction or bloody nipple discharge: urgent breast referral'] } }),
+
+  v({ id: 'lumpectomy', name: 'Breast-conserving surgery (lumpectomy) and radiation', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'The tumour in the upper outer left breast has been excised with a rim of normal tissue, leaving a cavity marked with surgical clips; whole-breast radiation covers the breast.',
+    caption: 'Wide local excision removes the cancer with clear margins, usually followed by whole-breast radiotherapy. Clips mark the cavity for the radiation boost and for follow-up imaging. A seroma often fills the cavity at first. Positive margins mean re-excision. The axilla is staged separately (sentinel node biopsy).',
+    indication: 'Early breast cancer suitable for conservation (tumour size relative to breast, no contraindication to radiation).',
+    layers: [...BR, ['rtField', 'fluid'], ['bcsCavity', 'cut'], ['bcsClips', 'device'], ['bcsScar', 'staple']],
+    labels: [...brLabels, ['Excision cavity', 'bcsCavity', 464, 210], ['Cavity clips', 'bcsClips', 480, 196], ['Incision', 'bcsScar', 466, 174], ['Radiation field', 'rtField', 400, 310]],
+    effects: [ef('c', 464, 216, 'bcsCavity', 'Seroma and fat necrosis', 'A fluid collection in the cavity is common early; later a firm lump or calcification from fat necrosis can mimic recurrence, so image rather than reassure.'),
+      ef('c', 400, 300, 'rtField', 'Radiation effects', 'Skin erythema and desquamation during treatment; later breast fibrosis, and rarely rib fracture, pneumonitis or (with left-sided treatment) cardiac exposure.')],
+    table: T('Arm use normally unrestricted when only sentinel node biopsy was done', 'Clips and post-treatment change on mammography; annual surveillance imaging', 'Endocrine therapy if hormone receptor positive; annual mammography'),
+    impl: { access: ['Usually day-case surgery; no restriction on the ipsilateral arm after sentinel node biopsy alone'], imaging: ['Distortion and clips at the cavity are expected; new calcification or mass needs comparison and often biopsy'],
+      complications: [SEROMA, ['Positive margin needing re-excision', 'E'], ['Radiation dermatitis', 'E'], ['Fat necrosis, fibrosis, local recurrence', 'L']],
+      redFlags: ['New lump at the scar or in the axilla', 'Red, hot, swollen breast after surgery or radiation: cellulitis versus inflammatory recurrence'], tell: ['Margin status, nodal status, receptor status and radiation dates'] } }),
+
+  v({ id: 'slnb', name: 'Sentinel lymph node biopsy', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'Tracer injected around the areola travels along lymphatics to the first axillary node (the sentinel node), which is removed through a small axillary incision.',
+    caption: 'Radioisotope and/or blue dye (or magnetic tracer) is injected around the tumour or areola; the surgeon removes the node(s) that take it up. A negative sentinel node spares axillary dissection. Per ASCO 2017, women with one or two positive sentinel nodes who have breast-conserving surgery with whole-breast radiation generally do not need axillary dissection either.',
+    indication: 'Axillary staging in clinically node-negative early breast cancer.',
+    layers: [...BR, ['tumorL', 'mass'], ['tracer', 'fluid'], ['slnbPath', 'flow'], ['sentinel', 'pancreas'], ['slnbScar', 'staple']],
+    anast: [[528, 206, 'Sentinel node', 'part']],
+    labels: [...keep(brLabels, 'nodesI'), ['Tumour', 'tumorL', 462, 204], ['Tracer injection', 'tracer', 440, 250], ['Lymphatic path', 'slnbPath', 490, 226], ['Sentinel node', 'sentinel', 528, 206], ['Axillary incision', 'slnbScar', 540, 190]],
+    effects: [ef('c', 528, 206, 'sentinel', 'Low morbidity staging', 'Lymphedema is much less common than after axillary dissection; blue dye can turn urine and skin blue-green for a day or two and rarely causes anaphylaxis.')],
+    table: T('Ipsilateral arm generally usable', 'Isotope lymphoscintigraphy may precede surgery', 'Per breast surgery'),
+    impl: { access: ['Blue or green urine and a falsely low pulse-oximetry reading are expected for a short time after isosulfan or methylene blue dye'], imaging: ['Marker clips may be seen in the axilla if a positive node was clipped before chemotherapy'],
+      complications: [['Allergic reaction to blue dye (rare, can be anaphylaxis)', 'E'], SEROMA, ['Numbness of the inner upper arm', 'A'], ['Lymphedema (uncommon)', 'L']],
+      redFlags: ['Hypotension or urticaria in recovery after blue dye: treat as anaphylaxis'] } }),
+
+  v({ id: 'mastectomy', name: 'Mastectomy', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'The left breast has been removed, leaving a transverse scar over pectoralis major with a suction drain exiting below the axilla.',
+    caption: 'Simple (total) mastectomy removes the breast tissue and nipple–areolar complex; skin- or nipple-sparing variants keep more skin for reconstruction. Modified radical mastectomy adds axillary dissection. Drains stay until output falls; seroma under the flaps is common. Post-mastectomy radiation is given for higher-risk disease.',
+    indication: 'Large or multicentric tumours, patient choice, contraindication to radiation, high-risk gene carriers (prophylactic).',
+    layers: [...without(BR, 'breastL', 'nippleL'), ['breastL', 'ghostOutline'], ['chestWallL', 'wall'], ['mastScar', 'staple'], ['mastDrain', 'cannula']],
+    labels: [...keep(brLabels, 'breastL', 'nippleL'), ['Removed breast', 'breastL', 470, 290], ['Mastectomy scar', 'mastScar', 470, 240], ['Suction drain', 'mastDrain', 530, 360]],
+    effects: [ef('c', 450, 280, 'breastL', 'Flap seroma and necrosis', 'Fluid under the skin flaps after drain removal is common and may need aspiration; dusky or black flap edges suggest ischemia.'),
+      ef('p', 520, 340, 'mastDrain', 'Drain care', 'Patients usually go home with drains; record output and remove when below the surgeon\'s threshold.')],
+    table: T('Arm restrictions only if axillary dissection was done', 'Chest wall: no routine mammography on the mastectomy side', 'Clinical exam of chest wall and axilla; contralateral mammography'),
+    impl: { access: ['Check whether the axilla was dissected before restricting the arm', 'Avoid pressure on fresh flaps (ECG leads, tape)'], imaging: ['No breast tissue to image on the operated side; recurrence is usually found clinically'],
+      complications: [SEROMA, ['Skin flap necrosis', 'E'], ['Chronic post-mastectomy pain', 'L'], ['Chest wall recurrence', 'L']],
+      redFlags: ['Fever with a red, tender, swollen flap: infected seroma', 'New skin nodule on the chest wall'] } }),
+
+  v({ id: 'alnd', name: 'Axillary lymph node dissection', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'Level I and II axillary nodes below and behind pectoralis minor have been removed; the arm is swollen from lymphedema.',
+    caption: 'Removes the level I and II nodes (level III only if grossly involved). Nerves at risk are the long thoracic (winged scapula), thoracodorsal and the intercostobrachial (inner-arm numbness). The main long-term problem is lymphedema. In Ferguson 2016, axillary dissection, BMI 25 or more, regional nodal radiation and cellulitis were associated with arm swelling; blood draws, injections, blood pressure readings and air travel were not.',
+    indication: 'Clinically node-positive disease, or sentinel node metastases where dissection is still indicated (for example with mastectomy without nodal radiation).',
+    layers: [...without(BR, 'nodesI', 'nodesII', 'armB'), ['armB', 'organ'], ['armSwell', 'fluid'], ['nodesI', 'ghost'], ['nodesII', 'ghost'], ['slnbScar', 'staple']],
+    labels: [...keep(brLabels, 'nodesI', 'nodesII'), ['Removed level I', 'nodesI', 534, 214], ['Removed level II', 'nodesII', 484, 186], ['Arm lymphedema', 'armSwell', 640, 250], ['Axillary incision', 'slnbScar', 540, 190]],
+    effects: [ef('c', 620, 240, 'armSwell', 'Lymphedema', 'Heaviness and swelling of the arm or hand; cellulitis risk rises. Early referral to lymphedema therapy (compression, skin care).'),
+      ef('c', 500, 170, 'nodesII', 'Nerve injury', 'Intercostobrachial numbness is common; long thoracic injury gives a winged scapula; thoracodorsal injury weakens latissimus dorsi.')],
+    table: T(ARM_ACCESS, 'Clips and post-surgical change in the axilla', 'Arm measurements; lymphedema clinic if swelling'),
+    impl: { access: [ARM_ACCESS], imaging: ['Asymmetric arm swelling with pain: duplex to exclude axillary or subclavian vein thrombosis, not just lymphedema'],
+      complications: [SEROMA, LYMPH, ['Cellulitis of the lymphedematous arm', 'L'], ['Shoulder stiffness, winged scapula, inner-arm numbness', 'A']],
+      redFlags: ['Fever with a red, spreading rash on the affected arm: treat cellulitis promptly', 'Sudden painful arm swelling: venous thrombosis or tumour recurrence'] } }),
+
+  v({ id: 'expander', name: 'Implant reconstruction (tissue expander)', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'After left mastectomy a tissue expander sits under pectoralis major with an integrated filling port; it is later exchanged for a permanent implant.',
+    caption: 'The expander is filled with saline through its port in clinic over weeks, then swapped for a permanent implant. Placement may be under pectoralis major or above it (prepectoral, often with mesh). Most expander ports contain a magnet, so MRI is contraindicated until the exchange. Infection, exposure and capsular contracture (especially after radiation) are the main problems.',
+    indication: 'Breast reconstruction after mastectomy.',
+    layers: [...without(BR, 'breastL', 'nippleL'), ['breastL', 'ghostOutline'], ['expander', 'graft'], ['expPort', 'device'], ['mastScar', 'staple']],
+    labels: [...keep(brLabels, 'breastL', 'nippleL'), ['Tissue expander', 'expander', 420, 260], ['Fill port (magnet)', 'expPort', 444, 210], ['Mastectomy scar', 'mastScar', 470, 240]],
+    effects: [ef('c', 440, 240, 'expander', 'Implant infection', 'Red breast, fever or new fluid around the implant needs early plastic surgery review; salvage may fail and need removal.'),
+      ef('p', 444, 210, 'expPort', 'Magnetic port', 'Check MRI safety: most expanders are MR unsafe; permanent implants are generally MR conditional.')],
+    table: T('MRI: usually contraindicated while an expander with a magnetic port is in place', 'Implant on CT and chest X-ray; MRI for permanent implant rupture', 'Serial expansion visits, then exchange'),
+    impl: { access: ['Check the implant card before MRI'], imaging: ['Expanders and implants are dense on chest X-ray and CT; do not mistake for a mass'],
+      complications: [['Infection, seroma, implant exposure', 'E'], ['Capsular contracture (worse after radiation)', 'L'], ['Rupture (permanent silicone implants)', 'L'], ['Breast implant-associated ALCL (textured implants)', 'L']],
+      redFlags: ['Late new swelling or fluid around a textured implant: refer for aspiration cytology (BIA-ALCL)', 'Fever with a red breast after reconstruction'], tell: ['Implant type, surface (smooth or textured) and MRI status'] } }),
+
+  v({ id: 'diep', name: 'Autologous reconstruction (DIEP flap)', category: 'breast', frame: 'breast', ref: 'normal-breast',
+    desc: 'Lower abdominal skin and fat supplied by deep inferior epigastric perforators has been transferred to the left chest and joined to the internal mammary vessels; a transverse scar marks the abdominal donor site.',
+    caption: 'A free flap: the tissue is disconnected from its blood supply and microsurgically joined to the internal mammary artery and vein. The rectus muscle is spared. Flap monitoring for the first days looks for arterial or venous compromise; return to theatre can save it. The abdomen is closed like an abdominoplasty.',
+    indication: 'Breast reconstruction after mastectomy, especially after radiation or when implants are not wanted.',
+    layers: [...without(BR, 'breastL', 'nippleL'), ['diepFlap', 'graft'], ['diepPedicle', 'arterial'], ['diepDonor', 'staple'], ['mastScar', 'staple']],
+    anast: [[362, 170, 'Microvascular anastomosis to internal mammary vessels', 'anastomosis']],
+    labels: [...keep(brLabels, 'breastL', 'nippleL'), ['DIEP flap', 'diepFlap', 470, 280], ['Flap pedicle', 'diepPedicle', 400, 200], ['Donor-site scar', 'diepDonor', 440, 440]],
+    effects: [ef('c', 470, 270, 'diepFlap', 'Flap compromise', 'Pale, cool flap with slow refill suggests arterial problems; congested purple flap with brisk dark bleeding suggests venous congestion. Both are emergencies in the first 72 hours.'),
+      ef('p', 362, 170, 'ima', 'Recipient vessels', 'The internal mammary artery is used, so it is no longer available as a coronary bypass conduit on that side.')],
+    table: T('Avoid vasopressors and hypotension early if possible; no compression over the pedicle', 'CT angiography before surgery maps perforators', 'Flap checks hourly at first; plastic surgery follow-up'),
+    impl: { access: ['Keep the patient warm, well filled and normotensive in the first days; discuss with plastics before starting vasopressors'], imaging: ['Fat necrosis in the flap can mimic a mass'],
+      complications: [['Flap loss (arterial or venous thrombosis)', 'E'], ['Partial flap fat necrosis', 'L'], ['Abdominal bulge or hernia', 'L'], ['Venous thromboembolism', 'E']],
+      redFlags: ['Any change in flap colour, temperature or Doppler signal: call plastics immediately'], tell: ['Ipsilateral internal mammary used: relevant if coronary bypass is ever needed'] } }),
+
+  // ======================= LEGS =======================
+  v({ id: 'normal-legs', name: 'Aorto-iliac and lower limb arteries and veins', category: 'reference', frame: 'legs', ref: 'normal-legs',
+    desc: 'Frontal schematic from the infrarenal aorta to the ankles: common, internal and external iliac, common femoral, profunda and superficial femoral, popliteal and tibial arteries on the patient\'s right; femoral and great saphenous veins on the left.',
+    caption: 'The common femoral artery lies below the inguinal ligament over the femoral head, the target for arterial puncture. It divides into the profunda (thigh collaterals) and superficial femoral artery, which becomes popliteal at the adductor hiatus and divides below the knee into the anterior tibial, posterior tibial and peroneal arteries. The great saphenous vein joins the femoral vein at the saphenofemoral junction in the groin.',
+    indication: 'Reference anatomy for aortic, limb arterial and venous surgery.', layers: LEGS, labels: legLabels,
+    effects: [ef('p', 288, 220, 'cfaR', 'Safe puncture zone', 'Puncture above the inguinal ligament risks retroperitoneal bleeding; below the bifurcation risks pseudoaneurysm and AV fistula.')],
+    table: T('—', 'ABI; duplex; CT angiography', '—'),
+    impl: { access: ['Femoral arterial and venous access sit below the inguinal ligament'], imaging: ['ABI below 0.90 indicates PAD; very high or non-compressible values (calcified vessels) need toe pressures'],
+      complications: [['Baseline anatomy', 'A']], redFlags: ['Acute painful, pale, pulseless, cold leg: acute limb ischemia, vascular surgery emergency'] } }),
+
+  v({ id: 'aaa-open', name: 'Open AAA repair (tube graft)', category: 'aortic', frame: 'legs', ref: 'normal-legs',
+    desc: 'The infrarenal aneurysm sac has been opened and a prosthetic tube graft sewn in from below the renal arteries to the aortic bifurcation, with the sac closed over it through a midline laparotomy.',
+    caption: 'Clamping the aorta below the renals, the sac is opened and a Dacron tube (or bifurcated graft to the iliacs) is sewn inside, then wrapped with the sac. Compared with EVAR it has higher early mortality but fewer late reinterventions and no need for lifelong imaging. Watch for renal injury, colonic ischemia (inferior mesenteric artery sacrificed), bleeding and leg ischemia from emboli.',
+    indication: /* VERIFY: threshold, docs/VERIFY.md #125 */ 'AAA at or above the repair threshold (commonly about 5.5 cm in men, lower in women) or symptomatic/ruptured, when anatomy or patient favour open repair.',
+    layers: [...LEGS, ['aaaSac', 'collection'], ['aaaGraft', 'graft'], ['lapScar', 'staple']],
+    anast: [[340, 44, 'Proximal anastomosis', 'anastomosis'], [340, 116, 'Distal anastomosis', 'anastomosis']],
+    labels: [...keep(legLabels, 'aortaV'), ['Wrapped sac', 'aaaSac', 372, 94], ['Tube graft', 'aaaGraft', 330, 70], ['Midline laparotomy', 'lapScar', 330, 124]],
+    effects: [ef('c', 360, 110, 'aaaSac', 'Colonic ischemia', 'Bloody diarrhoea in the first days suggests sigmoid ischemia: early sigmoidoscopy.'),
+      ef('c', 300, 160, 'ciaR', 'Leg ischemia and trash foot', 'Emboli on unclamping can occlude distal vessels; check pulses and feet.')],
+    table: T('Arterial line, epidural common; ICU or HDU after surgery', 'Graft visible on CT; little routine surveillance', 'Clinical review; CT if symptoms; screen for other aneurysms'),
+    impl: { access: ['Fluid balance and renal function closely after aortic clamping'], imaging: ['Late: CT for graft infection (gas, fluid around graft) or anastomotic pseudoaneurysm'],
+      complications: [['Bleeding, acute kidney injury, ileus', 'E'], ['Colonic ischemia', 'E'], ['Incisional hernia', 'L'], ['Graft infection, aortoenteric fistula', 'L']],
+      redFlags: ['GI bleeding after aortic graft: aortoenteric fistula until proven otherwise', 'Fever or back pain years later: graft infection'] },
+    links: [L('cardio', 'anatomy', 'evar', 'EVAR (endovascular repair)')] }),
+
+  v({ id: 'abf', name: 'Aortobifemoral bypass', category: 'aortic', frame: 'legs', ref: 'normal-legs',
+    desc: 'A bifurcated prosthetic graft runs from the infrarenal aorta to both common femoral arteries, bypassing occluded iliac arteries.',
+    caption: 'For extensive aorto-iliac occlusive disease not suitable for endovascular treatment. The limbs are tunnelled behind the inguinal ligaments to the groins. Durable, but carries the risks of laparotomy; groin wounds are the usual site of infection. Extra-anatomic axillofemoral bypass is an alternative for high-risk patients.',
+    indication: 'Aorto-iliac occlusive disease with claudication or chronic limb-threatening ischemia.',
+    layers: [...without(LEGS, 'ciaR', 'ciaL', 'eiaR', 'eiaL'), ['ciaR', 'ghost'], ['ciaL', 'ghost'], ['eiaR', 'ghost'], ['eiaL', 'ghost'], ['abfGraft', 'graft'], ['groinScars', 'staple']],
+    anast: [[340, 48, 'Proximal anastomosis', 'anastomosis'], [290, 212, 'Femoral anastomosis', 'anastomosis'], [390, 212, 'Femoral anastomosis', 'anastomosis']],
+    labels: [...keep(legLabels, 'ciaR', 'eiaR'), ['Occluded iliacs', 'ciaR', 316, 150], ['Bifurcated graft', 'abfGraft', 360, 130], ['Groin incisions', 'groinScars', 280, 216]],
+    effects: [ef('c', 290, 214, 'groinScars', 'Groin wound infection', 'The groin is the commonest site; infection reaching the graft is serious and may need graft removal.')],
+    table: T('Avoid femoral puncture over the graft without vascular input', 'Graft on CT; duplex of the anastomoses', 'Pulses and ABI; antiplatelet and statin'),
+    impl: { access: ['Femoral arterial access through a graft: discuss with vascular surgery first'], imaging: ['Fluid around the graft beyond 3 months or gas: suspect infection'],
+      complications: [['Groin seroma, lymphocele or infection', 'E'], ['Limb thrombosis', 'A'], ['Anastomotic pseudoaneurysm', 'L'], ['Graft infection, aortoenteric fistula', 'L']],
+      redFlags: ['Pulsatile groin mass', 'Sudden return of leg pain or loss of pulses: graft limb occlusion'] } }),
+
+  v({ id: 'fem-pop', name: 'Femoral–popliteal bypass (vein graft)', category: 'limb', frame: 'legs', ref: 'normal-legs',
+    desc: 'On the right, the occluded superficial femoral artery is bypassed with reversed great saphenous vein from the common femoral artery to the below-knee popliteal artery.',
+    caption: 'Autologous vein gives the best long-term patency; prosthetic grafts are used when vein is unsuitable (more often above the knee). The graft is surveilled with duplex because stenoses can be fixed before the graft occludes. The leg is swollen after surgery from reperfusion and lymphatic disruption.',
+    indication: 'Chronic limb-threatening ischemia or disabling claudication with femoropopliteal occlusion.',
+    layers: [...without(LEGS, 'sfaR', 'gsvR'), ['sfaR', 'ghost'], ['gsvR', 'ghost'], ['sfaOccR', 'collection'], ['fpGraft', 'conduit']],
+    anast: [[292, 222, 'Proximal anastomosis', 'anastomosis'], [274, 372, 'Distal anastomosis', 'anastomosis']],
+    labels: [...keep(legLabels, 'sfaR'), ['Occluded SFA', 'sfaOccR', 280, 300], ['Vein graft', 'fpGraft', 306, 290], ['Harvested GSV', 'gsvR', 318, 380]],
+    effects: [ef('c', 300, 300, 'fpGraft', 'Graft stenosis and occlusion', 'Duplex surveillance (often over the first years) finds stenoses before failure; sudden return of rest pain suggests occlusion.'),
+      ef('c', 250, 330, 'legR', 'Leg swelling and wounds', 'Post-operative edema is common; long incisions on ischemic legs heal slowly and get infected.')],
+    table: T('No BP cuff or tight dressings over the graft', 'Duplex graft surveillance', 'Antiplatelet, statin, smoking cessation; ABI and duplex'),
+    impl: { access: ['Do not put a calf BP cuff or compression stocking on a fresh bypass without vascular advice'], imaging: ['Graft duplex at intervals set by vascular surgery'],
+      complications: [['Wound infection, edema', 'E'], ['Graft thrombosis', 'A'], ['Vein graft stenosis', 'L']],
+      redFlags: ['New pain, coldness or loss of graft pulse: acute graft occlusion, urgent vascular review'] } }),
+
+  v({ id: 'sfa-stent', name: 'SFA angioplasty and stent', category: 'limb', frame: 'legs', ref: 'normal-legs',
+    desc: 'A stenosis of the left superficial femoral artery has been treated with balloon angioplasty and a self-expanding nitinol stent.',
+    caption: 'Endovascular treatment is first line for many femoropopliteal lesions, through a femoral puncture. Drug-coated balloons or stents reduce restenosis. Dual antiplatelet therapy is usually given for a period afterwards. The puncture site carries the usual risks of hematoma, pseudoaneurysm and retroperitoneal bleed.',
+    indication: 'Claudication not responding to exercise and medical therapy, or chronic limb-threatening ischemia.',
+    layers: [...LEGS, ['sfaStentL', 'device'], ['stenosisSFA', 'collection']],
+    labels: [...legLabels, ['SFA stent', 'sfaStentL', 400, 290], ['Right SFA stenosis', 'stenosisSFA', 280, 300]],
+    effects: [ef('c', 400, 300, 'sfaStentL', 'In-stent restenosis', 'Recurrence of claudication months later suggests restenosis; duplex and repeat intervention.'),
+      ef('c', 390, 214, 'cfaL', 'Access-site bleeding', 'Groin hematoma, pseudoaneurysm, or back pain with falling hemoglobin from retroperitoneal bleeding.')],
+    table: T('Bed rest and groin checks after the sheath is removed', 'Duplex of the stent', 'Antiplatelet therapy per operator; ABI'),
+    impl: { access: ['Check the groin and distal pulses after the procedure; avoid hip flexion for the time set by the operator'], imaging: ['Stent on X-ray; duplex for restenosis'],
+      complications: [['Access-site hematoma or pseudoaneurysm', 'E'], ['Distal embolism', 'E'], ['In-stent restenosis or occlusion', 'L'], ['Contrast nephropathy', 'E']],
+      redFlags: ['Hypotension and flank or back pain after femoral access: retroperitoneal bleed, CT'] } }),
+
+  v({ id: 'amputation', name: 'Major lower limb amputation levels', category: 'limb', frame: 'legs', ref: 'normal-legs',
+    desc: 'On the right, a below-knee amputation stump. On the left, the usual levels are marked: above-knee (mid thigh), below-knee and transmetatarsal.',
+    caption: 'Level is chosen to heal and to give the best function: below-knee preserves the knee and makes walking with a prosthesis far easier than above-knee. Healing depends on perfusion at the level. Phantom limb pain is common. Knee flexion contracture prevents prosthetic fitting, so positioning and early rehab matter.',
+    indication: 'Unsalvageable chronic limb-threatening ischemia, extensive infection or gangrene, trauma.',
+    layers: [...without(LEGS, 'tibR'), ['bkaGhostR', 'ghostOutline'], ['tibR', 'ghost'], ['bkaStumpR', 'staple'], ['ampLevels', 'staple']],
+    labels: [...keep(legLabels, 'tibR'), ['Amputated leg', 'bkaGhostR', 270, 420], ['BKA stump', 'bkaStumpR', 260, 390], ['Amputation levels', 'ampLevels', 430, 384]],
+    effects: [ef('c', 284, 390, 'bkaStumpR', 'Stump non-healing', 'Dusky skin edges, wound breakdown or infection may need revision to a higher level.'),
+      ef('p', 300, 356, 'kneeLine', 'Prevent contracture', 'Keep the knee straight; avoid pillows under a BKA stump.')],
+    table: T('Pressure care of the other heel; avoid knee flexion', 'X-ray for osteomyelitis at the stump if non-healing', 'Prosthetics, rehab, contralateral foot care'),
+    impl: { access: ['The remaining foot is at high risk: daily inspection and heel off-loading'], imaging: ['Weight-bearing on the other leg: watch for new ulcers'],
+      complications: [['Stump infection or necrosis', 'E'], ['Phantom limb pain', 'A'], ['Knee flexion contracture', 'L'], ['Contralateral limb loss', 'L']],
+      redFlags: ['Fever with a malodorous stump', 'New ulcer on the remaining foot'] } }),
+
+  v({ id: 'evlt', name: 'Great saphenous vein ablation (endovenous)', category: 'venous', frame: 'legs', ref: 'normal-legs',
+    desc: 'A catheter inserted near the right knee runs up the great saphenous vein; thermal energy closes the vein from just below the saphenofemoral junction downwards.',
+    caption: 'Endovenous laser or radiofrequency ablation under tumescent anaesthesia treats saphenous reflux causing varicose veins or venous ulcers. The vein is closed and later reabsorbed. Thrombus extending from the closed vein into the femoral vein (endothermal heat-induced thrombosis, EHIT) is checked for with duplex.',
+    indication: 'Symptomatic saphenous reflux with varicose veins, skin changes or venous ulcer.',
+    layers: [...without(LEGS, 'gsvR'), ['gsvR', 'venous'], ['evltAbl', 'cut'], ['evltCath', 'cannula'], ['ehit', 'collection']],
+    labels: [...legLabels, ['Ablated GSV', 'evltAbl', 318, 300], ['Ablation catheter', 'evltCath', 318, 350], ['EHIT', 'ehit', 302, 214]],
+    effects: [ef('c', 302, 214, 'ehit', 'EHIT and DVT', 'Thrombus protruding into the common femoral vein may need anticoagulation; duplex is often done within days.'),
+      ef('c', 318, 330, 'evltAbl', 'Bruising and nerve injury', 'Tender cord and bruising are expected; saphenous nerve paresthesia near the knee.')],
+    table: T('Compression per protocol; early walking', 'Duplex after the procedure in many centres', 'Wound care if ulcer; compression'),
+    impl: { access: ['Same-day procedure under local anaesthetic'], imaging: ['Closed, non-compressible GSV is expected; check the junction for extension'],
+      complications: [['Bruising, phlebitis of the treated vein', 'E'], ['EHIT, DVT', 'E'], ['Saphenous nerve paresthesia', 'A'], ['Recurrent varicose veins', 'L']],
+      redFlags: ['Calf or thigh swelling with pain after ablation: duplex for DVT', 'Breathlessness or chest pain: pulmonary embolism'] } }),
+
+  v({ id: 'pseudoaneurysm', name: 'Femoral pseudoaneurysm after catheterisation', category: 'venous', frame: 'legs', ref: 'normal-legs',
+    desc: 'A contained collection of flowing blood beside the right common femoral artery, connected by a narrow neck to the puncture site; a needle under ultrasound injects thrombin into the sac.',
+    caption: 'A pulsatile groin mass after femoral access, often with a bruit. Duplex shows swirling flow and the neck. Small ones may thrombose spontaneously; larger ones are treated with ultrasound-guided thrombin injection, or compression, with surgery for infection, rapid expansion, skin compromise or failure.',
+    indication: 'Complication of femoral arterial puncture (angiography, PCI, sheaths).',
+    layers: [...LEGS, ['psaSac', 'collection'], ['psaNeck', 'flow'], ['psaNeedle', 'device']],
+    labels: [...keep(legLabels, 'cfaR'), ['Common femoral a.', 'cfaR', 290, 226], ['Pseudoaneurysm', 'psaSac', 270, 204], ['Neck', 'psaNeck', 288, 214], ['Thrombin needle', 'psaNeedle', 230, 172]],
+    effects: [ef('c', 270, 204, 'psaSac', 'Expansion and rupture', 'Rapid growth, skin necrosis, nerve compression or infection need surgery.')],
+    table: T('Hold the groin; check distal pulses', 'Duplex confirms flow and neck', 'Repeat duplex to confirm thrombosis'),
+    impl: { access: ['New groin mass after femoral access: duplex, do not aspirate'], imaging: ['Duplex: to-and-fro flow in the neck'],
+      complications: [['Rupture and hemorrhage', 'E'], ['Thrombin entering the artery (distal thrombosis)', 'E'], ['Femoral nerve compression', 'E'], ['Infection', 'E']],
+      redFlags: ['Expanding pulsatile groin mass with falling hemoglobin', 'Painful cold foot after thrombin injection'] } })
+];

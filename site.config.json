@@ -42,6 +42,8 @@
      "blurb": "Delirium as vulnerability meeting insult with a CAM tool, falls and frailty, and prescribing in older adults with Beers overlays."},
     {"id": "devices", "name": "Lines, tubes, drains & devices", "short": "Devices", "status": "live", "pages": ["anatomy"],
      "blurb": "Cross-cutting explorer: NG/PEG, Foley, chest tubes, central lines, ETT, pacemakers and ICDs, IABP, Impella and ECMO, with identify-on-X-ray cases."},
+    {"id": "surg", "name": "Breast & vascular surgery", "short": "Surg", "status": "live", "pages": ["anatomy"],
+     "blurb": "Lumpectomy, sentinel node, mastectomy, axillary dissection, implant and DIEP reconstruction; open AAA, aortobifemoral and fem-pop bypass, SFA stent, amputation, vein ablation, femoral pseudoaneurysm."},
     {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["anatomy"],
      "blurb": "Hover-to-learn drug maps on the body: heart failure, hypertension, AF, pressors, ACS, anticoagulants, lipids, diuretics, nephrotoxins, hyperkalemia, diabetes, steroids, inhalers, GI drugs, analgesics, anticholinergic burden, QT, antibiotic toxicity."}
   ]

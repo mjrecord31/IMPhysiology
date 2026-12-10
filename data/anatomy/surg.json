@@ -1,0 +1,5317 @@
+{
+ "version": 5,
+ "spec": "surg",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Breast and vascular surgery diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Function",
+   "list": "Function and physiology",
+   "none": "No functional note for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & risks",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Lines, BP & handling"
+   },
+   {
+    "key": "imaging",
+    "label": "Expected imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "organ",
+   "label": "Breast, limb or body outline"
+  },
+  {
+   "key": "wall",
+   "label": "Muscle, bone, skin or ligament"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "pancreas",
+   "label": "Lymph node"
+  },
+  {
+   "key": "collection",
+   "label": "Tumour, plaque, aneurysm or collection"
+  },
+  {
+   "key": "fluid",
+   "label": "Radiation field, tracer or lymphedema"
+  },
+  {
+   "key": "graft",
+   "label": "Prosthetic graft, implant or flap"
+  },
+  {
+   "key": "conduit",
+   "label": "Vein graft"
+  },
+  {
+   "key": "device",
+   "label": "Stent, clip, port or needle"
+  },
+  {
+   "key": "cannula",
+   "label": "Drain or catheter"
+  },
+  {
+   "key": "cut",
+   "label": "Ablated vein or excision cavity"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed or occluded"
+  },
+  {
+   "key": "staple",
+   "label": "Incision or amputation level"
+  },
+  {
+   "key": "anast",
+   "label": "Anastomosis or key point"
+  },
+  {
+   "key": "phys",
+   "label": "Function"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Frontal schematics. Breast views: the operated left breast and axilla are on your right. Leg views: the patient's right leg is on your left. Not to scale.",
+ "synonyms": {
+  "lumpectomy": "breast-conserving",
+  "wle": "breast-conserving",
+  "bcs": "breast-conserving",
+  "slnb": "sentinel",
+  "alnd": "axillary dissection",
+  "aaa": "aneurysm",
+  "abf": "aortobifemoral",
+  "fempop": "femoral–popliteal",
+  "fem-pop": "femoral–popliteal",
+  "bka": "amputation",
+  "aka": "amputation",
+  "evla": "saphenous",
+  "evlt": "saphenous",
+  "rfa": "saphenous",
+  "psa": "pseudoaneurysm",
+  "pad": "arteries",
+  "reconstruction": "reconstruction"
+ },
+ "base": {
+  "torsoB": {
+   "type": "area",
+   "d": "M143.6 64 C194.6 44 249 38 283 38 C317 38 371.4 44 422.4 64 L436 130 L434.3 452 L131.7 452 L130 130 Z"
+  },
+  "armB": {
+   "type": "area",
+   "d": "M422.4 64 C459.8 76 492.1 106 512.5 156 L539.7 262 L507.4 274 L481.9 184 C471.7 158 454.7 140 436 132 Z"
+  },
+  "clavB": {
+   "d": "M274.5 74 C240.5 66 198 64 160.6 72 M291.5 74 C325.5 66 368 64 405.4 72",
+   "w": 6
+  },
+  "sternumB": {
+   "type": "rect",
+   "x": 274.5,
+   "y": 80,
+   "w": 17,
+   "h": 200,
+   "rx": 6
+  },
+  "ribsB": {
+   "d": "M169.1 120 C206.5 112 249 112 274.5 118 M291.5 118 C317 112 359.5 112 396.9 120 M164 170 C206.5 162 249 162 274.5 168 M291.5 168 C317 162 359.5 162 402 170",
+   "w": 2
+  },
+  "pecL": {
+   "type": "area",
+   "d": "M293.2 96 L419 90 L470 142 L439.4 168 C402 186 337.4 194 293.2 194 Z"
+  },
+  "pecMinor": {
+   "type": "area",
+   "d": "M378.2 128 L419 116 L425.8 184 L395.2 192 Z"
+  },
+  "breastR": {
+   "type": "area",
+   "d": "M152.1 236 C152.1 186 194.6 164 230.3 172 C266 182 272.8 252 250.7 292 C226.9 324 170.8 314 153.8 274 C150.4 262 150.4 248 152.1 236 Z"
+  },
+  "breastL": {
+   "type": "area",
+   "d": "M413.9 236 C413.9 186 371.4 164 335.7 172 C300 182 293.2 252 315.3 292 C339.1 324 395.2 314 412.2 274 C415.6 262 415.6 248 413.9 236 Z"
+  },
+  "nippleR": {
+   "type": "circle",
+   "x": 203.1,
+   "y": 248,
+   "r": 6
+  },
+  "nippleL": {
+   "type": "circle",
+   "x": 362.9,
+   "y": 248,
+   "r": 6
+  },
+  "axV": {
+   "d": "M529.5 218 C495.5 186 459.8 162 424.1 152 C388.4 144 351 142 320.4 146",
+   "w": 8
+  },
+  "axA": {
+   "d": "M529.5 232 C497.2 204 463.2 180 427.5 168 C393.5 160 359.5 158 327.2 160",
+   "w": 5
+  },
+  "ima": {
+   "d": "M301.7 90 L301.7 300",
+   "w": 3
+  },
+  "nodesI": {
+   "type": "area",
+   "d": "M435.8 206 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M447 230 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z"
+  },
+  "nodesII": {
+   "type": "area",
+   "d": "M399.4 186 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z"
+  },
+  "nodesIII": {
+   "type": "area",
+   "d": "M367.1 156 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z"
+  },
+  "sentinel": {
+   "type": "circle",
+   "x": 442.8,
+   "y": 206,
+   "r": 9
+  },
+  "tumorL": {
+   "type": "circle",
+   "x": 386.7,
+   "y": 204,
+   "r": 12
+  },
+  "bcsCavity": {
+   "type": "area",
+   "d": "M368 200 C368 180 407.1 178 408.8 202 C410.5 224 373.1 228 368 200 Z"
+  },
+  "bcsClips": {
+   "d": "M373.1 196 L378.2 190 M400.3 192 L405.4 198 M386.7 224 L386.7 216",
+   "w": 3
+  },
+  "bcsScar": {
+   "d": "M373.1 176 C383.3 170 396.9 170 407.1 176",
+   "w": 3
+  },
+  "rtField": {
+   "type": "area",
+   "d": "M310.2 150 L436 150 L436 320 L310.2 320 Z"
+  },
+  "tracer": {
+   "d": "M354.4 236 L356.1 238 M371.4 238 L373.1 240 M359.5 262 L361.2 264 M369.7 256 L371.4 258",
+   "w": 3
+  },
+  "slnbScar": {
+   "d": "M430.9 192 C439.4 188 449.6 190 456.4 196",
+   "w": 3
+  },
+  "slnbPath": {
+   "d": "M366.3 240 C391.8 232 419 220 441.1 208",
+   "w": 2
+  },
+  "mastScar": {
+   "d": "M315.3 258 C342.5 246 393.5 236 429.2 226",
+   "w": 3
+  },
+  "mastDrain": {
+   "d": "M419 270 C430.9 290 436 320 436 340 L453 380",
+   "w": 4
+  },
+  "chestWallL": {
+   "d": "M310.2 300 C342.5 296 385 286 424.1 268",
+   "w": 2
+  },
+  "armSwell": {
+   "type": "area",
+   "d": "M429.2 120 C470 128 507.4 162 526.1 210 L555 268 L502.3 286 L476.8 196 C466.6 170 449.6 150 429.2 140 Z"
+  },
+  "expander": {
+   "type": "area",
+   "d": "M320.4 236 C320.4 196 351 180 378.2 182 C408.8 186 419 224 412.2 256 C402 282 337.4 282 320.4 236 Z"
+  },
+  "expPort": {
+   "type": "circle",
+   "x": 371.4,
+   "y": 210,
+   "r": 6
+  },
+  "diepFlap": {
+   "type": "area",
+   "d": "M413.9 236 C413.9 186 371.4 164 335.7 172 C300 182 293.2 252 315.3 292 C339.1 324 395.2 314 412.2 274 C415.6 262 415.6 248 413.9 236 Z"
+  },
+  "diepPedicle": {
+   "d": "M301.7 170 C317 180 334 196 345.9 212",
+   "w": 3
+  },
+  "diepDonor": {
+   "d": "M175.9 432 C232 446 334 446 390.1 432",
+   "w": 3
+  },
+  "legR": {
+   "type": "area",
+   "d": "M206 186 C226 176 326 178 336 198 L330 262 C326 300 318 336 314 360 C310 384 306 412 304 444 L264 444 C260 412 254 384 250 360 C240 318 222 262 206 186 Z"
+  },
+  "legL": {
+   "type": "area",
+   "d": "M474 186 C454 176 354 178 344 198 L350 262 C354 300 362 336 366 360 C370 384 374 412 376 444 L416 444 C420 412 426 384 430 360 C440 318 458 262 474 186 Z"
+  },
+  "pelvisV": {
+   "d": "M210 150 C260 120 420 120 470 150",
+   "w": 3
+  },
+  "inguinalR": {
+   "d": "M212 182 L326 206",
+   "w": 2
+  },
+  "inguinalL": {
+   "d": "M468 182 L354 206",
+   "w": 2
+  },
+  "kneeLine": {
+   "d": "M246 356 L318 356 M362 356 L434 356",
+   "w": 1.5
+  },
+  "aortaV": {
+   "d": "M340 18 L340 120",
+   "w": 16
+  },
+  "renalsV": {
+   "d": "M340 34 L296 30 M340 34 L384 30",
+   "w": 5
+  },
+  "ciaR": {
+   "d": "M340 120 L302 166",
+   "w": 10
+  },
+  "ciaL": {
+   "d": "M340 120 L378 166",
+   "w": 10
+  },
+  "iiaR": {
+   "d": "M302 166 L312 196",
+   "w": 5
+  },
+  "iiaL": {
+   "d": "M378 166 L368 196",
+   "w": 5
+  },
+  "eiaR": {
+   "d": "M302 166 L290 204",
+   "w": 8
+  },
+  "eiaL": {
+   "d": "M378 166 L390 204",
+   "w": 8
+  },
+  "cfaR": {
+   "d": "M290 204 L288 228",
+   "w": 8
+  },
+  "cfaL": {
+   "d": "M390 204 L392 228",
+   "w": 8
+  },
+  "sfaR": {
+   "d": "M288 228 C284 270 278 310 272 342",
+   "w": 6
+  },
+  "sfaL": {
+   "d": "M392 228 C396 270 402 310 408 342",
+   "w": 6
+  },
+  "pfaR": {
+   "d": "M288 228 C276 248 262 266 250 292",
+   "w": 5
+  },
+  "pfaL": {
+   "d": "M392 228 C404 248 418 266 430 292",
+   "w": 5
+  },
+  "poplR": {
+   "d": "M272 342 L270 374",
+   "w": 6
+  },
+  "poplL": {
+   "d": "M408 342 L410 374",
+   "w": 6
+  },
+  "tibR": {
+   "d": "M270 374 C262 392 262 420 270 444 M270 374 C278 394 286 420 292 444 M270 382 C274 404 278 424 280 440",
+   "w": 3
+  },
+  "tibL": {
+   "d": "M410 374 C418 392 418 420 410 444 M410 374 C402 394 394 420 388 444 M410 382 C406 404 402 424 400 440",
+   "w": 3
+  },
+  "cfvR": {
+   "d": "M300 196 L300 230",
+   "w": 8
+  },
+  "cfvL": {
+   "d": "M380 196 L380 230",
+   "w": 8
+  },
+  "fvR": {
+   "d": "M300 230 C296 270 290 310 282 344",
+   "w": 5
+  },
+  "fvL": {
+   "d": "M380 230 C384 270 390 310 398 344",
+   "w": 5
+  },
+  "gsvR": {
+   "d": "M302 212 C314 262 322 320 318 360 C314 398 304 426 298 446",
+   "w": 3
+  },
+  "gsvL": {
+   "d": "M378 212 C366 262 358 320 362 360 C366 398 376 426 382 446",
+   "w": 3
+  },
+  "aaaSac": {
+   "type": "area",
+   "d": "M340 42 C366 44 378 70 376 86 C374 106 358 118 340 118 C322 118 306 106 304 86 C302 70 314 44 340 42 Z"
+  },
+  "aaaGraft": {
+   "d": "M340 42 L340 116",
+   "w": 18
+  },
+  "lapScar": {
+   "d": "M332 14 L332 130",
+   "w": 3
+  },
+  "abfGraft": {
+   "d": "M340 46 L340 96 C328 124 304 166 290 212 M340 96 C352 124 376 166 390 212",
+   "w": 9
+  },
+  "groinScars": {
+   "d": "M278 214 L300 220 M402 214 L380 220",
+   "w": 3
+  },
+  "sfaOccR": {
+   "d": "M286 250 C282 280 278 310 274 334",
+   "w": 7
+  },
+  "fpGraft": {
+   "d": "M292 222 C312 270 306 334 274 374",
+   "w": 6
+  },
+  "sfaStenL": {
+   "type": "area",
+   "d": "M392 276 C400 274 404 282 404 290 L400 304 C394 306 388 300 388 292 Z"
+  },
+  "sfaStentL": {
+   "d": "M394 262 C398 284 402 304 404 320",
+   "w": 11
+  },
+  "bkaGhostR": {
+   "type": "area",
+   "d": "M252 384 L314 384 C310 404 306 424 304 444 L264 444 C260 424 256 404 252 384 Z"
+  },
+  "bkaStumpR": {
+   "d": "M252 384 C262 396 304 396 314 384",
+   "w": 3
+  },
+  "ampLevels": {
+   "d": "M464 236 L354 236 M432 384 L364 384 M418 438 L374 438",
+   "w": 2
+  },
+  "evltCath": {
+   "d": "M318 360 C322 320 314 262 304 218",
+   "w": 4
+  },
+  "evltAbl": {
+   "d": "M318 358 C322 320 314 264 306 226",
+   "w": 6
+  },
+  "ehit": {
+   "type": "circle",
+   "x": 302,
+   "y": 214,
+   "r": 6
+  },
+  "psaSac": {
+   "type": "area",
+   "d": "M268 214 C260 200 272 186 284 190 C296 196 294 214 288 222 C282 228 272 224 268 214 Z"
+  },
+  "psaNeck": {
+   "d": "M286 214 L290 216",
+   "w": 3
+  },
+  "psaNeedle": {
+   "d": "M220 168 L276 206",
+   "w": 3
+  },
+  "stenosisSFA": {
+   "type": "circle",
+   "x": 280,
+   "y": 300,
+   "r": 5
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "breast",
+   "name": "Breast surgery"
+  },
+  {
+   "id": "aortic",
+   "name": "Aorto-iliac"
+  },
+  {
+   "id": "limb",
+   "name": "Lower limb arterial"
+  },
+  {
+   "id": "venous",
+   "name": "Venous and access-site"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-breast",
+   "name": "Breast, chest wall and axilla",
+   "category": "reference",
+   "title": "Breast, chest wall and axilla",
+   "desc": "Frontal schematic of the upper torso: both breasts over pectoralis major, pectoralis minor, the axillary artery and vein, internal mammary vessels beside the sternum and the axillary lymph node levels on the left.",
+   "caption": "Breast tissue lies on pectoralis major. Most lymph drains to the axilla, whose nodes are grouped by their relation to pectoralis minor: level I lateral (below), level II behind, level III medial. Medial tumours can also drain to internal mammary nodes beside the sternum. The internal mammary vessels are the usual recipient vessels for free-flap reconstruction.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "breastL",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "nippleL",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Level I nodes",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Left breast",
+     "x": 393.5,
+     "y": 280,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "breastL"
+    },
+    {
+     "text": "Nipple",
+     "x": 362.9,
+     "y": 248,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "nippleL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 419,
+     "y": 200,
+     "zone": "nodesI",
+     "title": "Lymphatic drainage",
+     "text": "Most of the breast drains to axillary level I first, then II and III; the first node to receive drainage is the sentinel node."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "Mammography, ultrasound; MRI in selected cases",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for breast surgery.",
+   "implications": {
+    "access": [
+     "Ask about breast surgery or axillary dissection before choosing an arm for lines and cuffs"
+    ],
+    "imaging": [
+     "New breast lump: triple assessment (exam, imaging, core biopsy); do not reassure on a normal mammogram alone"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Skin tethering, peau d'orange, nipple retraction or bloody nipple discharge: urgent breast referral"
+    ]
+   }
+  },
+  {
+   "id": "normal-legs",
+   "name": "Aorto-iliac and lower limb arteries and veins",
+   "category": "reference",
+   "title": "Aorto-iliac and lower limb arteries and veins",
+   "desc": "Frontal schematic from the infrarenal aorta to the ankles: common, internal and external iliac, common femoral, profunda and superficial femoral, popliteal and tibial arteries on the patient's right; femoral and great saphenous veins on the left.",
+   "caption": "The common femoral artery lies below the inguinal ligament over the femoral head, the target for arterial puncture. It divides into the profunda (thigh collaterals) and superficial femoral artery, which becomes popliteal at the adductor hiatus and divides below the knee into the anterior tibial, posterior tibial and peroneal arteries. The great saphenous vein joins the femoral vein at the saphenofemoral junction in the groin.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 288,
+     "y": 220,
+     "zone": "cfaR",
+     "title": "Safe puncture zone",
+     "text": "Puncture above the inguinal ligament risks retroperitoneal bleeding; below the bifurcation risks pseudoaneurysm and AV fistula."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "ABI; duplex; CT angiography",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for aortic, limb arterial and venous surgery.",
+   "implications": {
+    "access": [
+     "Femoral arterial and venous access sit below the inguinal ligament"
+    ],
+    "imaging": [
+     "ABI below 0.90 indicates PAD; very high or non-compressible values (calcified vessels) need toe pressures"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Acute painful, pale, pulseless, cold leg: acute limb ischemia, vascular surgery emergency"
+    ]
+   }
+  },
+  {
+   "id": "lumpectomy",
+   "name": "Breast-conserving surgery (lumpectomy) and radiation",
+   "category": "breast",
+   "title": "Breast-conserving surgery (lumpectomy) and radiation",
+   "desc": "The tumour in the upper outer left breast has been excised with a rim of normal tissue, leaving a cavity marked with surgical clips; whole-breast radiation covers the breast.",
+   "caption": "Wide local excision removes the cancer with clear margins, usually followed by whole-breast radiotherapy. Clips mark the cavity for the radiation boost and for follow-up imaging. A seroma often fills the cavity at first. Positive margins mean re-excision. The axilla is staged separately (sentinel node biopsy).",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "breastL",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "nippleL",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "rtField",
+     "kind": "fluid"
+    },
+    {
+     "base": "bcsCavity",
+     "kind": "cut"
+    },
+    {
+     "base": "bcsClips",
+     "kind": "device"
+    },
+    {
+     "base": "bcsScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 388,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Level I nodes",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Left breast",
+     "x": 393.5,
+     "y": 280,
+     "tx": 552,
+     "ty": 369,
+     "side": "R",
+     "target": "breastL"
+    },
+    {
+     "text": "Nipple",
+     "x": 362.9,
+     "y": 248,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "nippleL"
+    },
+    {
+     "text": "Excision cavity",
+     "x": 388.4,
+     "y": 210,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "bcsCavity"
+    },
+    {
+     "text": "Cavity clips",
+     "x": 402,
+     "y": 196,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "bcsClips"
+    },
+    {
+     "text": "Incision",
+     "x": 390.1,
+     "y": 174,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "bcsScar"
+    },
+    {
+     "text": "Radiation field",
+     "x": 334,
+     "y": 310,
+     "tx": 552,
+     "ty": 407,
+     "side": "R",
+     "target": "rtField"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 388.4,
+     "y": 216,
+     "zone": "bcsCavity",
+     "title": "Seroma and fat necrosis",
+     "text": "A fluid collection in the cavity is common early; later a firm lump or calcification from fat necrosis can mimic recurrence, so image rather than reassure."
+    },
+    {
+     "t": "c",
+     "x": 334,
+     "y": 300,
+     "zone": "rtField",
+     "title": "Radiation effects",
+     "text": "Skin erythema and desquamation during treatment; later breast fibrosis, and rarely rib fracture, pneumonitis or (with left-sided treatment) cardiac exposure."
+    }
+   ],
+   "table": {
+    "access": "Arm use normally unrestricted when only sentinel node biopsy was done",
+    "imaging": "Clips and post-treatment change on mammography; annual surveillance imaging",
+    "follow": "Endocrine therapy if hormone receptor positive; annual mammography"
+   },
+   "indication": "Early breast cancer suitable for conservation (tumour size relative to breast, no contraindication to radiation).",
+   "implications": {
+    "access": [
+     "Usually day-case surgery; no restriction on the ipsilateral arm after sentinel node biopsy alone"
+    ],
+    "imaging": [
+     "Distortion and clips at the cavity are expected; new calcification or mass needs comparison and often biopsy"
+    ],
+    "complications": [
+     {
+      "text": "Seroma, hematoma, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Positive margin needing re-excision",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Radiation dermatitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Fat necrosis, fibrosis, local recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New lump at the scar or in the axilla",
+     "Red, hot, swollen breast after surgery or radiation: cellulitis versus inflammatory recurrence"
+    ],
+    "tellConsultant": [
+     "Margin status, nodal status, receptor status and radiation dates"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "slnb",
+   "name": "Sentinel lymph node biopsy",
+   "category": "breast",
+   "title": "Sentinel lymph node biopsy",
+   "desc": "Tracer injected around the areola travels along lymphatics to the first axillary node (the sentinel node), which is removed through a small axillary incision.",
+   "caption": "Radioisotope and/or blue dye (or magnetic tracer) is injected around the tumour or areola; the surgeon removes the node(s) that take it up. A negative sentinel node spares axillary dissection. Per ASCO 2017, women with one or two positive sentinel nodes who have breast-conserving surgery with whole-breast radiation generally do not need axillary dissection either.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "breastL",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "nippleL",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "tumorL",
+     "kind": "mass"
+    },
+    {
+     "base": "tracer",
+     "kind": "fluid"
+    },
+    {
+     "base": "slnbPath",
+     "kind": "flow"
+    },
+    {
+     "base": "sentinel",
+     "kind": "pancreas"
+    },
+    {
+     "base": "slnbScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 442.8,
+     "y": 206,
+     "name": "Sentinel node",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 407,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Left breast",
+     "x": 393.5,
+     "y": 280,
+     "tx": 552,
+     "ty": 388,
+     "side": "R",
+     "target": "breastL"
+    },
+    {
+     "text": "Nipple",
+     "x": 362.9,
+     "y": 248,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "nippleL"
+    },
+    {
+     "text": "Tumour",
+     "x": 386.7,
+     "y": 204,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "tumorL"
+    },
+    {
+     "text": "Tracer injection",
+     "x": 368,
+     "y": 250,
+     "tx": 552,
+     "ty": 369,
+     "side": "R",
+     "target": "tracer"
+    },
+    {
+     "text": "Lymphatic path",
+     "x": 410.5,
+     "y": 226,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "slnbPath"
+    },
+    {
+     "text": "Sentinel node",
+     "x": 442.8,
+     "y": 206,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "sentinel"
+    },
+    {
+     "text": "Axillary incision",
+     "x": 453,
+     "y": 190,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "slnbScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 442.8,
+     "y": 206,
+     "zone": "sentinel",
+     "title": "Low morbidity staging",
+     "text": "Lymphedema is much less common than after axillary dissection; blue dye can turn urine and skin blue-green for a day or two and rarely causes anaphylaxis."
+    }
+   ],
+   "table": {
+    "access": "Ipsilateral arm generally usable",
+    "imaging": "Isotope lymphoscintigraphy may precede surgery",
+    "follow": "Per breast surgery"
+   },
+   "indication": "Axillary staging in clinically node-negative early breast cancer.",
+   "implications": {
+    "access": [
+     "Blue or green urine and a falsely low pulse-oximetry reading are expected for a short time after isosulfan or methylene blue dye"
+    ],
+    "imaging": [
+     "Marker clips may be seen in the axilla if a positive node was clipped before chemotherapy"
+    ],
+    "complications": [
+     {
+      "text": "Allergic reaction to blue dye (rare, can be anaphylaxis)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Seroma, hematoma, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Numbness of the inner upper arm",
+      "timing": "any time"
+     },
+     {
+      "text": "Lymphedema (uncommon)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension or urticaria in recovery after blue dye: treat as anaphylaxis"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "mastectomy",
+   "name": "Mastectomy",
+   "category": "breast",
+   "title": "Mastectomy",
+   "desc": "The left breast has been removed, leaving a transverse scar over pectoralis major with a suction drain exiting below the axilla.",
+   "caption": "Simple (total) mastectomy removes the breast tissue and nipple–areolar complex; skin- or nipple-sparing variants keep more skin for reconstruction. Modified radical mastectomy adds axillary dissection. Drains stay until output falls; seroma under the flaps is common. Post-mastectomy radiation is given for higher-risk disease.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "breastL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "chestWallL",
+     "kind": "wall"
+    },
+    {
+     "base": "mastScar",
+     "kind": "staple"
+    },
+    {
+     "base": "mastDrain",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Level I nodes",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Removed breast",
+     "x": 393.5,
+     "y": 290,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "breastL"
+    },
+    {
+     "text": "Mastectomy scar",
+     "x": 393.5,
+     "y": 240,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "mastScar"
+    },
+    {
+     "text": "Suction drain",
+     "x": 444.5,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "mastDrain"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 376.5,
+     "y": 280,
+     "zone": "breastL",
+     "title": "Flap seroma and necrosis",
+     "text": "Fluid under the skin flaps after drain removal is common and may need aspiration; dusky or black flap edges suggest ischemia."
+    },
+    {
+     "t": "p",
+     "x": 436,
+     "y": 340,
+     "zone": "mastDrain",
+     "title": "Drain care",
+     "text": "Patients usually go home with drains; record output and remove when below the surgeon's threshold."
+    }
+   ],
+   "table": {
+    "access": "Arm restrictions only if axillary dissection was done",
+    "imaging": "Chest wall: no routine mammography on the mastectomy side",
+    "follow": "Clinical exam of chest wall and axilla; contralateral mammography"
+   },
+   "indication": "Large or multicentric tumours, patient choice, contraindication to radiation, high-risk gene carriers (prophylactic).",
+   "implications": {
+    "access": [
+     "Check whether the axilla was dissected before restricting the arm",
+     "Avoid pressure on fresh flaps (ECG leads, tape)"
+    ],
+    "imaging": [
+     "No breast tissue to image on the operated side; recurrence is usually found clinically"
+    ],
+    "complications": [
+     {
+      "text": "Seroma, hematoma, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Skin flap necrosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Chronic post-mastectomy pain",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Chest wall recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with a red, tender, swollen flap: infected seroma",
+     "New skin nodule on the chest wall"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "alnd",
+   "name": "Axillary lymph node dissection",
+   "category": "breast",
+   "title": "Axillary lymph node dissection",
+   "desc": "Level I and II axillary nodes below and behind pectoralis minor have been removed; the arm is swollen from lymphedema.",
+   "caption": "Removes the level I and II nodes (level III only if grossly involved). Nerves at risk are the long thoracic (winged scapula), thoracodorsal and the intercostobrachial (inner-arm numbness). The main long-term problem is lymphedema. In Ferguson 2016, axillary dissection, BMI 25 or more, regional nodal radiation and cellulitis were associated with arm swelling; blood draws, injections, blood pressure readings and air travel were not.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "breastL",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "nippleL",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "armSwell",
+     "kind": "fluid"
+    },
+    {
+     "base": "nodesI",
+     "kind": "ghost"
+    },
+    {
+     "base": "nodesII",
+     "kind": "ghost"
+    },
+    {
+     "base": "slnbScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 369,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Left breast",
+     "x": 393.5,
+     "y": 280,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "breastL"
+    },
+    {
+     "text": "Nipple",
+     "x": 362.9,
+     "y": 248,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "nippleL"
+    },
+    {
+     "text": "Removed level I",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Removed level II",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Arm lymphedema",
+     "x": 538,
+     "y": 250,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "armSwell"
+    },
+    {
+     "text": "Axillary incision",
+     "x": 453,
+     "y": 190,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "slnbScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 521,
+     "y": 240,
+     "zone": "armSwell",
+     "title": "Lymphedema",
+     "text": "Heaviness and swelling of the arm or hand; cellulitis risk rises. Early referral to lymphedema therapy (compression, skin care)."
+    },
+    {
+     "t": "c",
+     "x": 419,
+     "y": 170,
+     "zone": "nodesII",
+     "title": "Nerve injury",
+     "text": "Intercostobrachial numbness is common; long thoracic injury gives a winged scapula; thoracodorsal injury weakens latissimus dorsi."
+    }
+   ],
+   "table": {
+    "access": "Ipsilateral arm BP, venipuncture and IV: Ferguson 2016 found no association with arm swelling; many centres still prefer the other arm after axillary dissection, so follow local policy and the patient's wishes",
+    "imaging": "Clips and post-surgical change in the axilla",
+    "follow": "Arm measurements; lymphedema clinic if swelling"
+   },
+   "indication": "Clinically node-positive disease, or sentinel node metastases where dissection is still indicated (for example with mastectomy without nodal radiation).",
+   "implications": {
+    "access": [
+     "Ipsilateral arm BP, venipuncture and IV: Ferguson 2016 found no association with arm swelling; many centres still prefer the other arm after axillary dissection, so follow local policy and the patient's wishes"
+    ],
+    "imaging": [
+     "Asymmetric arm swelling with pain: duplex to exclude axillary or subclavian vein thrombosis, not just lymphedema"
+    ],
+    "complications": [
+     {
+      "text": "Seroma, hematoma, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Lymphedema of the arm: risk mainly with axillary dissection and regional nodal radiation",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Cellulitis of the lymphedematous arm",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Shoulder stiffness, winged scapula, inner-arm numbness",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever with a red, spreading rash on the affected arm: treat cellulitis promptly",
+     "Sudden painful arm swelling: venous thrombosis or tumour recurrence"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "expander",
+   "name": "Implant reconstruction (tissue expander)",
+   "category": "breast",
+   "title": "Implant reconstruction (tissue expander)",
+   "desc": "After left mastectomy a tissue expander sits under pectoralis major with an integrated filling port; it is later exchanged for a permanent implant.",
+   "caption": "The expander is filled with saline through its port in clinic over weeks, then swapped for a permanent implant. Placement may be under pectoralis major or above it (prepectoral, often with mesh). Most expander ports contain a magnet, so MRI is contraindicated until the exchange. Infection, exposure and capsular contracture (especially after radiation) are the main problems.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "breastL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "expander",
+     "kind": "graft"
+    },
+    {
+     "base": "expPort",
+     "kind": "device"
+    },
+    {
+     "base": "mastScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Level I nodes",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "Tissue expander",
+     "x": 351,
+     "y": 260,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "expander"
+    },
+    {
+     "text": "Fill port (magnet)",
+     "x": 371.4,
+     "y": 210,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "expPort"
+    },
+    {
+     "text": "Mastectomy scar",
+     "x": 393.5,
+     "y": 240,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "mastScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 368,
+     "y": 240,
+     "zone": "expander",
+     "title": "Implant infection",
+     "text": "Red breast, fever or new fluid around the implant needs early plastic surgery review; salvage may fail and need removal."
+    },
+    {
+     "t": "p",
+     "x": 371.4,
+     "y": 210,
+     "zone": "expPort",
+     "title": "Magnetic port",
+     "text": "Check MRI safety: most expanders are MR unsafe; permanent implants are generally MR conditional."
+    }
+   ],
+   "table": {
+    "access": "MRI: usually contraindicated while an expander with a magnetic port is in place",
+    "imaging": "Implant on CT and chest X-ray; MRI for permanent implant rupture",
+    "follow": "Serial expansion visits, then exchange"
+   },
+   "indication": "Breast reconstruction after mastectomy.",
+   "implications": {
+    "access": [
+     "Check the implant card before MRI"
+    ],
+    "imaging": [
+     "Expanders and implants are dense on chest X-ray and CT; do not mistake for a mass"
+    ],
+    "complications": [
+     {
+      "text": "Infection, seroma, implant exposure",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Capsular contracture (worse after radiation)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Rupture (permanent silicone implants)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Breast implant-associated ALCL (textured implants)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Late new swelling or fluid around a textured implant: refer for aspiration cytology (BIA-ALCL)",
+     "Fever with a red breast after reconstruction"
+    ],
+    "tellConsultant": [
+     "Implant type, surface (smooth or textured) and MRI status"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "diep",
+   "name": "Autologous reconstruction (DIEP flap)",
+   "category": "breast",
+   "title": "Autologous reconstruction (DIEP flap)",
+   "desc": "Lower abdominal skin and fat supplied by deep inferior epigastric perforators has been transferred to the left chest and joined to the internal mammary vessels; a transverse scar marks the abdominal donor site.",
+   "caption": "A free flap: the tissue is disconnected from its blood supply and microsurgically joined to the internal mammary artery and vein. The rectus muscle is spared. Flap monitoring for the first days looks for arterial or venous compromise; return to theatre can save it. The abdomen is closed like an abdominoplasty.",
+   "frame": "breast",
+   "ref": "normal-breast",
+   "svgLayers": [
+    {
+     "base": "torsoB",
+     "kind": "organ"
+    },
+    {
+     "base": "armB",
+     "kind": "organ"
+    },
+    {
+     "base": "ribsB",
+     "kind": "wall"
+    },
+    {
+     "base": "clavB",
+     "kind": "wall"
+    },
+    {
+     "base": "sternumB",
+     "kind": "wall"
+    },
+    {
+     "base": "pecL",
+     "kind": "wall"
+    },
+    {
+     "base": "pecMinor",
+     "kind": "wall"
+    },
+    {
+     "base": "breastR",
+     "kind": "organ"
+    },
+    {
+     "base": "nippleR",
+     "kind": "wall"
+    },
+    {
+     "base": "ima",
+     "kind": "arterial"
+    },
+    {
+     "base": "axA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "nodesI",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "nodesIII",
+     "kind": "pancreas"
+    },
+    {
+     "base": "diepFlap",
+     "kind": "graft"
+    },
+    {
+     "base": "diepPedicle",
+     "kind": "arterial"
+    },
+    {
+     "base": "diepDonor",
+     "kind": "staple"
+    },
+    {
+     "base": "mastScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 301.7,
+     "y": 170,
+     "name": "Microvascular anastomosis to internal mammary vessels",
+     "type": "anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right breast",
+     "x": 164,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "breastR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 198,
+     "y": 68,
+     "tx": 124,
+     "ty": 72,
+     "side": "L",
+     "target": "clavB"
+    },
+    {
+     "text": "Sternum",
+     "x": 283,
+     "y": 200,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "sternumB"
+    },
+    {
+     "text": "Int. mammary vessels",
+     "x": 301.7,
+     "y": 290,
+     "tx": 552,
+     "ty": 331,
+     "side": "R",
+     "target": "ima"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 495.5,
+     "y": 190,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Axillary artery",
+     "x": 504,
+     "y": 222,
+     "tx": 552,
+     "ty": 293,
+     "side": "R",
+     "target": "axA"
+    },
+    {
+     "text": "Level III nodes",
+     "x": 373.1,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "nodesIII"
+    },
+    {
+     "text": "Level II nodes",
+     "x": 405.4,
+     "y": 186,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nodesII"
+    },
+    {
+     "text": "Level I nodes",
+     "x": 447.9,
+     "y": 214,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "nodesI"
+    },
+    {
+     "text": "Pectoralis minor",
+     "x": 410.5,
+     "y": 170,
+     "tx": 552,
+     "ty": 179,
+     "side": "R",
+     "target": "pecMinor"
+    },
+    {
+     "text": "Pectoralis major",
+     "x": 342.5,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "pecL"
+    },
+    {
+     "text": "DIEP flap",
+     "x": 393.5,
+     "y": 280,
+     "tx": 552,
+     "ty": 312,
+     "side": "R",
+     "target": "diepFlap"
+    },
+    {
+     "text": "Flap pedicle",
+     "x": 334,
+     "y": 200,
+     "tx": 552,
+     "ty": 255,
+     "side": "R",
+     "target": "diepPedicle"
+    },
+    {
+     "text": "Donor-site scar",
+     "x": 368,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "diepDonor"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 393.5,
+     "y": 270,
+     "zone": "diepFlap",
+     "title": "Flap compromise",
+     "text": "Pale, cool flap with slow refill suggests arterial problems; congested purple flap with brisk dark bleeding suggests venous congestion. Both are emergencies in the first 72 hours."
+    },
+    {
+     "t": "p",
+     "x": 301.7,
+     "y": 170,
+     "zone": "ima",
+     "title": "Recipient vessels",
+     "text": "The internal mammary artery is used, so it is no longer available as a coronary bypass conduit on that side."
+    }
+   ],
+   "table": {
+    "access": "Avoid vasopressors and hypotension early if possible; no compression over the pedicle",
+    "imaging": "CT angiography before surgery maps perforators",
+    "follow": "Flap checks hourly at first; plastic surgery follow-up"
+   },
+   "indication": "Breast reconstruction after mastectomy, especially after radiation or when implants are not wanted.",
+   "implications": {
+    "access": [
+     "Keep the patient warm, well filled and normotensive in the first days; discuss with plastics before starting vasopressors"
+    ],
+    "imaging": [
+     "Fat necrosis in the flap can mimic a mass"
+    ],
+    "complications": [
+     {
+      "text": "Flap loss (arterial or venous thrombosis)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Partial flap fat necrosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Abdominal bulge or hernia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Venous thromboembolism",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Any change in flap colour, temperature or Doppler signal: call plastics immediately"
+    ],
+    "tellConsultant": [
+     "Ipsilateral internal mammary used: relevant if coronary bypass is ever needed"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "aaa-open",
+   "name": "Open AAA repair (tube graft)",
+   "category": "aortic",
+   "title": "Open AAA repair (tube graft)",
+   "desc": "The infrarenal aneurysm sac has been opened and a prosthetic tube graft sewn in from below the renal arteries to the aortic bifurcation, with the sac closed over it through a midline laparotomy.",
+   "caption": "Clamping the aorta below the renals, the sac is opened and a Dacron tube (or bifurcated graft to the iliacs) is sewn inside, then wrapped with the sac. Compared with EVAR it has higher early mortality but fewer late reinterventions and no need for lifelong imaging. Watch for renal injury, colonic ischemia (inferior mesenteric artery sacrificed), bleeding and leg ischemia from emboli.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "aaaSac",
+     "kind": "collection"
+    },
+    {
+     "base": "aaaGraft",
+     "kind": "graft"
+    },
+    {
+     "base": "lapScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 44,
+     "name": "Proximal anastomosis",
+     "type": "anastomosis"
+    },
+    {
+     "x": 340,
+     "y": 116,
+     "name": "Distal anastomosis",
+     "type": "anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Wrapped sac",
+     "x": 372,
+     "y": 94,
+     "tx": 552,
+     "ty": 98,
+     "side": "R",
+     "target": "aaaSac"
+    },
+    {
+     "text": "Tube graft",
+     "x": 330,
+     "y": 70,
+     "tx": 124,
+     "ty": 74,
+     "side": "L",
+     "target": "aaaGraft"
+    },
+    {
+     "text": "Midline laparotomy",
+     "x": 330,
+     "y": 124,
+     "tx": 124,
+     "ty": 128,
+     "side": "L",
+     "target": "lapScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 360,
+     "y": 110,
+     "zone": "aaaSac",
+     "title": "Colonic ischemia",
+     "text": "Bloody diarrhoea in the first days suggests sigmoid ischemia: early sigmoidoscopy."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 160,
+     "zone": "ciaR",
+     "title": "Leg ischemia and trash foot",
+     "text": "Emboli on unclamping can occlude distal vessels; check pulses and feet."
+    }
+   ],
+   "table": {
+    "access": "Arterial line, epidural common; ICU or HDU after surgery",
+    "imaging": "Graft visible on CT; little routine surveillance",
+    "follow": "Clinical review; CT if symptoms; screen for other aneurysms"
+   },
+   "indication": "AAA at or above the repair threshold (commonly about 5.5 cm in men, lower in women) or symptomatic/ruptured, when anatomy or patient favour open repair.",
+   "implications": {
+    "access": [
+     "Fluid balance and renal function closely after aortic clamping"
+    ],
+    "imaging": [
+     "Late: CT for graft infection (gas, fluid around graft) or anastomotic pseudoaneurysm"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, acute kidney injury, ileus",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Colonic ischemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Incisional hernia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Graft infection, aortoenteric fistula",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "GI bleeding after aortic graft: aortoenteric fistula until proven otherwise",
+     "Fever or back pain years later: graft infection"
+    ]
+   },
+   "links": [
+    {
+     "spec": "cardio",
+     "page": "anatomy",
+     "id": "evar",
+     "label": "EVAR (endovascular repair)"
+    }
+   ],
+   "freq": 2,
+   "freqNote": "Most elective AAA repairs are now endovascular (EVAR)"
+  },
+  {
+   "id": "abf",
+   "name": "Aortobifemoral bypass",
+   "category": "aortic",
+   "title": "Aortobifemoral bypass",
+   "desc": "A bifurcated prosthetic graft runs from the infrarenal aorta to both common femoral arteries, bypassing occluded iliac arteries.",
+   "caption": "For extensive aorto-iliac occlusive disease not suitable for endovascular treatment. The limbs are tunnelled behind the inguinal ligaments to the groins. Durable, but carries the risks of laparotomy; groin wounds are the usual site of infection. Extra-anatomic axillofemoral bypass is an alternative for high-risk patients.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaR",
+     "kind": "ghost"
+    },
+    {
+     "base": "ciaL",
+     "kind": "ghost"
+    },
+    {
+     "base": "eiaR",
+     "kind": "ghost"
+    },
+    {
+     "base": "eiaL",
+     "kind": "ghost"
+    },
+    {
+     "base": "abfGraft",
+     "kind": "graft"
+    },
+    {
+     "base": "groinScars",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 48,
+     "name": "Proximal anastomosis",
+     "type": "anastomosis"
+    },
+    {
+     "x": 290,
+     "y": 212,
+     "name": "Femoral anastomosis",
+     "type": "anastomosis"
+    },
+    {
+     "x": 390,
+     "y": 212,
+     "name": "Femoral anastomosis",
+     "type": "anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 239,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Occluded iliacs",
+     "x": 316,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Bifurcated graft",
+     "x": 360,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "abfGraft"
+    },
+    {
+     "text": "Groin incisions",
+     "x": 280,
+     "y": 216,
+     "tx": 124,
+     "ty": 220,
+     "side": "L",
+     "target": "groinScars"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 290,
+     "y": 214,
+     "zone": "groinScars",
+     "title": "Groin wound infection",
+     "text": "The groin is the commonest site; infection reaching the graft is serious and may need graft removal."
+    }
+   ],
+   "table": {
+    "access": "Avoid femoral puncture over the graft without vascular input",
+    "imaging": "Graft on CT; duplex of the anastomoses",
+    "follow": "Pulses and ABI; antiplatelet and statin"
+   },
+   "indication": "Aorto-iliac occlusive disease with claudication or chronic limb-threatening ischemia.",
+   "implications": {
+    "access": [
+     "Femoral arterial access through a graft: discuss with vascular surgery first"
+    ],
+    "imaging": [
+     "Fluid around the graft beyond 3 months or gas: suspect infection"
+    ],
+    "complications": [
+     {
+      "text": "Groin seroma, lymphocele or infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Limb thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Anastomotic pseudoaneurysm",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Graft infection, aortoenteric fistula",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Pulsatile groin mass",
+     "Sudden return of leg pain or loss of pulses: graft limb occlusion"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "fem-pop",
+   "name": "Femoral–popliteal bypass (vein graft)",
+   "category": "limb",
+   "title": "Femoral–popliteal bypass (vein graft)",
+   "desc": "On the right, the occluded superficial femoral artery is bypassed with reversed great saphenous vein from the common femoral artery to the below-knee popliteal artery.",
+   "caption": "Autologous vein gives the best long-term patency; prosthetic grafts are used when vein is unsuitable (more often above the knee). The graft is surveilled with duplex because stenoses can be fixed before the graft occludes. The leg is swollen after surgery from reperfusion and lymphatic disruption.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "ghost"
+    },
+    {
+     "base": "gsvR",
+     "kind": "ghost"
+    },
+    {
+     "base": "sfaOccR",
+     "kind": "collection"
+    },
+    {
+     "base": "fpGraft",
+     "kind": "conduit"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 292,
+     "y": 222,
+     "name": "Proximal anastomosis",
+     "type": "anastomosis"
+    },
+    {
+     "x": 274,
+     "y": 372,
+     "name": "Distal anastomosis",
+     "type": "anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Occluded SFA",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 313,
+     "side": "L",
+     "target": "sfaOccR"
+    },
+    {
+     "text": "Vein graft",
+     "x": 306,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "fpGraft"
+    },
+    {
+     "text": "Harvested GSV",
+     "x": 318,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "gsvR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 300,
+     "zone": "fpGraft",
+     "title": "Graft stenosis and occlusion",
+     "text": "Duplex surveillance (often over the first years) finds stenoses before failure; sudden return of rest pain suggests occlusion."
+    },
+    {
+     "t": "c",
+     "x": 250,
+     "y": 330,
+     "zone": "legR",
+     "title": "Leg swelling and wounds",
+     "text": "Post-operative edema is common; long incisions on ischemic legs heal slowly and get infected."
+    }
+   ],
+   "table": {
+    "access": "No BP cuff or tight dressings over the graft",
+    "imaging": "Duplex graft surveillance",
+    "follow": "Antiplatelet, statin, smoking cessation; ABI and duplex"
+   },
+   "indication": "Chronic limb-threatening ischemia or disabling claudication with femoropopliteal occlusion.",
+   "implications": {
+    "access": [
+     "Do not put a calf BP cuff or compression stocking on a fresh bypass without vascular advice"
+    ],
+    "imaging": [
+     "Graft duplex at intervals set by vascular surgery"
+    ],
+    "complications": [
+     {
+      "text": "Wound infection, edema",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Graft thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Vein graft stenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New pain, coldness or loss of graft pulse: acute graft occlusion, urgent vascular review"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "sfa-stent",
+   "name": "SFA angioplasty and stent",
+   "category": "limb",
+   "title": "SFA angioplasty and stent",
+   "desc": "A stenosis of the left superficial femoral artery has been treated with balloon angioplasty and a self-expanding nitinol stent.",
+   "caption": "Endovascular treatment is first line for many femoropopliteal lesions, through a femoral puncture. Drug-coated balloons or stents reduce restenosis. Dual antiplatelet therapy is usually given for a period afterwards. The puncture site carries the usual risks of hematoma, pseudoaneurysm and retroperitoneal bleed.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaStentL",
+     "kind": "device"
+    },
+    {
+     "base": "stenosisSFA",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 313,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "SFA stent",
+     "x": 400,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "sfaStentL"
+    },
+    {
+     "text": "Right SFA stenosis",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "stenosisSFA"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 300,
+     "zone": "sfaStentL",
+     "title": "In-stent restenosis",
+     "text": "Recurrence of claudication months later suggests restenosis; duplex and repeat intervention."
+    },
+    {
+     "t": "c",
+     "x": 390,
+     "y": 214,
+     "zone": "cfaL",
+     "title": "Access-site bleeding",
+     "text": "Groin hematoma, pseudoaneurysm, or back pain with falling hemoglobin from retroperitoneal bleeding."
+    }
+   ],
+   "table": {
+    "access": "Bed rest and groin checks after the sheath is removed",
+    "imaging": "Duplex of the stent",
+    "follow": "Antiplatelet therapy per operator; ABI"
+   },
+   "indication": "Claudication not responding to exercise and medical therapy, or chronic limb-threatening ischemia.",
+   "implications": {
+    "access": [
+     "Check the groin and distal pulses after the procedure; avoid hip flexion for the time set by the operator"
+    ],
+    "imaging": [
+     "Stent on X-ray; duplex for restenosis"
+    ],
+    "complications": [
+     {
+      "text": "Access-site hematoma or pseudoaneurysm",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Distal embolism",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "In-stent restenosis or occlusion",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Contrast nephropathy",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension and flank or back pain after femoral access: retroperitoneal bleed, CT"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "amputation",
+   "name": "Major lower limb amputation levels",
+   "category": "limb",
+   "title": "Major lower limb amputation levels",
+   "desc": "On the right, a below-knee amputation stump. On the left, the usual levels are marked: above-knee (mid thigh), below-knee and transmetatarsal.",
+   "caption": "Level is chosen to heal and to give the best function: below-knee preserves the knee and makes walking with a prosthesis far easier than above-knee. Healing depends on perfusion at the level. Phantom limb pain is common. Knee flexion contracture prevents prosthetic fitting, so positioning and early rehab matter.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "bkaGhostR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "tibR",
+     "kind": "ghost"
+    },
+    {
+     "base": "bkaStumpR",
+     "kind": "staple"
+    },
+    {
+     "base": "ampLevels",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Amputated leg",
+     "x": 270,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "bkaGhostR"
+    },
+    {
+     "text": "BKA stump",
+     "x": 260,
+     "y": 390,
+     "tx": 124,
+     "ty": 394,
+     "side": "L",
+     "target": "bkaStumpR"
+    },
+    {
+     "text": "Amputation levels",
+     "x": 430,
+     "y": 384,
+     "tx": 552,
+     "ty": 388,
+     "side": "R",
+     "target": "ampLevels"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 284,
+     "y": 390,
+     "zone": "bkaStumpR",
+     "title": "Stump non-healing",
+     "text": "Dusky skin edges, wound breakdown or infection may need revision to a higher level."
+    },
+    {
+     "t": "p",
+     "x": 300,
+     "y": 356,
+     "zone": "kneeLine",
+     "title": "Prevent contracture",
+     "text": "Keep the knee straight; avoid pillows under a BKA stump."
+    }
+   ],
+   "table": {
+    "access": "Pressure care of the other heel; avoid knee flexion",
+    "imaging": "X-ray for osteomyelitis at the stump if non-healing",
+    "follow": "Prosthetics, rehab, contralateral foot care"
+   },
+   "indication": "Unsalvageable chronic limb-threatening ischemia, extensive infection or gangrene, trauma.",
+   "implications": {
+    "access": [
+     "The remaining foot is at high risk: daily inspection and heel off-loading"
+    ],
+    "imaging": [
+     "Weight-bearing on the other leg: watch for new ulcers"
+    ],
+    "complications": [
+     {
+      "text": "Stump infection or necrosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Phantom limb pain",
+      "timing": "any time"
+     },
+     {
+      "text": "Knee flexion contracture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Contralateral limb loss",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with a malodorous stump",
+     "New ulcer on the remaining foot"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "evlt",
+   "name": "Great saphenous vein ablation (endovenous)",
+   "category": "venous",
+   "title": "Great saphenous vein ablation (endovenous)",
+   "desc": "A catheter inserted near the right knee runs up the great saphenous vein; thermal energy closes the vein from just below the saphenofemoral junction downwards.",
+   "caption": "Endovenous laser or radiofrequency ablation under tumescent anaesthesia treats saphenous reflux causing varicose veins or venous ulcers. The vein is closed and later reabsorbed. Thrombus extending from the closed vein into the femoral vein (endothermal heat-induced thrombosis, EHIT) is checked for with duplex.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "evltAbl",
+     "kind": "cut"
+    },
+    {
+     "base": "evltCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "ehit",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 209,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 288,
+     "y": 218,
+     "tx": 124,
+     "ty": 247,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 373,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Ablated GSV",
+     "x": 318,
+     "y": 300,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "evltAbl"
+    },
+    {
+     "text": "Ablation catheter",
+     "x": 318,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "evltCath"
+    },
+    {
+     "text": "EHIT",
+     "x": 302,
+     "y": 214,
+     "tx": 124,
+     "ty": 228,
+     "side": "L",
+     "target": "ehit"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 302,
+     "y": 214,
+     "zone": "ehit",
+     "title": "EHIT and DVT",
+     "text": "Thrombus protruding into the common femoral vein may need anticoagulation; duplex is often done within days."
+    },
+    {
+     "t": "c",
+     "x": 318,
+     "y": 330,
+     "zone": "evltAbl",
+     "title": "Bruising and nerve injury",
+     "text": "Tender cord and bruising are expected; saphenous nerve paresthesia near the knee."
+    }
+   ],
+   "table": {
+    "access": "Compression per protocol; early walking",
+    "imaging": "Duplex after the procedure in many centres",
+    "follow": "Wound care if ulcer; compression"
+   },
+   "indication": "Symptomatic saphenous reflux with varicose veins, skin changes or venous ulcer.",
+   "implications": {
+    "access": [
+     "Same-day procedure under local anaesthetic"
+    ],
+    "imaging": [
+     "Closed, non-compressible GSV is expected; check the junction for extension"
+    ],
+    "complications": [
+     {
+      "text": "Bruising, phlebitis of the treated vein",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "EHIT, DVT",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Saphenous nerve paresthesia",
+      "timing": "any time"
+     },
+     {
+      "text": "Recurrent varicose veins",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Calf or thigh swelling with pain after ablation: duplex for DVT",
+     "Breathlessness or chest pain: pulmonary embolism"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "pseudoaneurysm",
+   "name": "Femoral pseudoaneurysm after catheterisation",
+   "category": "venous",
+   "title": "Femoral pseudoaneurysm after catheterisation",
+   "desc": "A contained collection of flowing blood beside the right common femoral artery, connected by a narrow neck to the puncture site; a needle under ultrasound injects thrombin into the sac.",
+   "caption": "A pulsatile groin mass after femoral access, often with a bruit. Duplex shows swirling flow and the neck. Small ones may thrombose spontaneously; larger ones are treated with ultrasound-guided thrombin injection, or compression, with surgery for infection, rapid expansion, skin compromise or failure.",
+   "frame": "legs",
+   "ref": "normal-legs",
+   "svgLayers": [
+    {
+     "base": "legR",
+     "kind": "organ"
+    },
+    {
+     "base": "legL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisV",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalR",
+     "kind": "wall"
+    },
+    {
+     "base": "inguinalL",
+     "kind": "wall"
+    },
+    {
+     "base": "kneeLine",
+     "kind": "wall"
+    },
+    {
+     "base": "renalsV",
+     "kind": "arterial"
+    },
+    {
+     "base": "aortaV",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfvR",
+     "kind": "venous"
+    },
+    {
+     "base": "fvR",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvR",
+     "kind": "venous"
+    },
+    {
+     "base": "cfvL",
+     "kind": "venous"
+    },
+    {
+     "base": "fvL",
+     "kind": "venous"
+    },
+    {
+     "base": "gsvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ciaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplR",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ciaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "eiaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "cfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "pfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "sfaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "poplL",
+     "kind": "arterial"
+    },
+    {
+     "base": "tibL",
+     "kind": "arterial"
+    },
+    {
+     "base": "psaSac",
+     "kind": "collection"
+    },
+    {
+     "base": "psaNeck",
+     "kind": "flow"
+    },
+    {
+     "base": "psaNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Common iliac a.",
+     "x": 320,
+     "y": 144,
+     "tx": 124,
+     "ty": 148,
+     "side": "L",
+     "target": "ciaR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 310,
+     "y": 190,
+     "tx": 124,
+     "ty": 214,
+     "side": "L",
+     "target": "iiaR"
+    },
+    {
+     "text": "External iliac a.",
+     "x": 296,
+     "y": 186,
+     "tx": 124,
+     "ty": 195,
+     "side": "L",
+     "target": "eiaR"
+    },
+    {
+     "text": "Profunda femoris",
+     "x": 262,
+     "y": 270,
+     "tx": 124,
+     "ty": 290,
+     "side": "L",
+     "target": "pfaR"
+    },
+    {
+     "text": "Superficial fem. a.",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 309,
+     "side": "L",
+     "target": "sfaR"
+    },
+    {
+     "text": "Popliteal a.",
+     "x": 271,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "poplR"
+    },
+    {
+     "text": "Tibial arteries",
+     "x": 268,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "tibR"
+    },
+    {
+     "text": "Infrarenal aorta",
+     "x": 340,
+     "y": 80,
+     "tx": 552,
+     "ty": 84,
+     "side": "R",
+     "target": "aortaV"
+    },
+    {
+     "text": "Renal arteries",
+     "x": 384,
+     "y": 30,
+     "tx": 552,
+     "ty": 34,
+     "side": "R",
+     "target": "renalsV"
+    },
+    {
+     "text": "Inguinal ligament",
+     "x": 420,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "inguinalL"
+    },
+    {
+     "text": "Common femoral v.",
+     "x": 380,
+     "y": 214,
+     "tx": 552,
+     "ty": 219,
+     "side": "R",
+     "target": "cfvL"
+    },
+    {
+     "text": "Femoral vein",
+     "x": 394,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "fvL"
+    },
+    {
+     "text": "Great saphenous v.",
+     "x": 362,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "gsvL"
+    },
+    {
+     "text": "Knee joint line",
+     "x": 430,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "kneeLine"
+    },
+    {
+     "text": "Common femoral a.",
+     "x": 290,
+     "y": 226,
+     "tx": 124,
+     "ty": 271,
+     "side": "L",
+     "target": "cfaR"
+    },
+    {
+     "text": "Pseudoaneurysm",
+     "x": 270,
+     "y": 204,
+     "tx": 124,
+     "ty": 233,
+     "side": "L",
+     "target": "psaSac"
+    },
+    {
+     "text": "Neck",
+     "x": 288,
+     "y": 214,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "psaNeck"
+    },
+    {
+     "text": "Thrombin needle",
+     "x": 230,
+     "y": 172,
+     "tx": 124,
+     "ty": 176,
+     "side": "L",
+     "target": "psaNeedle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 204,
+     "zone": "psaSac",
+     "title": "Expansion and rupture",
+     "text": "Rapid growth, skin necrosis, nerve compression or infection need surgery."
+    }
+   ],
+   "table": {
+    "access": "Hold the groin; check distal pulses",
+    "imaging": "Duplex confirms flow and neck",
+    "follow": "Repeat duplex to confirm thrombosis"
+   },
+   "indication": "Complication of femoral arterial puncture (angiography, PCI, sheaths).",
+   "implications": {
+    "access": [
+     "New groin mass after femoral access: duplex, do not aspirate"
+    ],
+    "imaging": [
+     "Duplex: to-and-fro flow in the neck"
+    ],
+    "complications": [
+     {
+      "text": "Rupture and hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thrombin entering the artery (distal thrombosis)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Femoral nerve compression",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Expanding pulsatile groin mass with falling hemoglobin",
+     "Painful cold foot after thrombin injection"
+    ]
+   },
+   "freq": 3
+  }
+ ]
+}
