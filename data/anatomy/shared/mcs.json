@@ -712,7 +712,8 @@
     "tellConsultant": [
      "Timing ratio (1:1, 1:2), last CXR position, and contraindications to the device (moderate–severe AR, aortic dissection)"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "mcs-impella",
@@ -966,7 +967,8 @@
     "tellConsultant": [
      "Device type, performance level and flow, last echo position, purge and anticoagulation plan"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "mcs-vaecmo",
@@ -1249,7 +1251,8 @@
     "tellConsultant": [
      "Flow (L/min), sweep gas and FiO₂, anticoagulation target, right-radial gases, plan for LV venting and weaning"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "mcs-vaecmo-central",
@@ -1479,7 +1482,9 @@
     "tellConsultant": [
      "Operation performed, chest open or closed, cannula sites, flow and anticoagulation"
     ]
-   }
+   },
+   "freq": 1,
+   "freqNote": "Mostly after cardiac surgery"
   },
   {
    "id": "mcs-tandem",
@@ -1721,7 +1726,8 @@
     "tellConsultant": [
      "Flow, anticoagulation, last echo of cannula position"
     ]
-   }
+   },
+   "freq": 1
   }
  ]
 }

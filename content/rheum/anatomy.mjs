@@ -5,6 +5,8 @@ import { ROOT } from '../../build/lib.mjs';
 import { page, writeOut } from '../../build/author/html.mjs';
 import { base } from './anat-base.mjs';
 import { views, categories } from './anat-views.mjs';
+import { applyFreq } from '../freq.mjs';
+applyFreq('rheum', views);
 import { REF, TEXTS } from './refs.mjs';
 import { REF as IDREF } from '../id/refs.mjs';
 

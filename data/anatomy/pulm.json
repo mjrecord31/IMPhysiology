@@ -621,6 +621,28 @@
   "vvDLtube": {
    "d": "M215 380 C210 220 246 52 312 12 M238 380 C232 230 262 66 316 14",
    "w": 4
+  },
+  "thoraNeedle": {
+   "d": "M134 354 L214 350",
+   "w": 3
+  },
+  "thoraTubing": {
+   "d": "M134 354 C130 384 134 420 142 446",
+   "w": 3
+  },
+  "ebusScope": {
+   "d": "M340 0 L340 146 C336 156 326 164 318 170",
+   "w": 9
+  },
+  "ebusProbe": {
+   "type": "circle",
+   "x": 318,
+   "y": 170,
+   "r": 7
+  },
+  "ebusNeedle": {
+   "d": "M322 170 L336 178",
+   "w": 2
   }
  },
  "categories": [
@@ -1808,7 +1830,8 @@
     "redFlags": [
      "New subcutaneous emphysema or a growing pneumothorax after drain removal"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "segmentectomy",
@@ -2050,7 +2073,8 @@
     "redFlags": [
      "Fever with a growing air–fluid level in the space: empyema"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "lobectomy",
@@ -2300,7 +2324,9 @@
     "tellConsultant": [
      "Operation, side, drain output and air leak trend"
     ]
-   }
+   },
+   "freq": 4,
+   "freqNote": "The standard operation for early lung cancer"
   },
   {
    "id": "sleeve",
@@ -2531,7 +2557,8 @@
     "redFlags": [
      "New wheeze or recurrent pneumonia in the operated lung: anastomotic stricture"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "pneumonectomy",
@@ -2715,7 +2742,8 @@
     "tellConsultant": [
      "Side and date; current chest film compared with the immediate post-op film"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "pnx-space",
@@ -2865,7 +2893,8 @@
     "tellConsultant": [
      "Series of chest films since surgery"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "lvrs",
@@ -3069,7 +3098,8 @@
     "redFlags": [
      "Rising CO₂ or respiratory distress post-op: sputum retention or pneumonia in a patient with little reserve"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "ebv",
@@ -3317,7 +3347,8 @@
     "tellConsultant": [
      "Which lobe has valves and how many"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "tx-bilateral",
@@ -3584,7 +3615,8 @@
     "tellConsultant": [
      "Transplant center, date, immunosuppression levels, baseline FEV₁"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "tx-single",
@@ -3817,7 +3849,8 @@
     "tellConsultant": [
      "Which side is transplanted"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "trach-surgical",
@@ -4041,7 +4074,8 @@
     "tellConsultant": [
      "Date of tracheostomy, type and size, whether the upper airway is patent"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "trach-perc",
@@ -4238,7 +4272,9 @@
     "tellConsultant": [
      "Placement date and whether placed percutaneously"
     ]
-   }
+   },
+   "freq": 4,
+   "freqNote": "Usual ICU tracheostomy"
   },
   {
    "id": "laryngectomy",
@@ -4389,7 +4425,8 @@
     "tellConsultant": [
      "That the patient is a total laryngectomee (not a tracheostomy that can be bypassed)"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "airway-stent",
@@ -4619,7 +4656,8 @@
     "tellConsultant": [
      "Stent type, size and location"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "wll",
@@ -4814,7 +4852,246 @@
     "tellConsultant": [
      "Which lung was lavaged"
     ]
-   }
+   },
+   "freq": 1,
+   "freqNote": "Only for pulmonary alveolar proteinosis"
+  },
+  {
+   "id": "ebus",
+   "name": "EBUS-TBNA (endobronchial ultrasound needle biopsy)",
+   "category": "airway",
+   "title": "EBUS-TBNA (endobronchial ultrasound needle biopsy)",
+   "desc": "A bronchoscope with an ultrasound probe at its tip passes down the trachea into the right main bronchus; a needle passes through the airway wall into the subcarinal node (station 7).",
+   "caption": "The convex probe at the scope tip shows nodes and vessels beyond the airway wall in real time, and a 21- or 22-gauge needle samples them under direct vision. Stations 2, 4, 7, 10 and 11 are reachable from the airway (stations 5 and 6 are not). For lung cancer staging, sample from the highest possible N stage (N3, then N2, then N1) so one positive node settles the stage. Rapid on-site cytology (ROSE) confirms adequate material; extra passes give tissue for molecular testing and PD-L1.",
+   "frame": "airway",
+   "ref": "normal-airway",
+   "svgLayers": [
+    {
+     "base": "heartA",
+     "kind": "organ"
+    },
+    {
+     "base": "rul",
+     "kind": "organ"
+    },
+    {
+     "base": "rml",
+     "kind": "organ"
+    },
+    {
+     "base": "rll",
+     "kind": "organ"
+    },
+    {
+     "base": "lul",
+     "kind": "organ"
+    },
+    {
+     "base": "ling",
+     "kind": "organ"
+    },
+    {
+     "base": "lll",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rulB",
+     "kind": "airway"
+    },
+    {
+     "base": "bi",
+     "kind": "airway"
+    },
+    {
+     "base": "rmlB",
+     "kind": "airway"
+    },
+    {
+     "base": "rllB",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lulB",
+     "kind": "airway"
+    },
+    {
+     "base": "lingB",
+     "kind": "airway"
+    },
+    {
+     "base": "lllB",
+     "kind": "airway"
+    },
+    {
+     "base": "n7",
+     "kind": "fluid"
+    },
+    {
+     "base": "n4R",
+     "kind": "fluid"
+    },
+    {
+     "base": "n10R",
+     "kind": "fluid"
+    },
+    {
+     "base": "ebusScope",
+     "kind": "cannula"
+    },
+    {
+     "base": "ebusProbe",
+     "kind": "device"
+    },
+    {
+     "base": "ebusNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Bronchoscope",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "ebusScope"
+    },
+    {
+     "text": "Ultrasound probe",
+     "x": 310,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "ebusProbe"
+    },
+    {
+     "text": "Needle into station 7",
+     "x": 340,
+     "y": 182,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "ebusNeedle"
+    },
+    {
+     "text": "Station 4R",
+     "x": 322,
+     "y": 136,
+     "tx": 124,
+     "ty": 140,
+     "side": "L",
+     "target": "n4R"
+    },
+    {
+     "text": "Station 10R",
+     "x": 298,
+     "y": 198,
+     "tx": 124,
+     "ty": 202,
+     "side": "L",
+     "target": "n10R"
+    },
+    {
+     "text": "Right lower lobe",
+     "x": 240,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "rll"
+    },
+    {
+     "text": "Left upper lobe",
+     "x": 450,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "lul"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 180,
+     "zone": "n7",
+     "title": "Stage the mediastinum without surgery",
+     "text": "A positive N2 or N3 node usually means non-surgical or multimodality treatment."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 120,
+     "zone": "ebusScope",
+     "title": "Sedation and airway complications",
+     "text": "Desaturation, cough, laryngospasm; most are short-lived."
+    },
+    {
+     "t": "c",
+     "x": 370,
+     "y": 210,
+     "zone": "ebusNeedle",
+     "title": "Bleeding and infection",
+     "text": "Minor bleeding is common; mediastinitis or abscess is rare, more likely after puncturing a cystic lesion."
+    }
+   ],
+   "table": {
+    "access": "Moderate or deep sedation; hold anticoagulants and P2Y12 inhibitors per the bronchoscopy team; aspirin usually continues",
+    "imaging": "PET-CT beforehand to choose stations",
+    "follow": "Pathology and molecular results; tumor board"
+   },
+   "indication": "Mediastinal staging of lung cancer; diagnosis of mediastinal or hilar adenopathy (sarcoidosis, lymphoma, TB, metastases).",
+   "implications": {
+    "access": [
+     "Nil by mouth before; ask about anticoagulants and clopidogrel/prasugrel/ticagrelor early so they can be held"
+    ],
+    "imaging": [
+     "CT and PET-CT choose the stations; a negative EBUS with high suspicion may still need surgical staging"
+    ],
+    "complications": [
+     {
+      "text": "Sedation-related hypoxia or hypotension",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Minor bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax (uncommon)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Mediastinitis, mediastinal abscess or pericarditis (rare)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Fever, chest pain or new mediastinal widening days after EBUS: mediastinitis"
+    ],
+    "tellConsultant": [
+     "Stations sampled, ROSE result, whether tissue went for molecular testing"
+    ]
+   },
+   "freq": 3
   },
   {
    "id": "chest-tube",
@@ -5012,7 +5289,8 @@
     "tellConsultant": [
      "Tube size, insertion date, air leak and output trend"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "ipc",
@@ -5205,7 +5483,8 @@
     "tellConsultant": [
      "Insertion date, drainage schedule and volumes"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "pleurodesis",
@@ -5359,7 +5638,8 @@
     "tellConsultant": [
      "Date and method of pleurodesis"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "decortication",
@@ -5508,7 +5788,232 @@
     "tellConsultant": [
      "Organism and antibiotic plan"
     ]
-   }
+   },
+   "freq": 2
+  },
+  {
+   "id": "thoracentesis",
+   "name": "Thoracentesis (pleural tap)",
+   "category": "pleura",
+   "title": "Thoracentesis (pleural tap)",
+   "desc": "Under ultrasound guidance a needle or small catheter enters a right pleural effusion through the lateral chest wall, just above a rib, and drains fluid to a collection bottle.",
+   "caption": "The site is chosen with bedside ultrasound, usually in the mid- or posterior axillary line with the patient sitting forward, one or two spaces into the fluid and above the diaphragm. The needle passes just over the top of a rib because the intercostal artery, vein and nerve run in the groove under each rib; further back the artery is less protected, so very posterior and very medial sites carry more bleeding risk. A diagnostic tap takes 50–60 mL; a therapeutic tap usually stops at about 1–1.5 L, or earlier if the patient develops chest tightness or cough. Send fluid for protein, LDH, pH, glucose, cell count, Gram stain and culture, and cytology when malignancy is possible.",
+   "frame": "pchest",
+   "ref": "normal-pleura",
+   "svgLayers": [
+    {
+     "base": "thoraxP",
+     "kind": "organ"
+    },
+    {
+     "base": "ribs",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "medHeart",
+     "kind": "organ"
+    },
+    {
+     "base": "tracheaP",
+     "kind": "airway"
+    },
+    {
+     "base": "pleuraR",
+     "kind": "wall"
+    },
+    {
+     "base": "pleuraL",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "effusionR",
+     "kind": "collection"
+    },
+    {
+     "base": "thoraNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "thoraTubing",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 134,
+     "y": 354,
+     "name": "Entry just above the rib, lateral chest wall",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Needle / catheter",
+     "x": 150,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "thoraNeedle"
+    },
+    {
+     "text": "Drainage tubing",
+     "x": 136,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "thoraTubing"
+    },
+    {
+     "text": "Effusion",
+     "x": 250,
+     "y": 370,
+     "tx": 124,
+     "ty": 374,
+     "side": "L",
+     "target": "effusionR"
+    },
+    {
+     "text": "Right lung",
+     "x": 236,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "Left lung",
+     "x": 450,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Heart",
+     "x": 400,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "medHeart"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 270,
+     "y": 150,
+     "zone": "lungR",
+     "title": "Pneumothorax",
+     "text": "From needle puncture or air entry; check with ultrasound or CXR if symptoms or air was aspirated."
+    },
+    {
+     "t": "c",
+     "x": 140,
+     "y": 330,
+     "zone": "thoraNeedle",
+     "title": "Bleeding",
+     "text": "Intercostal artery injury: falling hemoglobin, enlarging effusion, hemothorax."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 300,
+     "zone": "effusionR",
+     "title": "Re-expansion pulmonary edema",
+     "text": "Rare; more likely after removing large volumes from a lung collapsed for days. Stop at chest tightness or cough."
+    },
+    {
+     "t": "p",
+     "x": 220,
+     "y": 340,
+     "zone": "effusionR",
+     "title": "Light's criteria",
+     "text": "Exudate if fluid/serum protein > 0.5, fluid/serum LDH > 0.6, or fluid LDH > two-thirds of the upper limit of normal serum LDH."
+    }
+   ],
+   "table": {
+    "access": "Ultrasound-guided; INR and platelets matter less than operator skill and ultrasound, but follow local thresholds; mild coagulopathy is not usually a contraindication",
+    "imaging": "Routine CXR afterward is not needed if asymptomatic and no air was aspirated; image if symptoms",
+    "follow": "Act on fluid analysis; repeat effusion after a therapeutic tap prompts IPC or pleurodesis discussion"
+   },
+   "indication": "New effusion of unknown cause (diagnostic); breathless patient with a large effusion (therapeutic).",
+   "implications": {
+    "access": [
+     "Sit the patient up, leaning forward on a table; mark the site with ultrasound immediately before",
+     "Paired serum protein and LDH at the same time as the tap"
+    ],
+    "imaging": [
+     "Ultrasound shows septations (suggests complicated effusion or empyema) and guides the site",
+     "Rapid reaccumulation after a therapeutic tap suggests malignancy"
+    ],
+    "complications": [
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hemothorax from intercostal vessel injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Re-expansion pulmonary edema",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vasovagal reaction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Liver or spleen puncture (low site)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection introduced into the pleural space (rare)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Breathlessness or hypoxia after the tap: pneumothorax or re-expansion edema",
+     "pH < 7.2 or pus: complicated parapneumonic effusion or empyema needs a chest tube"
+    ],
+    "tellConsultant": [
+     "Volume removed, fluid appearance, pH and what was sent"
+    ]
+   },
+   "freq": 4,
+   "freqNote": "The commonest pleural procedure"
   },
   {
    "id": "vv-2site",
@@ -5740,7 +6245,8 @@
     "tellConsultant": [
      "Flow, sweep and FDO₂, anticoagulation target, ventilator settings, transplant candidacy"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "vv-dl",
@@ -5965,7 +6471,8 @@
     "tellConsultant": [
      "Cannula size and last position check"
     ]
-   }
+   },
+   "freq": 1
   }
  ]
 }

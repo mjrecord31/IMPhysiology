@@ -99,5 +99,12 @@ export const base = {
   // negative pressure
   foam: { type: 'area', d: 'M266 98 L289 283 L391 283 L414 98 Z' },
   drape: { d: 'M232 92 L448 92', w: 3 },
-  npwtTube: { d: 'M340 92 C340 60 420 40 528 40', w: 6 }
+  npwtTube: { d: 'M340 92 C340 60 420 40 528 40', w: 6 },
+  // curettage and cautery; cryotherapy
+  curette: { d: 'M196 30 L262 104', w: 4 },
+  curetteLoop: { type: 'circle', x: 268, y: 112, r: 8, w: 3 },
+  edcChar: { type: 'area', d: 'M238 124 C270 132 304 132 332 124 L332 132 C304 140 270 140 238 132 Z' },
+  cryoBall: { type: 'area', d: 'M232 96 C232 156 340 156 340 96 Z' },
+  cryoNozzle: { d: 'M286 20 L286 66', w: 8 },
+  cryoSpray: { d: 'M286 66 L262 88 M286 66 L286 90 M286 66 L310 88', w: 2 }
 };

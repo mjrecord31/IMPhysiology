@@ -499,6 +499,40 @@
    "x": 318,
    "y": 226,
    "r": 12
+  },
+  "cordB": {
+   "d": "M340 112 L340 330",
+   "w": 4
+  },
+  "tuffier": {
+   "d": "M232 392 L448 392",
+   "w": 2
+  },
+  "lpNeedle": {
+   "d": "M478 398 L346 398",
+   "w": 3
+  },
+  "icaH": {
+   "d": "M300 460 C300 404 306 336 330 300",
+   "w": 6
+  },
+  "thrombCath": {
+   "d": "M300 460 C300 404 306 336 326 302 C312 282 294 266 280 258",
+   "w": 3
+  },
+  "clotH": {
+   "type": "circle",
+   "x": 268,
+   "y": 251,
+   "r": 7
+  },
+  "stentRet": {
+   "d": "M286 260 C274 254 260 249 248 246",
+   "w": 9
+  },
+  "mcaRisk": {
+   "type": "area",
+   "d": "M188 196 C196 166 228 156 256 172 C278 196 284 236 270 274 C244 296 204 290 186 260 C180 240 182 214 188 196 Z"
   }
  },
  "categories": [
@@ -512,7 +546,7 @@
   },
   {
    "id": "vascular",
-   "name": "Carotid procedures"
+   "name": "Carotid and stroke procedures"
   },
   {
    "id": "cranial",
@@ -1566,7 +1600,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "va-shunt",
@@ -1838,7 +1873,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "lp-shunt",
@@ -2075,7 +2111,8 @@
      "id": "neuro-csf",
      "label": "CSF flow and hydrocephalus"
     }
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "evd",
@@ -2413,7 +2450,302 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 3
+  },
+  {
+   "id": "lp",
+   "name": "Lumbar puncture",
+   "category": "csf",
+   "title": "Lumbar puncture",
+   "desc": "A spinal needle enters the lumbar thecal sac at the L3–L4 or L4–L5 interspace, below the end of the spinal cord, at about the level of the line joining the iliac crests. Drawn from the side for clarity; in practice the needle enters in the midline from the back.",
+   "caption": "In adults the spinal cord ends at about L1–L2, so a needle below L3 enters a sac containing only floating nerve roots (cauda equina). The line between the tops of the iliac crests (Tuffier's line) crosses at about L4. Measure opening pressure with the patient lying on their side, legs relaxed; a sitting pressure is not valid. Image the head before LP when there is reduced consciousness, focal signs, papilledema, new seizure or immunocompromise, because a mass lesion with raised pressure risks herniation. Common tests: cell count with differential (tubes 1 and 4), protein, glucose with a paired serum glucose, Gram stain and culture, and as indicated viral PCR, cryptococcal antigen, cytology, flow cytometry or oligoclonal bands.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "fluid"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "cordB",
+     "kind": "bile"
+    },
+    {
+     "base": "tuffier",
+     "kind": "staple"
+    },
+    {
+     "base": "lpNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 346,
+     "y": 398,
+     "name": "Needle tip in the thecal sac (L3–L5)",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Right IJ vein",
+     "x": 320,
+     "y": 114,
+     "tx": 124,
+     "ty": 118,
+     "side": "L",
+     "target": "ijB"
+    },
+    {
+     "text": "SVC",
+     "x": 324,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right atrium",
+     "x": 322,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "raB"
+    },
+    {
+     "text": "Peritoneal cavity",
+     "x": 260,
+     "y": 400,
+     "tx": 124,
+     "ty": 415,
+     "side": "L",
+     "target": "periton"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 344,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "cordB"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 344,
+     "y": 370,
+     "tx": 552,
+     "ty": 374,
+     "side": "R",
+     "target": "thecal"
+    },
+    {
+     "text": "Tuffier's line (~L4)",
+     "x": 260,
+     "y": 392,
+     "tx": 124,
+     "ty": 396,
+     "side": "L",
+     "target": "tuffier"
+    },
+    {
+     "text": "Spinal needle",
+     "x": 440,
+     "y": 398,
+     "tx": 552,
+     "ty": 402,
+     "side": "R",
+     "target": "lpNeedle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 410,
+     "zone": "lpNeedle",
+     "title": "Post-dural puncture headache",
+     "text": "Days later, worse upright and better lying flat; less likely with atraumatic (pencil-point) needles. Epidural blood patch if persistent."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 360,
+     "zone": "thecal",
+     "title": "Spinal hematoma",
+     "text": "Rare; risk rises with anticoagulants or low platelets. New back pain, leg weakness or numbness, or bladder change after LP is an emergency (MRI)."
+    },
+    {
+     "t": "c",
+     "x": 330,
+     "y": 60,
+     "zone": "ventB",
+     "title": "Herniation",
+     "text": "With a mass lesion or obstructive hydrocephalus, CSF removal below can pull the brain down; image first when indicated."
+    },
+    {
+     "t": "p",
+     "x": 300,
+     "y": 410,
+     "zone": "thecal",
+     "title": "Opening pressure",
+     "text": "Normal is roughly 10–25 cm H₂O in adults lying on their side; high in IIH, cryptococcal meningitis and venous sinus thrombosis."
+    }
+   ],
+   "table": {
+    "access": "Hold anticoagulants per local neuraxial guidance; check platelets and INR",
+    "imaging": "CT head first if indicated; fluoroscopy-guided LP for difficult anatomy",
+    "follow": "Act on CSF results; no prolonged bed rest needed"
+   },
+   "indication": "Suspected meningitis or encephalitis; subarachnoid hemorrhage with a normal CT; idiopathic intracranial hypertension (diagnosis and relief); Guillain–Barré, MS, malignancy of the CSF; intrathecal drugs.",
+   "implications": {
+    "access": [
+     "Do not delay antibiotics for LP or imaging in suspected bacterial meningitis: take blood cultures and treat",
+     "Ask about anticoagulants and antiplatelets; agree timing with the team"
+    ],
+    "imaging": [
+     "CT head before LP for reduced GCS, focal deficit, papilledema, new seizure or immunocompromise",
+     "MRI spine urgently for new neurological deficit after LP"
+    ],
+    "complications": [
+     {
+      "text": "Post-dural puncture headache",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Back pain, radicular pain",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Traumatic tap (blood in CSF)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Spinal epidural or subdural hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Herniation with a mass lesion",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection (meningitis, epidural abscess), rare",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Leg weakness, numbness or urinary retention after LP: spinal hematoma, urgent MRI",
+     "Falling GCS after LP: herniation"
+    ],
+    "tellConsultant": [
+     "Opening pressure, appearance, tube numbers sent and results pending"
+    ]
+   },
+   "freq": 4,
+   "freqNote": "One of the commonest bedside procedures"
   },
   {
    "id": "cea",
@@ -2670,7 +3002,8 @@
      "id": "neuro-auto",
      "label": "Autoregulation, CPP and ICP"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "cas",
@@ -2934,7 +3267,315 @@
      "id": "neuro-auto",
      "label": "Autoregulation, CPP and ICP"
     }
-   ]
+   ],
+   "freq": 2
+  },
+  {
+   "id": "thrombectomy",
+   "name": "Mechanical thrombectomy for stroke",
+   "category": "vascular",
+   "title": "Mechanical thrombectomy for stroke",
+   "desc": "A catheter from the groin or wrist passes up the internal carotid artery to a clot blocking the right middle cerebral artery; a stent retriever or aspiration catheter removes the clot and restores flow to the threatened MCA territory.",
+   "caption": "For large-vessel occlusion (internal carotid, proximal MCA, and in selected cases basilar) a catheter is guided from the femoral or radial artery under fluoroscopy. A stent retriever is opened across the clot and pulled back into the catheter, often with suction, or the clot is aspirated directly. Brain beyond the clot that is underperfused but not yet dead (the penumbra) can be saved if flow returns quickly. Thrombectomy is standard within 6 hours of onset and can be offered up to 24 hours when perfusion imaging shows salvageable tissue. Intravenous thrombolysis is still given first if eligible.",
+   "frame": "head",
+   "ref": "normal-ventricles",
+   "svgLayers": [
+    {
+     "base": "skullA",
+     "kind": "wall"
+    },
+    {
+     "base": "skullB",
+     "kind": "wall"
+    },
+    {
+     "base": "brain",
+     "kind": "organ"
+    },
+    {
+     "base": "falx",
+     "kind": "wall"
+    },
+    {
+     "base": "sss",
+     "kind": "vein"
+    },
+    {
+     "base": "latVentR",
+     "kind": "flow"
+    },
+    {
+     "base": "latVentL",
+     "kind": "flow"
+    },
+    {
+     "base": "thirdV",
+     "kind": "flow"
+    },
+    {
+     "base": "monro",
+     "kind": "flow"
+    },
+    {
+     "base": "brainstem",
+     "kind": "organ"
+    },
+    {
+     "base": "sylvian",
+     "kind": "wall"
+    },
+    {
+     "base": "mcaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "acaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "mcaRisk",
+     "kind": "gb"
+    },
+    {
+     "base": "icaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "thrombCath",
+     "kind": "device"
+    },
+    {
+     "base": "clotH",
+     "kind": "mass"
+    },
+    {
+     "base": "stentRet",
+     "kind": "stent"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 456,
+     "name": "From femoral or radial artery",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Skull",
+     "x": 190,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "skullA"
+    },
+    {
+     "text": "Right lat. ventricle",
+     "x": 280,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "latVentR"
+    },
+    {
+     "text": "Brainstem",
+     "x": 330,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "brainstem"
+    },
+    {
+     "text": "Sup. sagittal sinus",
+     "x": 346,
+     "y": 50,
+     "tx": 552,
+     "ty": 54,
+     "side": "R",
+     "target": "sss"
+    },
+    {
+     "text": "Falx cerebri",
+     "x": 340,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "falx"
+    },
+    {
+     "text": "Left lat. ventricle",
+     "x": 400,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "latVentL"
+    },
+    {
+     "text": "Foramen of Monro",
+     "x": 344,
+     "y": 192,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "monro"
+    },
+    {
+     "text": "Third ventricle",
+     "x": 346,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "thirdV"
+    },
+    {
+     "text": "ACA",
+     "x": 336,
+     "y": 270,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "acaH"
+    },
+    {
+     "text": "Brain",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "brain"
+    },
+    {
+     "text": "At-risk MCA area",
+     "x": 220,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "mcaRisk"
+    },
+    {
+     "text": "Clot in MCA",
+     "x": 268,
+     "y": 251,
+     "tx": 124,
+     "ty": 269,
+     "side": "L",
+     "target": "clotH"
+    },
+    {
+     "text": "Stent retriever",
+     "x": 250,
+     "y": 246,
+     "tx": 124,
+     "ty": 250,
+     "side": "L",
+     "target": "stentRet"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 304,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "icaH"
+    },
+    {
+     "text": "Microcatheter",
+     "x": 300,
+     "y": 430,
+     "tx": 124,
+     "ty": 443,
+     "side": "L",
+     "target": "thrombCath"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 210,
+     "y": 230,
+     "zone": "mcaRisk",
+     "title": "Reperfusion",
+     "text": "Restored flow saves the penumbra; time to reperfusion drives outcome."
+    },
+    {
+     "t": "c",
+     "x": 240,
+     "y": 290,
+     "zone": "mcaRisk",
+     "title": "Hemorrhagic transformation",
+     "text": "Bleeding into the infarct, especially with large cores and after thrombolysis; worsening deficit or headache."
+    },
+    {
+     "t": "c",
+     "x": 296,
+     "y": 420,
+     "zone": "thrombCath",
+     "title": "Access-site bleeding, dissection, embolism to new territory",
+     "text": "Groin hematoma or retroperitoneal bleed; vessel dissection or clot fragments in other branches."
+    }
+   ],
+   "table": {
+    "access": "Femoral or radial arterial access: check the site and limb; BP targets set by the stroke team",
+    "imaging": "CT/CTA (and perfusion imaging when late); repeat CT at about 24 hours",
+    "follow": "Secondary prevention, swallow screen, rehabilitation"
+   },
+   "indication": "Acute ischemic stroke with a large-vessel occlusion and a significant deficit, within time windows that depend on imaging.",
+   "implications": {
+    "access": [
+     "Keep BP within the stroke team's post-procedure target (usually tighter after recanalization)",
+     "Check groin or wrist access and distal pulses"
+    ],
+    "imaging": [
+     "CT or MRI at about 24 hours before starting antithrombotics",
+     "Urgent CT for any neurological worsening"
+    ],
+    "complications": [
+     {
+      "text": "Symptomatic intracranial hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Embolism to a new territory",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vessel dissection or perforation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Access-site hematoma, pseudoaneurysm, retroperitoneal bleed",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Malignant MCA edema (large infarcts)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Contrast-associated AKI",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "New headache, vomiting or worsening deficit: hemorrhage or edema, urgent CT",
+     "Falling consciousness in the days after a large MCA stroke: malignant edema, discuss decompressive craniectomy"
+    ],
+    "tellConsultant": [
+     "Onset time, last known well, thrombolysis given, final reperfusion grade, BP target, antithrombotic plan"
+    ]
+   },
+   "freq": 3
   },
   {
    "id": "craniectomy",
@@ -3212,7 +3853,8 @@
      "id": "neuro-herniation",
      "label": "Herniation syndromes"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "dbs",
@@ -3464,7 +4106,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "vns",
@@ -3710,7 +4353,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 2
   }
  ]
 }

@@ -139,4 +139,6 @@ export const views = [
       tell: ['Flow, anticoagulation, last echo of cannula position'] } })
 ];
 
+import { applyFreq } from '../freq.mjs';
+applyFreq('mcs', views);
 export const lib = { version: 5, spec: 'shared/mcs', viewBox: '0 0 680 460', legend, categories, base, views };

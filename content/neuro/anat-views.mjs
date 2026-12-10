@@ -31,7 +31,7 @@ const SHUNT_INF = ['Shunt infection: mostly within months of surgery (skin flora
 const SHUNT_SERIES = 'Shunt series (skull, neck, chest, abdominal X-rays) traces the catheter for breaks or disconnection; CT or rapid MRI for ventricular size compared with previous scans';
 const PROGRAMMABLE = 'Programmable valves can be reset by MRI magnets: check the valve setting after MRI (per manufacturer and neurosurgery)';
 
-export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'csf', name: 'CSF diversion' }, { id: 'vascular', name: 'Carotid procedures' }, { id: 'cranial', name: 'Cranial surgery' }, { id: 'neuromod', name: 'Neuromodulation' }];
+export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'csf', name: 'CSF diversion' }, { id: 'vascular', name: 'Carotid and stroke procedures' }, { id: 'cranial', name: 'Cranial surgery' }, { id: 'neuromod', name: 'Neuromodulation' }];
 
 export const views = [
   v({ id: 'normal-ventricles', name: 'Ventricles and CSF spaces (coronal)', category: 'reference', frame: 'head', ref: 'normal-ventricles',
@@ -171,5 +171,34 @@ export const views = [
     impl: { access: ['Patients carry a magnet: a swipe triggers stimulation, holding it over the generator stops stimulation'], imaging: ['MRI only under labeling conditions (often specific coils)'],
       complications: [['Hoarseness, cough, dyspnea with stimulation', 'A'], ['Vocal cord palsy', 'E'], ['Infection', 'E'], ['Worsened obstructive sleep apnea', 'A'], ['Bradycardia (rare)', 'E']],
       redFlags: ['Stridor or swallowing difficulty with stimulation: stop with the magnet and contact neurology'], tell: ['Seizure frequency, current settings'] },
-    links: [DEV] })
+    links: [DEV] }),
+  v({ id: 'lp', name: 'Lumbar puncture', category: 'csf', frame: 'body', ref: 'normal-trunk',
+    desc: 'A spinal needle enters the lumbar thecal sac at the L3–L4 or L4–L5 interspace, below the end of the spinal cord, at about the level of the line joining the iliac crests. Drawn from the side for clarity; in practice the needle enters in the midline from the back.',
+    caption: 'In adults the spinal cord ends at about L1–L2, so a needle below L3 enters a sac containing only floating nerve roots (cauda equina). The line between the tops of the iliac crests (Tuffier\'s line) crosses at about L4. Measure opening pressure with the patient lying on their side, legs relaxed; a sitting pressure is not valid. Image the head before LP when there is reduced consciousness, focal signs, papilledema, new seizure or immunocompromise, because a mass lesion with raised pressure risks herniation. Common tests: cell count with differential (tubes 1 and 4), protein, glucose with a paired serum glucose, Gram stain and culture, and as indicated viral PCR, cryptococcal antigen, cytology, flow cytometry or oligoclonal bands.',
+    indication: 'Suspected meningitis or encephalitis; subarachnoid hemorrhage with a normal CT; idiopathic intracranial hypertension (diagnosis and relief); Guillain–Barré, MS, malignancy of the CSF; intrathecal drugs.',
+    layers: [...BODY, ['cordB', 'bile'], ['tuffier', 'staple'], ['lpNeedle', 'device']],
+    anast: [[346, 398, 'Needle tip in the thecal sac (L3–L5)', 'tip']],
+    labels: [...keep(bodyLabels, 'thecal'), ['Spinal cord', 'cordB', 344, 300], ['Cauda equina', 'thecal', 344, 370], ['Tuffier\'s line (~L4)', 'tuffier', 260, 392], ['Spinal needle', 'lpNeedle', 440, 398]],
+    effects: [ef('c', 400, 410, 'lpNeedle', 'Post-dural puncture headache', 'Days later, worse upright and better lying flat; less likely with atraumatic (pencil-point) needles. Epidural blood patch if persistent.'),
+      ef('c', 300, 360, 'thecal', 'Spinal hematoma', 'Rare; risk rises with anticoagulants or low platelets. New back pain, leg weakness or numbness, or bladder change after LP is an emergency (MRI).'),
+      ef('c', 330, 60, 'ventB', 'Herniation', 'With a mass lesion or obstructive hydrocephalus, CSF removal below can pull the brain down; image first when indicated.'),
+      ef('p', 300, 410, 'thecal', 'Opening pressure', 'Normal is roughly 10–25 cm H₂O in adults lying on their side; high in IIH, cryptococcal meningitis and venous sinus thrombosis.')],
+    table: T('Hold anticoagulants per local neuraxial guidance; check platelets and INR', 'CT head first if indicated; fluoroscopy-guided LP for difficult anatomy', 'Act on CSF results; no prolonged bed rest needed'),
+    impl: { access: ['Do not delay antibiotics for LP or imaging in suspected bacterial meningitis: take blood cultures and treat', 'Ask about anticoagulants and antiplatelets; agree timing with the team'], imaging: ['CT head before LP for reduced GCS, focal deficit, papilledema, new seizure or immunocompromise', 'MRI spine urgently for new neurological deficit after LP'],
+      complications: [['Post-dural puncture headache', 'E'], ['Back pain, radicular pain', 'E'], ['Traumatic tap (blood in CSF)', 'E'], ['Spinal epidural or subdural hematoma', 'E'], ['Herniation with a mass lesion', 'E'], ['Infection (meningitis, epidural abscess), rare', 'E']],
+      redFlags: ['Leg weakness, numbness or urinary retention after LP: spinal hematoma, urgent MRI', 'Falling GCS after LP: herniation'], tell: ['Opening pressure, appearance, tube numbers sent and results pending'] } }),
+  v({ id: 'thrombectomy', name: 'Mechanical thrombectomy for stroke', category: 'vascular', frame: 'head', ref: 'normal-ventricles',
+    desc: 'A catheter from the groin or wrist passes up the internal carotid artery to a clot blocking the right middle cerebral artery; a stent retriever or aspiration catheter removes the clot and restores flow to the threatened MCA territory.',
+    caption: 'For large-vessel occlusion (internal carotid, proximal MCA, and in selected cases basilar) a catheter is guided from the femoral or radial artery under fluoroscopy. A stent retriever is opened across the clot and pulled back into the catheter, often with suction, or the clot is aspirated directly. Brain beyond the clot that is underperfused but not yet dead (the penumbra) can be saved if flow returns quickly. Thrombectomy is standard within 6 hours of onset and can be offered up to 24 hours when perfusion imaging shows salvageable tissue. Intravenous thrombolysis is still given first if eligible.',
+    indication: 'Acute ischemic stroke with a large-vessel occlusion and a significant deficit, within time windows that depend on imaging.',
+    layers: [...HEAD, ['mcaRisk', 'gb'], ['icaH', 'arterial'], ['thrombCath', 'device'], ['clotH', 'mass'], ['stentRet', 'stent']],
+    anast: [[300, 456, 'From femoral or radial artery', 'port']],
+    labels: [...keep(headLabels, 'mcaH', 'sylvian'), ['At-risk MCA area', 'mcaRisk', 220, 200], ['Clot in MCA', 'clotH', 268, 251], ['Stent retriever', 'stentRet', 250, 246], ['Internal carotid', 'icaH', 304, 380], ['Microcatheter', 'thrombCath', 300, 430]],
+    effects: [ef('p', 210, 230, 'mcaRisk', 'Reperfusion', 'Restored flow saves the penumbra; time to reperfusion drives outcome.'),
+      ef('c', 240, 290, 'mcaRisk', 'Hemorrhagic transformation', 'Bleeding into the infarct, especially with large cores and after thrombolysis; worsening deficit or headache.'),
+      ef('c', 296, 420, 'thrombCath', 'Access-site bleeding, dissection, embolism to new territory', 'Groin hematoma or retroperitoneal bleed; vessel dissection or clot fragments in other branches.')],
+    table: T('Femoral or radial arterial access: check the site and limb; BP targets set by the stroke team', 'CT/CTA (and perfusion imaging when late); repeat CT at about 24 hours', 'Secondary prevention, swallow screen, rehabilitation'),
+    impl: { access: ['Keep BP within the stroke team\'s post-procedure target (usually tighter after recanalization)', 'Check groin or wrist access and distal pulses'], imaging: ['CT or MRI at about 24 hours before starting antithrombotics', 'Urgent CT for any neurological worsening'],
+      complications: [['Symptomatic intracranial hemorrhage', 'E'], ['Embolism to a new territory', 'E'], ['Vessel dissection or perforation', 'E'], ['Access-site hematoma, pseudoaneurysm, retroperitoneal bleed', 'E'], ['Malignant MCA edema (large infarcts)', 'E'], ['Contrast-associated AKI', 'E']],
+      redFlags: ['New headache, vomiting or worsening deficit: hemorrhage or edema, urgent CT', 'Falling consciousness in the days after a large MCA stroke: malignant edema, discuss decompressive craniectomy'], tell: ['Onset time, last known well, thrombolysis given, final reperfusion grade, BP target, antithrombotic plan'] } }),
 ];

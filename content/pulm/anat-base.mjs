@@ -99,5 +99,11 @@ export const base = {
   vvReturnIJ: { d: 'M314 6 L318 70 L318 150', w: 6 },
   vvToIJ: { d: 'M215 380 C210 220 246 52 312 12', w: 4 },
   vvDL: { d: 'M314 6 L318 70 L320 150 C324 190 330 220 332 262', w: 9 },
-  vvDLtube: { d: 'M215 380 C210 220 246 52 312 12 M238 380 C232 230 262 66 316 14', w: 4 }
+  vvDLtube: { d: 'M215 380 C210 220 246 52 312 12 M238 380 C232 230 262 66 316 14', w: 4 },
+  // thoracentesis and EBUS-TBNA
+  thoraNeedle: { d: 'M134 354 L214 350', w: 3 },
+  thoraTubing: { d: 'M134 354 C130 384 134 420 142 446', w: 3 },
+  ebusScope: { d: 'M340 0 L340 146 C336 156 326 164 318 170', w: 9 },
+  ebusProbe: { type: 'circle', x: 318, y: 170, r: 7 },
+  ebusNeedle: { d: 'M322 170 L336 178', w: 2 },
 };

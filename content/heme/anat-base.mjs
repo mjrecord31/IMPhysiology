@@ -74,5 +74,10 @@ export const base = {
   iliacR: { type: 'circle', x: 306, y: 366, r: 8 },
   iliacL: { type: 'circle', x: 374, y: 366, r: 8 },
   ingR: { type: 'circle', x: 290, y: 412, r: 9 },
-  ingL: { type: 'circle', x: 390, y: 412, r: 9 }
+  ingL: { type: 'circle', x: 390, y: 412, r: 9 },
+  // lymph node biopsy
+  axLBig: { type: 'circle', x: 438, y: 170, r: 15 },
+  supraLBig: { type: 'circle', x: 386, y: 124, r: 11 },
+  nodeCore: { d: 'M506 148 L450 166', w: 3 },
+  nodeExcision: { d: 'M368 140 L404 140', w: 3 }
 };

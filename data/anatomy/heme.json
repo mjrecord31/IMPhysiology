@@ -431,6 +431,26 @@
    "x": 390,
    "y": 412,
    "r": 9
+  },
+  "axLBig": {
+   "type": "circle",
+   "x": 438,
+   "y": 170,
+   "r": 15
+  },
+  "supraLBig": {
+   "type": "circle",
+   "x": 386,
+   "y": 124,
+   "r": 11
+  },
+  "nodeCore": {
+   "d": "M506 148 L450 166",
+   "w": 3
+  },
+  "nodeExcision": {
+   "d": "M368 140 L404 140",
+   "w": 3
   }
  },
  "categories": [
@@ -448,7 +468,7 @@
   },
   {
    "id": "marrow",
-   "name": "Marrow"
+   "name": "Marrow and node biopsy"
   }
  ],
  "views": [
@@ -1379,7 +1399,8 @@
     "redFlags": [
      "Sudden left upper quadrant pain with hypotension: rupture"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "splenectomy",
@@ -1676,7 +1697,8 @@
     "tellConsultant": [
      "Date and indication, vaccination record"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "pse",
@@ -1965,7 +1987,8 @@
     "redFlags": [
      "Persistent fever and pain beyond the first week: abscess"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "ivc-filter",
@@ -2273,7 +2296,8 @@
      "id": "anat-femoral",
      "label": "Femoral lines (devices)"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "ivc-filter-comp",
@@ -2568,7 +2592,8 @@
     "redFlags": [
      "Flank pain with hematuria or new AKI: thrombus extending into renal veins"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "bm-biopsy",
@@ -2828,7 +2853,322 @@
     "tellConsultant": [
      "Which tests were sent from the aspirate and whether the core was adequate"
     ]
-   }
+   },
+   "freq": 4
+  },
+  {
+   "id": "node-biopsy",
+   "name": "Lymph node biopsy: excision vs core needle",
+   "category": "marrow",
+   "title": "Lymph node biopsy: excision vs core needle",
+   "desc": "An enlarged left supraclavicular node is removed whole through a small skin-crease incision; an enlarged left axillary node is sampled with an ultrasound-guided core needle.",
+   "caption": "Lymphoma diagnosis and subtyping depend on node architecture, immunohistochemistry, flow cytometry and molecular tests, so an excisional biopsy of a whole node is preferred. Ultrasound- or CT-guided core needle biopsy (several cores) is a reasonable alternative when excision is difficult or risky, or for deep nodes; fine-needle aspiration alone is usually not enough to diagnose or classify lymphoma, though it can confirm metastatic carcinoma or infection. Choose the most abnormal accessible node (largest, most PET-avid): supraclavicular and cervical nodes give the best yield, inguinal nodes the lowest (reactive changes are common there). Send part fresh (not all in formalin) when lymphoma is possible.",
+   "frame": "nodes",
+   "ref": "node-regions",
+   "svgLayers": [
+    {
+     "base": "bodyN",
+     "kind": "wall"
+    },
+    {
+     "base": "headN",
+     "kind": "wall"
+    },
+    {
+     "base": "spleenN",
+     "kind": "organ"
+    },
+    {
+     "base": "waldeyer",
+     "kind": "collection"
+    },
+    {
+     "base": "cervR",
+     "kind": "collection"
+    },
+    {
+     "base": "cervL",
+     "kind": "collection"
+    },
+    {
+     "base": "supraR",
+     "kind": "collection"
+    },
+    {
+     "base": "axR",
+     "kind": "collection"
+    },
+    {
+     "base": "epiR",
+     "kind": "collection"
+    },
+    {
+     "base": "epiL",
+     "kind": "collection"
+    },
+    {
+     "base": "medN",
+     "kind": "collection"
+    },
+    {
+     "base": "paraAo",
+     "kind": "collection"
+    },
+    {
+     "base": "mesN",
+     "kind": "collection"
+    },
+    {
+     "base": "iliacR",
+     "kind": "collection"
+    },
+    {
+     "base": "iliacL",
+     "kind": "collection"
+    },
+    {
+     "base": "ingR",
+     "kind": "collection"
+    },
+    {
+     "base": "ingL",
+     "kind": "collection"
+    },
+    {
+     "base": "axLBig",
+     "kind": "mass"
+    },
+    {
+     "base": "supraLBig",
+     "kind": "mass"
+    },
+    {
+     "base": "nodeCore",
+     "kind": "device"
+    },
+    {
+     "base": "nodeExcision",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 506,
+     "y": 148,
+     "name": "Ultrasound-guided core needle",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Waldeyer ring",
+     "x": 340,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "waldeyer"
+    },
+    {
+     "text": "Cervical",
+     "x": 318,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "cervR"
+    },
+    {
+     "text": "R supraclavicular",
+     "x": 296,
+     "y": 124,
+     "tx": 124,
+     "ty": 128,
+     "side": "L",
+     "target": "supraR"
+    },
+    {
+     "text": "Axillary",
+     "x": 244,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "axR"
+    },
+    {
+     "text": "Mediastinal / hilar",
+     "x": 330,
+     "y": 182,
+     "tx": 124,
+     "ty": 193,
+     "side": "L",
+     "target": "medN"
+    },
+    {
+     "text": "Epitrochlear",
+     "x": 210,
+     "y": 262,
+     "tx": 124,
+     "ty": 266,
+     "side": "L",
+     "target": "epiR"
+    },
+    {
+     "text": "Iliac",
+     "x": 306,
+     "y": 366,
+     "tx": 124,
+     "ty": 370,
+     "side": "L",
+     "target": "iliacR"
+    },
+    {
+     "text": "Inguinal",
+     "x": 290,
+     "y": 412,
+     "tx": 124,
+     "ty": 416,
+     "side": "L",
+     "target": "ingR"
+    },
+    {
+     "text": "Spleen",
+     "x": 408,
+     "y": 254,
+     "tx": 552,
+     "ty": 258,
+     "side": "R",
+     "target": "spleenN"
+    },
+    {
+     "text": "Para-aortic",
+     "x": 344,
+     "y": 296,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "paraAo"
+    },
+    {
+     "text": "Mesenteric",
+     "x": 376,
+     "y": 304,
+     "tx": 552,
+     "ty": 319,
+     "side": "R",
+     "target": "mesN"
+    },
+    {
+     "text": "Excised node",
+     "x": 386,
+     "y": 124,
+     "tx": 552,
+     "ty": 128,
+     "side": "R",
+     "target": "supraLBig"
+    },
+    {
+     "text": "Skin-crease incision",
+     "x": 404,
+     "y": 140,
+     "tx": 552,
+     "ty": 147,
+     "side": "R",
+     "target": "nodeExcision"
+    },
+    {
+     "text": "Enlarged axillary node",
+     "x": 440,
+     "y": 176,
+     "tx": 552,
+     "ty": 185,
+     "side": "R",
+     "target": "axLBig"
+    },
+    {
+     "text": "Core needle",
+     "x": 500,
+     "y": 152,
+     "tx": 552,
+     "ty": 166,
+     "side": "R",
+     "target": "nodeCore"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 388,
+     "y": 100,
+     "zone": "supraLBig",
+     "title": "Whole-node architecture",
+     "text": "Excision shows the pattern of the node, which subtyping many lymphomas requires."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 196,
+     "zone": "axLBig",
+     "title": "Non-diagnostic core",
+     "text": "Small cores can miss Hodgkin lymphoma or a grade transformation; go to excision if the result does not fit."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 150,
+     "zone": "supraLBig",
+     "title": "Nerve and vessel injury",
+     "text": "Spinal accessory nerve in the posterior triangle (shoulder weakness), thoracic duct on the left (chyle leak), bleeding."
+    }
+   ],
+   "table": {
+    "access": "Hold anticoagulants per the operator; outpatient under local anesthesia for superficial nodes",
+    "imaging": "PET-CT or ultrasound selects the most abnormal accessible node",
+    "follow": "Histopathology with immunohistochemistry, flow cytometry and molecular tests; hematology review"
+   },
+   "indication": "Persistent unexplained lymphadenopathy, suspected lymphoma, suspected metastatic cancer or granulomatous infection (TB, sarcoid) where tissue is needed.",
+   "implications": {
+    "access": [
+     "Ask the operator to send tissue fresh for flow cytometry when lymphoma is suspected; tell them the clinical question",
+     "Avoid steroids before biopsy when lymphoma is possible: they can shrink nodes and obscure the diagnosis"
+    ],
+    "imaging": [
+     "PET-CT points to the most avid node for biopsy and stages lymphoma"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection, seroma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Spinal accessory nerve injury (posterior cervical triangle)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Chyle leak (left supraclavicular)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Non-diagnostic sample needing repeat biopsy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Shoulder drop or weak shoulder shrug after a neck node biopsy: spinal accessory nerve injury",
+     "Milky drainage from a left neck wound: chyle leak"
+    ],
+    "tellConsultant": [
+     "Which node was taken, method (excision or core), whether fresh tissue went for flow cytometry"
+    ]
+   },
+   "freq": 3
   }
  ]
 }

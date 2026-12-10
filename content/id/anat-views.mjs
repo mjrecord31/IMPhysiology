@@ -100,7 +100,21 @@ export const views = [
     effects: [ef('c', 440, 240, 'sea', 'Cord compression', 'Weakness, sensory level, bowel and bladder dysfunction; ischemia from venous thrombosis.')],
     table: T('Blood cultures; urgent MRI; neurosurgery or spine surgery consultation', 'MRI with contrast of the whole spine (skip lesions)', 'Serial neurological examinations'),
     impl: { access: ['Do not perform a lumbar puncture through the region'], imaging: ['Image the entire spine: multifocal collections occur'],
-      complications: [['Paralysis', 'E'], ['Sepsis', 'E'], ['Meningitis', 'E']], redFlags: ['Any new neurological deficit: emergency decompression discussion'], tell: ['Exact neurological findings and their timing'] } })
+      complications: [['Paralysis', 'E'], ['Sepsis', 'E'], ['Meningitis', 'E']], redFlags: ['Any new neurological deficit: emergency decompression discussion'], tell: ['Exact neurological findings and their timing'] } }),
+  v({ id: 'spine-biopsy', name: 'CT-guided disc and vertebral biopsy', category: 'spine', frame: 'spine', ref: 'normal-spine',
+    desc: 'Under CT guidance a needle passes from the back, lateral to the spinal canal, into an infected lumbar disc and the adjacent endplates to obtain tissue for culture and histology. The canal is crossed only in this flat sagittal drawing; the real path is posterolateral or through the pedicle.',
+    caption: 'Vertebral osteomyelitis needs a microbiological diagnosis because treatment runs for about 6 weeks. If blood cultures (or Brucella serology where relevant) already identify a likely organism such as S. aureus, biopsy is usually not needed. Otherwise a CT- or fluoroscopy-guided biopsy of the disc and endplate is taken, ideally before antibiotics or after a pause of 1–2 weeks if the patient is stable. Send tissue for aerobic and anaerobic culture, fungal and mycobacterial culture and histology. If the first biopsy is negative, a repeat image-guided or open biopsy is often worthwhile.',
+    indication: 'Suspected vertebral osteomyelitis or discitis without an organism from blood cultures; distinguishing infection from tumor or degenerative change.',
+    layers: [...without(SPINE, 'discsS'), ['discsS', 'wall'], ['discitis', 'collection'], ['discEndplate', 'collection'], ['spBxNeedle', 'device'], ['spBxTip', 'device']],
+    anast: [[534, 314, 'Skin entry (posterolateral)', 'port']],
+    labels: [...keep(spineLabels, 'discsS'), ['Infected disc', 'discitis', 240, 220], ['Biopsy needle', 'spBxNeedle', 480, 300], ['Needle tip in disc', 'spBxTip', 268, 220]],
+    effects: [ef('p', 250, 250, 'discitis', 'Organism-directed therapy', 'A positive culture lets a 6-week course target the organism instead of broad empirical therapy.'),
+      ef('c', 400, 270, 'spBxNeedle', 'Nerve root irritation, bleeding', 'Uncommon; new radicular pain or weakness afterward needs review.'),
+      ef('c', 240, 180, 'vbodies', 'False-negative culture', 'More likely after antibiotics; send histology too and consider repeat biopsy.')],
+    table: T('Hold antibiotics if stable until tissue is taken (or pause 1–2 weeks); hold anticoagulants per IR', 'MRI with gadolinium shows disc, endplate and epidural involvement; CT plans the route', 'Cultures (including TB and fungal when risk factors), histology; ESR/CRP trend; repeat MRI only if not improving'),
+    impl: { access: ['If the patient is septic or neurologically compromised, treat first; do not wait for biopsy', 'Ask for mycobacterial and fungal cultures when risk factors exist (TB exposure, immunosuppression, travel)'], imaging: ['MRI of the whole spine when epidural abscess is suspected; skip lesions occur'],
+      complications: [['Bleeding, paraspinal hematoma', 'E'], ['Nerve root injury', 'E'], ['Non-diagnostic sample', 'A']],
+      redFlags: ['New leg weakness, numbness or bladder change: epidural abscess or hematoma, urgent MRI and spine surgery'], tell: ['Blood culture results, antibiotic exposure before biopsy, tests requested on the sample'] } }),
 ];
 
 // Device-infection index: curated links to device views elsewhere (no duplicated anatomy).

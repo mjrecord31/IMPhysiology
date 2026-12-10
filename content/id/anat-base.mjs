@@ -61,5 +61,8 @@ export const base = {
   discEndplate: { type: 'area', d: 'M216 210 L294 210 L294 230 L216 230 Z' },
   sea: { type: 'area', d: 'M388 150 C404 160 406 280 392 300 C382 290 380 170 388 150 Z' },
   cordComp: { d: 'M359 20 L359 160 C352 200 348 240 359 290 C359 300 356 308 352 312', w: 22 },
-  psoasS: { type: 'area', d: 'M176 220 C196 230 200 330 180 380 C168 360 166 260 176 220 Z' }
+  psoasS: { type: 'area', d: 'M176 220 C196 230 200 330 180 380 C168 360 166 260 176 220 Z' },
+  // CT-guided disc biopsy
+  spBxNeedle: { d: 'M534 314 L274 222', w: 3 },
+  spBxTip: { type: 'circle', x: 268, y: 220, r: 5 }
 };

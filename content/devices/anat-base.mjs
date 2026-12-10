@@ -69,5 +69,11 @@ export const base = {
   foley: { d: 'M340 460 L340 444', w: 4 },
   foleyBal: { type: 'circle', x: 340, y: 438, r: 7, w: 2 },
   tipCvc: { type: 'circle', x: 318, y: 192, r: 5 },
-  tipEtt: { type: 'circle', x: 340, y: 112, r: 5 }
+  tipEtt: { type: 'circle', x: 340, y: 112, r: 5 },
+  // PA catheter and temporary pacing wire
+  paCath: { d: 'M300 20 L312 96 L318 110 L318 200 C312 240 316 262 330 270 C360 284 392 280 398 250 C402 222 384 200 360 190 C340 184 320 186 300 186 L270 184', w: 4 },
+  paBalloon: { type: 'circle', x: 268, y: 184, r: 5 },
+  paTooFar: { d: 'M270 184 C252 190 236 206 224 224', w: 4 },
+  tvpWire: { d: 'M300 20 L312 96 L318 110 L318 200 C316 240 330 270 360 282 C384 292 404 298 420 300', w: 3 },
+  tvpTip: { type: 'circle', x: 420, y: 300, r: 5 }
 };

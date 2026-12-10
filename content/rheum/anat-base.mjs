@@ -58,5 +58,10 @@ export const base = {
   rTsaCup: { d: 'M332 162 C316 176 316 206 332 220', w: 8 },
   rTsaStem: { d: 'M326 222 L306 410', w: 14 },
   cuffTorn: { d: 'M372 120 C352 108 330 108 316 116', w: 10 },
-  notching: { type: 'area', d: 'M372 222 C380 230 392 236 396 246 C384 248 372 240 368 230 Z' }
+  notching: { type: 'area', d: 'M372 222 C380 230 392 236 396 246 C384 248 372 240 368 230 Z' },
+  // two-stage revision spacer and subacromial injection
+  spacerHead: { type: 'circle', x: 340, y: 228, r: 26 },
+  spacerStem: { d: 'M330 250 C306 274 276 298 262 326 L258 380', w: 14 },
+  subacBursa: { type: 'area', d: 'M272 94 C310 88 370 92 404 102 L398 114 C362 106 312 104 274 108 Z' },
+  shInjNeedle: { d: 'M150 104 L318 102', w: 3 }
 };

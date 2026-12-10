@@ -468,6 +468,16 @@
   "flap": {
    "d": "M196 252 C244 248.8 292 252 324 248.8 C356 244 375.2 204 388 183.2",
    "w": 4
+  },
+  "thyNodule": {
+   "type": "circle",
+   "x": 306,
+   "y": 236,
+   "r": 12
+  },
+  "fnaNeedle": {
+   "d": "M324 340 L308 250",
+   "w": 3
   }
  },
  "categories": [
@@ -1559,7 +1569,8 @@
     "tellConsultant": [
      "Indication, pathology, parathyroid autotransplant, nerve monitoring findings"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "hemithyroidectomy",
@@ -1893,7 +1904,367 @@
     "tellConsultant": [
      "Final pathology and whether completion surgery is planned"
     ]
-   }
+   },
+   "freq": 3
+  },
+  {
+   "id": "thyroid-fna",
+   "name": "Thyroid nodule fine-needle aspiration (FNA)",
+   "category": "thyroid",
+   "title": "Thyroid nodule fine-needle aspiration (FNA)",
+   "desc": "A fine needle guided by ultrasound samples a nodule in the right thyroid lobe. Drawn in the plane of the page; in practice the needle enters from the front of the neck, avoiding the carotid artery and jugular vein.",
+   "caption": "Ultrasound features (solid, hypoechoic, irregular margins, microcalcifications, taller-than-wide) together with size decide which nodules need FNA, using a risk system such as ACR TI-RADS or the ATA patterns. Check TSH first: a low TSH suggests a hyperfunctioning (\"hot\") nodule, which is rarely malignant and is assessed with a radionuclide scan rather than FNA. A 25–27-gauge needle is passed several times under local anesthetic or none. Cytology is reported in Bethesda categories I–VI, from non-diagnostic to malignant; the indeterminate categories (III and IV) may go on to molecular testing, repeat FNA or diagnostic lobectomy.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "thyNodule",
+     "kind": "mass"
+    },
+    {
+     "base": "fnaNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 308,
+     "y": 250,
+     "name": "Needle tip in nodule",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 333,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Left thyroid lobe",
+     "x": 386,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "lobeL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Nodule",
+     "x": 306,
+     "y": 236,
+     "tx": 124,
+     "ty": 243,
+     "side": "L",
+     "target": "thyNodule"
+    },
+    {
+     "text": "FNA needle",
+     "x": 318,
+     "y": 310,
+     "tx": 124,
+     "ty": 314,
+     "side": "L",
+     "target": "fnaNeedle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 270,
+     "y": 236,
+     "zone": "thyNodule",
+     "title": "Bethesda result guides treatment",
+     "text": "Benign (II): ultrasound follow-up. Indeterminate (III–IV): molecular test, repeat or lobectomy. Suspicious or malignant (V–VI): surgery."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 280,
+     "zone": "fnaNeedle",
+     "title": "Hematoma",
+     "text": "Small neck hematomas are common and settle with pressure; rapidly enlarging swelling with stridor is an emergency (rare)."
+    },
+    {
+     "t": "c",
+     "x": 270,
+     "y": 180,
+     "zone": "lobeR",
+     "title": "Non-diagnostic sample",
+     "text": "Often with cystic nodules; repeat under ultrasound."
+    }
+   ],
+   "table": {
+    "access": "Anticoagulants usually continued for FNA (fine needle); check local policy",
+    "imaging": "Ultrasound with a risk-stratification system; TSH first",
+    "follow": "Bethesda category decides follow-up ultrasound, repeat FNA, molecular testing or surgery"
+   },
+   "indication": "Thyroid nodule meeting size and ultrasound-risk criteria; suspicious cervical lymph node.",
+   "implications": {
+    "access": [
+     "Check TSH before ordering FNA; if suppressed, get a thyroid scan first"
+    ],
+    "imaging": [
+     "Neck ultrasound reports nodule size and risk category and looks at the lateral neck nodes"
+    ],
+    "complications": [
+     {
+      "text": "Local pain, small hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vasovagal reaction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Large hematoma with airway compromise (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Non-diagnostic or indeterminate result needing repeat",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rapidly enlarging neck swelling, stridor or difficulty swallowing after FNA: airway emergency"
+    ],
+    "tellConsultant": [
+     "Nodule size, ultrasound risk category, TSH, Bethesda category"
+    ]
+   },
+   "freq": 4,
+   "freqNote": "Done in clinic for most thyroid nodules that meet size criteria"
   },
   {
    "id": "focused-ptx",
@@ -2246,7 +2617,8 @@
     "tellConsultant": [
      "Intraoperative PTH values and pathology"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "four-gland",
@@ -2598,7 +2970,8 @@
     "tellConsultant": [
      "Number of glands removed, remnant or autograft site"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "ectopic-pth",
@@ -2959,7 +3332,8 @@
     "tellConsultant": [
      "Previous operative notes and all imaging"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "right-adx",
@@ -3209,7 +3583,8 @@
     "tellConsultant": [
      "Tumor type, perioperative steroid plan"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "left-adx",
@@ -3458,7 +3833,8 @@
     "tellConsultant": [
      "Tumor type, preoperative K⁺ and BP regimen"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "avs",
@@ -3718,7 +4094,8 @@
     "tellConsultant": [
      "Selectivity and lateralization indices from the report"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "macroadenoma",
@@ -3946,7 +4323,8 @@
     "tellConsultant": [
      "Hormone panel, visual fields and MRI size"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "transsphenoidal",
@@ -4243,7 +4621,8 @@
     "tellConsultant": [
      "Tumor type, intraoperative CSF leak, steroid plan, desmopressin needs"
     ]
-   }
+   },
+   "freq": 2
   }
  ]
 }

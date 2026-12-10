@@ -415,6 +415,30 @@
    "x": 340,
    "y": 112,
    "r": 5
+  },
+  "paCath": {
+   "d": "M300 20 L312 96 L318 110 L318 200 C312 240 316 262 330 270 C360 284 392 280 398 250 C402 222 384 200 360 190 C340 184 320 186 300 186 L270 184",
+   "w": 4
+  },
+  "paBalloon": {
+   "type": "circle",
+   "x": 268,
+   "y": 184,
+   "r": 5
+  },
+  "paTooFar": {
+   "d": "M270 184 C252 190 236 206 224 224",
+   "w": 4
+  },
+  "tvpWire": {
+   "d": "M300 20 L312 96 L318 110 L318 200 C316 240 330 270 360 282 C384 292 404 298 420 300",
+   "w": 3
+  },
+  "tvpTip": {
+   "type": "circle",
+   "x": 420,
+   "y": 300,
+   "r": 5
   }
  },
  "categories": [
@@ -1124,6 +1148,7 @@
      "label": "Tracheostomy (pulmonary anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "ribs",
     "clavR",
@@ -1476,6 +1501,7 @@
      "Rising peak pressures with unilateral breath sounds"
     ]
    },
+   "freq": 3,
    "omit": [
     "ribs",
     "clavR",
@@ -1825,6 +1851,7 @@
      "Phonation or audible leak in an intubated patient: tube at or above the cords"
     ]
    },
+   "freq": 2,
    "omit": [
     "ribs",
     "clavR",
@@ -2172,6 +2199,7 @@
      "label": "Nasogastric tube (GI anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "ribs",
     "clavR",
@@ -2508,6 +2536,8 @@
      "Any respiratory deterioration after a feeding tube is placed"
     ]
    },
+   "freq": 2,
+   "freqNote": "Uncommon but dangerous; why every blind tube needs a check X-ray",
    "omit": [
     "ribs",
     "clavR",
@@ -2835,6 +2865,7 @@
      "Vomiting or coughing up feed"
     ]
    },
+   "freq": 3,
    "omit": [
     "ribs",
     "clavR",
@@ -3192,6 +3223,7 @@
      "label": "Nasojejunal tube (GI anatomy)"
     }
    ],
+   "freq": 3,
    "omit": [
     "ribs",
     "clavR",
@@ -3523,6 +3555,7 @@
      "Bleeding or skin breakdown at the nose"
     ]
    },
+   "freq": 2,
    "omit": [
     "ribs",
     "clavR",
@@ -3891,6 +3924,7 @@
      "label": "TIPS (GI anatomy)"
     }
    ],
+   "freq": 1,
    "omit": [
     "ribs",
     "clavR",
@@ -4258,6 +4292,7 @@
      "label": "Tunneled dialysis catheter (renal anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "ribs",
     "spine"
@@ -4613,6 +4648,7 @@
      "Dyspnea or falling saturation after insertion: pneumothorax"
     ]
    },
+   "freq": 3,
    "omit": [
     "ribs",
     "spine"
@@ -4964,6 +5000,7 @@
      "Arm swelling, pain or new collateral veins: DVT"
     ]
    },
+   "freq": 4,
    "omit": [
     "ribs",
     "spine"
@@ -5303,8 +5340,765 @@
      "Neck swelling or headache during infusion"
     ]
    },
+   "freq": 2,
    "omit": [
     "ribs",
+    "spine"
+   ]
+  },
+  {
+   "id": "pa-cath",
+   "name": "Pulmonary artery (Swan–Ganz) catheter",
+   "category": "vascular",
+   "title": "Pulmonary artery (Swan–Ganz) catheter",
+   "desc": "A balloon-tipped catheter from the right internal jugular vein passes through the SVC, right atrium, right ventricle and pulmonary valve, with its tip in the proximal right pulmonary artery.",
+   "caption": "The balloon is inflated to float the catheter with the blood flow through the right heart into the pulmonary artery, with characteristic pressure waveforms at each stage. Briefly inflating the balloon \"wedges\" it in a branch, giving the pulmonary artery occlusion pressure, an estimate of left atrial pressure. The catheter also measures cardiac output by thermodilution and mixed venous oxygen saturation. On the film the tip should sit in the proximal right or left pulmonary artery, no more than about 2 cm beyond the hilum (the mediastinal shadow); a tip far out in the lung field can infarct the lung or rupture the artery. The balloon must be deflated except during a wedge measurement.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "paCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "paBalloon",
+     "kind": "device"
+    },
+    {
+     "base": "paTooFar",
+     "kind": "ghost"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 268,
+     "y": 184,
+     "name": "Tip in proximal right PA (balloon deflated)",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 207,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 245,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "PA catheter",
+     "x": 306,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "paCath"
+    },
+    {
+     "text": "Via right ventricle",
+     "x": 380,
+     "y": 276,
+     "tx": 552,
+     "ty": 283,
+     "side": "R",
+     "target": "paCath"
+    },
+    {
+     "text": "Tip: proximal right PA",
+     "x": 268,
+     "y": 184,
+     "tx": 124,
+     "ty": 188,
+     "side": "L",
+     "target": "paBalloon"
+    },
+    {
+     "text": "Too distal (avoid)",
+     "x": 228,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "paTooFar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 226,
+     "y": 230,
+     "zone": "paTooFar",
+     "title": "Pulmonary infarction or PA rupture",
+     "text": "From a tip too far out or a balloon left inflated; hemoptysis after a wedge is a PA rupture until proven otherwise."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 290,
+     "zone": "paCath",
+     "title": "Arrhythmia",
+     "text": "Ventricular ectopy or VT while the tip crosses the RV; right bundle branch block (dangerous with existing LBBB)."
+    },
+    {
+     "t": "p",
+     "x": 300,
+     "y": 170,
+     "zone": "paCath",
+     "title": "Hemodynamics",
+     "text": "RA, RV, PA and wedge pressures, cardiac output and index, SvO₂, systemic and pulmonary vascular resistance."
+    }
+   ],
+   "table": {
+    "access": "Balloon deflated except while wedging; continuous PA waveform displayed to detect spontaneous wedging",
+    "imaging": "Tip within ~2 cm of the hilum; no coiling in the RA or RV; no pneumothorax",
+    "follow": "Daily review of need; remove when it no longer changes management (infection, thrombosis, PA injury risk)"
+   },
+   "indication": "Cardiogenic shock and advanced heart failure (tailoring inotropes and MCS), pulmonary hypertension assessment, unclear shock physiology, transplant and LVAD evaluation.",
+   "implications": {
+    "access": [
+     "Watch the PA trace: a trace that turns into a wedge waveform with the balloon down means the catheter has migrated; pull back per protocol",
+     "Never flush or advance against resistance; zero and level the transducer at the phlebostatic axis"
+    ],
+    "imaging": [
+     "Daily film for tip position; catheters soften and migrate distally"
+    ],
+    "complications": [
+     {
+      "text": "Arrhythmias during insertion",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Right bundle branch block, complete heart block with existing LBBB",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax or arterial puncture at access",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pulmonary infarction",
+      "timing": "any time"
+     },
+     {
+      "text": "Pulmonary artery rupture (often fatal)",
+      "timing": "any time"
+     },
+     {
+      "text": "Knotting or valve injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Line infection and thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hemoptysis after balloon inflation: PA rupture, deflate, position bleeding side down, call ICU and interventional teams",
+     "Wedge trace with the balloon deflated: catheter has migrated distally"
+    ],
+    "tellConsultant": [
+     "Most recent RA, PA, wedge, cardiac output and SvO₂; when the tip was last checked"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Now used selectively: shock, pulmonary hypertension, advanced heart failure",
+   "omit": [
+    "ribs",
+    "clavR",
+    "clavL",
+    "spine"
+   ]
+  },
+  {
+   "id": "tvp",
+   "name": "Temporary transvenous pacing wire",
+   "category": "vascular",
+   "title": "Temporary transvenous pacing wire",
+   "desc": "A pacing wire from the right internal jugular vein passes through the SVC and right atrium, crosses the tricuspid valve and lies with its tip at the right ventricular apex.",
+   "caption": "Used for symptomatic bradycardia or heart block that does not respond to drugs, until a permanent pacemaker is placed or a reversible cause (drug toxicity, hyperkalemia, inferior MI, Lyme carditis) settles. The wire is placed through a sheath, usually via the right internal jugular or femoral vein, under fluoroscopy or with a balloon-tipped wire, and connected to an external pulse generator. On the film the tip points toward the lower left heart border (RV apex), with a gentle curve and no loop. Unlike a permanent lead it has no fixation, so it dislodges easily: check capture and sensing thresholds at least daily.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "tvpWire",
+     "kind": "lead"
+    },
+    {
+     "base": "tvpTip",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 420,
+     "y": 300,
+     "name": "Tip at RV apex",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Pacing wire",
+     "x": 306,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "tvpWire"
+    },
+    {
+     "text": "Tip: RV apex",
+     "x": 420,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "tvpTip"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 400,
+     "y": 270,
+     "zone": "tvpWire",
+     "title": "Loss of capture",
+     "text": "Dislodgement is common; the threshold rises over days. Check capture and sensing at least daily and after moving the patient."
+    },
+    {
+     "t": "c",
+     "x": 450,
+     "y": 240,
+     "zone": "heart",
+     "title": "Perforation and tamponade",
+     "text": "RV perforation: chest pain, pericardial rub, rising threshold, hypotension. Echo urgently."
+    },
+    {
+     "t": "p",
+     "x": 360,
+     "y": 300,
+     "zone": "tvpWire",
+     "title": "Pacing",
+     "text": "Restores ventricular rate; set as backup (demand) pacing with a margin above threshold."
+    }
+   ],
+   "table": {
+    "access": "External generator secured to the patient; check mode, rate, output and sensitivity; keep a spare battery",
+    "imaging": "Tip toward the RV apex with a gentle curve; no loops; no pneumothorax",
+    "follow": "Check thresholds at least daily; plan permanent pacing or removal promptly (infection risk rises with time)"
+   },
+   "indication": "Symptomatic bradycardia or high-grade AV block unresponsive to atropine and drugs; bridge to permanent pacing; overdrive pacing for some VT.",
+   "implications": {
+    "access": [
+     "Keep transcutaneous pacing pads on while the wire is in",
+     "Limit movement of the access limb if femoral"
+    ],
+    "imaging": [
+     "Film after insertion and if capture changes; echo for suspected perforation"
+    ],
+    "complications": [
+     {
+      "text": "Loss of capture, dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "RV perforation, tamponade",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ventricular arrhythmias",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax, arterial puncture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection, venous thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Pacing spikes without QRS complexes: loss of capture, increase output, check connections, use transcutaneous pacing",
+     "Hypotension with chest pain after insertion: perforation and tamponade"
+    ],
+    "tellConsultant": [
+     "Indication, underlying rhythm, threshold, current settings and plan for permanent pacing"
+    ]
+   },
+   "freq": 3,
+   "freqNote": "Bridge to a permanent pacemaker or until a reversible cause settles",
+   "omit": [
+    "ribs",
+    "clavR",
+    "clavL",
     "spine"
    ]
   },
@@ -5675,6 +6469,7 @@
      "Swelling or pain at the port during infusion: extravasation, stop infusing"
     ]
    },
+   "freq": 4,
    "omit": [
     "ribs",
     "spine"
@@ -6035,6 +6830,7 @@
      "Cold, pale leg distal to an arterial line"
     ]
    },
+   "freq": 3,
    "omit": [
     "ribs",
     "clavR",
@@ -6422,6 +7218,7 @@
      "label": "Chest tube and safe triangle (pulmonary anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "clavR",
     "clavL",
@@ -6808,6 +7605,7 @@
      "label": "Pacemaker (cardiology anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "ribs",
     "spine"
@@ -7171,6 +7969,7 @@
      "label": "ICD (cardiology anatomy)"
     }
    ],
+   "freq": 3,
    "omit": [
     "ribs",
     "spine"
@@ -7543,6 +8342,7 @@
      "label": "CRT (cardiology anatomy)"
     }
    ],
+   "freq": 3,
    "omit": [
     "ribs",
     "spine"
@@ -7896,6 +8696,7 @@
      "label": "Nephrostomy (renal anatomy)"
     }
    ],
+   "freq": 4,
    "omit": [
     "ribs",
     "clavR",

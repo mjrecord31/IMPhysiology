@@ -98,7 +98,11 @@
   },
   {
    "key": "cut",
-   "label": "Excision or Mohs layer"
+   "label": "Excision or Mohs layer, cautery"
+  },
+  {
+   "key": "fluid",
+   "label": "Freeze zone (ice ball)"
   },
   {
    "key": "anast",
@@ -449,6 +453,33 @@
   "npwtTube": {
    "d": "M340 92 C340 60 420 40 528 40",
    "w": 6
+  },
+  "curette": {
+   "d": "M196 30 L262 104",
+   "w": 4
+  },
+  "curetteLoop": {
+   "type": "circle",
+   "x": 268,
+   "y": 112,
+   "r": 8,
+   "w": 3
+  },
+  "edcChar": {
+   "type": "area",
+   "d": "M238 124 C270 132 304 132 332 124 L332 132 C304 140 270 140 238 132 Z"
+  },
+  "cryoBall": {
+   "type": "area",
+   "d": "M232 96 C232 156 340 156 340 96 Z"
+  },
+  "cryoNozzle": {
+   "d": "M286 20 L286 66",
+   "w": 8
+  },
+  "cryoSpray": {
+   "d": "M286 66 L262 88 M286 66 L286 90 M286 66 L310 88",
+   "w": 2
   }
  },
  "categories": [
@@ -935,7 +966,8 @@
      "id": "derm-barrier",
      "label": "Skin structure and blistering"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "punch",
@@ -1141,7 +1173,8 @@
      "id": "derm-drug",
      "label": "Drug eruptions"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "excision",
@@ -1395,7 +1428,8 @@
      "id": "derm-wound",
      "label": "Wound healing"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "mohs",
@@ -1628,7 +1662,8 @@
      "id": "derm-wound",
      "label": "Wound healing"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "stsg",
@@ -1836,7 +1871,8 @@
      "id": "derm-burns",
      "label": "Burns and skin failure"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "ftsg",
@@ -2038,7 +2074,532 @@
      "id": "derm-wound",
      "label": "Wound healing"
     }
-   ]
+   ],
+   "freq": 2
+  },
+  {
+   "id": "edc",
+   "name": "Curettage and cautery (electrodesiccation and curettage)",
+   "category": "surgery",
+   "title": "Curettage and cautery (electrodesiccation and curettage)",
+   "desc": "A sharp ring curette scrapes away a superficial skin cancer down to the firm dermis; the base is then cauterized, and the cycle is usually repeated two or three times.",
+   "caption": "The curette separates soft tumor from the firmer normal dermis, so the operator feels where the tumor ends. Electrodesiccation of the base destroys a further margin of cells. It suits small, well-defined, low-risk superficial or nodular basal cell carcinomas and squamous cell carcinoma in situ on the trunk and limbs, and many benign lesions (seborrheic keratoses, pyogenic granuloma). There is no excision margin to check, so it is avoided for high-risk sites (central face), recurrent tumors, and tumors reaching fat. The wound heals by secondary intention over 2–6 weeks and leaves a pale round scar.",
+   "frame": "skin",
+   "ref": "normal-skin",
+   "svgLayers": [
+    {
+     "base": "epiShave",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "dermShave",
+     "kind": "organ"
+    },
+    {
+     "base": "fatShave",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fol",
+     "kind": "lead"
+    },
+    {
+     "base": "folBulb",
+     "kind": "lead"
+    },
+    {
+     "base": "sweat",
+     "kind": "flow"
+    },
+    {
+     "base": "plexSup",
+     "kind": "arterial"
+    },
+    {
+     "base": "plexDeep",
+     "kind": "arterial"
+    },
+    {
+     "base": "veinDeep",
+     "kind": "venous"
+    },
+    {
+     "base": "perf",
+     "kind": "arterial"
+    },
+    {
+     "base": "nerve",
+     "kind": "bile"
+    },
+    {
+     "base": "tumorSupGone",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "edcChar",
+     "kind": "cut"
+    },
+    {
+     "base": "curette",
+     "kind": "device"
+    },
+    {
+     "base": "curetteLoop",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Epidermis",
+     "x": 186,
+     "y": 104,
+     "tx": 124,
+     "ty": 109,
+     "side": "L",
+     "target": "epiShave"
+    },
+    {
+     "text": "Dermis",
+     "x": 176,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "dermShave"
+    },
+    {
+     "text": "Subcutaneous fat",
+     "x": 186,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "fatShave"
+    },
+    {
+     "text": "Hair follicle",
+     "x": 226,
+     "y": 156,
+     "tx": 124,
+     "ty": 160,
+     "side": "L",
+     "target": "fol"
+    },
+    {
+     "text": "Sweat gland",
+     "x": 470,
+     "y": 206,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "sweat"
+    },
+    {
+     "text": "Superficial plexus",
+     "x": 508,
+     "y": 132,
+     "tx": 552,
+     "ty": 136,
+     "side": "R",
+     "target": "plexSup"
+    },
+    {
+     "text": "Deep plexus",
+     "x": 512,
+     "y": 222,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "plexDeep"
+    },
+    {
+     "text": "Subdermal vein",
+     "x": 520,
+     "y": 241,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "veinDeep"
+    },
+    {
+     "text": "Perforating artery",
+     "x": 300,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "perf"
+    },
+    {
+     "text": "Cutaneous nerve",
+     "x": 340,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "nerve"
+    },
+    {
+     "text": "Removed tumor",
+     "x": 286,
+     "y": 86,
+     "tx": 124,
+     "ty": 90,
+     "side": "L",
+     "target": "tumorSupGone"
+    },
+    {
+     "text": "Ring curette",
+     "x": 210,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "curette"
+    },
+    {
+     "text": "Cauterized base",
+     "x": 300,
+     "y": 130,
+     "tx": 124,
+     "ty": 134,
+     "side": "L",
+     "target": "edcChar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 300,
+     "y": 150,
+     "zone": "edcChar",
+     "title": "Healing by secondary intention",
+     "text": "Open wound granulates and re-epithelializes over weeks; keep moist with petrolatum and a dressing."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 120,
+     "zone": "dermShave",
+     "title": "Recurrence",
+     "text": "No histological margin; recurrence is more likely if the tumor reached deeper than expected."
+    },
+    {
+     "t": "c",
+     "x": 220,
+     "y": 150,
+     "zone": "dermShave",
+     "title": "Hypopigmented scar, infection",
+     "text": "Pale or occasionally raised scar; wound infection uncommon."
+    }
+   ],
+   "table": {
+    "access": "Ask about pacemakers and ICDs before electrocautery (bipolar or battery cautery is usually used)",
+    "imaging": "—",
+    "follow": "Wound check; skin surveillance for new cancers"
+   },
+   "indication": "Low-risk superficial or nodular basal cell carcinoma, squamous cell carcinoma in situ, and benign epidermal lesions on the trunk and limbs.",
+   "implications": {
+    "access": [
+     "Most skin biopsies and excisions are done without stopping anticoagulants or antiplatelets; ask the operator (larger flaps and grafts are individualized)",
+     "Implanted cardiac devices: tell the operator; they choose a cautery type that avoids interference"
+    ],
+    "imaging": [
+     "None needed"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypopigmented or hypertrophic scar",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Spreading redness, pus or fever: wound infection",
+     "Regrowth in the scar: recurrence, refer for excision or Mohs"
+    ],
+    "tellConsultant": [
+     "Clinical question, site (photograph or body map), duration, prior treatment"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "cryo",
+   "name": "Cryotherapy (liquid nitrogen)",
+   "category": "surgery",
+   "title": "Cryotherapy (liquid nitrogen)",
+   "desc": "Liquid nitrogen sprayed from a nozzle freezes a superficial lesion and a rim of surrounding skin; the ice ball extends a few millimetres into the dermis.",
+   "caption": "Liquid nitrogen (−196 °C) freezes the lesion; ice crystals and the thaw that follows destroy the cells. The freeze time and the width of the frozen halo set the depth, so actinic keratoses and warts need short freezes, while superficial skin cancers need longer or repeated freeze–thaw cycles and are better treated by other methods in many cases. A blister forms within a day, crusts and heals in 1–3 weeks. Melanocytes are very sensitive to cold, so pale marks are common, especially on darker skin. There is no histology, so anything uncertain should be biopsied first.",
+   "frame": "skin",
+   "ref": "normal-skin",
+   "svgLayers": [
+    {
+     "base": "epi",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "derm",
+     "kind": "organ"
+    },
+    {
+     "base": "fat",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fol",
+     "kind": "lead"
+    },
+    {
+     "base": "folBulb",
+     "kind": "lead"
+    },
+    {
+     "base": "sweat",
+     "kind": "flow"
+    },
+    {
+     "base": "plexSup",
+     "kind": "arterial"
+    },
+    {
+     "base": "plexDeep",
+     "kind": "arterial"
+    },
+    {
+     "base": "veinDeep",
+     "kind": "venous"
+    },
+    {
+     "base": "perf",
+     "kind": "arterial"
+    },
+    {
+     "base": "nerve",
+     "kind": "bile"
+    },
+    {
+     "base": "cryoBall",
+     "kind": "fluid"
+    },
+    {
+     "base": "tumorSup",
+     "kind": "mass"
+    },
+    {
+     "base": "cryoNozzle",
+     "kind": "device"
+    },
+    {
+     "base": "cryoSpray",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Epidermis",
+     "x": 186,
+     "y": 104,
+     "tx": 124,
+     "ty": 115,
+     "side": "L",
+     "target": "epi"
+    },
+    {
+     "text": "Dermis",
+     "x": 176,
+     "y": 176,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "derm"
+    },
+    {
+     "text": "Subcutaneous fat",
+     "x": 186,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "fat"
+    },
+    {
+     "text": "Hair follicle",
+     "x": 226,
+     "y": 156,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "fol"
+    },
+    {
+     "text": "Sweat gland",
+     "x": 470,
+     "y": 206,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "sweat"
+    },
+    {
+     "text": "Superficial plexus",
+     "x": 508,
+     "y": 132,
+     "tx": 552,
+     "ty": 136,
+     "side": "R",
+     "target": "plexSup"
+    },
+    {
+     "text": "Deep plexus",
+     "x": 512,
+     "y": 222,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "plexDeep"
+    },
+    {
+     "text": "Subdermal vein",
+     "x": 520,
+     "y": 241,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "veinDeep"
+    },
+    {
+     "text": "Perforating artery",
+     "x": 300,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "perf"
+    },
+    {
+     "text": "Cutaneous nerve",
+     "x": 340,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "nerve"
+    },
+    {
+     "text": "Lesion",
+     "x": 286,
+     "y": 92,
+     "tx": 124,
+     "ty": 96,
+     "side": "L",
+     "target": "tumorSup"
+    },
+    {
+     "text": "Ice ball",
+     "x": 320,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "cryoBall"
+    },
+    {
+     "text": "Cryospray nozzle",
+     "x": 286,
+     "y": 40,
+     "tx": 124,
+     "ty": 44,
+     "side": "L",
+     "target": "cryoNozzle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 286,
+     "y": 150,
+     "zone": "cryoBall",
+     "title": "Freeze–thaw injury",
+     "text": "Cell death within the ice ball; a blister forms at the dermo-epidermal junction."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 104,
+     "zone": "epi",
+     "title": "Hypopigmentation",
+     "text": "Melanocytes die at modest cold; pale patches can be permanent, especially on darker skin."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 180,
+     "zone": "nerve",
+     "title": "Blistering, pain, nerve injury",
+     "text": "Painful or hemorrhagic blisters are common; superficial nerves (side of finger, peroneal at the fibula) can be injured."
+    }
+   ],
+   "table": {
+    "access": "No anesthetic needed; warn about blistering",
+    "imaging": "—",
+    "follow": "Review response; biopsy anything that does not clear"
+   },
+   "indication": "Actinic keratoses, viral warts, seborrheic keratoses; selected superficial skin cancers.",
+   "implications": {
+    "access": [
+     "Biopsy first if the diagnosis is uncertain or melanoma is possible: cryotherapy leaves no tissue"
+    ],
+    "imaging": [
+     "None needed"
+    ],
+    "complications": [
+     {
+      "text": "Pain, blistering",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Infection of the blister",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypopigmentation or hyperpigmentation",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Scarring, hair loss at the site",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Nerve injury over superficial nerves",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "A treated lesion that persists or regrows: biopsy"
+    ],
+    "tellConsultant": [
+     "Clinical question, site (photograph or body map), duration, prior treatment"
+    ]
+   },
+   "freq": 4
   },
   {
    "id": "abscess",
@@ -2292,7 +2853,8 @@
      "id": "id-sepsis",
      "label": "Sepsis (ID)"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "pi-1",
@@ -2560,7 +3122,8 @@
      "id": "derm-pressure",
      "label": "Pressure injury physiology"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "pi-2",
@@ -2815,7 +3378,8 @@
      "id": "derm-pressure",
      "label": "Pressure injury physiology"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "pi-3",
@@ -3042,7 +3606,8 @@
      "id": "derm-wound",
      "label": "Wound healing"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "pi-4",
@@ -3254,7 +3819,8 @@
      "id": "derm-pressure",
      "label": "Pressure injury physiology"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "pi-dti",
@@ -3539,7 +4105,8 @@
      "id": "derm-pressure",
      "label": "Pressure injury physiology"
     }
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "npwt",
@@ -3767,7 +4334,8 @@
      "id": "derm-wound",
      "label": "Wound healing"
     }
-   ]
+   ],
+   "freq": 3
   }
  ]
 }

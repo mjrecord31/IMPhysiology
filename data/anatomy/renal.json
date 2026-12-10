@@ -137,6 +137,30 @@
   "tenckhoff": "peritoneal dialysis catheter"
  },
  "base": {
+  "nbxNeedle": {
+   "d": "M552 222 L486 194",
+   "w": 3
+  },
+  "nbxCore": {
+   "type": "area",
+   "d": "M482 188 C488 186 494 192 492 198 C488 202 480 200 480 194 C480 191 481 189 482 188 Z"
+  },
+  "nbxHematoma": {
+   "type": "area",
+   "d": "M470 196 C486 200 512 196 520 210 C524 230 500 240 480 234 C462 228 456 212 470 196 Z"
+  },
+  "rasPlaque": {
+   "type": "area",
+   "d": "M356 126 C364 122 374 124 380 128 L380 132 C372 130 364 130 356 132 Z"
+  },
+  "rasStent": {
+   "type": "area",
+   "d": "M357 127 L392 130 L392 137 L357 134 Z"
+  },
+  "rasWire": {
+   "d": "M420 452 L414 380 C404 344 372 318 356 296 L356 140 C360 134 400 134 432 138",
+   "w": 2
+  },
   "skinR": {
    "d": "M160 20 C150 140 146 280 160 420",
    "w": 3
@@ -740,6 +764,10 @@
   {
    "id": "drainage",
    "name": "Drains and stents"
+  },
+  {
+   "id": "interventional",
+   "name": "Biopsy and vascular"
   }
  ],
  "views": [
@@ -1730,7 +1758,9 @@
     "tellConsultant": [
      "Transplant date, donor type, baseline creatinine, immunosuppression and last tacrolimus level"
     ]
-   }
+   },
+   "freq": 4,
+   "freqNote": "The commonest solid-organ transplant"
   },
   {
    "id": "spk",
@@ -2082,7 +2112,8 @@
     "tellConsultant": [
      "Drainage type (enteric or bladder), venous drainage, latest lipase and glucose trend"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "rc-avf",
@@ -2317,7 +2348,8 @@
     "tellConsultant": [
      "Access type and side, date created, last intervention"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "bc-avf",
@@ -2561,7 +2593,8 @@
     "tellConsultant": [
      "Access history, flow measurements, symptoms during dialysis"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "bb-avf",
@@ -2797,7 +2830,8 @@
     "tellConsultant": [
      "One- or two-stage procedure and date of each stage"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "avg-forearm",
@@ -3025,7 +3059,8 @@
     "tellConsultant": [
      "Graft type and configuration, date placed, previous thromboses or interventions"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "avg-upper",
@@ -3261,7 +3296,8 @@
     "tellConsultant": [
      "Previous central lines on that side"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "tunneled-cvc",
@@ -3569,7 +3605,8 @@
     "tellConsultant": [
      "Date placed, last lock solution, recent flow problems"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "pd-cath",
@@ -3917,7 +3954,8 @@
     "tellConsultant": [
      "PD modality (CAPD or APD), last peritonitis episode, effluent appearance"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "partial-neph",
@@ -4223,7 +4261,8 @@
     "tellConsultant": [
      "Side, pole, pathology, warm ischemia time and baseline eGFR"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "radical-neph",
@@ -4535,7 +4574,8 @@
     "tellConsultant": [
      "Side, indication and pathology; baseline eGFR before surgery"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "ileal-conduit",
@@ -4850,7 +4890,8 @@
     "tellConsultant": [
      "Type of diversion and year, stomal appearance, latest imaging"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "neobladder",
@@ -5177,7 +5218,8 @@
     "tellConsultant": [
      "Voiding pattern, self-catheterization routine, last HCO₃⁻"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "indiana",
@@ -5508,7 +5550,8 @@
     "tellConsultant": [
      "Pouch type, catheter size and schedule, last stone or stricture treatment"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "nephrostomy",
@@ -5853,7 +5896,8 @@
     "tellConsultant": [
      "Indication, date placed, last exchange, output trend"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "dj-stent",
@@ -6182,7 +6226,8 @@
     "tellConsultant": [
      "Reason for stent, date placed, planned removal or exchange date"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "spc",
@@ -6505,7 +6550,677 @@
     "tellConsultant": [
      "Date placed, last change, catheter size"
     ]
-   }
+   },
+   "freq": 3
+  },
+  {
+   "id": "native-biopsy",
+   "name": "Native kidney biopsy",
+   "category": "interventional",
+   "title": "Native kidney biopsy",
+   "desc": "An ultrasound-guided core needle enters the lower pole of the left kidney through the flank, away from the hilum; a small perinephric hematoma is shown as the main risk.",
+   "caption": "Done prone (or supine-oblique) under real-time ultrasound, usually into the lower-pole cortex of the more accessible kidney, which keeps the needle away from the hilar vessels and collecting system. Two or three cores are taken for light microscopy, immunofluorescence and electron microscopy. Small perinephric hematomas and transient hematuria are common; a bleed needing transfusion or embolization is uncommon. Bleeding risk rises with uncontrolled blood pressure, uremia, low platelets, antiplatelet or anticoagulant drugs and small, scarred kidneys.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "nbxNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "nbxCore",
+     "kind": "cut"
+    },
+    {
+     "base": "nbxHematoma",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 552,
+     "y": 222,
+     "name": "Skin entry (posterior flank)",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 159,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Left kidney",
+     "x": 470,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Biopsy needle",
+     "x": 520,
+     "y": 208,
+     "tx": 552,
+     "ty": 217,
+     "side": "R",
+     "target": "nbxNeedle"
+    },
+    {
+     "text": "Lower-pole core",
+     "x": 486,
+     "y": 194,
+     "tx": 552,
+     "ty": 198,
+     "side": "R",
+     "target": "nbxCore"
+    },
+    {
+     "text": "Hematoma",
+     "x": 500,
+     "y": 226,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "nbxHematoma"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 498,
+     "y": 238,
+     "zone": "nbxHematoma",
+     "title": "Bleeding",
+     "text": "Flank pain, falling hemoglobin, hypotension or heavy hematuria in the first 24 hours; most bleeds show within 8–12 hours."
+    },
+    {
+     "t": "c",
+     "x": 456,
+     "y": 150,
+     "zone": "kidneyL",
+     "title": "Hematuria and clot retention",
+     "text": "Visible hematuria is common and usually settles; clots can block the bladder."
+    },
+    {
+     "t": "p",
+     "x": 520,
+     "y": 180,
+     "zone": "nbxNeedle",
+     "title": "Lower pole, away from the hilum",
+     "text": "Cortex gives glomeruli; avoiding the hilum avoids large vessels and the collecting system."
+    }
+   ],
+   "table": {
+    "access": "Hold anticoagulants and antiplatelets as agreed with nephrology; control BP; check platelets and clotting; consider desmopressin in uremia per local protocol",
+    "imaging": "Post-biopsy ultrasound if pain, hypotension or falling hemoglobin; CT angiography for suspected active bleeding",
+    "follow": "Bed rest and observation of vital signs, urine color and hemoglobin per protocol; review histology with nephrology"
+   },
+   "indication": "Unexplained AKI or CKD, nephrotic syndrome, nephritic picture or significant proteinuria where the result will change management.",
+   "implications": {
+    "access": [
+     "Restart anticoagulants only when nephrology agrees",
+     "Check urine color and hemoglobin before discharge"
+    ],
+    "imaging": [
+     "Ultrasound shows a perinephric hematoma; contrast CT or angiography finds an active bleed or arteriovenous fistula"
+    ],
+    "complications": [
+     {
+      "text": "Perinephric hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Visible hematuria, clot retention",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding needing transfusion or embolization",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Arteriovenous fistula (often silent, may close)",
+      "timing": "any time"
+     },
+     {
+      "text": "Page kidney from a large subcapsular hematoma (new hypertension)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension, tachycardia or falling hemoglobin after biopsy: bleed, resuscitate and call IR",
+     "Inability to void with heavy hematuria: clot retention, needs a three-way catheter"
+    ],
+    "tellConsultant": [
+     "Biopsy side, time, number of passes, post-biopsy hemoglobin and BP, antithrombotic plan"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "ras-stent",
+   "name": "Renal artery angioplasty and stent",
+   "category": "interventional",
+   "title": "Renal artery angioplasty and stent",
+   "desc": "A guidewire from the femoral artery runs up the aorta into the left renal artery, where a stent holds open an ostial atherosclerotic stenosis.",
+   "caption": "Atherosclerotic stenosis usually sits at the ostium, where aortic plaque spills into the renal artery, so it is treated with a stent rather than balloon alone. Fibromuscular dysplasia affects the mid or distal artery in younger, mostly female patients and responds to balloon angioplasty alone. For atherosclerotic disease, randomized trials found no benefit over medical therapy for most patients, so stenting is kept for selected cases such as flash pulmonary edema, rapidly worsening kidney function or truly resistant hypertension.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "rasPlaque",
+     "kind": "mass"
+    },
+    {
+     "base": "rasStent",
+     "kind": "device"
+    },
+    {
+     "base": "rasWire",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 420,
+     "y": 452,
+     "name": "Femoral access",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 166,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 185,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Left ureter",
+     "x": 414,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "ureterL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Ostial stent",
+     "x": 372,
+     "y": 128,
+     "tx": 552,
+     "ty": 147,
+     "side": "R",
+     "target": "rasStent"
+    },
+    {
+     "text": "Plaque at ostium",
+     "x": 366,
+     "y": 124,
+     "tx": 552,
+     "ty": 128,
+     "side": "R",
+     "target": "rasPlaque"
+    },
+    {
+     "text": "Femoral guidewire",
+     "x": 404,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "rasWire"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 400,
+     "y": 118,
+     "zone": "rasStent",
+     "title": "Restored renal perfusion",
+     "text": "Lower renin drive; BP may fall and creatinine may improve, stabilize or (with emboli) worsen."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 150,
+     "zone": "kidneyL",
+     "title": "Atheroembolism and contrast injury",
+     "text": "Rising creatinine over days to weeks, livedo, eosinophilia: cholesterol emboli."
+    },
+    {
+     "t": "c",
+     "x": 430,
+     "y": 420,
+     "zone": "rasWire",
+     "title": "Access-site bleeding",
+     "text": "Groin hematoma, pseudoaneurysm or retroperitoneal bleed."
+    }
+   ],
+   "table": {
+    "access": "Groin access: check the site and distal pulses; dual antiplatelet therapy per the operator",
+    "imaging": "Duplex ultrasound or CT angiography for restenosis",
+    "follow": "BP and creatinine at 1–3 months; duplex surveillance per the vascular team"
+   },
+   "indication": "Fibromuscular dysplasia with hypertension; selected atherosclerotic stenosis with flash pulmonary edema, rapidly declining GFR or resistant hypertension.",
+   "implications": {
+    "access": [
+     "Check the groin and leg pulses after the procedure",
+     "Hold metformin and nephrotoxins around contrast per local policy"
+    ],
+    "imaging": [
+     "Renal duplex: raised peak systolic velocity suggests stenosis or in-stent restenosis"
+    ],
+    "complications": [
+     {
+      "text": "Contrast-associated AKI",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Cholesterol atheroembolism",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Renal artery dissection or rupture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Access-site hematoma or pseudoaneurysm",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "In-stent restenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Flank or back pain with hypotension after the procedure: retroperitoneal bleed or renal artery rupture",
+     "New AKI with livedo or purple toes: atheroemboli"
+    ],
+    "tellConsultant": [
+     "Indication (FMD or atherosclerotic), side, stent, antiplatelet plan, baseline creatinine and BP"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Rarely done for atherosclerotic stenosis since the trials; still used for fibromuscular dysplasia"
   }
  ]
 }

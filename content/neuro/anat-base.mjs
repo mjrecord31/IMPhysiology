@@ -92,5 +92,14 @@ export const base = {
   lentic: { type: 'area', d: 'M300 170 L336 172 L336 280 L300 286 Z M380 170 L344 172 L344 280 L380 286 Z' },
   midline: { d: 'M340 36 L340 424', w: 2 },
   infarctMca: { type: 'area', d: 'M256 100 C214 140 196 200 200 250 C204 290 222 324 244 340 L282 290 L288 170 Z' },
-  infarctLac: { type: 'circle', x: 318, y: 226, r: 12 }
+  infarctLac: { type: 'circle', x: 318, y: 226, r: 12 },
+  // lumbar puncture and thrombectomy
+  cordB: { d: 'M340 112 L340 330', w: 4 },
+  tuffier: { d: 'M232 392 L448 392', w: 2 },
+  lpNeedle: { d: 'M478 398 L346 398', w: 3 },
+  icaH: { d: 'M300 460 C300 404 306 336 330 300', w: 6 },
+  thrombCath: { d: 'M300 460 C300 404 306 336 326 302 C312 282 294 266 280 258', w: 3 },
+  clotH: { type: 'circle', x: 268, y: 251, r: 7 },
+  stentRet: { d: 'M286 260 C274 254 260 249 248 246', w: 9 },
+  mcaRisk: { type: 'area', d: 'M188 196 C196 166 228 156 256 172 C278 196 284 236 270 274 C244 296 204 290 186 260 C180 240 182 214 188 196 Z' }
 };

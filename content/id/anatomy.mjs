@@ -6,6 +6,8 @@ import { ROOT } from '../../build/lib.mjs';
 import { page, writeOut, esc } from '../../build/author/html.mjs';
 import { base } from './anat-base.mjs';
 import { views, categories, deviceIndex } from './anat-views.mjs';
+import { applyFreq } from '../freq.mjs';
+applyFreq('id', views);
 import { REF, TEXTS } from './refs.mjs';
 
 const legend = [

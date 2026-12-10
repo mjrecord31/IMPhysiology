@@ -334,6 +334,16 @@
   "psoasS": {
    "type": "area",
    "d": "M176 220 C196 230 200 330 180 380 C168 360 166 260 176 220 Z"
+  },
+  "spBxNeedle": {
+   "d": "M534 314 L274 222",
+   "w": 3
+  },
+  "spBxTip": {
+   "type": "circle",
+   "x": 268,
+   "y": 220,
+   "r": 5
   }
  },
  "categories": [
@@ -1258,7 +1268,8 @@
     "tellConsultant": [
      "Airway status and dental source"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "peritonsillar",
@@ -1519,7 +1530,8 @@
     "redFlags": [
      "Neck swelling along the jugular vein with fever and pulmonary nodules: Lemierre syndrome"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "retropharyngeal",
@@ -1788,7 +1800,8 @@
     "redFlags": [
      "Chest pain or new mediastinal widening with a neck infection"
     ]
-   }
+   },
+   "freq": 1
   },
   {
    "id": "psoas-abscess",
@@ -2030,7 +2043,8 @@
      "id": "anat-discitis",
      "label": "Vertebral osteomyelitis"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "perinephric",
@@ -2260,7 +2274,8 @@
      "id": "anat-nephrostomy",
      "label": "Nephrostomy (renal anatomy)"
     }
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "discitis",
@@ -2510,7 +2525,8 @@
     "tellConsultant": [
      "Blood culture results, neurological examination, echo findings"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "epidural-abscess",
@@ -2722,7 +2738,284 @@
     "tellConsultant": [
      "Exact neurological findings and their timing"
     ]
-   }
+   },
+   "freq": 2
+  },
+  {
+   "id": "spine-biopsy",
+   "name": "CT-guided disc and vertebral biopsy",
+   "category": "spine",
+   "title": "CT-guided disc and vertebral biopsy",
+   "desc": "Under CT guidance a needle passes from the back, lateral to the spinal canal, into an infected lumbar disc and the adjacent endplates to obtain tissue for culture and histology. The canal is crossed only in this flat sagittal drawing; the real path is posterolateral or through the pedicle.",
+   "caption": "Vertebral osteomyelitis needs a microbiological diagnosis because treatment runs for about 6 weeks. If blood cultures (or Brucella serology where relevant) already identify a likely organism such as S. aureus, biopsy is usually not needed. Otherwise a CT- or fluoroscopy-guided biopsy of the disc and endplate is taken, ideally before antibiotics or after a pause of 1–2 weeks if the patient is stable. Send tissue for aerobic and anaerobic culture, fungal and mycobacterial culture and histology. If the first biopsy is negative, a repeat image-guided or open biopsy is often worthwhile.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vbodies",
+     "kind": "organ"
+    },
+    {
+     "base": "canalAnt",
+     "kind": "wall"
+    },
+    {
+     "base": "epidAnt",
+     "kind": "flow"
+    },
+    {
+     "base": "epidPost",
+     "kind": "flow"
+    },
+    {
+     "base": "dura",
+     "kind": "wall"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "cauda",
+     "kind": "bile"
+    },
+    {
+     "base": "lamina",
+     "kind": "organ"
+    },
+    {
+     "base": "spinous",
+     "kind": "organ"
+    },
+    {
+     "base": "skinBack",
+     "kind": "wall"
+    },
+    {
+     "base": "discsS",
+     "kind": "wall"
+    },
+    {
+     "base": "discitis",
+     "kind": "collection"
+    },
+    {
+     "base": "discEndplate",
+     "kind": "collection"
+    },
+    {
+     "base": "spBxNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "spBxTip",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 534,
+     "y": 314,
+     "name": "Skin entry (posterolateral)",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Aorta",
+     "x": 150,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "Vertebral body",
+     "x": 240,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "vbodies"
+    },
+    {
+     "text": "Anterior epidural",
+     "x": 320,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "epidAnt"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 359,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (≈ L1–L2)",
+     "x": 354,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 356,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cauda"
+    },
+    {
+     "text": "Dura / thecal sac",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "dura"
+    },
+    {
+     "text": "Posterior epidural",
+     "x": 396,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "epidPost"
+    },
+    {
+     "text": "Lamina",
+     "x": 440,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "lamina"
+    },
+    {
+     "text": "Spinous process",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "spinous"
+    },
+    {
+     "text": "Skin of back",
+     "x": 562,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "skinBack"
+    },
+    {
+     "text": "Infected disc",
+     "x": 240,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "discitis"
+    },
+    {
+     "text": "Biopsy needle",
+     "x": 480,
+     "y": 300,
+     "tx": 552,
+     "ty": 323,
+     "side": "R",
+     "target": "spBxNeedle"
+    },
+    {
+     "text": "Needle tip in disc",
+     "x": 268,
+     "y": 220,
+     "tx": 124,
+     "ty": 243,
+     "side": "L",
+     "target": "spBxTip"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 250,
+     "y": 250,
+     "zone": "discitis",
+     "title": "Organism-directed therapy",
+     "text": "A positive culture lets a 6-week course target the organism instead of broad empirical therapy."
+    },
+    {
+     "t": "c",
+     "x": 400,
+     "y": 270,
+     "zone": "spBxNeedle",
+     "title": "Nerve root irritation, bleeding",
+     "text": "Uncommon; new radicular pain or weakness afterward needs review."
+    },
+    {
+     "t": "c",
+     "x": 240,
+     "y": 180,
+     "zone": "vbodies",
+     "title": "False-negative culture",
+     "text": "More likely after antibiotics; send histology too and consider repeat biopsy."
+    }
+   ],
+   "table": {
+    "access": "Hold antibiotics if stable until tissue is taken (or pause 1–2 weeks); hold anticoagulants per IR",
+    "imaging": "MRI with gadolinium shows disc, endplate and epidural involvement; CT plans the route",
+    "follow": "Cultures (including TB and fungal when risk factors), histology; ESR/CRP trend; repeat MRI only if not improving"
+   },
+   "indication": "Suspected vertebral osteomyelitis or discitis without an organism from blood cultures; distinguishing infection from tumor or degenerative change.",
+   "implications": {
+    "access": [
+     "If the patient is septic or neurologically compromised, treat first; do not wait for biopsy",
+     "Ask for mycobacterial and fungal cultures when risk factors exist (TB exposure, immunosuppression, travel)"
+    ],
+    "imaging": [
+     "MRI of the whole spine when epidural abscess is suspected; skip lesions occur"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, paraspinal hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Nerve root injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Non-diagnostic sample",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "New leg weakness, numbness or bladder change: epidural abscess or hematoma, urgent MRI and spine surgery"
+    ],
+    "tellConsultant": [
+     "Blood culture results, antibiotic exposure before biopsy, tests requested on the sample"
+    ]
+   },
+   "freq": 2
   }
  ]
 }

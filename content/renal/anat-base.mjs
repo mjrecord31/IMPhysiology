@@ -4,6 +4,13 @@
 // chest (frontal neck and upper chest veins for dialysis catheters).
 export const base = {
   // ---------------- abdo ----------------
+  // native biopsy and renal artery stent
+  nbxNeedle: { d: 'M552 222 L486 194', w: 3 },
+  nbxCore: { type: 'area', d: 'M482 188 C488 186 494 192 492 198 C488 202 480 200 480 194 C480 191 481 189 482 188 Z' },
+  nbxHematoma: { type: 'area', d: 'M470 196 C486 200 512 196 520 210 C524 230 500 240 480 234 C462 228 456 212 470 196 Z' },
+  rasPlaque: { type: 'area', d: 'M356 126 C364 122 374 124 380 128 L380 132 C372 130 364 130 356 132 Z' },
+  rasStent: { type: 'area', d: 'M357 127 L392 130 L392 137 L357 134 Z' },
+  rasWire: { d: 'M420 452 L414 380 C404 344 372 318 356 296 L356 140 C360 134 400 134 432 138', w: 2 },
   skinR: { d: 'M160 20 C150 140 146 280 160 420', w: 3 },
   skinL: { d: 'M520 20 C530 140 534 280 520 420', w: 3 },
   peritoneum: { d: 'M176 200 C172 290 190 380 240 430 L440 430 C490 380 508 290 504 200', w: 2 },

@@ -5,12 +5,14 @@ import { ROOT } from '../../build/lib.mjs';
 import { page, writeOut } from '../../build/author/html.mjs';
 import { base } from './anat-base.mjs';
 import { views, categories } from './anat-views.mjs';
+import { applyFreq } from '../freq.mjs';
+applyFreq('derm', views);
 import { REF, TEXTS } from './refs.mjs';
 
 const legend = [
   ['roux', 'Epidermis'], ['organ', 'Dermis'], ['pancreas', 'Subcutaneous fat'], ['wall', 'Deep fascia'], ['collection', 'Muscle'], ['native', 'Bone'],
   ['lead', 'Hair follicle'], ['flow', 'Sweat gland or drainage path'], ['arterial', 'Artery, plexus or redness'], ['venous', 'Vein'], ['bile', 'Nerve'],
-  ['gb', 'Pus'], ['graft', 'Skin graft'], ['device', 'Instrument, dressing, foam or support surface'], ['ghost', 'Removed lesion'], ['staple', 'Incision or margin mark'], ['cut', 'Excision or Mohs layer'],
+  ['gb', 'Pus'], ['graft', 'Skin graft'], ['device', 'Instrument, dressing, foam or support surface'], ['ghost', 'Removed lesion'], ['staple', 'Incision or margin mark'], ['cut', 'Excision or Mohs layer, cautery'], ['fluid', 'Freeze zone (ice ball)'],
   ['anast', 'Marker'], ['phys', 'Function'], ['comp', 'Complication / risk'], ['overlay', 'Normal anatomy (overlay)']
 ].map(([key, label]) => ({ key, label }));
 

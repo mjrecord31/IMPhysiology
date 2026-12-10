@@ -339,6 +339,24 @@
   "notching": {
    "type": "area",
    "d": "M372 222 C380 230 392 236 396 246 C384 248 372 240 368 230 Z"
+  },
+  "spacerHead": {
+   "type": "circle",
+   "x": 340,
+   "y": 228,
+   "r": 26
+  },
+  "spacerStem": {
+   "d": "M330 250 C306 274 276 298 262 326 L258 380",
+   "w": 14
+  },
+  "subacBursa": {
+   "type": "area",
+   "d": "M272 94 C310 88 370 92 404 102 L398 114 C362 106 312 104 274 108 Z"
+  },
+  "shInjNeedle": {
+   "d": "M150 104 L318 102",
+   "w": 3
   }
  },
  "categories": [
@@ -1137,7 +1155,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "hemi",
@@ -1360,7 +1379,238 @@
      "id": "rheum-bone",
      "label": "Bone remodeling and osteoporosis drugs"
     }
-   ]
+   ],
+   "freq": 4,
+   "freqNote": "The usual operation for displaced femoral neck fracture in frail older adults"
+  },
+  {
+   "id": "pji-spacer",
+   "name": "Infected hip: two-stage revision with antibiotic spacer",
+   "category": "hip",
+   "title": "Infected hip: two-stage revision with antibiotic spacer",
+   "desc": "The infected hip replacement has been removed (former cup outline shown) and replaced by a temporary spacer of antibiotic-loaded cement shaped as a head and short stem, before a new prosthesis is implanted at a second operation.",
+   "caption": "Prosthetic joint infection is managed by the orthopedic and infectious diseases teams together. Options depend on timing, the organism, implant stability and soft tissues: DAIR (debridement, antibiotics and implant retention, with exchange of modular parts) for early infection with a stable implant; one-stage exchange; or two-stage exchange, shown here. At the first stage all components and cement are removed and a spacer containing high-dose antibiotics (often vancomycin with an aminoglycoside) holds the joint space. Systemic antibiotics follow for several weeks, and a new prosthesis goes in once infection is controlled. A sinus tract communicating with the prosthesis is diagnostic of infection on its own.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "cup",
+     "kind": "ghost"
+    },
+    {
+     "base": "spacerHead",
+     "kind": "collection"
+    },
+    {
+     "base": "spacerStem",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 340,
+     "y": 228,
+     "name": "Articulating antibiotic-cement spacer",
+     "type": "part"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 373,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    },
+    {
+     "text": "Former cup (removed)",
+     "x": 340,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "cup"
+    },
+    {
+     "text": "Spacer head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "spacerHead"
+    },
+    {
+     "text": "Spacer stem",
+     "x": 262,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "spacerStem"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 250,
+     "zone": "spacerHead",
+     "title": "Local antibiotic depot",
+     "text": "High local antibiotic levels; systemic absorption is usually low but can cause AKI, especially with aminoglycosides."
+    },
+    {
+     "t": "c",
+     "x": 240,
+     "y": 300,
+     "zone": "spacerStem",
+     "title": "Spacer fracture or dislocation",
+     "text": "Weight-bearing is usually restricted; sudden pain or shortening suggests spacer failure."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 220,
+     "zone": "acetab",
+     "title": "Persistent infection",
+     "text": "Rising CRP, wound drainage or fever between stages; reimplantation is delayed."
+    }
+   ],
+   "table": {
+    "access": "Protected weight-bearing; long-term IV or oral antibiotics per ID; weekly bloods on long courses",
+    "imaging": "Films for spacer position; aspiration before reimplantation in some centers",
+    "follow": "CRP trend; second-stage reimplantation when infection is controlled"
+   },
+   "indication": "Chronic or late prosthetic joint infection, especially with a sinus tract, a loose implant, poor soft tissues or a difficult-to-treat organism.",
+   "implications": {
+    "access": [
+     "Weekly CBC, creatinine and LFTs on prolonged antibiotics (OPAT); check vancomycin levels if used",
+     "Avoid starting antibiotics for a hot prosthetic joint before aspiration if the patient is stable"
+    ],
+    "imaging": [
+     "Plain films show spacer position, fracture or dislocation"
+    ],
+    "complications": [
+     {
+      "text": "AKI from spacer antibiotics or systemic therapy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Spacer dislocation or fracture",
+      "timing": "any time"
+     },
+     {
+      "text": "Persistent or recurrent infection",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Drug toxicity on long antibiotic courses (cytopenias, rash, C. difficile)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Venous thromboembolism with reduced mobility",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "New wound drainage, fever or rising CRP between stages: persistent infection, contact orthopedics and ID",
+     "Rising creatinine soon after spacer insertion: antibiotic nephrotoxicity"
+    ],
+    "tellConsultant": [
+     "Organism and susceptibilities, antibiotic plan and duration, date of first stage, weight-bearing status"
+    ]
+   },
+   "freq": 2
   },
   {
    "id": "knee-aspiration",
@@ -1601,7 +1851,8 @@
      "id": "rheum-joint",
      "label": "Synovial fluid analysis"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "tka",
@@ -1838,7 +2089,8 @@
      "id": "anat-devices",
      "label": "Device-infection index (ID)"
     }
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "atsa",
@@ -2051,7 +2303,8 @@
     "redFlags": [
      "Persistent pain and stiffness with a normal CRP can still be C. acnes infection"
     ]
-   }
+   },
+   "freq": 2
   },
   {
    "id": "rtsa",
@@ -2280,7 +2533,258 @@
     "redFlags": [
      "Sudden loss of arm elevation after reverse shoulder replacement: dislocation or acromial fracture"
     ]
-   }
+   },
+   "freq": 3
+  },
+  {
+   "id": "shoulder-injection",
+   "name": "Subacromial and glenohumeral injection",
+   "category": "shoulder",
+   "title": "Subacromial and glenohumeral injection",
+   "desc": "A needle enters from the lateral side under the acromion into the subacromial bursa, above the rotator cuff; the glenohumeral joint itself is usually entered from behind.",
+   "caption": "Subacromial bursa injection with corticosteroid and local anesthetic is used for rotator cuff tendinopathy and subacromial pain; the needle passes under the lateral edge of the acromion, aimed slightly upward. Glenohumeral (joint) injection or aspiration for adhesive capsulitis, arthritis or suspected septic arthritis is usually done from a posterior approach (about 2 cm below and 1 cm medial to the posterolateral corner of the acromion, toward the coracoid) or under ultrasound. Repeated steroid injections into the same site are limited because they may weaken tendons. In a suspected infected joint, aspirate and send fluid before giving any steroid.",
+   "frame": "shoulder",
+   "ref": "normal-shoulder",
+   "svgLayers": [
+    {
+     "base": "scapula",
+     "kind": "organ"
+    },
+    {
+     "base": "coracoid",
+     "kind": "organ"
+    },
+    {
+     "base": "acromion",
+     "kind": "organ"
+    },
+    {
+     "base": "clavS",
+     "kind": "wall"
+    },
+    {
+     "base": "deltoid",
+     "kind": "wall"
+    },
+    {
+     "base": "humShaft",
+     "kind": "organ"
+    },
+    {
+     "base": "humHead",
+     "kind": "organ"
+    },
+    {
+     "base": "glenoid",
+     "kind": "native"
+    },
+    {
+     "base": "axNerve",
+     "kind": "bile"
+    },
+    {
+     "base": "subacBursa",
+     "kind": "flow"
+    },
+    {
+     "base": "cuff",
+     "kind": "native"
+    },
+    {
+     "base": "shInjNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 102,
+     "name": "Needle tip in subacromial bursa",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Deltoid",
+     "x": 220,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "deltoid"
+    },
+    {
+     "text": "Humeral head",
+     "x": 300,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "humHead"
+    },
+    {
+     "text": "Axillary nerve",
+     "x": 300,
+     "y": 274,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "axNerve"
+    },
+    {
+     "text": "Humeral shaft",
+     "x": 300,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "humShaft"
+    },
+    {
+     "text": "Clavicle",
+     "x": 400,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "clavS"
+    },
+    {
+     "text": "Acromion",
+     "x": 360,
+     "y": 66,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "acromion"
+    },
+    {
+     "text": "Coracoid",
+     "x": 420,
+     "y": 112,
+     "tx": 552,
+     "ty": 119,
+     "side": "R",
+     "target": "coracoid"
+    },
+    {
+     "text": "Glenoid",
+     "x": 370,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "glenoid"
+    },
+    {
+     "text": "Scapula",
+     "x": 430,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "scapula"
+    },
+    {
+     "text": "Subacromial bursa",
+     "x": 360,
+     "y": 96,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "subacBursa"
+    },
+    {
+     "text": "Rotator cuff",
+     "x": 300,
+     "y": 120,
+     "tx": 124,
+     "ty": 127,
+     "side": "L",
+     "target": "cuff"
+    },
+    {
+     "text": "Injection needle",
+     "x": 190,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "shInjNeedle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 340,
+     "y": 80,
+     "zone": "subacBursa",
+     "title": "Pain relief",
+     "text": "Steroid relieves bursal inflammation; local anesthetic relief at the time supports the diagnosis."
+    },
+    {
+     "t": "c",
+     "x": 280,
+     "y": 140,
+     "zone": "cuff",
+     "title": "Tendon weakening",
+     "text": "Repeated injections may weaken the cuff; limit frequency."
+    },
+    {
+     "t": "c",
+     "x": 220,
+     "y": 180,
+     "zone": "deltoid",
+     "title": "Infection, steroid flare, skin atrophy",
+     "text": "Post-injection flare in the first 1–2 days; infection rare but serious; fat atrophy or depigmentation with superficial injection."
+    }
+   ],
+   "table": {
+    "access": "Aseptic no-touch technique; warn about steroid effect on blood glucose in diabetes",
+    "imaging": "Ultrasound guidance improves accuracy",
+    "follow": "Review response at about 6 weeks; physiotherapy alongside"
+   },
+   "indication": "Rotator cuff tendinopathy or subacromial pain (subacromial); adhesive capsulitis, glenohumeral arthritis, diagnostic aspiration (glenohumeral).",
+   "implications": {
+    "access": [
+     "Patients with diabetes: expect higher glucose for a few days after a steroid injection",
+     "Anticoagulation is not usually a contraindication to joint or bursal injection; check local policy"
+    ],
+    "imaging": [
+     "Ultrasound shows cuff tears, bursal fluid and guides the needle"
+    ],
+    "complications": [
+     {
+      "text": "Post-injection steroid flare",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyperglycemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Septic arthritis or bursitis (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Skin atrophy or depigmentation",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Tendon weakening or rupture with repeated injections",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Increasing pain, swelling, redness or fever more than 2 days after injection: infection, aspirate"
+    ],
+    "tellConsultant": [
+     "Site, drug and dose, number of previous injections at that site"
+    ]
+   },
+   "freq": 4
   }
  ]
 }

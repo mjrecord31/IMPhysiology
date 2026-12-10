@@ -25,7 +25,7 @@ const ARM_RULE = 'No blood pressure cuffs, venipuncture, IV cannulas or PICCs in
 const VEIN_SAVE = 'In anyone with CKD who may need dialysis, protect arm veins: avoid PICCs and use hand veins for blood draws where possible';
 const THRILL = 'Feel for a continuous thrill and listen for a continuous low-pitched bruit; a pulsatile, water-hammer feel suggests outflow stenosis';
 
-export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'transplant', name: 'Transplant' }, { id: 'hd', name: 'Hemodialysis access' }, { id: 'pd', name: 'Peritoneal dialysis' }, { id: 'nephrectomy', name: 'Nephrectomy' }, { id: 'diversion', name: 'Urinary diversion' }, { id: 'drainage', name: 'Drains and stents' }];
+export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'transplant', name: 'Transplant' }, { id: 'hd', name: 'Hemodialysis access' }, { id: 'pd', name: 'Peritoneal dialysis' }, { id: 'nephrectomy', name: 'Nephrectomy' }, { id: 'diversion', name: 'Urinary diversion' }, { id: 'drainage', name: 'Drains and stents' }, { id: 'interventional', name: 'Biopsy and vascular' }];
 
 export const views = [
   // ---------------- reference ----------------
@@ -278,5 +278,34 @@ export const views = [
     table: T('A dislodged mature catheter should be replaced promptly, as the track can start to close within hours', 'Ultrasound for balloon position and bladder volume', 'Catheter changes about every few weeks per local policy'),
     impl: { access: ['If it falls out and the track is mature, replace promptly (same day) with a catheter of the same size, or call urology; an immature track (first weeks) needs urology'], imaging: ['Ultrasound shows the balloon in the bladder'],
       complications: [['Bowel injury, bleeding', 'E'], ['Dislodgement', 'A'], ['Blockage, encrustation, bladder stones', 'L'], ['Urinary infection (bacteriuria is universal)', 'A'], ['Hypergranulation at the site', 'L']],
-      redFlags: ['Fever, abdominal pain or feculent drainage soon after insertion: bowel injury', 'No drainage with a full bladder: blocked catheter, flush or change'], tell: ['Date placed, last change, catheter size'] } })
+      redFlags: ['Fever, abdominal pain or feculent drainage soon after insertion: bowel injury', 'No drainage with a full bladder: blocked catheter, flush or change'], tell: ['Date placed, last change, catheter size'] } }),
+  // ---------------- biopsy and vascular ----------------
+  v({ id: 'native-biopsy', name: 'Native kidney biopsy', category: 'interventional', frame: 'abdo', ref: 'normal-kidneys',
+    desc: 'An ultrasound-guided core needle enters the lower pole of the left kidney through the flank, away from the hilum; a small perinephric hematoma is shown as the main risk.',
+    caption: 'Done prone (or supine-oblique) under real-time ultrasound, usually into the lower-pole cortex of the more accessible kidney, which keeps the needle away from the hilar vessels and collecting system. Two or three cores are taken for light microscopy, immunofluorescence and electron microscopy. Small perinephric hematomas and transient hematuria are common; a bleed needing transfusion or embolization is uncommon. Bleeding risk rises with uncontrolled blood pressure, uremia, low platelets, antiplatelet or anticoagulant drugs and small, scarred kidneys.',
+    indication: 'Unexplained AKI or CKD, nephrotic syndrome, nephritic picture or significant proteinuria where the result will change management.',
+    layers: [...ABDO, ['nbxNeedle', 'device'], ['nbxCore', 'cut'], ['nbxHematoma', 'mass']],
+    anast: [[552, 222, 'Skin entry (posterior flank)', 'port']],
+    labels: [...keep(abdoLabels, 'kidneyL'), ['Left kidney', 'kidneyL', 470, 110], ['Biopsy needle', 'nbxNeedle', 520, 208], ['Lower-pole core', 'nbxCore', 486, 194], ['Hematoma', 'nbxHematoma', 500, 226]],
+    effects: [ef('c', 498, 238, 'nbxHematoma', 'Bleeding', 'Flank pain, falling hemoglobin, hypotension or heavy hematuria in the first 24 hours; most bleeds show within 8–12 hours.'),
+      ef('c', 456, 150, 'kidneyL', 'Hematuria and clot retention', 'Visible hematuria is common and usually settles; clots can block the bladder.'),
+      ef('p', 520, 180, 'nbxNeedle', 'Lower pole, away from the hilum', 'Cortex gives glomeruli; avoiding the hilum avoids large vessels and the collecting system.')],
+    table: T('Hold anticoagulants and antiplatelets as agreed with nephrology; control BP; check platelets and clotting; consider desmopressin in uremia per local protocol', 'Post-biopsy ultrasound if pain, hypotension or falling hemoglobin; CT angiography for suspected active bleeding', 'Bed rest and observation of vital signs, urine color and hemoglobin per protocol; review histology with nephrology'),
+    impl: { access: ['Restart anticoagulants only when nephrology agrees', 'Check urine color and hemoglobin before discharge'], imaging: ['Ultrasound shows a perinephric hematoma; contrast CT or angiography finds an active bleed or arteriovenous fistula'],
+      complications: [['Perinephric hematoma', 'E'], ['Visible hematuria, clot retention', 'E'], ['Bleeding needing transfusion or embolization', 'E'], ['Arteriovenous fistula (often silent, may close)', 'A'], ['Page kidney from a large subcapsular hematoma (new hypertension)', 'L']],
+      redFlags: ['Hypotension, tachycardia or falling hemoglobin after biopsy: bleed, resuscitate and call IR', 'Inability to void with heavy hematuria: clot retention, needs a three-way catheter'], tell: ['Biopsy side, time, number of passes, post-biopsy hemoglobin and BP, antithrombotic plan'] } }),
+  v({ id: 'ras-stent', name: 'Renal artery angioplasty and stent', category: 'interventional', frame: 'abdo', ref: 'normal-kidneys',
+    desc: 'A guidewire from the femoral artery runs up the aorta into the left renal artery, where a stent holds open an ostial atherosclerotic stenosis.',
+    caption: 'Atherosclerotic stenosis usually sits at the ostium, where aortic plaque spills into the renal artery, so it is treated with a stent rather than balloon alone. Fibromuscular dysplasia affects the mid or distal artery in younger, mostly female patients and responds to balloon angioplasty alone. For atherosclerotic disease, randomized trials found no benefit over medical therapy for most patients, so stenting is kept for selected cases such as flash pulmonary edema, rapidly worsening kidney function or truly resistant hypertension.',
+    indication: 'Fibromuscular dysplasia with hypertension; selected atherosclerotic stenosis with flash pulmonary edema, rapidly declining GFR or resistant hypertension.',
+    layers: [...ABDO, ['rasPlaque', 'mass'], ['rasStent', 'device'], ['rasWire', 'cannula']],
+    anast: [[420, 452, 'Femoral access', 'port']],
+    labels: [...keep(abdoLabels, 'aorta'), ['Aorta', 'aorta', 350, 60], ['Ostial stent', 'rasStent', 372, 128], ['Plaque at ostium', 'rasPlaque', 366, 124], ['Femoral guidewire', 'rasWire', 404, 340]],
+    effects: [ef('p', 400, 118, 'rasStent', 'Restored renal perfusion', 'Lower renin drive; BP may fall and creatinine may improve, stabilize or (with emboli) worsen.'),
+      ef('c', 470, 150, 'kidneyL', 'Atheroembolism and contrast injury', 'Rising creatinine over days to weeks, livedo, eosinophilia: cholesterol emboli.'),
+      ef('c', 430, 420, 'rasWire', 'Access-site bleeding', 'Groin hematoma, pseudoaneurysm or retroperitoneal bleed.')],
+    table: T('Groin access: check the site and distal pulses; dual antiplatelet therapy per the operator', 'Duplex ultrasound or CT angiography for restenosis', 'BP and creatinine at 1–3 months; duplex surveillance per the vascular team'),
+    impl: { access: ['Check the groin and leg pulses after the procedure', 'Hold metformin and nephrotoxins around contrast per local policy'], imaging: ['Renal duplex: raised peak systolic velocity suggests stenosis or in-stent restenosis'],
+      complications: [['Contrast-associated AKI', 'E'], ['Cholesterol atheroembolism', 'E'], ['Renal artery dissection or rupture', 'E'], ['Access-site hematoma or pseudoaneurysm', 'E'], ['In-stent restenosis', 'L']],
+      redFlags: ['Flank or back pain with hypotension after the procedure: retroperitoneal bleed or renal artery rupture', 'New AKI with livedo or purple toes: atheroemboli'], tell: ['Indication (FMD or atherosclerotic), side, stent, antiplatelet plan, baseline creatinine and BP'] } }),
 ];

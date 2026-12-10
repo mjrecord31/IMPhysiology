@@ -7,6 +7,7 @@ import { page, writeOut } from '../../build/author/html.mjs';
 import { base } from './anat-base.mjs';
 import { views1 } from './anat-views1.mjs';
 import { views2, extraBase } from './anat-views2.mjs';
+import { applyFreq } from '../freq.mjs';
 import * as MCS from '../shared/mcs.mjs';
 import { REF, TEXTS } from './refs.mjs';
 import { declutter } from '../../build/author/anat.mjs';
@@ -18,7 +19,7 @@ json('data/anatomy/shared/mcs.json', MCS.lib);
 const legend = [
   ['arterial', 'Artery / oxygenated blood'], ['venous', 'Vein / deoxygenated blood'], ['organ', 'Myocardium / organ'], ['native', 'Native valve leaflets'], ['ghost', 'Removed or abandoned route'],
   ['graft', 'Arterial or surgical graft'], ['conduit', 'Vein graft or valved conduit'], ['device', 'Prosthesis, generator or device'], ['lead', 'Lead or driveline'], ['cannula', 'Cannula or catheter'],
-  ['flow', 'Catheter route'], ['cut', 'Incision, myotomy or narrowing'], ['staple', 'Suture line'], ['collection', 'Aneurysm sac / ablation zone'], ['wall', 'Bone, septum or landmark'],
+  ['flow', 'Catheter route'], ['cut', 'Incision, myotomy, narrowing or ablation line'], ['staple', 'Suture line'], ['collection', 'Aneurysm sac / ablation zone'], ['fluid', 'Pericardial effusion'], ['wall', 'Bone, septum or landmark'],
   ['anast', 'Anastomosis, tip or device part'], ['phys', 'Physiology / hemodynamic change'], ['comp', 'Complication / risk'], ['overlay', 'Normal anatomy (overlay)']
 ].map(([key, label]) => ({ key, label }));
 
@@ -36,10 +37,10 @@ const cardio = {
   base: { ...base, ...extraBase },
   categories: [
     { id: 'reference', name: 'Reference' }, { id: 'cabg', name: 'Coronary & CABG' }, { id: 'aortic', name: 'Aortic valve' }, { id: 'mitral', name: 'Mitral' },
-    { id: 'aorta', name: 'Aorta' }, { id: 'rhythm', name: 'Rhythm devices' }, { id: 'structural', name: 'Structural' }, { id: 'mcs', name: 'Temporary MCS' },
+    { id: 'aorta', name: 'Aorta' }, { id: 'rhythm', name: 'Rhythm devices and ablation' }, { id: 'structural', name: 'Structural' }, { id: 'pericardial', name: 'Pericardium' }, { id: 'mcs', name: 'Temporary MCS' },
     { id: 'durable', name: 'LVAD & transplant' }, { id: 'congenital', name: 'Adult congenital' }
   ],
-  views: declutter([...views1, ...views2], { clavR: CL, clavL: CL })
+  views: applyFreq('cardio', declutter([...views1, ...views2], { clavR: CL, clavL: CL }))
 };
 // order views by category so the explorer lists them grouped
 const order = cardio.categories.map(c => c.id);

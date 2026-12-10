@@ -85,7 +85,7 @@
   },
   {
    "key": "cut",
-   "label": "Incision, myotomy or narrowing"
+   "label": "Incision, myotomy, narrowing or ablation line"
   },
   {
    "key": "staple",
@@ -94,6 +94,10 @@
   {
    "key": "collection",
    "label": "Aneurysm sac / ablation zone"
+  },
+  {
+   "key": "fluid",
+   "label": "Pericardial effusion"
   },
   {
    "key": "wall",
@@ -223,6 +227,39 @@
   "septumBase": {
    "type": "area",
    "d": "M330 252 L346 252 L346 320 L330 320 Z"
+  },
+  "periEffusion": {
+   "type": "area",
+   "d": "M149 96 C149 69 178 63 228 67 L503 72 C530 74 537 94 535 121 L528 244 C521 334 465 414 409 457 C391 466 376 466 362 457 C295 425 228 369 199 302 C181 266 149 233 149 188 Z M170 118 L170 200 C170 240 198 270 214 302 C240 362 300 412 360 440 C372 448 386 448 402 440 C452 402 502 330 508 250 L514 140 C516 116 510 98 486 96 L240 92 C196 88 170 94 170 118 Z"
+  },
+  "periNeedle": {
+   "d": "M548 454 L450 424",
+   "w": 3
+  },
+  "periPigtail": {
+   "type": "circle",
+   "x": 444,
+   "y": 424,
+   "r": 6,
+   "w": 2
+  },
+  "ablCath": {
+   "d": "M331 172 C380 158 450 150 492 148",
+   "w": 4
+  },
+  "pviRing1": {
+   "type": "circle",
+   "x": 500,
+   "y": 146,
+   "r": 15,
+   "w": 3
+  },
+  "pviRing2": {
+   "type": "circle",
+   "x": 500,
+   "y": 198,
+   "r": 15,
+   "w": 3
   },
   "avRing": {
    "type": "circle",
@@ -844,11 +881,15 @@
   },
   {
    "id": "rhythm",
-   "name": "Rhythm devices"
+   "name": "Rhythm devices and ablation"
   },
   {
    "id": "structural",
    "name": "Structural"
+  },
+  {
+   "id": "pericardial",
+   "name": "Pericardium"
   },
   {
    "id": "mcs",
@@ -2210,7 +2251,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 4,
+   "freqNote": "The graft in nearly every CABG"
   },
   {
    "id": "svg",
@@ -2435,7 +2478,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "radial-graft",
@@ -2655,7 +2699,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "seq-graft",
@@ -2862,7 +2907,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "pci-access",
@@ -3087,7 +3133,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 4,
+   "freqNote": "Radial is now the default access in most centres"
   },
   {
    "id": "savr",
@@ -3358,7 +3406,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "tavr",
@@ -3642,7 +3691,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 4
   },
   {
    "id": "tavr-access",
@@ -3883,7 +3933,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2,
+   "freqNote": "Most TAVR is transfemoral; other routes are uncommon"
   },
   {
    "id": "viv",
@@ -4148,7 +4200,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "ross",
@@ -4411,7 +4464,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "mv-repair",
@@ -4667,7 +4721,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "mvr",
@@ -4936,7 +4991,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "teer",
@@ -5246,7 +5302,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "tmvr",
@@ -5534,7 +5591,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "bentall",
@@ -5783,7 +5841,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "vsrr",
@@ -6006,7 +6065,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "arch",
@@ -6212,7 +6272,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "fet",
@@ -6393,7 +6454,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "tevar",
@@ -6644,7 +6706,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "evar",
@@ -6873,7 +6936,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "pm",
@@ -7104,7 +7168,8 @@
     "tellConsultant": [
      "Manufacturer, pacing mode and dependence (device card)"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "icd",
@@ -7339,7 +7404,8 @@
     "tellConsultant": [
      "Number of shocks, rhythm before the shock, device interrogation"
     ]
-   }
+   },
+   "freq": 4
   },
   {
    "id": "crt",
@@ -7587,7 +7653,8 @@
     "tellConsultant": [
      "Percentage biventricular pacing on the last interrogation"
     ]
-   }
+   },
+   "freq": 3
   },
   {
    "id": "leadless",
@@ -7772,7 +7839,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "sicd",
@@ -7979,7 +8047,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "csp",
@@ -8234,7 +8303,371 @@
     "tellConsultant": [
      "Pacing location and paced QRS width"
     ]
-   }
+   },
+   "freq": 3
+  },
+  {
+   "id": "af-ablation",
+   "name": "AF catheter ablation (pulmonary vein isolation)",
+   "category": "rhythm",
+   "title": "AF catheter ablation (pulmonary vein isolation)",
+   "desc": "A catheter from the femoral vein crosses the atrial septum into the left atrium and places a ring of lesions around the pulmonary vein openings, electrically isolating them.",
+   "caption": "Most AF is triggered by ectopic beats from muscle sleeves in the pulmonary veins. Pulmonary vein isolation (PVI) encircles the vein openings with lesions made by radiofrequency heat, cryoballoon freezing or pulsed-field energy, so triggers can no longer reach the atrium. Access is through the femoral vein, up the IVC and across the septum with a transseptal puncture. The esophagus lies directly behind the posterior left atrial wall, the phrenic nerve runs near the right veins, and the thin appendage and atrial wall can perforate. Patients stay on anticoagulation for at least 2 months afterward, and long-term anticoagulation follows the stroke-risk score, not the rhythm result.",
+   "frame": "section",
+   "ref": "normal",
+   "svgLayers": [
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "rv",
+     "kind": "venous"
+    },
+    {
+     "base": "la",
+     "kind": "arterial"
+    },
+    {
+     "base": "laa",
+     "kind": "arterial"
+    },
+    {
+     "base": "lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "svcS",
+     "kind": "venous"
+    },
+    {
+     "base": "ivcS",
+     "kind": "venous"
+    },
+    {
+     "base": "pv1",
+     "kind": "arterial"
+    },
+    {
+     "base": "pv2",
+     "kind": "arterial"
+    },
+    {
+     "base": "tv",
+     "kind": "native"
+    },
+    {
+     "base": "mv",
+     "kind": "native"
+    },
+    {
+     "base": "paS",
+     "kind": "venous",
+     "over": true
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "avLeaf",
+     "kind": "native"
+    },
+    {
+     "base": "transseptal",
+     "kind": "flow"
+    },
+    {
+     "base": "fossa",
+     "kind": "device"
+    },
+    {
+     "base": "ablCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "pviRing1",
+     "kind": "cut"
+    },
+    {
+     "base": "pviRing2",
+     "kind": "cut"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 331,
+     "y": 172,
+     "name": "Transseptal puncture",
+     "type": "port"
+    },
+    {
+     "x": 492,
+     "y": 148,
+     "name": "Ablation catheter tip",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SVC",
+     "x": 232,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "svcS"
+    },
+    {
+     "text": "Right atrium",
+     "x": 220,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Tricuspid valve",
+     "x": 250,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "tv"
+    },
+    {
+     "text": "Right ventricle",
+     "x": 274,
+     "y": 312,
+     "tx": 124,
+     "ty": 316,
+     "side": "L",
+     "target": "rv"
+    },
+    {
+     "text": "IVC",
+     "x": 198,
+     "y": 410,
+     "tx": 124,
+     "ty": 414,
+     "side": "L",
+     "target": "ivcS"
+    },
+    {
+     "text": "Pulmonary artery",
+     "x": 296,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "paS"
+    },
+    {
+     "text": "Aorta",
+     "x": 424,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaS"
+    },
+    {
+     "text": "LA appendage",
+     "x": 512,
+     "y": 108,
+     "tx": 552,
+     "ty": 112,
+     "side": "R",
+     "target": "laa"
+    },
+    {
+     "text": "Pulmonary veins",
+     "x": 530,
+     "y": 204,
+     "tx": 552,
+     "ty": 213,
+     "side": "R",
+     "target": "pv2"
+    },
+    {
+     "text": "Aortic valve",
+     "x": 362,
+     "y": 230,
+     "tx": 552,
+     "ty": 251,
+     "side": "R",
+     "target": "avLeaf"
+    },
+    {
+     "text": "Mitral valve",
+     "x": 462,
+     "y": 250,
+     "tx": 552,
+     "ty": 270,
+     "side": "R",
+     "target": "mv"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 440,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "lv"
+    },
+    {
+     "text": "Left atrium",
+     "x": 420,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "la"
+    },
+    {
+     "text": "Transseptal route",
+     "x": 260,
+     "y": 186,
+     "tx": 124,
+     "ty": 193,
+     "side": "L",
+     "target": "transseptal"
+    },
+    {
+     "text": "Ablation catheter",
+     "x": 420,
+     "y": 154,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "ablCath"
+    },
+    {
+     "text": "Isolation ring (PV)",
+     "x": 516,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "pviRing1"
+    },
+    {
+     "text": "Isolation ring (PV)",
+     "x": 516,
+     "y": 204,
+     "tx": 552,
+     "ty": 232,
+     "side": "R",
+     "target": "pviRing2"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 470,
+     "y": 176,
+     "zone": "la",
+     "title": "Triggers isolated",
+     "text": "Fewer AF episodes and better symptoms; recurrences usually mean the veins have reconnected."
+    },
+    {
+     "t": "c",
+     "x": 450,
+     "y": 212,
+     "zone": "la",
+     "title": "Atrio-esophageal fistula",
+     "text": "Rare but often fatal; 1–6 weeks later with fever, chest pain, neurological events or GI bleeding. Do not endoscope; urgent CT and cardiology."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 200,
+     "zone": "ra",
+     "title": "Tamponade",
+     "text": "Perforation during the procedure or in the first hours: hypotension, rising venous pressure."
+    },
+    {
+     "t": "c",
+     "x": 214,
+     "y": 420,
+     "zone": "ivcS",
+     "title": "Groin complications",
+     "text": "Hematoma, pseudoaneurysm or AV fistula at the femoral vein access."
+    }
+   ],
+   "table": {
+    "access": "Femoral venous access (often bilateral); check groins",
+    "anticoag": "Uninterrupted oral anticoagulation around the procedure; continue for at least 2 months afterward, then by CHA₂DS₂-VASc",
+    "mri": "Unaffected (no implant)",
+    "ie": "Not indicated"
+   },
+   "indication": "Symptomatic paroxysmal or persistent AF despite or instead of antiarrhythmic drugs; AF with heart failure with reduced ejection fraction in selected patients.",
+   "implications": {
+    "access": [
+     "Check both groins and distal pulses",
+     "Do not stop anticoagulation after ablation without asking electrophysiology"
+    ],
+    "imaging": [
+     "Echo if hypotension or chest pain: pericardial effusion",
+     "CT chest with contrast (not endoscopy) if atrio-esophageal fistula is suspected"
+    ],
+    "complications": [
+     {
+      "text": "Groin hematoma, pseudoaneurysm, AV fistula",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Cardiac tamponade",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stroke or TIA",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Phrenic nerve palsy (mostly cryoballoon, right veins)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-ablation pericarditis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Atrio-esophageal fistula",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pulmonary vein stenosis (breathlessness, hemoptysis)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "AF or atypical flutter recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, chest pain, stroke-like symptoms or GI bleeding within weeks of ablation: atrio-esophageal fistula until proven otherwise",
+     "Hypotension after the procedure: tamponade or groin/retroperitoneal bleed"
+    ],
+    "tellConsultant": [
+     "Ablation date and energy type, anticoagulant and start date, any post-procedure symptoms"
+    ]
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ],
+   "freq": 4,
+   "freqNote": "One of the commonest electrophysiology procedures"
   },
   {
    "id": "laao",
@@ -8530,7 +8963,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "pfo-asd",
@@ -8803,7 +9237,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 3
   },
   {
    "id": "septal-reduction",
@@ -9093,7 +9528,339 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
+  },
+  {
+   "id": "pericardiocentesis",
+   "name": "Pericardiocentesis",
+   "category": "pericardial",
+   "title": "Pericardiocentesis",
+   "desc": "A large pericardial effusion surrounds the heart; a needle from the apical window enters the pericardial space near the cardiac apex and a pigtail drain is left in place.",
+   "caption": "Tamponade happens when pericardial pressure exceeds filling pressure, so the right atrium and ventricle collapse in diastole and stroke volume falls; how fast the fluid gathers matters more than how much. Under echo guidance the needle goes either subxiphoid (aimed toward the left shoulder) or at the apical or parasternal window where the fluid is deepest and closest to the skin, avoiding the internal mammary artery that runs about 1–2 cm from the sternal edge. Agitated saline through the needle confirms the pericardial space, and a pigtail catheter is left to drain. Send fluid for cell count, protein, LDH, Gram stain and culture, cytology and, where relevant, TB testing.",
+   "frame": "section",
+   "ref": "normal",
+   "svgLayers": [
+    {
+     "base": "periEffusion",
+     "kind": "fluid"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "rv",
+     "kind": "venous"
+    },
+    {
+     "base": "la",
+     "kind": "arterial"
+    },
+    {
+     "base": "laa",
+     "kind": "arterial"
+    },
+    {
+     "base": "lv",
+     "kind": "arterial"
+    },
+    {
+     "base": "svcS",
+     "kind": "venous"
+    },
+    {
+     "base": "ivcS",
+     "kind": "venous"
+    },
+    {
+     "base": "pv1",
+     "kind": "arterial"
+    },
+    {
+     "base": "pv2",
+     "kind": "arterial"
+    },
+    {
+     "base": "tv",
+     "kind": "native"
+    },
+    {
+     "base": "mv",
+     "kind": "native"
+    },
+    {
+     "base": "paS",
+     "kind": "venous",
+     "over": true
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial",
+     "over": true
+    },
+    {
+     "base": "avLeaf",
+     "kind": "native"
+    },
+    {
+     "base": "periNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "periPigtail",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 548,
+     "y": 454,
+     "name": "Apical entry (echo-guided)",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SVC",
+     "x": 232,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "svcS"
+    },
+    {
+     "text": "Right atrium",
+     "x": 220,
+     "y": 170,
+     "tx": 124,
+     "ty": 174,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Tricuspid valve",
+     "x": 250,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "tv"
+    },
+    {
+     "text": "Right ventricle",
+     "x": 274,
+     "y": 312,
+     "tx": 124,
+     "ty": 316,
+     "side": "L",
+     "target": "rv"
+    },
+    {
+     "text": "IVC",
+     "x": 198,
+     "y": 410,
+     "tx": 124,
+     "ty": 414,
+     "side": "L",
+     "target": "ivcS"
+    },
+    {
+     "text": "Pulmonary artery",
+     "x": 296,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "paS"
+    },
+    {
+     "text": "Aorta",
+     "x": 424,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaS"
+    },
+    {
+     "text": "LA appendage",
+     "x": 512,
+     "y": 108,
+     "tx": 552,
+     "ty": 112,
+     "side": "R",
+     "target": "laa"
+    },
+    {
+     "text": "Left atrium",
+     "x": 470,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "la"
+    },
+    {
+     "text": "Pulmonary veins",
+     "x": 530,
+     "y": 204,
+     "tx": 552,
+     "ty": 213,
+     "side": "R",
+     "target": "pv2"
+    },
+    {
+     "text": "Aortic valve",
+     "x": 362,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "avLeaf"
+    },
+    {
+     "text": "Mitral valve",
+     "x": 462,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "mv"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 440,
+     "y": 330,
+     "tx": 552,
+     "ty": 343,
+     "side": "R",
+     "target": "lv"
+    },
+    {
+     "text": "Pericardial effusion",
+     "x": 520,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "periEffusion"
+    },
+    {
+     "text": "Apical needle",
+     "x": 500,
+     "y": 440,
+     "tx": 552,
+     "ty": 447,
+     "side": "R",
+     "target": "periNeedle"
+    },
+    {
+     "text": "Pigtail drain",
+     "x": 444,
+     "y": 424,
+     "tx": 552,
+     "ty": 428,
+     "side": "R",
+     "target": "periPigtail"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 250,
+     "y": 210,
+     "zone": "ra",
+     "title": "Tamponade physiology",
+     "text": "Right atrial and ventricular diastolic collapse, pulsus paradoxus, raised JVP, hypotension; drainage restores filling."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 380,
+     "zone": "rv",
+     "title": "Ventricular puncture or coronary laceration",
+     "text": "Blood that clots in the syringe, or ectopy as the needle advances; stop and re-image."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 330,
+     "zone": "periEffusion",
+     "title": "Reaccumulation",
+     "text": "Effusions from cancer or renal failure often come back; pericardial window or sclerosis may follow."
+    }
+   ],
+   "table": {
+    "access": "Echo-guided at the bedside or in the catheter lab; arterial line for unstable patients",
+    "anticoag": "Hold anticoagulants where possible; drain usually removed when output is under ~25–50 mL/day",
+    "mri": "Unaffected",
+    "ie": "Not indicated"
+   },
+   "indication": "Cardiac tamponade; large effusion needing diagnosis (suspected purulent, tuberculous or malignant effusion).",
+   "implications": {
+    "access": [
+     "In tamponade, avoid intubation and positive-pressure ventilation if possible before drainage: it can cause cardiovascular collapse",
+     "Avoid diuretics and vasodilators; a cautious fluid bolus may help only if the patient is hypovolemic"
+    ],
+    "imaging": [
+     "Echo: size and location of the effusion, RA/RV diastolic collapse, plethoric IVC, respiratory variation in mitral and tricuspid inflow",
+     "Repeat echo before drain removal"
+    ],
+    "complications": [
+     {
+      "text": "Right ventricular puncture, hemopericardium",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Coronary or internal mammary artery laceration",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Arrhythmia, vasovagal reaction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax (apical or parasternal route)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Liver injury (subxiphoid route)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pericardial decompression syndrome (sudden LV failure after drainage, rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Drain infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Reaccumulation",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Hypotension with raised JVP and a known effusion: tamponade, call cardiology now",
+     "Sudden pulmonary edema or shock straight after drainage: pericardial decompression syndrome"
+    ],
+    "tellConsultant": [
+     "Volume and appearance of fluid, opening pressure if measured, drain output trend, tests sent"
+    ]
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ],
+   "freq": 3
   },
   {
    "id": "lvad",
@@ -9426,7 +10193,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "oht-biatrial",
@@ -9762,7 +10530,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1,
+   "freqNote": "Older recipients; bicaval is now standard"
   },
   {
    "id": "oht-bicaval",
@@ -10112,7 +10882,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "tof",
@@ -10389,7 +11160,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2,
+   "freqNote": "The commonest repaired cyanotic lesion seen in adult clinics"
   },
   {
    "id": "switch",
@@ -10653,7 +11426,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "atrial-switch",
@@ -10913,7 +11687,9 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1,
+   "freqNote": "Historic operation; survivors are now adults"
   },
   {
    "id": "glenn",
@@ -11158,7 +11934,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "fontan",
@@ -11454,7 +12231,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   },
   {
    "id": "rastelli",
@@ -11726,7 +12504,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 1
   },
   {
    "id": "coarct",
@@ -11985,7 +12764,8 @@
    "omit": [
     "clavR",
     "clavL"
-   ]
+   ],
+   "freq": 2
   }
  ]
 }

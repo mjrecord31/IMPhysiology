@@ -86,5 +86,8 @@ export const base = {
   sphenoidOpen: { type: 'staple', d: sel('M312 240 L312 270') },
   sellaOpen: { type: 'staple', d: sel('M410 206 L452 206') },
   repair: { type: 'area', d: sel('M404 204 C420 222 450 222 462 204 C456 214 416 216 404 204 Z') },
-  flap: { d: sel('M180 300 C240 296 300 300 340 296 C380 290 404 240 420 214'), w: 4 }
+  flap: { d: sel('M180 300 C240 296 300 300 340 296 C380 290 404 240 420 214'), w: 4 },
+  // thyroid nodule FNA
+  thyNodule: { type: 'circle', x: 306, y: 236, r: 12 },
+  fnaNeedle: { d: 'M324 340 L308 250', w: 3 }
 };

@@ -20,6 +20,13 @@ export const base = {
   fossa: { type: 'circle', x: 331, y: 172, r: 7 },
   apex: { type: 'circle', x: 392, y: 430, r: 5 },
   septumBase: { type: 'area', d: 'M330 252 L346 252 L346 320 L330 320 Z' },
+  // pericardiocentesis and AF ablation
+  periEffusion: { type: 'area', d: 'M149 96 C149 69 178 63 228 67 L503 72 C530 74 537 94 535 121 L528 244 C521 334 465 414 409 457 C391 466 376 466 362 457 C295 425 228 369 199 302 C181 266 149 233 149 188 Z M170 118 L170 200 C170 240 198 270 214 302 C240 362 300 412 360 440 C372 448 386 448 402 440 C452 402 502 330 508 250 L514 140 C516 116 510 98 486 96 L240 92 C196 88 170 94 170 118 Z' },
+  periNeedle: { d: 'M548 454 L450 424', w: 3 },
+  periPigtail: { type: 'circle', x: 444, y: 424, r: 6, w: 2 },
+  ablCath: { d: 'M331 172 C380 158 450 150 492 148', w: 4 },
+  pviRing1: { type: 'circle', x: 500, y: 146, r: 15, w: 3 },
+  pviRing2: { type: 'circle', x: 500, y: 198, r: 15, w: 3 },
   // section devices
   avRing: { type: 'circle', x: 363, y: 232, r: 12, w: 4 },
   avDisc: { d: 'M354 238 L372 226', w: 3 },

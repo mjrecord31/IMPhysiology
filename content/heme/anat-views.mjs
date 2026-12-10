@@ -21,7 +21,7 @@ const NODES = [['bodyN', 'wall'], ['headN', 'wall'], ['spleenN', 'organ'], ['wal
 const nodeLabels = [['Waldeyer ring', 'waldeyer', 340, 70], ['Cervical', 'cervR', 318, 104], ['R supraclavicular', 'supraR', 296, 124], ['Axillary', 'axR', 244, 170], ['Mediastinal / hilar', 'medN', 330, 182], ['Epitrochlear', 'epiR', 210, 262], ['Iliac', 'iliacR', 306, 366], ['Inguinal', 'ingR', 290, 412],
   ['L supraclavicular', 'supraL', 384, 124], ['Spleen', 'spleenN', 408, 254], ['Para-aortic', 'paraAo', 344, 296], ['Mesenteric', 'mesN', 376, 304]];
 
-export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'spleen', name: 'Spleen' }, { id: 'ivc', name: 'IVC filters' }, { id: 'marrow', name: 'Marrow' }];
+export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'spleen', name: 'Spleen' }, { id: 'ivc', name: 'IVC filters' }, { id: 'marrow', name: 'Marrow and node biopsy' }];
 
 export const views = [
   v({ id: 'normal-habdo', name: 'Spleen, splenic vessels and IVC', category: 'reference', frame: 'habdo', ref: 'normal-habdo',
@@ -96,5 +96,19 @@ export const views = [
     indication: 'Reference for lymphadenopathy and lymphoma staging.', layers: NODES, labels: nodeLabels,
     effects: [ef('c', 420, 140, 'supraL', 'Virchow node', 'Left supraclavicular: abdominal or pelvic malignancy via the thoracic duct.')],
     table: T('Excisional or core biopsy preferred over FNA for suspected lymphoma', 'PET-CT for staging in most lymphomas', '—'),
-    impl: { access: ['For suspected lymphoma, obtain enough tissue (excisional or core) for architecture and molecular testing'], imaging: ['PET-CT stages FDG-avid lymphomas and assesses response'], complications: [['Baseline anatomy', 'A']], redFlags: ['Hard, fixed, enlarging or supraclavicular nodes, or nodes with B symptoms (fever, night sweats, weight loss): biopsy'] } })
+    impl: { access: ['For suspected lymphoma, obtain enough tissue (excisional or core) for architecture and molecular testing'], imaging: ['PET-CT stages FDG-avid lymphomas and assesses response'], complications: [['Baseline anatomy', 'A']], redFlags: ['Hard, fixed, enlarging or supraclavicular nodes, or nodes with B symptoms (fever, night sweats, weight loss): biopsy'] } }),
+  v({ id: 'node-biopsy', name: 'Lymph node biopsy: excision vs core needle', category: 'marrow', frame: 'nodes', ref: 'node-regions',
+    desc: 'An enlarged left supraclavicular node is removed whole through a small skin-crease incision; an enlarged left axillary node is sampled with an ultrasound-guided core needle.',
+    caption: 'Lymphoma diagnosis and subtyping depend on node architecture, immunohistochemistry, flow cytometry and molecular tests, so an excisional biopsy of a whole node is preferred. Ultrasound- or CT-guided core needle biopsy (several cores) is a reasonable alternative when excision is difficult or risky, or for deep nodes; fine-needle aspiration alone is usually not enough to diagnose or classify lymphoma, though it can confirm metastatic carcinoma or infection. Choose the most abnormal accessible node (largest, most PET-avid): supraclavicular and cervical nodes give the best yield, inguinal nodes the lowest (reactive changes are common there). Send part fresh (not all in formalin) when lymphoma is possible.',
+    indication: 'Persistent unexplained lymphadenopathy, suspected lymphoma, suspected metastatic cancer or granulomatous infection (TB, sarcoid) where tissue is needed.',
+    layers: [...without(NODES, 'axL', 'supraL'), ['axLBig', 'mass'], ['supraLBig', 'mass'], ['nodeCore', 'device'], ['nodeExcision', 'staple']],
+    anast: [[506, 148, 'Ultrasound-guided core needle', 'port']],
+    labels: [...keep(nodeLabels, 'supraL'), ['Excised node', 'supraLBig', 386, 124], ['Skin-crease incision', 'nodeExcision', 404, 140], ['Enlarged axillary node', 'axLBig', 440, 176], ['Core needle', 'nodeCore', 500, 152]],
+    effects: [ef('p', 388, 100, 'supraLBig', 'Whole-node architecture', 'Excision shows the pattern of the node, which subtyping many lymphomas requires.'),
+      ef('c', 470, 196, 'axLBig', 'Non-diagnostic core', 'Small cores can miss Hodgkin lymphoma or a grade transformation; go to excision if the result does not fit.'),
+      ef('c', 360, 150, 'supraLBig', 'Nerve and vessel injury', 'Spinal accessory nerve in the posterior triangle (shoulder weakness), thoracic duct on the left (chyle leak), bleeding.')],
+    table: T('Hold anticoagulants per the operator; outpatient under local anesthesia for superficial nodes', 'PET-CT or ultrasound selects the most abnormal accessible node', 'Histopathology with immunohistochemistry, flow cytometry and molecular tests; hematology review'),
+    impl: { access: ['Ask the operator to send tissue fresh for flow cytometry when lymphoma is suspected; tell them the clinical question', 'Avoid steroids before biopsy when lymphoma is possible: they can shrink nodes and obscure the diagnosis'], imaging: ['PET-CT points to the most avid node for biopsy and stages lymphoma'],
+      complications: [['Bleeding, hematoma', 'E'], ['Wound infection, seroma', 'E'], ['Spinal accessory nerve injury (posterior cervical triangle)', 'E'], ['Chyle leak (left supraclavicular)', 'E'], ['Non-diagnostic sample needing repeat biopsy', 'A']],
+      redFlags: ['Shoulder drop or weak shoulder shrug after a neck node biopsy: spinal accessory nerve injury', 'Milky drainage from a left neck wound: chyle leak'], tell: ['Which node was taken, method (excision or core), whether fresh tissue went for flow cytometry'] } }),
 ];
