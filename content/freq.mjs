@@ -52,7 +52,13 @@ const R = {
   },
   surg: {
     lumpectomy: [4], slnb: [4], mastectomy: [3], alnd: [3], expander: [3], diep: [2], 'aaa-open': [2, 'Most elective AAA repairs are now endovascular (EVAR)'], abf: [2],
-    'fem-pop': [3], 'sfa-stent': [4], amputation: [4], evlt: [3], pseudoaneurysm: [3]
+    'fem-pop': [3], 'sfa-stent': [4], amputation: [4], evlt: [3], pseudoaneurysm: [3],
+    tracheostomy: [4], thyroidectomy: [3], parathyroidectomy: [2], laryngectomy: [2, 'Rare, but getting the airway wrong is dangerous'], 'neck-dissection': [2], cricothyroidotomy: [2, 'Rare last-resort airway, but every acute physician should know the landmark'],
+    microdiscectomy: [3], 'cauda-equina': [2, 'Uncommon but must not be missed'], 'spinal-fusion': [3], kyphoplasty: [3], 'epidural-steroid': [3], mscc: [2]
+  },
+  ob: {
+    cesarean: [4], neuraxial: [4], previa: [2], accreta: [2], 'arrest-pregnancy': [2, 'Rare event; every resuscitation team should know the steps'],
+    ectopic: [3], 'pph-balloon': [2], uae: [2], hysterectomy: [3]
   }
 };
 

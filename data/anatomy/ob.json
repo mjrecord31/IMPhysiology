@@ -1,0 +1,3405 @@
+{
+ "version": 5,
+ "spec": "ob",
+ "viewBox": "0 0 680 460",
+ "explorerLabel": "Obstetric anatomy diagram",
+ "effectLabels": {
+  "p": {
+   "switch": "Function",
+   "list": "Function and physiology",
+   "none": "No functional note for this view."
+  },
+  "c": {
+   "switch": "Complications & risks",
+   "list": "Complications & risks",
+   "none": "No complications listed for this reference view."
+  }
+ },
+ "compare": {
+  "columns": [
+   {
+    "key": "access",
+    "label": "Lines, blood & medicines"
+   },
+   {
+    "key": "imaging",
+    "label": "Imaging"
+   },
+   {
+    "key": "follow",
+    "label": "Follow-up"
+   }
+  ]
+ },
+ "legend": [
+  {
+   "key": "gb",
+   "label": "Uterus and cervix"
+  },
+  {
+   "key": "pancreas",
+   "label": "Placenta"
+  },
+  {
+   "key": "organ",
+   "label": "Fetus, bone, ovary or pelvis outline"
+  },
+  {
+   "key": "wall",
+   "label": "Abdominal wall, vagina, rectum or lower segment"
+  },
+  {
+   "key": "fluid",
+   "label": "Bladder, balloon or epidural space"
+  },
+  {
+   "key": "arterial",
+   "label": "Artery"
+  },
+  {
+   "key": "venous",
+   "label": "Vein"
+  },
+  {
+   "key": "urine",
+   "label": "Ureter"
+  },
+  {
+   "key": "pduct",
+   "label": "Fallopian tube"
+  },
+  {
+   "key": "bile",
+   "label": "Umbilical cord"
+  },
+  {
+   "key": "collection",
+   "label": "Blood, invasion, compression or risk zone"
+  },
+  {
+   "key": "device",
+   "label": "Coils or embolic"
+  },
+  {
+   "key": "cannula",
+   "label": "Catheter or drain"
+  },
+  {
+   "key": "cut",
+   "label": "Uterine incision"
+  },
+  {
+   "key": "staple",
+   "label": "Skin incision, scar or vaginal cuff"
+  },
+  {
+   "key": "flow",
+   "label": "Direction of displacement"
+  },
+  {
+   "key": "ghost",
+   "label": "Removed or usual position"
+  },
+  {
+   "key": "phys",
+   "label": "Function"
+  },
+  {
+   "key": "comp",
+   "label": "Complication / risk"
+  },
+  {
+   "key": "overlay",
+   "label": "Normal anatomy (overlay)"
+  }
+ ],
+ "legendHint": "Pregnancy views are sagittal with the front of the body on your left. Uterus views are frontal with the patient's right on your left. Not to scale.",
+ "synonyms": {
+  "c-section": "cesarean",
+  "caesarean": "cesarean",
+  "lscs": "cesarean",
+  "epidural": "epidural",
+  "spinal": "spinal",
+  "pph": "postpartum hemorrhage",
+  "bakri": "balloon",
+  "uae": "embolization",
+  "ectopic": "ectopic",
+  "perimortem": "resuscitative",
+  "accreta": "accreta",
+  "previa": "previa",
+  "praevia": "previa"
+ },
+ "base": {
+  "skinP": {
+   "d": "M238 0 C170 50 140 140 146 230 C150 310 176 372 214 412 L232 452",
+   "w": 3
+  },
+  "spineP": {
+   "type": "area",
+   "d": "M466 0 L512 0 L512 260 C520 300 516 360 492 410 C480 430 462 444 446 452 L420 452 C446 420 470 380 472 320 L466 260 Z"
+  },
+  "discsP": {
+   "d": "M466 40 L512 40 M466 90 L512 90 M466 140 L512 140 M466 190 L512 190 M466 240 L512 240",
+   "w": 3
+  },
+  "aortaP": {
+   "d": "M458 0 L458 250",
+   "w": 8
+  },
+  "ivcP": {
+   "d": "M446 0 L446 250",
+   "w": 13
+  },
+  "uterusP": {
+   "type": "area",
+   "d": "M300 46 C392 46 440 124 440 206 C440 288 392 348 330 358 C256 362 170 300 166 206 C164 118 214 46 300 46 Z"
+  },
+  "lusP": {
+   "d": "M214 300 C240 336 280 356 318 360",
+   "w": 4
+  },
+  "placentaP": {
+   "type": "area",
+   "d": "M346 60 C404 84 436 140 436 206 L414 206 C414 150 392 104 340 80 Z"
+  },
+  "fetusP": {
+   "type": "area",
+   "d": "M262 108 C320 92 384 136 386 196 C388 240 360 262 320 262 C276 262 236 230 230 186 C226 150 236 118 262 108 Z"
+  },
+  "headP": {
+   "type": "circle",
+   "x": 300,
+   "y": 302,
+   "r": 42
+  },
+  "cordP": {
+   "d": "M414 150 C380 170 350 196 340 230",
+   "w": 4
+  },
+  "cervixP": {
+   "type": "area",
+   "d": "M300 354 L340 356 L352 394 L318 398 Z"
+  },
+  "vaginaP": {
+   "d": "M336 396 C346 420 352 440 356 452",
+   "w": 9
+  },
+  "bladderP": {
+   "type": "area",
+   "d": "M214 364 C236 352 280 358 292 378 C296 398 264 410 236 406 C214 402 204 384 214 364 Z"
+  },
+  "pubisP": {
+   "type": "area",
+   "d": "M188 398 L210 392 L218 432 L196 438 Z"
+  },
+  "rectumP": {
+   "d": "M404 360 C392 392 386 420 386 452",
+   "w": 14
+  },
+  "pfannen": {
+   "d": "M178 360 C182 372 190 380 200 386",
+   "w": 4
+  },
+  "hystTomy": {
+   "d": "M226 312 C244 330 262 340 282 346",
+   "w": 4
+  },
+  "bladderFlap": {
+   "d": "M220 344 C236 356 256 360 276 362",
+   "w": 2
+  },
+  "epiCath": {
+   "d": "M544 204 L526 200 L522 150",
+   "w": 3
+  },
+  "epiSpace": {
+   "type": "area",
+   "d": "M516 140 L526 140 L526 222 L516 222 Z"
+  },
+  "previaP": {
+   "type": "area",
+   "d": "M240 318 C270 346 314 362 350 356 L344 340 C312 344 280 334 256 310 Z"
+  },
+  "previaLow": {
+   "d": "M346 60 C404 84 436 140 436 206",
+   "w": 2
+  },
+  "accretaP": {
+   "type": "area",
+   "d": "M216 304 C232 330 256 346 282 354 L276 372 C250 368 222 348 206 322 Z"
+  },
+  "accretaInvade": {
+   "type": "area",
+   "d": "M226 340 C240 356 258 364 276 368 L266 384 C246 382 230 372 220 358 Z"
+  },
+  "scarP": {
+   "d": "M220 318 C238 336 258 346 280 352",
+   "w": 2
+  },
+  "compress": {
+   "type": "area",
+   "d": "M430 130 L474 130 L474 250 L430 250 Z"
+  },
+  "tiltArrow": {
+   "d": "M420 210 C380 196 340 192 296 196 M310 186 L294 196 L310 206",
+   "w": 4
+  },
+  "pmcdIncision": {
+   "d": "M180 120 L176 350",
+   "w": 4
+  },
+  "pelvisF": {
+   "type": "area",
+   "d": "M150 60 C190 30 260 20 340 20 C420 20 490 30 530 60 C520 150 480 230 440 270 L420 440 L260 440 L240 270 C200 230 160 150 150 60 Z"
+  },
+  "aortaF": {
+   "d": "M340 0 L340 12 L300 20 M340 12 L380 20",
+   "w": 8
+  },
+  "iiaF": {
+   "d": "M300 20 L262 90 L250 200 L250 330 M380 20 L418 90 L430 200 L430 330",
+   "w": 5
+  },
+  "utArtF": {
+   "d": "M250 330 C270 310 290 296 306 290 C310 260 308 210 300 170 M430 330 C410 310 390 296 374 290 C370 260 372 210 380 170",
+   "w": 3
+  },
+  "ureterF": {
+   "d": "M236 40 C246 140 256 240 270 300 C278 330 300 350 322 372 M444 40 C434 140 424 240 410 300 C402 330 380 350 358 372",
+   "w": 3
+  },
+  "bladderF": {
+   "type": "area",
+   "d": "M266 378 C266 352 414 352 414 378 C414 410 380 428 340 428 C300 428 266 410 266 378 Z"
+  },
+  "uterusF": {
+   "type": "area",
+   "d": "M296 150 C296 120 384 120 384 150 L384 240 C384 270 370 290 356 300 L324 300 C310 290 296 270 296 240 Z"
+  },
+  "cavityF": {
+   "type": "area",
+   "d": "M318 156 L362 156 L346 250 L334 250 Z"
+  },
+  "cervixF": {
+   "type": "rect",
+   "x": 322,
+   "y": 298,
+   "w": 36,
+   "h": 34,
+   "rx": 8
+  },
+  "vaginaF": {
+   "type": "rect",
+   "x": 316,
+   "y": 330,
+   "w": 48,
+   "h": 110,
+   "rx": 6
+  },
+  "tubeR": {
+   "d": "M296 150 C270 140 240 136 214 146 C196 154 186 170 190 186",
+   "w": 4
+  },
+  "tubeL": {
+   "d": "M384 150 C410 140 440 136 466 146 C484 154 494 170 490 186",
+   "w": 4
+  },
+  "ovaryR": {
+   "type": "area",
+   "d": "M206 196 C194 188 196 170 212 172 C226 174 230 194 218 200 Z"
+  },
+  "ovaryL": {
+   "type": "area",
+   "d": "M474 196 C486 188 484 170 468 172 C454 174 450 194 462 200 Z"
+  },
+  "ectopic": {
+   "type": "area",
+   "d": "M236 134 C230 122 248 116 256 124 C264 134 256 148 244 148 C238 146 236 140 236 134 Z"
+  },
+  "hemoperit": {
+   "type": "area",
+   "d": "M240 270 C230 250 250 236 290 240 L300 300 C280 314 250 300 240 270 Z"
+  },
+  "salpingect": {
+   "d": "M296 150 C292 146 290 144 288 144",
+   "w": 3
+  },
+  "bakri": {
+   "type": "area",
+   "d": "M314 160 C314 140 366 140 366 160 L360 240 C356 252 324 252 320 240 Z"
+  },
+  "bakriStem": {
+   "d": "M340 250 L340 440",
+   "w": 5
+  },
+  "bakriPack": {
+   "type": "rect",
+   "x": 322,
+   "y": 340,
+   "w": 36,
+   "h": 60,
+   "rx": 4
+  },
+  "uaeCath": {
+   "d": "M380 0 L380 20 L418 90 L430 200 L430 330 C410 310 390 296 374 290",
+   "w": 3
+  },
+  "uaeCoils": {
+   "type": "area",
+   "d": "M366 290 C376 286 382 290 380 300 C376 306 366 304 366 296 Z M294 290 C304 286 310 290 308 300 C304 306 294 304 294 296 Z"
+  },
+  "cuffF": {
+   "d": "M318 300 C330 310 350 310 362 300",
+   "w": 4
+  },
+  "ureterRisk": {
+   "type": "circle",
+   "x": 296,
+   "y": 316,
+   "r": 12
+  },
+  "ureterRiskL": {
+   "type": "circle",
+   "x": 384,
+   "y": 316,
+   "r": 12
+  },
+  "pmLaparotomy": {
+   "d": "M340 60 L340 120",
+   "w": 3
+  }
+ },
+ "categories": [
+  {
+   "id": "reference",
+   "name": "Reference"
+  },
+  {
+   "id": "delivery",
+   "name": "Pregnancy and delivery"
+  },
+  {
+   "id": "placenta",
+   "name": "Placenta and hemorrhage"
+  },
+  {
+   "id": "early",
+   "name": "Early pregnancy and gynecology"
+  }
+ ],
+ "views": [
+  {
+   "id": "normal-pregnancy",
+   "name": "Term pregnancy (sagittal)",
+   "category": "reference",
+   "title": "Term pregnancy (sagittal)",
+   "desc": "Midsagittal schematic at term: the enlarged uterus with the fetus head-down, the placenta on the upper posterior wall, the cervix and lower uterine segment, the bladder and pubic symphysis in front, and the rectum, lumbar spine, inferior vena cava and aorta behind.",
+   "caption": "In the supine position the term uterus compresses the inferior vena cava and partly the aorta, cutting venous return and cardiac output (supine hypotension). The lower uterine segment forms in late pregnancy; it is thin and relatively avascular, which is why most cesarean incisions are made there. The bladder sits on the lower segment, so it is at risk during cesarean.",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "placentaP",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 403,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 422,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Placenta",
+     "x": 420,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "placentaP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 133,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 446,
+     "y": 190,
+     "zone": "ivcP",
+     "title": "Aortocaval compression",
+     "text": "Lying supine after about 20 weeks can drop blood pressure: nurse pregnant patients tilted to the left or on their side."
+    },
+    {
+     "t": "p",
+     "x": 300,
+     "y": 160,
+     "zone": "uterusP",
+     "title": "Physiology of pregnancy",
+     "text": "Plasma volume, cardiac output and GFR rise; mild dilutional anemia, respiratory alkalosis and a hypercoagulable state are normal."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "Ultrasound is the first-line imaging; CT and MRI when needed (shield and justify, do not withhold)",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for obstetric procedures.",
+   "implications": {
+    "access": [
+     "Position the patient tilted left when lying down",
+     "Normal creatinine is lower in pregnancy; a \"normal\" value may be abnormal"
+    ],
+    "imaging": [
+     "Do not withhold necessary imaging; discuss with radiology"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Headache, visual change, epigastric pain or BP ≥160/110 after 20 weeks or postpartum: assess for severe preeclampsia"
+    ]
+   }
+  },
+  {
+   "id": "normal-uterus",
+   "name": "Uterus, tubes, ovaries and pelvic vessels",
+   "category": "reference",
+   "title": "Uterus, tubes, ovaries and pelvic vessels",
+   "desc": "Frontal schematic of the non-pregnant uterus with fallopian tubes and ovaries, the internal iliac arteries giving off the uterine arteries, the ureters passing under the uterine arteries beside the cervix, and the bladder in front.",
+   "caption": "The uterine arteries arise from the internal iliacs and cross over the ureters about 1–2 cm lateral to the cervix (\"water under the bridge\"): the commonest site of ureteric injury in hysterectomy. Most ectopic pregnancies implant in the fallopian tube, usually the ampulla.",
+   "frame": "uterusF",
+   "ref": "normal-uterus",
+   "svgLayers": [
+    {
+     "base": "pelvisF",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ureterF",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderF",
+     "kind": "fluid"
+    },
+    {
+     "base": "vaginaF",
+     "kind": "organ"
+    },
+    {
+     "base": "uterusF",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixF",
+     "kind": "gb"
+    },
+    {
+     "base": "utArtF",
+     "kind": "arterial"
+    },
+    {
+     "base": "tubeR",
+     "kind": "pduct"
+    },
+    {
+     "base": "tubeL",
+     "kind": "pduct"
+    },
+    {
+     "base": "ovaryR",
+     "kind": "organ"
+    },
+    {
+     "base": "ovaryL",
+     "kind": "organ"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Fallopian tube",
+     "x": 214,
+     "y": 146,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "tubeR"
+    },
+    {
+     "text": "Ovary",
+     "x": 210,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "ovaryR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 256,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "iiaF"
+    },
+    {
+     "text": "Ureter",
+     "x": 252,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ureterF"
+    },
+    {
+     "text": "Uterine artery",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "utArtF"
+    },
+    {
+     "text": "Bladder",
+     "x": 290,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "bladderF"
+    },
+    {
+     "text": "Aorta",
+     "x": 340,
+     "y": 6,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "aortaF"
+    },
+    {
+     "text": "Uterus",
+     "x": 370,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "uterusF"
+    },
+    {
+     "text": "Cervix",
+     "x": 356,
+     "y": 316,
+     "tx": 552,
+     "ty": 320,
+     "side": "R",
+     "target": "cervixF"
+    },
+    {
+     "text": "Vagina",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "vaginaF"
+    },
+    {
+     "text": "Ureter (left)",
+     "x": 428,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "ureterF"
+    },
+    {
+     "text": "Left tube",
+     "x": 466,
+     "y": 146,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "tubeL"
+    },
+    {
+     "text": "Left ovary",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 203,
+     "side": "R",
+     "target": "ovaryL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 296,
+     "y": 300,
+     "zone": "ureterF",
+     "title": "Water under the bridge",
+     "text": "The ureter runs beneath the uterine artery beside the cervix, where clamps for hemorrhage can injure it."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "Pelvic ultrasound (transvaginal) first line",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for gynecologic and postpartum procedures.",
+   "implications": {
+    "access": [
+     "Pregnancy test in any person of reproductive potential with abdominal pain, bleeding or before imaging and some drugs"
+    ],
+    "imaging": [
+     "Transvaginal ultrasound for early pregnancy, adnexal masses and bleeding"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Positive pregnancy test with pain or bleeding and no intrauterine pregnancy seen: ectopic until proven otherwise"
+    ]
+   }
+  },
+  {
+   "id": "cesarean",
+   "name": "Cesarean delivery (low transverse)",
+   "category": "delivery",
+   "title": "Cesarean delivery (low transverse)",
+   "desc": "A low transverse (Pfannenstiel) skin incision above the pubis and a transverse incision in the lower uterine segment, after the bladder is reflected down.",
+   "caption": "The commonest major operation in many countries. A low transverse uterine incision bleeds less and is less likely to rupture in a later labour than a classical (vertical upper-segment) incision. Risks include hemorrhage, infection (wound, endometritis), bladder or bowel injury and venous thromboembolism. Each cesarean raises the risk of placenta previa and accreta in later pregnancies.",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "placentaP",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    },
+    {
+     "base": "pfannen",
+     "kind": "staple"
+    },
+    {
+     "base": "bladderFlap",
+     "kind": "flow"
+    },
+    {
+     "base": "hystTomy",
+     "kind": "cut"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 419,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 438,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Placenta",
+     "x": 420,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "placentaP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 133,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 400,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    },
+    {
+     "text": "Skin incision",
+     "x": 186,
+     "y": 374,
+     "tx": 124,
+     "ty": 381,
+     "side": "L",
+     "target": "pfannen"
+    },
+    {
+     "text": "Uterine incision",
+     "x": 252,
+     "y": 334,
+     "tx": 124,
+     "ty": 342,
+     "side": "L",
+     "target": "hystTomy"
+    },
+    {
+     "text": "Bladder reflected",
+     "x": 248,
+     "y": 358,
+     "tx": 124,
+     "ty": 362,
+     "side": "L",
+     "target": "bladderFlap"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 252,
+     "y": 334,
+     "zone": "hystTomy",
+     "title": "Hemorrhage and endometritis",
+     "text": "Fever with uterine tenderness and foul lochia after cesarean: endometritis, needs broad-spectrum antibiotics."
+    },
+    {
+     "t": "c",
+     "x": 236,
+     "y": 384,
+     "zone": "bladderP",
+     "title": "Bladder injury",
+     "text": "Hematuria or reduced urine output after surgery: consider bladder or ureteric injury."
+    }
+   ],
+   "table": {
+    "access": "VTE prophylaxis per risk; urinary catheter early after spinal",
+    "imaging": "Ultrasound for retained products or collections; CT for abscess",
+    "follow": "Wound check; contraception and future-birth counselling"
+   },
+   "indication": "Obstructed or failed labour, fetal compromise, malpresentation, previous classical incision, placenta previa, maternal request and other indications.",
+   "implications": {
+    "access": [
+     "Mobilise early; most need thromboprophylaxis assessment",
+     "NSAIDs are commonly used for pain; check renal function and preeclampsia status"
+    ],
+    "imaging": [
+     "Small fluid collections at the uterine incision are common"
+    ],
+    "complications": [
+     {
+      "text": "Postpartum hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection, endometritis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bladder or bowel injury, ileus",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Venous thromboembolism (pregnancy and the puerperium are prothrombotic)",
+      "timing": "any time"
+     },
+     {
+      "text": "Previa or accreta in a later pregnancy",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Postpartum tachycardia, hypotension or falling hemoglobin: concealed hemorrhage",
+     "Fever with abdominal pain after cesarean"
+    ],
+    "tellConsultant": [
+     "Type of uterine incision (matters for future labour)"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "neuraxial",
+   "name": "Labour epidural and spinal anesthesia",
+   "category": "delivery",
+   "title": "Labour epidural and spinal anesthesia",
+   "desc": "A catheter passed between lumbar spinous processes lies in the epidural space behind the dura, delivering local anesthetic and opioid for labour analgesia or cesarean anesthesia.",
+   "caption": "Epidural analgesia blocks the nerves carrying labour pain. Spinal anesthesia (into the CSF) is used for most planned cesareans. Common effects: hypotension, itching, urinary retention and fever. A post-dural puncture headache (worse upright) follows accidental dural puncture. Epidural hematoma and abscess are rare but disabling; coagulopathy and anticoagulants matter for timing of insertion and catheter removal.",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "placentaP",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    },
+    {
+     "base": "epiSpace",
+     "kind": "fluid"
+    },
+    {
+     "base": "epiCath",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 403,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 422,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Placenta",
+     "x": 420,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "placentaP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 133,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    },
+    {
+     "text": "Epidural catheter",
+     "x": 520,
+     "y": 200,
+     "tx": 552,
+     "ty": 204,
+     "side": "R",
+     "target": "epiCath"
+    },
+    {
+     "text": "Epidural space",
+     "x": 520,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "epiSpace"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 520,
+     "y": 200,
+     "zone": "epiCath",
+     "title": "Post-dural puncture headache",
+     "text": "Postural headache in the days after neuraxial anesthesia; but exclude preeclampsia, cerebral venous thrombosis and other causes."
+    },
+    {
+     "t": "c",
+     "x": 520,
+     "y": 180,
+     "zone": "epiSpace",
+     "title": "Hematoma or abscess",
+     "text": "Severe back pain, new leg weakness or numbness beyond the expected block: urgent MRI."
+    }
+   ],
+   "table": {
+    "access": "Platelets and anticoagulant timing before insertion and removal",
+    "imaging": "MRI if new deficit",
+    "follow": "Anesthesia review for headache or persistent numbness"
+   },
+   "indication": "Labour analgesia; anesthesia for cesarean or instrumental delivery.",
+   "implications": {
+    "access": [
+     "Time anticoagulant doses around insertion and catheter removal per anesthesia"
+    ],
+    "imaging": [
+     "MRI spine for prolonged or new weakness"
+    ],
+    "complications": [
+     {
+      "text": "Hypotension",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-dural puncture headache",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Epidural hematoma or abscess (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Transient nerve palsy (often from labour itself)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Leg weakness that persists or returns after the block wears off",
+     "Headache with neurologic signs or high BP postpartum"
+    ]
+   },
+   "links": [
+    {
+     "spec": "surg",
+     "page": "anatomy",
+     "id": "anat-epidural-steroid",
+     "label": "Epidural space (spine)"
+    }
+   ],
+   "freq": 4
+  },
+  {
+   "id": "arrest-pregnancy",
+   "name": "Cardiac arrest in pregnancy: uterine displacement and resuscitative delivery",
+   "category": "delivery",
+   "title": "Cardiac arrest in pregnancy: uterine displacement and resuscitative delivery",
+   "desc": "The uterus compresses the IVC and aorta when supine; manual left uterine displacement (pushing the uterus up and to the patient's left, shown here as lifting it forward off the vessels) relieves this, and if there is no return of circulation a resuscitative (perimortem) cesarean is performed through a vertical incision.",
+   "caption": "In arrest after about 20 weeks, continue high-quality CPR with manual left uterine displacement to relieve aortocaval compression. The AHA 2015 statement recommends preparing for perimortem cesarean delivery and performing it if there is no return of circulation within about 4 minutes of arrest, which helps the mother by emptying the uterus.",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "placentaP",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    },
+    {
+     "base": "compress",
+     "kind": "collection"
+    },
+    {
+     "base": "tiltArrow",
+     "kind": "flow"
+    },
+    {
+     "base": "pmcdIncision",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 403,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 422,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Placenta",
+     "x": 420,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "placentaP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 133,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    },
+    {
+     "text": "IVC compression",
+     "x": 440,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "compress"
+    },
+    {
+     "text": "Displace uterus",
+     "x": 300,
+     "y": 196,
+     "tx": 124,
+     "ty": 203,
+     "side": "L",
+     "target": "tiltArrow"
+    },
+    {
+     "text": "Vertical incision",
+     "x": 178,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "pmcdIncision"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 440,
+     "y": 150,
+     "zone": "compress",
+     "title": "Aortocaval compression",
+     "text": "Manual left uterine displacement improves venous return during CPR."
+    },
+    {
+     "t": "c",
+     "x": 178,
+     "y": 240,
+     "zone": "pmcdIncision",
+     "title": "Timing",
+     "text": "Call obstetrics and neonatal teams at the start of the arrest so delivery can happen quickly."
+    }
+   ],
+   "table": {
+    "access": "IV access above the diaphragm; continue CPR throughout",
+    "imaging": "—",
+    "follow": "Maternal and neonatal ICU"
+   },
+   "indication": "Maternal cardiac arrest with a uterus at or above the umbilicus.",
+   "implications": {
+    "access": [
+     "IV access above the diaphragm",
+     "Standard defibrillation and drug doses apply"
+    ],
+    "imaging": [
+     "—"
+    ],
+    "complications": [
+     {
+      "text": "Hemorrhage after delivery",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Any maternal arrest: call obstetric, anesthesia and neonatal teams immediately"
+    ]
+   },
+   "links": [
+    {
+     "spec": "icu",
+     "page": "physiology",
+     "id": "icu-shock",
+     "label": "Shock physiology (ICU)"
+    }
+   ],
+   "freq": 2,
+   "freqNote": "Rare event; every resuscitation team should know the steps"
+  },
+  {
+   "id": "previa",
+   "name": "Placenta previa",
+   "category": "placenta",
+   "title": "Placenta previa",
+   "desc": "The placenta is implanted in the lower uterine segment and covers the internal cervical os, so the fetal head cannot descend.",
+   "caption": "Presents as painless vaginal bleeding in the second half of pregnancy, or is found on routine ultrasound. Digital vaginal examination is avoided until previa is excluded. Delivery is by cesarean. Previa after a previous cesarean raises the risk of accreta.",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    },
+    {
+     "base": "placentaP",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "previaP",
+     "kind": "pancreas"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 403,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 422,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 133,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    },
+    {
+     "text": "Placenta over os",
+     "x": 270,
+     "y": 342,
+     "tx": 124,
+     "ty": 346,
+     "side": "L",
+     "target": "previaP"
+    },
+    {
+     "text": "Usual placenta site",
+     "x": 420,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "placentaP"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 350,
+     "zone": "previaP",
+     "title": "Antepartum hemorrhage",
+     "text": "Painless bright red bleeding; can be massive. Do not perform a digital vaginal exam."
+    }
+   ],
+   "table": {
+    "access": "Two large-bore IVs and crossmatch if bleeding; anti-D if Rh-negative",
+    "imaging": "Transvaginal ultrasound is safe and accurate",
+    "follow": "Planned cesarean delivery"
+   },
+   "indication": "Diagnosis and planning; delivery by cesarean.",
+   "implications": {
+    "access": [
+     "Group and save or crossmatch on admission with bleeding"
+    ],
+    "imaging": [
+     "Transvaginal ultrasound is safe in previa"
+    ],
+    "complications": [
+     {
+      "text": "Antepartum and postpartum hemorrhage",
+      "timing": "any time"
+     },
+     {
+      "text": "Preterm delivery",
+      "timing": "any time"
+     },
+     {
+      "text": "Accreta (especially after cesarean)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Vaginal bleeding after 20 weeks: no digital exam until previa excluded"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "accreta",
+   "name": "Placenta accreta spectrum",
+   "category": "placenta",
+   "title": "Placenta accreta spectrum",
+   "desc": "The placenta has implanted over a previous cesarean scar in the lower segment and invades the myometrium, reaching toward the bladder.",
+   "caption": "Abnormally adherent placenta (accreta, increta, percreta), most strongly linked to previous cesareans with a previa. It does not separate at delivery, so attempting removal causes massive hemorrhage. Planned cesarean hysterectomy with the placenta left in place at a specialist centre with massive transfusion capability is the usual approach (ACOG/SMFM 2018).",
+   "frame": "preg",
+   "ref": "normal-pregnancy",
+   "svgLayers": [
+    {
+     "base": "skinP",
+     "kind": "wall"
+    },
+    {
+     "base": "spineP",
+     "kind": "organ"
+    },
+    {
+     "base": "discsP",
+     "kind": "wall"
+    },
+    {
+     "base": "ivcP",
+     "kind": "venous"
+    },
+    {
+     "base": "aortaP",
+     "kind": "arterial"
+    },
+    {
+     "base": "rectumP",
+     "kind": "wall"
+    },
+    {
+     "base": "vaginaP",
+     "kind": "wall"
+    },
+    {
+     "base": "pubisP",
+     "kind": "organ"
+    },
+    {
+     "base": "bladderP",
+     "kind": "fluid"
+    },
+    {
+     "base": "uterusP",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixP",
+     "kind": "gb"
+    },
+    {
+     "base": "fetusP",
+     "kind": "organ"
+    },
+    {
+     "base": "headP",
+     "kind": "organ"
+    },
+    {
+     "base": "cordP",
+     "kind": "bile"
+    },
+    {
+     "base": "lusP",
+     "kind": "wall"
+    },
+    {
+     "base": "placentaP",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "scarP",
+     "kind": "staple"
+    },
+    {
+     "base": "accretaP",
+     "kind": "pancreas"
+    },
+    {
+     "base": "accretaInvade",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 150,
+     "y": 230,
+     "tx": 124,
+     "ty": 234,
+     "side": "L",
+     "target": "skinP"
+    },
+    {
+     "text": "Fetus",
+     "x": 260,
+     "y": 180,
+     "tx": 124,
+     "ty": 184,
+     "side": "L",
+     "target": "fetusP"
+    },
+    {
+     "text": "Lower segment",
+     "x": 226,
+     "y": 318,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "lusP"
+    },
+    {
+     "text": "Fetal head",
+     "x": 280,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "headP"
+    },
+    {
+     "text": "Bladder",
+     "x": 236,
+     "y": 384,
+     "tx": 124,
+     "ty": 418,
+     "side": "L",
+     "target": "bladderP"
+    },
+    {
+     "text": "Pubic symphysis",
+     "x": 200,
+     "y": 414,
+     "tx": 124,
+     "ty": 437,
+     "side": "L",
+     "target": "pubisP"
+    },
+    {
+     "text": "Uterus",
+     "x": 330,
+     "y": 52,
+     "tx": 124,
+     "ty": 56,
+     "side": "L",
+     "target": "uterusP"
+    },
+    {
+     "text": "Umbilical cord",
+     "x": 380,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordP"
+    },
+    {
+     "text": "IVC",
+     "x": 446,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "ivcP"
+    },
+    {
+     "text": "Aorta",
+     "x": 458,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "aortaP"
+    },
+    {
+     "text": "Lumbar spine",
+     "x": 490,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "spineP"
+    },
+    {
+     "text": "Cervix",
+     "x": 334,
+     "y": 380,
+     "tx": 124,
+     "ty": 399,
+     "side": "L",
+     "target": "cervixP"
+    },
+    {
+     "text": "Rectum",
+     "x": 396,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "rectumP"
+    },
+    {
+     "text": "Vagina",
+     "x": 350,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "vaginaP"
+    },
+    {
+     "text": "Cesarean scar",
+     "x": 230,
+     "y": 326,
+     "tx": 124,
+     "ty": 342,
+     "side": "L",
+     "target": "scarP"
+    },
+    {
+     "text": "Accreta placenta",
+     "x": 250,
+     "y": 340,
+     "tx": 124,
+     "ty": 361,
+     "side": "L",
+     "target": "accretaP"
+    },
+    {
+     "text": "Invasion to bladder",
+     "x": 240,
+     "y": 370,
+     "tx": 124,
+     "ty": 380,
+     "side": "L",
+     "target": "accretaInvade"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 246,
+     "y": 360,
+     "zone": "accretaInvade",
+     "title": "Massive hemorrhage",
+     "text": "Plan delivery with blood bank, interventional radiology, urology and ICU available."
+    }
+   ],
+   "table": {
+    "access": "Massive transfusion protocol ready; large-bore access; often arterial line",
+    "imaging": "Ultrasound and MRI for planning (absent signs do not exclude it)",
+    "follow": "Cesarean hysterectomy recovery; ICU"
+   },
+   "indication": "Antenatal diagnosis allows planned delivery.",
+   "implications": {
+    "access": [
+     "Expect large blood loss: cell salvage, massive transfusion, tranexamic acid per protocol"
+    ],
+    "imaging": [
+     "Clinical risk (previous cesarean plus previa) matters even with normal imaging"
+    ],
+    "complications": [
+     {
+      "text": "Massive hemorrhage, DIC",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bladder or ureteric injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "ICU admission",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Previa plus previous cesarean: refer to a specialist centre"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "pph-balloon",
+   "name": "Postpartum hemorrhage: uterine balloon tamponade",
+   "category": "placenta",
+   "title": "Postpartum hemorrhage: uterine balloon tamponade",
+   "desc": "After delivery a balloon in the uterine cavity is filled with fluid to compress the bleeding surface, with its drainage stem through the cervix and vaginal packing to hold it in place.",
+   "caption": "Uterine atony causes most postpartum hemorrhage (ACOG defines PPH as cumulative blood loss of 1,000 mL or more, or bleeding with signs of hypovolemia, within 24 hours). Management runs in parallel: uterine massage, uterotonics, tranexamic acid, examination for trauma and retained tissue, transfusion, then balloon tamponade, embolization or surgery.",
+   "frame": "uterusF",
+   "ref": "normal-uterus",
+   "svgLayers": [
+    {
+     "base": "pelvisF",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ureterF",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderF",
+     "kind": "fluid"
+    },
+    {
+     "base": "vaginaF",
+     "kind": "organ"
+    },
+    {
+     "base": "uterusF",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixF",
+     "kind": "gb"
+    },
+    {
+     "base": "utArtF",
+     "kind": "arterial"
+    },
+    {
+     "base": "tubeR",
+     "kind": "pduct"
+    },
+    {
+     "base": "tubeL",
+     "kind": "pduct"
+    },
+    {
+     "base": "ovaryR",
+     "kind": "organ"
+    },
+    {
+     "base": "ovaryL",
+     "kind": "organ"
+    },
+    {
+     "base": "bakri",
+     "kind": "fluid"
+    },
+    {
+     "base": "bakriStem",
+     "kind": "cannula"
+    },
+    {
+     "base": "bakriPack",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Fallopian tube",
+     "x": 214,
+     "y": 146,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "tubeR"
+    },
+    {
+     "text": "Ovary",
+     "x": 210,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "ovaryR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 256,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "iiaF"
+    },
+    {
+     "text": "Ureter",
+     "x": 252,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ureterF"
+    },
+    {
+     "text": "Uterine artery",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "utArtF"
+    },
+    {
+     "text": "Bladder",
+     "x": 290,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "bladderF"
+    },
+    {
+     "text": "Aorta",
+     "x": 340,
+     "y": 6,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "aortaF"
+    },
+    {
+     "text": "Uterus",
+     "x": 370,
+     "y": 180,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "uterusF"
+    },
+    {
+     "text": "Cervix",
+     "x": 356,
+     "y": 316,
+     "tx": 552,
+     "ty": 320,
+     "side": "R",
+     "target": "cervixF"
+    },
+    {
+     "text": "Vagina",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "vaginaF"
+    },
+    {
+     "text": "Ureter (left)",
+     "x": 428,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "ureterF"
+    },
+    {
+     "text": "Left tube",
+     "x": 466,
+     "y": 146,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "tubeL"
+    },
+    {
+     "text": "Left ovary",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 207,
+     "side": "R",
+     "target": "ovaryL"
+    },
+    {
+     "text": "Tamponade balloon",
+     "x": 352,
+     "y": 160,
+     "tx": 552,
+     "ty": 169,
+     "side": "R",
+     "target": "bakri"
+    },
+    {
+     "text": "Drainage stem",
+     "x": 344,
+     "y": 420,
+     "tx": 552,
+     "ty": 424,
+     "side": "R",
+     "target": "bakriStem"
+    },
+    {
+     "text": "Vaginal packing",
+     "x": 348,
+     "y": 370,
+     "tx": 552,
+     "ty": 374,
+     "side": "R",
+     "target": "bakriPack"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 340,
+     "y": 200,
+     "zone": "bakri",
+     "title": "Ongoing bleeding",
+     "text": "Rising drain output or hemodynamic instability means the balloon is failing: escalate to embolization or surgery."
+    },
+    {
+     "t": "p",
+     "x": 340,
+     "y": 420,
+     "zone": "bakriStem",
+     "title": "Monitor",
+     "text": "Record balloon volume and drain output; keep a urinary catheter in."
+    }
+   ],
+   "table": {
+    "access": "Two large-bore IVs, massive transfusion protocol, fibrinogen and coagulation checks",
+    "imaging": "Ultrasound for retained products",
+    "follow": "Hemoglobin, iron; Sheehan syndrome if severe hemorrhage"
+   },
+   "indication": "Postpartum hemorrhage from atony not controlled by uterotonics.",
+   "implications": {
+    "access": [
+     "Check fibrinogen early; low fibrinogen predicts severe PPH"
+    ],
+    "imaging": [
+     "Ultrasound for retained placenta"
+    ],
+    "complications": [
+     {
+      "text": "Ongoing hemorrhage, DIC",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Endometritis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Sheehan syndrome (failure to lactate, hypopituitarism)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Tachycardia and hypotension postpartum even when visible blood loss seems small"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "uae",
+   "name": "Uterine artery embolization",
+   "category": "placenta",
+   "title": "Uterine artery embolization",
+   "desc": "A catheter from the femoral artery is passed into the internal iliac and uterine arteries, which are blocked with particles or coils.",
+   "caption": "Used for postpartum hemorrhage in stable enough patients when interventional radiology is available, and electively for fibroids. It can preserve fertility compared with hysterectomy. After fibroid embolization, pain, fever and malaise for a few days (post-embolization syndrome) are expected.",
+   "frame": "uterusF",
+   "ref": "normal-uterus",
+   "svgLayers": [
+    {
+     "base": "pelvisF",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ureterF",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderF",
+     "kind": "fluid"
+    },
+    {
+     "base": "vaginaF",
+     "kind": "organ"
+    },
+    {
+     "base": "uterusF",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixF",
+     "kind": "gb"
+    },
+    {
+     "base": "utArtF",
+     "kind": "arterial"
+    },
+    {
+     "base": "tubeR",
+     "kind": "pduct"
+    },
+    {
+     "base": "tubeL",
+     "kind": "pduct"
+    },
+    {
+     "base": "ovaryR",
+     "kind": "organ"
+    },
+    {
+     "base": "ovaryL",
+     "kind": "organ"
+    },
+    {
+     "base": "uaeCath",
+     "kind": "cannula"
+    },
+    {
+     "base": "uaeCoils",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Fallopian tube",
+     "x": 214,
+     "y": 146,
+     "tx": 124,
+     "ty": 163,
+     "side": "L",
+     "target": "tubeR"
+    },
+    {
+     "text": "Ovary",
+     "x": 210,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "ovaryR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 256,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "iiaF"
+    },
+    {
+     "text": "Ureter",
+     "x": 252,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ureterF"
+    },
+    {
+     "text": "Uterine artery",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "utArtF"
+    },
+    {
+     "text": "Bladder",
+     "x": 290,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "bladderF"
+    },
+    {
+     "text": "Aorta",
+     "x": 340,
+     "y": 6,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "aortaF"
+    },
+    {
+     "text": "Uterus",
+     "x": 370,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "uterusF"
+    },
+    {
+     "text": "Cervix",
+     "x": 356,
+     "y": 316,
+     "tx": 552,
+     "ty": 320,
+     "side": "R",
+     "target": "cervixF"
+    },
+    {
+     "text": "Vagina",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "vaginaF"
+    },
+    {
+     "text": "Ureter (left)",
+     "x": 428,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "ureterF"
+    },
+    {
+     "text": "Left tube",
+     "x": 466,
+     "y": 146,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "tubeL"
+    },
+    {
+     "text": "Left ovary",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 203,
+     "side": "R",
+     "target": "ovaryL"
+    },
+    {
+     "text": "Catheter",
+     "x": 430,
+     "y": 200,
+     "tx": 552,
+     "ty": 222,
+     "side": "R",
+     "target": "uaeCath"
+    },
+    {
+     "text": "Embolized arteries",
+     "x": 370,
+     "y": 296,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "uaeCoils"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 370,
+     "y": 296,
+     "zone": "uaeCoils",
+     "title": "Post-embolization syndrome",
+     "text": "Pain, fever and nausea in the first days; persistent fever beyond this suggests infection or necrosis."
+    }
+   ],
+   "table": {
+    "access": "Groin puncture care",
+    "imaging": "CT angiography or angiography",
+    "follow": "Gynecology follow-up"
+   },
+   "indication": "Postpartum hemorrhage refractory to medical treatment; symptomatic fibroids.",
+   "implications": {
+    "access": [
+     "Check the groin and leg pulses after the procedure"
+    ],
+    "imaging": [
+     "Coils visible on X-ray"
+    ],
+    "complications": [
+     {
+      "text": "Access-site bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-embolization syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Uterine necrosis or infection (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Reduced fertility or ovarian failure (uncommon)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Ongoing bleeding after embolization: surgery"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "ectopic",
+   "name": "Tubal ectopic pregnancy and salpingectomy",
+   "category": "early",
+   "title": "Tubal ectopic pregnancy and salpingectomy",
+   "desc": "A pregnancy implanted in the right fallopian tube has ruptured, with blood in the pelvis; the tube is removed laparoscopically.",
+   "caption": "Pain and bleeding in early pregnancy with no intrauterine pregnancy on ultrasound. Stable patients with small unruptured ectopics may be treated with methotrexate and serial hCG; rupture with hemodynamic instability needs emergency surgery (ACOG 2018). Give anti-D if Rh-negative.",
+   "frame": "uterusF",
+   "ref": "normal-uterus",
+   "svgLayers": [
+    {
+     "base": "pelvisF",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ureterF",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderF",
+     "kind": "fluid"
+    },
+    {
+     "base": "vaginaF",
+     "kind": "organ"
+    },
+    {
+     "base": "uterusF",
+     "kind": "gb"
+    },
+    {
+     "base": "cervixF",
+     "kind": "gb"
+    },
+    {
+     "base": "utArtF",
+     "kind": "arterial"
+    },
+    {
+     "base": "tubeL",
+     "kind": "pduct"
+    },
+    {
+     "base": "ovaryR",
+     "kind": "organ"
+    },
+    {
+     "base": "ovaryL",
+     "kind": "organ"
+    },
+    {
+     "base": "tubeR",
+     "kind": "ghost"
+    },
+    {
+     "base": "ectopic",
+     "kind": "mass"
+    },
+    {
+     "base": "hemoperit",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Ovary",
+     "x": 210,
+     "y": 186,
+     "tx": 124,
+     "ty": 195,
+     "side": "L",
+     "target": "ovaryR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 256,
+     "y": 140,
+     "tx": 124,
+     "ty": 157,
+     "side": "L",
+     "target": "iiaF"
+    },
+    {
+     "text": "Ureter",
+     "x": 252,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ureterF"
+    },
+    {
+     "text": "Uterine artery",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "utArtF"
+    },
+    {
+     "text": "Bladder",
+     "x": 290,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "bladderF"
+    },
+    {
+     "text": "Aorta",
+     "x": 340,
+     "y": 6,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "aortaF"
+    },
+    {
+     "text": "Uterus",
+     "x": 370,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "uterusF"
+    },
+    {
+     "text": "Cervix",
+     "x": 356,
+     "y": 316,
+     "tx": 552,
+     "ty": 320,
+     "side": "R",
+     "target": "cervixF"
+    },
+    {
+     "text": "Vagina",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "vaginaF"
+    },
+    {
+     "text": "Ureter (left)",
+     "x": 428,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "ureterF"
+    },
+    {
+     "text": "Left tube",
+     "x": 466,
+     "y": 146,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "tubeL"
+    },
+    {
+     "text": "Left ovary",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 203,
+     "side": "R",
+     "target": "ovaryL"
+    },
+    {
+     "text": "Tubal ectopic",
+     "x": 246,
+     "y": 134,
+     "tx": 124,
+     "ty": 138,
+     "side": "L",
+     "target": "ectopic"
+    },
+    {
+     "text": "Hemoperitoneum",
+     "x": 260,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "hemoperit"
+    },
+    {
+     "text": "Removed tube",
+     "x": 214,
+     "y": 146,
+     "tx": 124,
+     "ty": 176,
+     "side": "L",
+     "target": "tubeR"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 246,
+     "y": 134,
+     "zone": "ectopic",
+     "title": "Rupture",
+     "text": "Sudden pain, shoulder-tip pain, syncope, tachycardia: hemoperitoneum. Resuscitate and call gynecology."
+    },
+    {
+     "t": "p",
+     "x": 260,
+     "y": 270,
+     "zone": "hemoperit",
+     "title": "Methotrexate",
+     "text": "For selected stable patients: check renal and liver function and blood count first; avoid folate, NSAIDs and alcohol during treatment."
+    }
+   ],
+   "table": {
+    "access": "Two large-bore IVs if unstable; group and crossmatch; anti-D if Rh-negative",
+    "imaging": "Transvaginal ultrasound; free fluid on FAST in rupture",
+    "follow": "Serial hCG to zero after methotrexate or salpingotomy"
+   },
+   "indication": "Tubal ectopic pregnancy not suitable for, or failing, medical treatment; rupture.",
+   "implications": {
+    "access": [
+     "Pregnancy test early in any reproductive-age patient with abdominal pain or syncope"
+    ],
+    "imaging": [
+     "An empty uterus with positive hCG is not a \"failed pregnancy\" until ectopic is excluded"
+    ],
+    "complications": [
+     {
+      "text": "Rupture and hemorrhage",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Persistent trophoblast (follow hCG)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrence in the other tube",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Positive pregnancy test with abdominal pain, shoulder-tip pain or hypotension"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "hysterectomy",
+   "name": "Hysterectomy (including peripartum)",
+   "category": "early",
+   "title": "Hysterectomy (including peripartum)",
+   "desc": "The uterus and cervix have been removed, leaving a closed vaginal cuff; the ovaries may be kept. The ureters close to the uterine arteries are the structures most at risk.",
+   "caption": "Elective hysterectomy (for fibroids, bleeding, prolapse or cancer) is common; peripartum hysterectomy is a life-saving step for uncontrolled hemorrhage or accreta. Ureteric and bladder injuries can present days later with flank pain, fever, ileus or watery vaginal discharge (fistula).",
+   "frame": "uterusF",
+   "ref": "normal-uterus",
+   "svgLayers": [
+    {
+     "base": "pelvisF",
+     "kind": "organ"
+    },
+    {
+     "base": "aortaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "iiaF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ureterF",
+     "kind": "urine"
+    },
+    {
+     "base": "bladderF",
+     "kind": "fluid"
+    },
+    {
+     "base": "vaginaF",
+     "kind": "organ"
+    },
+    {
+     "base": "utArtF",
+     "kind": "arterial"
+    },
+    {
+     "base": "ovaryR",
+     "kind": "organ"
+    },
+    {
+     "base": "ovaryL",
+     "kind": "organ"
+    },
+    {
+     "base": "uterusF",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "cervixF",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "tubeR",
+     "kind": "ghost"
+    },
+    {
+     "base": "tubeL",
+     "kind": "ghost"
+    },
+    {
+     "base": "cuffF",
+     "kind": "staple"
+    },
+    {
+     "base": "ureterRisk",
+     "kind": "collection"
+    },
+    {
+     "base": "ureterRiskL",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Ovary",
+     "x": 210,
+     "y": 186,
+     "tx": 124,
+     "ty": 190,
+     "side": "L",
+     "target": "ovaryR"
+    },
+    {
+     "text": "Internal iliac a.",
+     "x": 256,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "iiaF"
+    },
+    {
+     "text": "Ureter",
+     "x": 252,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "ureterF"
+    },
+    {
+     "text": "Uterine artery",
+     "x": 290,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "utArtF"
+    },
+    {
+     "text": "Bladder",
+     "x": 290,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "bladderF"
+    },
+    {
+     "text": "Aorta",
+     "x": 340,
+     "y": 6,
+     "tx": 552,
+     "ty": 18,
+     "side": "R",
+     "target": "aortaF"
+    },
+    {
+     "text": "Vagina",
+     "x": 360,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "vaginaF"
+    },
+    {
+     "text": "Ureter (left)",
+     "x": 428,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "ureterF"
+    },
+    {
+     "text": "Left tube",
+     "x": 466,
+     "y": 146,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "tubeL"
+    },
+    {
+     "text": "Left ovary",
+     "x": 470,
+     "y": 186,
+     "tx": 552,
+     "ty": 203,
+     "side": "R",
+     "target": "ovaryL"
+    },
+    {
+     "text": "Removed uterus",
+     "x": 370,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "uterusF"
+    },
+    {
+     "text": "Vaginal cuff",
+     "x": 356,
+     "y": 304,
+     "tx": 552,
+     "ty": 308,
+     "side": "R",
+     "target": "cuffF"
+    },
+    {
+     "text": "Ureter at risk",
+     "x": 296,
+     "y": 316,
+     "tx": 124,
+     "ty": 323,
+     "side": "L",
+     "target": "ureterRisk"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 296,
+     "y": 316,
+     "zone": "ureterRisk",
+     "title": "Ureteric injury",
+     "text": "Flank pain, fever, rising creatinine or watery vaginal leak after hysterectomy: CT urogram."
+    },
+    {
+     "t": "c",
+     "x": 340,
+     "y": 304,
+     "zone": "cuffF",
+     "title": "Cuff complications",
+     "text": "Vaginal cuff hematoma or abscess; rarely cuff dehiscence."
+    }
+   ],
+   "table": {
+    "access": "VTE prophylaxis; catheter care",
+    "imaging": "CT urogram for suspected urinary injury",
+    "follow": "Hormone replacement if ovaries removed before menopause"
+   },
+   "indication": "Fibroids, abnormal bleeding, cancer, prolapse; uncontrolled postpartum hemorrhage; accreta.",
+   "implications": {
+    "access": [
+     "Check whether the ovaries were removed (menopause symptoms, bone health)"
+    ],
+    "imaging": [
+     "Pelvic collections are common after hysterectomy; correlate clinically"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, infection, cuff hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ureteric or bladder injury, fistula",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Venous thromboembolism (pregnancy and the puerperium are prothrombotic)",
+      "timing": "any time"
+     },
+     {
+      "text": "Surgical menopause if ovaries removed",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Continuous watery vaginal discharge after hysterectomy: vesicovaginal or ureterovaginal fistula"
+    ]
+   },
+   "freq": 3
+  }
+ ]
+}

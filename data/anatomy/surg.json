@@ -2,7 +2,7 @@
  "version": 5,
  "spec": "surg",
  "viewBox": "0 0 680 460",
- "explorerLabel": "Breast and vascular surgery diagram",
+ "explorerLabel": "Surgical anatomy diagram",
  "effectLabels": {
   "p": {
    "switch": "Function",
@@ -34,11 +34,11 @@
  "legend": [
   {
    "key": "organ",
-   "label": "Breast, limb or body outline"
+   "label": "Body outline, bone or cartilage"
   },
   {
    "key": "wall",
-   "label": "Muscle, bone, skin or ligament"
+   "label": "Muscle, skin or ligament"
   },
   {
    "key": "arterial",
@@ -53,8 +53,20 @@
    "label": "Lymph node"
   },
   {
+   "key": "gb",
+   "label": "Gland (thyroid, parathyroid) or disc"
+  },
+  {
+   "key": "bile",
+   "label": "Nerve, spinal cord or roots"
+  },
+  {
+   "key": "airway",
+   "label": "Airway"
+  },
+  {
    "key": "collection",
-   "label": "Tumour, plaque, aneurysm or collection"
+   "label": "Tumour, plaque, aneurysm, hematoma or herniated disc"
   },
   {
    "key": "fluid",
@@ -105,7 +117,7 @@
    "label": "Normal anatomy (overlay)"
   }
  ],
- "legendHint": "Frontal schematics. Breast views: the operated left breast and axilla are on your right. Leg views: the patient's right leg is on your left. Not to scale.",
+ "legendHint": "Frontal schematics. Breast views: the operated left breast and axilla are on your right. Leg and neck views: the patient's right is on your left. Spine views are sagittal with the front of the body on your left. Not to scale.",
  "synonyms": {
   "lumpectomy": "breast-conserving",
   "wle": "breast-conserving",
@@ -123,7 +135,18 @@
   "rfa": "saphenous",
   "psa": "pseudoaneurysm",
   "pad": "arteries",
-  "reconstruction": "reconstruction"
+  "reconstruction": "reconstruction",
+  "trach": "tracheostomy",
+  "cric": "cricothyroidotomy",
+  "thyroid": "thyroidectomy",
+  "ptx": "parathyroidectomy",
+  "lami": "discectomy",
+  "tlif": "fusion",
+  "plif": "fusion",
+  "vertebroplasty": "kyphoplasty",
+  "esi": "epidural steroid",
+  "ces": "cauda equina",
+  "cord": "cord compression"
  },
  "base": {
   "torsoB": {
@@ -479,6 +502,492 @@
    "x": 280,
    "y": 300,
    "r": 5
+  },
+  "jawN": {
+   "type": "area",
+   "d": "M214 14 C214 64 254 104 300 112 L380 112 C426 104 466 64 466 14 Z"
+  },
+  "neckN": {
+   "type": "area",
+   "d": "M258 96 C258 180 248 256 200 316 L146 346 L146 452 L534 452 L534 346 L480 316 C432 256 422 180 422 96 Z"
+  },
+  "scmR": {
+   "type": "area",
+   "d": "M224 34 L244 30 L326 346 L302 352 Z"
+  },
+  "scmL": {
+   "type": "area",
+   "d": "M456 34 L436 30 L354 346 L378 352 Z"
+  },
+  "clavN": {
+   "d": "M326 352 C276 342 216 344 158 356 M354 352 C404 342 464 344 522 356",
+   "w": 7
+  },
+  "notchN": {
+   "d": "M314 360 C326 374 354 374 366 360",
+   "w": 3
+  },
+  "hyoid": {
+   "d": "M304 124 C320 118 360 118 376 124",
+   "w": 5
+  },
+  "thyroidCart": {
+   "type": "area",
+   "d": "M312 132 L368 132 L362 168 L340 180 L318 168 Z"
+  },
+  "ctMembrane": {
+   "d": "M326 187 L354 187",
+   "w": 5
+  },
+  "cricoid": {
+   "type": "rect",
+   "x": 322,
+   "y": 192,
+   "w": 36,
+   "h": 12,
+   "rx": 4
+  },
+  "trachea": {
+   "d": "M340 204 L340 446",
+   "w": 28
+  },
+  "rings": {
+   "d": "M327 220 L353 220 M327 236 L353 236 M327 252 L353 252 M327 268 L353 268 M327 284 L353 284 M327 300 L353 300 M327 316 L353 316 M327 332 L353 332 M327 348 L353 348 M327 364 L353 364 M327 380 L353 380 M327 396 L353 396 M327 412 L353 412 M327 428 L353 428",
+   "w": 2
+  },
+  "thyR": {
+   "type": "area",
+   "d": "M324 198 C302 190 286 210 288 236 C290 264 308 280 326 270 Z"
+  },
+  "thyL": {
+   "type": "area",
+   "d": "M356 198 C378 190 394 210 392 236 C390 264 372 280 354 270 Z"
+  },
+  "isthmus": {
+   "type": "rect",
+   "x": 324,
+   "y": 222,
+   "w": 32,
+   "h": 18,
+   "rx": 6
+  },
+  "parathy": {
+   "type": "area",
+   "d": "M293 214 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M295 262 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M377 214 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M375 262 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z"
+  },
+  "ijvR": {
+   "d": "M266 112 C260 200 260 300 268 446",
+   "w": 10
+  },
+  "ijvL": {
+   "d": "M414 112 C420 200 420 300 412 446",
+   "w": 10
+  },
+  "ccaR": {
+   "d": "M292 446 L292 176 M292 176 C286 150 282 130 280 106 M292 176 C298 150 302 130 304 110",
+   "w": 6
+  },
+  "ccaL": {
+   "d": "M388 446 L388 176 M388 176 C394 150 398 130 400 106 M388 176 C382 150 378 130 376 110",
+   "w": 6
+  },
+  "rlnR": {
+   "d": "M318 446 C318 370 320 290 322 204",
+   "w": 2.5
+  },
+  "rlnL": {
+   "d": "M362 446 C362 370 360 290 358 204",
+   "w": 2.5
+  },
+  "accR": {
+   "d": "M246 118 C226 200 206 262 182 330",
+   "w": 2.5
+  },
+  "nodesN": {
+   "type": "area",
+   "d": "M246 150 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M244 206 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M246 262 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M224 300 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M208 250 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z"
+  },
+  "trachFlange": {
+   "type": "rect",
+   "x": 294,
+   "y": 254,
+   "w": 92,
+   "h": 12,
+   "rx": 5
+  },
+  "trachTube": {
+   "d": "M340 262 L340 330",
+   "w": 16
+  },
+  "trachCuff": {
+   "type": "area",
+   "d": "M324 300 C324 292 356 292 356 300 L356 330 C356 338 324 338 324 330 Z"
+  },
+  "trachTies": {
+   "d": "M294 260 C262 250 238 236 226 222 M386 260 C418 250 442 236 454 222",
+   "w": 2.5
+  },
+  "thyHematoma": {
+   "type": "area",
+   "d": "M296 190 C270 220 280 296 340 306 C400 296 410 220 384 190 C364 180 316 180 296 190 Z"
+  },
+  "kocher": {
+   "d": "M286 318 C318 332 362 332 394 318",
+   "w": 3
+  },
+  "pthAdenoma": {
+   "type": "circle",
+   "x": 300,
+   "y": 264,
+   "r": 10
+  },
+  "pthScar": {
+   "d": "M310 318 C326 326 354 326 370 318",
+   "w": 3
+  },
+  "stoma": {
+   "type": "circle",
+   "x": 340,
+   "y": 346,
+   "r": 13
+  },
+  "stomaTrachea": {
+   "d": "M340 346 L340 446",
+   "w": 28
+  },
+  "neopharynx": {
+   "d": "M352 112 C356 180 358 260 356 446",
+   "w": 10
+  },
+  "lpVoice": {
+   "d": "M340 340 L352 336",
+   "w": 4
+  },
+  "ndScar": {
+   "d": "M250 104 C246 190 262 280 330 330",
+   "w": 3
+  },
+  "ndDrain": {
+   "d": "M226 290 C210 320 196 350 186 400",
+   "w": 4
+  },
+  "cricTube": {
+   "d": "M340 187 L340 240",
+   "w": 12
+  },
+  "cricIncision": {
+   "d": "M316 187 L364 187",
+   "w": 4
+  },
+  "backSkin": {
+   "d": "M498 0 C512 150 512 300 492 452",
+   "w": 3
+  },
+  "aortaS": {
+   "d": "M200 0 L200 290",
+   "w": 16
+  },
+  "iliacS": {
+   "d": "M200 290 C196 320 190 350 184 380",
+   "w": 10
+  },
+  "vT11": {
+   "type": "rect",
+   "x": 250,
+   "y": 26,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dT11": {
+   "type": "rect",
+   "x": 253,
+   "y": 64,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spT11": {
+   "type": "area",
+   "d": "M386 32 L446 40 C452 44 452 52 446 56 L386 56 Z"
+  },
+  "lamT11": {
+   "type": "rect",
+   "x": 374,
+   "y": 28,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vT12": {
+   "type": "rect",
+   "x": 250,
+   "y": 76,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dT12": {
+   "type": "rect",
+   "x": 253,
+   "y": 114,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spT12": {
+   "type": "area",
+   "d": "M386 82 L446 90 C452 94 452 102 446 106 L386 106 Z"
+  },
+  "lamT12": {
+   "type": "rect",
+   "x": 374,
+   "y": 78,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vL1": {
+   "type": "rect",
+   "x": 250,
+   "y": 126,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dL1": {
+   "type": "rect",
+   "x": 253,
+   "y": 164,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spL1": {
+   "type": "area",
+   "d": "M386 132 L446 140 C452 144 452 152 446 156 L386 156 Z"
+  },
+  "lamL1": {
+   "type": "rect",
+   "x": 374,
+   "y": 128,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vL2": {
+   "type": "rect",
+   "x": 250,
+   "y": 176,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dL2": {
+   "type": "rect",
+   "x": 253,
+   "y": 214,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spL2": {
+   "type": "area",
+   "d": "M386 182 L446 190 C452 194 452 202 446 206 L386 206 Z"
+  },
+  "lamL2": {
+   "type": "rect",
+   "x": 374,
+   "y": 178,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vL3": {
+   "type": "rect",
+   "x": 250,
+   "y": 226,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dL3": {
+   "type": "rect",
+   "x": 253,
+   "y": 264,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spL3": {
+   "type": "area",
+   "d": "M386 232 L446 240 C452 244 452 252 446 256 L386 256 Z"
+  },
+  "lamL3": {
+   "type": "rect",
+   "x": 374,
+   "y": 228,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vL4": {
+   "type": "rect",
+   "x": 250,
+   "y": 276,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dL4": {
+   "type": "rect",
+   "x": 253,
+   "y": 314,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spL4": {
+   "type": "area",
+   "d": "M386 282 L446 290 C452 294 452 302 446 306 L386 306 Z"
+  },
+  "lamL4": {
+   "type": "rect",
+   "x": 374,
+   "y": 278,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "vL5": {
+   "type": "rect",
+   "x": 250,
+   "y": 326,
+   "w": 80,
+   "h": 38,
+   "rx": 5
+  },
+  "dL5": {
+   "type": "rect",
+   "x": 253,
+   "y": 364,
+   "w": 74,
+   "h": 12,
+   "rx": 4
+  },
+  "spL5": {
+   "type": "area",
+   "d": "M386 332 L446 340 C452 344 452 352 446 356 L386 356 Z"
+  },
+  "lamL5": {
+   "type": "rect",
+   "x": 374,
+   "y": 328,
+   "w": 14,
+   "h": 32,
+   "rx": 3
+  },
+  "sacrum": {
+   "type": "area",
+   "d": "M252 378 L330 376 C350 404 356 432 350 452 L262 452 C256 430 250 404 252 378 Z"
+  },
+  "duraS": {
+   "type": "area",
+   "d": "M340 0 L372 0 L372 380 C372 400 360 410 356 410 C350 410 340 400 340 380 Z"
+  },
+  "cordS": {
+   "d": "M356 0 L356 150 C356 162 354 170 356 176",
+   "w": 11
+  },
+  "caudaS": {
+   "d": "M350 176 L348 400 M354 176 L353 404 M358 176 L358 404 M362 176 L363 400",
+   "w": 1.5
+  },
+  "rootL5": {
+   "d": "M350 318 C338 332 334 350 336 372",
+   "w": 3
+  },
+  "hniaL45": {
+   "type": "area",
+   "d": "M326 314 C344 310 354 320 350 332 C346 340 334 338 326 332 Z"
+  },
+  "laminotomy": {
+   "type": "rect",
+   "x": 372,
+   "y": 300,
+   "w": 18,
+   "h": 14,
+   "rx": 2
+  },
+  "spineScar": {
+   "d": "M500 296 L506 344",
+   "w": 3
+  },
+  "cesDisc": {
+   "type": "area",
+   "d": "M326 364 C356 356 374 368 370 386 C364 398 340 394 326 380 Z"
+  },
+  "bladderS": {
+   "type": "area",
+   "d": "M140 424 C140 400 176 392 198 404 C212 418 206 448 178 452 C154 454 140 442 140 424 Z"
+  },
+  "screws": {
+   "d": "M424 296 L282 296 M424 346 L282 346",
+   "w": 5
+  },
+  "rod": {
+   "d": "M424 288 L424 356",
+   "w": 7
+  },
+  "cage": {
+   "type": "rect",
+   "x": 268,
+   "y": 316,
+   "w": 44,
+   "h": 10,
+   "rx": 2
+  },
+  "wedgeL1": {
+   "type": "area",
+   "d": "M250 142 L330 128 L330 164 L250 164 Z"
+  },
+  "cement": {
+   "type": "area",
+   "d": "M262 150 C280 138 312 136 320 146 C322 158 304 162 282 160 C270 160 262 156 262 150 Z"
+  },
+  "kyphoNeedle": {
+   "d": "M486 104 L306 146",
+   "w": 3
+  },
+  "cementLeak": {
+   "type": "circle",
+   "x": 336,
+   "y": 146,
+   "r": 4
+  },
+  "esiNeedle": {
+   "d": "M504 320 L378 320",
+   "w": 3
+  },
+  "esiInject": {
+   "type": "area",
+   "d": "M372 306 C380 304 384 312 384 322 C384 332 378 336 372 334 Z"
+  },
+  "mets": {
+   "type": "area",
+   "d": "M256 80 C290 74 322 80 346 92 C352 104 346 116 330 118 C300 118 268 116 256 108 Z"
+  },
+  "mscc": {
+   "type": "area",
+   "d": "M330 84 C346 86 360 94 362 104 C360 114 346 118 330 116 Z"
+  },
+  "msccRod": {
+   "d": "M424 30 L424 160 M424 46 L290 46 M424 146 L290 146",
+   "w": 5
+  },
+  "rtFieldS": {
+   "type": "area",
+   "d": "M236 56 L470 56 L470 136 L236 136 Z"
   }
  },
  "categories": [
@@ -501,6 +1010,14 @@
   {
    "id": "venous",
    "name": "Venous and access-site"
+  },
+  {
+   "id": "neck",
+   "name": "Head and neck"
+  },
+  {
+   "id": "spine",
+   "name": "Spine"
   }
  ],
  "views": [
@@ -1043,6 +1560,633 @@
      "Acute painful, pale, pulseless, cold leg: acute limb ischemia, vascular surgery emergency"
     ]
    }
+  },
+  {
+   "id": "normal-neck",
+   "name": "Anterior neck: airway, thyroid and vessels",
+   "category": "reference",
+   "title": "Anterior neck: airway, thyroid and vessels",
+   "desc": "Frontal schematic of the anterior neck: hyoid, thyroid cartilage, cricothyroid membrane, cricoid and tracheal rings, the thyroid lobes and isthmus with parathyroids behind, the recurrent laryngeal nerves in the groove beside the trachea, carotid arteries, internal jugular veins and sternocleidomastoid.",
+   "caption": "The cricothyroid membrane, between the thyroid and cricoid cartilages, is the landmark for an emergency surgical airway. The thyroid isthmus crosses the upper tracheal rings, below which a tracheostomy is placed. The recurrent laryngeal nerves run up beside the trachea behind the thyroid lobes and supply the vocal cord muscles; the parathyroid glands lie on the back of the lobes. Carotid sheaths (carotid, internal jugular, vagus) run lateral to the thyroid under the sternocleidomastoid.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyR",
+     "kind": "gb"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "isthmus",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 297,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Thyroid lobe",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 353,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Isthmus",
+     "x": 352,
+     "y": 232,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 324,
+     "y": 187,
+     "zone": "ctMembrane",
+     "title": "Surgical airway landmark",
+     "text": "Thyroid cartilage prominence, then the soft gap below it, then the cricoid ring: the gap is the cricothyroid membrane."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "Ultrasound for thyroid and neck nodes; CT neck with contrast for masses and abscesses",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for neck surgery and airway procedures.",
+   "implications": {
+    "access": [
+     "Internal jugular lines go lateral to the carotid under the sternocleidomastoid; ultrasound shows both"
+    ],
+    "imaging": [
+     "Hoarseness after neck or chest surgery: think recurrent laryngeal nerve injury"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Stridor: upper airway narrowing, call anaesthesia/ENT early"
+    ]
+   }
+  },
+  {
+   "id": "normal-spine",
+   "name": "Lumbar spine (sagittal)",
+   "category": "reference",
+   "title": "Lumbar spine (sagittal)",
+   "desc": "Midsagittal schematic from T11 to the sacrum: vertebral bodies and discs in front, the dural sac with the spinal cord ending at the conus around L1, cauda equina roots below, and laminae and spinous processes behind; the aorta lies in front of the spine.",
+   "caption": "The spinal cord usually ends at about L1 (the conus); below it the canal holds the cauda equina roots. A posterolateral disc herniation usually compresses the root exiting one level below (an L4–5 disc compresses L5). A large central herniation or other mass at L4–S1 compresses many roots: cauda equina syndrome. Infection, tumour and fracture usually start in the vertebral body.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 356,
+     "y": 176,
+     "zone": "cordS",
+     "title": "Cord versus cauda",
+     "text": "Compression above the conus gives upper motor neuron signs and a sensory level; below it, lower motor neuron signs, saddle anesthesia and sphincter loss."
+    }
+   ],
+   "table": {
+    "access": "—",
+    "imaging": "MRI is the test for cord or root compression",
+    "follow": "—"
+   },
+   "indication": "Reference anatomy for spine procedures.",
+   "implications": {
+    "access": [
+     "Lumbar puncture is done below the conus (L3–4 or L4–5)"
+    ],
+    "imaging": [
+     "Back pain red flags (cancer, fever, deficit) need MRI; uncomplicated back pain usually does not"
+    ],
+    "complications": [
+     {
+      "text": "Baseline anatomy",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Saddle anesthesia, urinary retention, bilateral leg symptoms: emergency MRI for cauda equina syndrome"
+    ]
+   },
+   "links": [
+    {
+     "spec": "neuro",
+     "page": "anatomy",
+     "id": "anat-lp",
+     "label": "Lumbar puncture"
+    }
+   ]
   },
   {
    "id": "lumpectomy",
@@ -3157,7 +4301,7 @@
     {
      "spec": "cardio",
      "page": "anatomy",
-     "id": "evar",
+     "id": "anat-evar",
      "label": "EVAR (endovascular repair)"
     }
    ],
@@ -5312,6 +6456,4313 @@
     ]
    },
    "freq": 3
+  },
+  {
+   "id": "tracheostomy",
+   "name": "Tracheostomy",
+   "category": "neck",
+   "title": "Tracheostomy",
+   "desc": "A cuffed tracheostomy tube enters the trachea below the thyroid isthmus, held by a flange and neck ties; the cuff seals the trachea below.",
+   "caption": "Placed surgically or percutaneously (often in ICU) for prolonged ventilation, secretion clearance or upper airway obstruction. The upper airway is still connected, so a patient with a tracheostomy can be oxygenated from the face as well as the neck. The first week, before a tract forms, is the riskiest time for displacement. The National Tracheostomy Safety Project algorithms cover blocked or displaced tubes.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyR",
+     "kind": "gb"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "isthmus",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "trachCuff",
+     "kind": "fluid"
+    },
+    {
+     "base": "trachTube",
+     "kind": "cannula"
+    },
+    {
+     "base": "trachTies",
+     "kind": "device"
+    },
+    {
+     "base": "trachFlange",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 268,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 306,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Thyroid lobe",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 353,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Isthmus",
+     "x": 352,
+     "y": 232,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    },
+    {
+     "text": "Tube flange",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 267,
+     "side": "R",
+     "target": "trachFlange"
+    },
+    {
+     "text": "Inflated cuff",
+     "x": 352,
+     "y": 316,
+     "tx": 552,
+     "ty": 323,
+     "side": "R",
+     "target": "trachCuff"
+    },
+    {
+     "text": "Neck ties",
+     "x": 230,
+     "y": 226,
+     "tx": 124,
+     "ty": 230,
+     "side": "L",
+     "target": "trachTies"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 340,
+     "y": 300,
+     "zone": "trachTube",
+     "title": "Blocked or displaced tube",
+     "text": "Sudden distress, no capnography trace or unable to pass a suction catheter: follow the NTSP algorithm (remove inner cannula, deflate cuff, oxygen to face and stoma, call for help)."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 260,
+     "zone": "trachFlange",
+     "title": "Bleeding",
+     "text": "Small early bleeding is common; a sentinel bleed days to weeks later may precede tracheo-innominate fistula: urgent ENT/surgery."
+    }
+   ],
+   "table": {
+    "access": "Bedside head sign: tube type, cuffed or not, whether the upper airway is patent",
+    "imaging": "Tube tip on chest X-ray well above the carina",
+    "follow": "Tube changes, cuff deflation trials, decannulation plan"
+   },
+   "indication": "Prolonged mechanical ventilation, weaning, secretion management, upper airway obstruction.",
+   "implications": {
+    "access": [
+     "Know if the upper airway is patent: a tracheostomy patient can usually be bag-mask ventilated from the face with the stoma covered",
+     "Spare inner cannula, same-size and smaller tubes, and suction at the bedside"
+    ],
+    "imaging": [
+     "Tube tip several centimetres above the carina; check for pneumothorax or surgical emphysema after insertion"
+    ],
+    "complications": [
+     {
+      "text": "Displacement or blockage",
+      "timing": "any time"
+     },
+     {
+      "text": "Bleeding, surgical emphysema, pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stomal infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Tracheal stenosis, tracheo-innominate fistula",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Respiratory distress or loss of capnography trace in a tracheostomy patient",
+     "Bright red bleeding from the tube: possible tracheo-innominate fistula, over-inflate the cuff and call surgery"
+    ],
+    "tellConsultant": [
+     "Date and method of insertion, tube type and size, whether the upper airway is patent"
+    ]
+   },
+   "links": [
+    {
+     "spec": "devices",
+     "page": "anatomy",
+     "id": "anat-ett",
+     "label": "Endotracheal tube"
+    }
+   ],
+   "freq": 4
+  },
+  {
+   "id": "thyroidectomy",
+   "name": "Total thyroidectomy",
+   "category": "neck",
+   "title": "Total thyroidectomy",
+   "desc": "Both thyroid lobes and the isthmus have been removed through a low transverse collar incision; the recurrent laryngeal nerves and parathyroid glands are preserved. A neck hematoma beneath the strap muscles is shown as the key early danger.",
+   "caption": "Total or hemi-thyroidectomy for cancer, large goitre or Graves disease. The main complications are hypocalcemia from parathyroid injury (most common after bilateral surgery; the ATA statement suggests a post-operative PTH below about 15 pg/mL predicts it), recurrent laryngeal nerve injury (hoarseness; bilateral injury can cause stridor) and hematoma, which can compress the airway within hours.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "thyR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "thyL",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "isthmus",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "thyHematoma",
+     "kind": "collection"
+    },
+    {
+     "base": "kocher",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 297,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 345,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    },
+    {
+     "text": "Removed thyroid",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Neck hematoma",
+     "x": 382,
+     "y": 270,
+     "tx": 552,
+     "ty": 274,
+     "side": "R",
+     "target": "thyHematoma"
+    },
+    {
+     "text": "Collar incision",
+     "x": 300,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "kocher"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 340,
+     "y": 270,
+     "zone": "thyHematoma",
+     "title": "Airway-threatening hematoma",
+     "text": "Expanding neck hematoma can obstruct the airway: open the wound at the bedside (skin and deep sutures) and call the surgeon"
+    },
+    {
+     "t": "c",
+     "x": 382,
+     "y": 214,
+     "zone": "parathy",
+     "title": "Hypocalcemia",
+     "text": "Perioral tingling, cramps, Chvostek or Trousseau signs; check calcium and PTH. Watch for rebound hypercalcemia once treated."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 300,
+     "zone": "rlnL",
+     "title": "Nerve injury",
+     "text": "Hoarse or weak voice (unilateral); stridor after extubation can mean bilateral cord palsy."
+    }
+   ],
+   "table": {
+    "access": "Watch the neck for swelling; clip removers or suture cutters at the bedside per local protocol",
+    "imaging": "Ultrasound for cancer surveillance; radioiodine scan in some",
+    "follow": "Calcium and PTH; levothyroxine; thyroglobulin for cancer"
+   },
+   "indication": "Thyroid cancer, compressive or retrosternal goitre, Graves disease, toxic nodular goitre.",
+   "implications": {
+    "access": [
+     "Check calcium (and PTH per protocol) after bilateral surgery",
+     "Start levothyroxine after total thyroidectomy"
+    ],
+    "imaging": [
+     "Neck ultrasound and thyroglobulin for cancer follow-up"
+    ],
+    "complications": [
+     {
+      "text": "Neck hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypocalcemia (transient or permanent)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent laryngeal nerve palsy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypothyroidism (expected after total)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling, stridor or distress after thyroid surgery: open the wound and call for help",
+     "Tetany, seizures or prolonged QT: IV calcium"
+    ],
+    "tellConsultant": [
+     "Parathyroid status and post-op PTH, nerve monitoring result, histology"
+    ]
+   },
+   "links": [
+    {
+     "spec": "endo",
+     "page": "anatomy",
+     "id": "anat-thyroid-fna",
+     "label": "Thyroid FNA"
+    },
+    {
+     "spec": "endo",
+     "page": "physiology",
+     "id": "endo-calcium",
+     "label": "Calcium physiology"
+    }
+   ],
+   "freq": 3
+  },
+  {
+   "id": "parathyroidectomy",
+   "name": "Parathyroidectomy (single adenoma)",
+   "category": "neck",
+   "title": "Parathyroidectomy (single adenoma)",
+   "desc": "An enlarged inferior parathyroid gland behind the right thyroid lobe is removed through a small low neck incision; the other glands stay.",
+   "caption": "Most primary hyperparathyroidism is due to a single adenoma, which can be localised with ultrasound, sestamibi or 4D CT and removed by a focused approach, often with intraoperative PTH to confirm cure. Multigland disease needs bilateral exploration. Afterwards the suppressed glands can leave the patient hypocalcemic; severe, prolonged hypocalcemia with low phosphate after long-standing disease is hungry bone syndrome.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyR",
+     "kind": "gb"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "isthmus",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "pthAdenoma",
+     "kind": "mass"
+    },
+    {
+     "base": "pthScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 316,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Thyroid lobe",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 373,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Isthmus",
+     "x": 352,
+     "y": 232,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    },
+    {
+     "text": "Parathyroid adenoma",
+     "x": 300,
+     "y": 264,
+     "tx": 124,
+     "ty": 297,
+     "side": "L",
+     "target": "pthAdenoma"
+    },
+    {
+     "text": "Incision",
+     "x": 312,
+     "y": 320,
+     "tx": 124,
+     "ty": 335,
+     "side": "L",
+     "target": "pthScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 264,
+     "zone": "pthAdenoma",
+     "title": "Hungry bone syndrome",
+     "text": "Falling calcium, phosphate and magnesium days after surgery with high alkaline phosphatase: aggressive calcium and vitamin D replacement."
+    }
+   ],
+   "table": {
+    "access": "Calcium checks after surgery",
+    "imaging": "Ultrasound and sestamibi or 4D CT before surgery",
+    "follow": "Calcium and PTH to confirm cure"
+   },
+   "indication": "Symptomatic or qualifying asymptomatic primary hyperparathyroidism; some tertiary hyperparathyroidism.",
+   "implications": {
+    "access": [
+     "Check calcium the next day and as directed"
+    ],
+    "imaging": [
+     "Negative localisation does not exclude disease; surgeons may still explore"
+    ],
+    "complications": [
+     {
+      "text": "Transient hypocalcemia, hungry bone syndrome",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent laryngeal nerve injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Persistent or recurrent hyperparathyroidism",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Perioral tingling or tetany after parathyroid surgery"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "laryngectomy",
+   "name": "Total laryngectomy (neck breather)",
+   "category": "neck",
+   "title": "Total laryngectomy (neck breather)",
+   "desc": "The larynx and hyoid have been removed; the trachea is brought out as a permanent end stoma at the sternal notch, and the pharynx is joined to the esophagus with no connection to the airway. A voice prosthesis sits in the back wall of the stoma.",
+   "caption": "After total laryngectomy the patient breathes only through the neck. Oxygen and bag-valve ventilation must be applied to the stoma; the mouth and nose do not reach the lungs, and oral intubation is impossible. A tracheoesophageal voice prosthesis lets them speak by diverting air into the pharynx. Distinguish this from a tracheostomy, where the upper airway still connects.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "cricoid",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "hyoid",
+     "kind": "ghost"
+    },
+    {
+     "base": "thyR",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "neopharynx",
+     "kind": "wall"
+    },
+    {
+     "base": "stomaTrachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stoma",
+     "kind": "device"
+    },
+    {
+     "base": "lpVoice",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 264,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 353,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 218,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Removed larynx",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Pharynx–esophagus",
+     "x": 356,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "neopharynx"
+    },
+    {
+     "text": "Tracheal stoma",
+     "x": 352,
+     "y": 346,
+     "tx": 552,
+     "ty": 361,
+     "side": "R",
+     "target": "stoma"
+    },
+    {
+     "text": "Voice prosthesis",
+     "x": 350,
+     "y": 338,
+     "tx": 552,
+     "ty": 342,
+     "side": "R",
+     "target": "lpVoice"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "stomaTrachea"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 340,
+     "y": 346,
+     "zone": "stoma",
+     "title": "Oxygenate the neck",
+     "text": "In respiratory distress or arrest, apply oxygen and ventilation to the stoma (paediatric mask or LMA over the stoma); oral routes will not work."
+    },
+    {
+     "t": "c",
+     "x": 350,
+     "y": 338,
+     "zone": "lpVoice",
+     "title": "Prosthesis problems",
+     "text": "Leakage causes coughing with drinking; a dislodged prosthesis can be aspirated."
+    }
+   ],
+   "table": {
+    "access": "\"Neck breather\" sign; no oral or nasal oxygen",
+    "imaging": "Prosthesis may be seen on imaging; aspiration on CT",
+    "follow": "ENT and speech therapy follow-up"
+   },
+   "indication": "Advanced laryngeal or hypopharyngeal cancer, or salvage after failed chemoradiation.",
+   "implications": {
+    "access": [
+     "Suction, humidification and oxygen via the stoma",
+     "Never try to intubate orally; a cuffed tube can go into the stoma"
+    ],
+    "imaging": [
+     "Look for aspirated voice prosthesis if it is missing"
+    ],
+    "complications": [
+     {
+      "text": "Stomal crusting and mucus plugging",
+      "timing": "any time"
+     },
+     {
+      "text": "Pharyngocutaneous fistula",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypothyroidism and hypoparathyroidism (if thyroid removed or irradiated)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stomal stenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Breathless neck breather: check stoma patency, remove any stoma device, suction, oxygen to stoma"
+    ],
+    "tellConsultant": [
+     "Whether the patient is a total neck breather (laryngectomy) or has a tracheostomy"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Rare, but getting the airway wrong is dangerous"
+  },
+  {
+   "id": "neck-dissection",
+   "name": "Neck dissection",
+   "category": "neck",
+   "title": "Neck dissection",
+   "desc": "Lymph nodes on the right side of the neck have been removed through a long incision, with a suction drain; in a modified radical dissection the accessory nerve, internal jugular vein and sternocleidomastoid are kept.",
+   "caption": "Removes cervical lymph node levels for head and neck cancer. Radical dissection also takes the accessory nerve, internal jugular vein and sternocleidomastoid; modified and selective dissections spare them. Shoulder droop and pain follow accessory nerve injury. A left-sided dissection low in the neck risks a chyle leak from the thoracic duct. Many patients also have radiation, which causes fibrosis, hypothyroidism and later carotid disease.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyR",
+     "kind": "gb"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "isthmus",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "nodesN",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "ndScar",
+     "kind": "staple"
+    },
+    {
+     "base": "ndDrain",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 297,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Thyroid lobe",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 353,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Isthmus",
+     "x": 352,
+     "y": 232,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    },
+    {
+     "text": "Removed nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Incision",
+     "x": 254,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "ndScar"
+    },
+    {
+     "text": "Suction drain",
+     "x": 200,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "ndDrain"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 214,
+     "y": 240,
+     "zone": "accR",
+     "title": "Accessory nerve injury",
+     "text": "Shoulder droop, pain and weakness abducting the arm; physiotherapy."
+    },
+    {
+     "t": "c",
+     "x": 263,
+     "y": 290,
+     "zone": "ijvR",
+     "title": "Chyle leak or IJV thrombosis",
+     "text": "Milky drain fluid after eating (chyle leak; usually left side); neck swelling from venous thrombosis."
+    }
+   ],
+   "table": {
+    "access": "Avoid lines in the operated neck; check drain output and colour",
+    "imaging": "Post-treatment CT or PET at intervals",
+    "follow": "TSH after neck radiation; carotid imaging if symptoms"
+   },
+   "indication": "Nodal metastases from head and neck squamous cell carcinoma, thyroid cancer, skin cancer.",
+   "implications": {
+    "access": [
+     "Use the other side for jugular lines"
+    ],
+    "imaging": [
+     "Post-surgery and post-radiation change on CT can mimic recurrence; compare with baseline"
+    ],
+    "complications": [
+     {
+      "text": "Hematoma, chyle leak, wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Accessory nerve palsy, shoulder dysfunction",
+      "timing": "any time"
+     },
+     {
+      "text": "Lymphedema of face and neck",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Radiation hypothyroidism and carotid stenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Neck swelling with airway compromise",
+     "Sentinel bleed from a wound in an irradiated neck: carotid blowout risk"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "cricothyroidotomy",
+   "name": "Emergency cricothyroidotomy",
+   "category": "neck",
+   "title": "Emergency cricothyroidotomy",
+   "desc": "A horizontal incision through the cricothyroid membrane with a cuffed tube passed into the trachea below the vocal cords.",
+   "caption": "The final step of the can't-intubate, can't-oxygenate algorithm. Scalpel–bougie–tube through the cricothyroid membrane is fast because the membrane lies just under the skin and is below the vocal cords and above the thyroid isthmus. It is temporary: convert to a formal tracheostomy or intubation within days.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "jawN",
+     "kind": "organ"
+    },
+    {
+     "base": "neckN",
+     "kind": "organ"
+    },
+    {
+     "base": "scmR",
+     "kind": "wall"
+    },
+    {
+     "base": "scmL",
+     "kind": "wall"
+    },
+    {
+     "base": "clavN",
+     "kind": "wall"
+    },
+    {
+     "base": "notchN",
+     "kind": "wall"
+    },
+    {
+     "base": "nodesN",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ijvR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijvL",
+     "kind": "venous"
+    },
+    {
+     "base": "ccaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ccaL",
+     "kind": "arterial"
+    },
+    {
+     "base": "accR",
+     "kind": "bile"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "thyroidCart",
+     "kind": "organ"
+    },
+    {
+     "base": "ctMembrane",
+     "kind": "wall"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rings",
+     "kind": "wall"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "thyR",
+     "kind": "gb"
+    },
+    {
+     "base": "thyL",
+     "kind": "gb"
+    },
+    {
+     "base": "isthmus",
+     "kind": "gb"
+    },
+    {
+     "base": "parathy",
+     "kind": "gb"
+    },
+    {
+     "base": "cricIncision",
+     "kind": "cut"
+    },
+    {
+     "base": "cricTube",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Mandible",
+     "x": 250,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "jawN"
+    },
+    {
+     "text": "Cervical nodes",
+     "x": 252,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "nodesN"
+    },
+    {
+     "text": "Accessory nerve",
+     "x": 214,
+     "y": 240,
+     "tx": 124,
+     "ty": 259,
+     "side": "L",
+     "target": "accR"
+    },
+    {
+     "text": "Internal jugular",
+     "x": 263,
+     "y": 290,
+     "tx": 124,
+     "ty": 297,
+     "side": "L",
+     "target": "ijvR"
+    },
+    {
+     "text": "Common carotid a.",
+     "x": 292,
+     "y": 330,
+     "tx": 124,
+     "ty": 334,
+     "side": "L",
+     "target": "ccaR"
+    },
+    {
+     "text": "SCM muscle",
+     "x": 280,
+     "y": 260,
+     "tx": 124,
+     "ty": 278,
+     "side": "L",
+     "target": "scmR"
+    },
+    {
+     "text": "Thyroid lobe",
+     "x": 296,
+     "y": 236,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "thyR"
+    },
+    {
+     "text": "Clavicle",
+     "x": 220,
+     "y": 348,
+     "tx": 124,
+     "ty": 353,
+     "side": "L",
+     "target": "clavN"
+    },
+    {
+     "text": "Hyoid",
+     "x": 370,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "hyoid"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 356,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "thyroidCart"
+    },
+    {
+     "text": "Cricothyroid memb.",
+     "x": 352,
+     "y": 187,
+     "tx": 552,
+     "ty": 191,
+     "side": "R",
+     "target": "ctMembrane"
+    },
+    {
+     "text": "Cricoid",
+     "x": 356,
+     "y": 198,
+     "tx": 552,
+     "ty": 210,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Parathyroids",
+     "x": 382,
+     "y": 214,
+     "tx": 552,
+     "ty": 229,
+     "side": "R",
+     "target": "parathy"
+    },
+    {
+     "text": "Isthmus",
+     "x": 352,
+     "y": 232,
+     "tx": 552,
+     "ty": 267,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Recurrent laryngeal",
+     "x": 360,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 380,
+     "tx": 552,
+     "ty": 389,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Sternal notch",
+     "x": 360,
+     "y": 366,
+     "tx": 552,
+     "ty": 370,
+     "side": "R",
+     "target": "notchN"
+    },
+    {
+     "text": "Cric tube",
+     "x": 352,
+     "y": 220,
+     "tx": 552,
+     "ty": 248,
+     "side": "R",
+     "target": "cricTube"
+    },
+    {
+     "text": "Incision",
+     "x": 316,
+     "y": 187,
+     "tx": 124,
+     "ty": 191,
+     "side": "L",
+     "target": "cricIncision"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 340,
+     "y": 220,
+     "zone": "cricTube",
+     "title": "Misplacement",
+     "text": "Tube in the pretracheal tissue gives surgical emphysema and no capnography trace."
+    }
+   ],
+   "table": {
+    "access": "Temporary airway: plan conversion",
+    "imaging": "Confirm with capnography; chest X-ray",
+    "follow": "ENT for conversion and later laryngotracheal assessment"
+   },
+   "indication": "Can't intubate, can't oxygenate.",
+   "implications": {
+    "access": [
+     "Capnography confirms placement"
+    ],
+    "imaging": [
+     "Surgical emphysema on X-ray after the procedure is common"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, misplacement, surgical emphysema",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Subglottic stenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Voice change",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Loss of capnography trace"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Rare last-resort airway, but every acute physician should know the landmark"
+  },
+  {
+   "id": "microdiscectomy",
+   "name": "Lumbar microdiscectomy",
+   "category": "spine",
+   "title": "Lumbar microdiscectomy",
+   "desc": "An L4–5 disc herniation compressing the L5 root is removed through a small posterior incision and a window in the L4 lamina.",
+   "caption": "For sciatica from disc herniation that persists despite conservative care, or with progressive weakness. Most herniations improve without surgery; surgery gives faster leg-pain relief. Complications include dural tear with CSF leak, infection (discitis) and recurrent herniation at the same level.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "hniaL45",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "laminotomy",
+     "kind": "cut"
+    },
+    {
+     "base": "spineScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Removed herniation",
+     "x": 346,
+     "y": 322,
+     "tx": 552,
+     "ty": 348,
+     "side": "R",
+     "target": "hniaL45"
+    },
+    {
+     "text": "Laminotomy",
+     "x": 388,
+     "y": 306,
+     "tx": 552,
+     "ty": 310,
+     "side": "R",
+     "target": "laminotomy"
+    },
+    {
+     "text": "Incision",
+     "x": 502,
+     "y": 320,
+     "tx": 552,
+     "ty": 329,
+     "side": "R",
+     "target": "spineScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 346,
+     "y": 322,
+     "zone": "hniaL45",
+     "title": "Recurrent herniation",
+     "text": "Return of the same leg pain after a pain-free interval."
+    },
+    {
+     "t": "c",
+     "x": 382,
+     "y": 306,
+     "zone": "duraS",
+     "title": "Dural tear",
+     "text": "Positional headache or clear wound leak: CSF leak."
+    }
+   ],
+   "table": {
+    "access": "Early mobilisation",
+    "imaging": "MRI with contrast distinguishes scar from recurrent disc",
+    "follow": "Physio; return to work"
+   },
+   "indication": "Persistent radicular pain from disc herniation, progressive motor deficit.",
+   "implications": {
+    "access": [
+     "Usually day-case or overnight"
+    ],
+    "imaging": [
+     "Post-op MRI shows scar; contrast helps separate scar from recurrent disc"
+    ],
+    "complications": [
+     {
+      "text": "Dural tear, CSF leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection, discitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent herniation",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever with severe back pain weeks after surgery: discitis or epidural abscess",
+     "New urinary retention or saddle numbness"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "cauda-equina",
+   "name": "Cauda equina syndrome: emergency decompression",
+   "category": "spine",
+   "title": "Cauda equina syndrome: emergency decompression",
+   "desc": "A large central L5–S1 disc herniation fills the canal and compresses the cauda equina roots; the bladder is distended from retention.",
+   "caption": "A surgical emergency. Symptoms: bilateral sciatica, saddle anesthesia, urinary retention (painless), bowel or sexual dysfunction. Outcome depends on early decompression, ideally before retention is complete. Post-void residual by bladder scan supports the diagnosis but does not exclude it; MRI is needed urgently.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "cesDisc",
+     "kind": "mass"
+    },
+    {
+     "base": "bladderS",
+     "kind": "fluid"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 407,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Central disc",
+     "x": 356,
+     "y": 384,
+     "tx": 552,
+     "ty": 388,
+     "side": "R",
+     "target": "cesDisc"
+    },
+    {
+     "text": "Distended bladder",
+     "x": 170,
+     "y": 424,
+     "tx": 124,
+     "ty": 443,
+     "side": "L",
+     "target": "bladderS"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 352,
+     "y": 380,
+     "zone": "cesDisc",
+     "title": "Root compression",
+     "text": "Saddle numbness, weak ankles, reduced anal tone. Delay risks permanent incontinence and sexual dysfunction."
+    },
+    {
+     "t": "p",
+     "x": 180,
+     "y": 380,
+     "zone": "bladderS",
+     "title": "Painless retention",
+     "text": "Bladder scan for post-void residual; catheterise and record volume."
+    }
+   ],
+   "table": {
+    "access": "Bladder scan, catheter",
+    "imaging": "Emergency MRI lumbar spine",
+    "follow": "Bladder, bowel and sexual function follow-up"
+   },
+   "indication": "Cauda equina syndrome from disc, tumour, abscess or hematoma.",
+   "implications": {
+    "access": [
+     "Document saddle sensation, anal tone and post-void residual"
+    ],
+    "imaging": [
+     "Same-day MRI; do not wait for complete retention"
+    ],
+    "complications": [
+     {
+      "text": "Permanent sphincter and sexual dysfunction",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Chronic neuropathic pain",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Back pain with new urinary symptoms or saddle numbness: emergency MRI and spinal surgery referral"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Uncommon but must not be missed"
+  },
+  {
+   "id": "spinal-fusion",
+   "name": "Lumbar fusion (pedicle screws and cage)",
+   "category": "spine",
+   "title": "Lumbar fusion (pedicle screws and cage)",
+   "desc": "L4 and L5 are joined by pedicle screws and a rod from behind, with an interbody cage in the L4–5 disc space.",
+   "caption": "For instability (for example degenerative spondylolisthesis), deformity, fracture or after wide decompression. Fusion takes months; meanwhile hardware holds the level. Later problems: pseudarthrosis (non-union), hardware loosening or infection, and degeneration of the level above (adjacent segment disease).",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "dL4",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "cage",
+     "kind": "device"
+    },
+    {
+     "base": "screws",
+     "kind": "device"
+    },
+    {
+     "base": "rod",
+     "kind": "device"
+    },
+    {
+     "base": "spineScar",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Interbody cage",
+     "x": 290,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "cage"
+    },
+    {
+     "text": "Pedicle screws",
+     "x": 400,
+     "y": 296,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "screws"
+    },
+    {
+     "text": "Rod",
+     "x": 424,
+     "y": 330,
+     "tx": 552,
+     "ty": 343,
+     "side": "R",
+     "target": "rod"
+    },
+    {
+     "text": "Incision",
+     "x": 502,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "spineScar"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 424,
+     "y": 320,
+     "zone": "screws",
+     "title": "Hardware infection",
+     "text": "Wound drainage, fever or rising CRP weeks after fusion: may need washout; hardware often retained until fusion."
+    },
+    {
+     "t": "c",
+     "x": 290,
+     "y": 240,
+     "zone": "dL3",
+     "title": "Adjacent segment disease",
+     "text": "Degeneration of the level above the fusion years later."
+    }
+   ],
+   "table": {
+    "access": "Bracing and lifting rules per surgeon; VTE prophylaxis",
+    "imaging": "X-rays for hardware position and fusion; CT if non-union suspected",
+    "follow": "Surgeon follow-up with X-rays"
+   },
+   "indication": "Spondylolisthesis with stenosis, instability, deformity, fracture, tumour.",
+   "implications": {
+    "access": [
+     "MRI is usually possible (titanium), with artefact"
+    ],
+    "imaging": [
+     "Lucency around screws suggests loosening or infection"
+    ],
+    "complications": [
+     {
+      "text": "Wound infection, dural tear",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ileus, urinary retention, VTE",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pseudarthrosis, hardware failure",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adjacent segment disease",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New leg weakness after spine surgery: epidural hematoma, urgent imaging",
+     "Fever and wound drainage"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "kyphoplasty",
+   "name": "Vertebral augmentation (kyphoplasty)",
+   "category": "spine",
+   "title": "Vertebral augmentation (kyphoplasty)",
+   "desc": "An osteoporotic wedge compression fracture of L1 is filled with bone cement through a needle passed from behind through the pedicle.",
+   "caption": "Vertebroplasty or kyphoplasty (balloon first, then cement) for selected painful compression fractures. Benefit over conservative care is debated; selection matters. Cement can leak into veins (embolism) or the canal. A new fracture should prompt osteoporosis treatment and a check for myeloma or metastasis.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "wedgeL1",
+     "kind": "organ"
+    },
+    {
+     "base": "cement",
+     "kind": "device"
+    },
+    {
+     "base": "kyphoNeedle",
+     "kind": "device"
+    },
+    {
+     "base": "cementLeak",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 207,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Wedge fracture (L1)",
+     "x": 252,
+     "y": 150,
+     "tx": 124,
+     "ty": 169,
+     "side": "L",
+     "target": "wedgeL1"
+    },
+    {
+     "text": "Bone cement",
+     "x": 290,
+     "y": 150,
+     "tx": 124,
+     "ty": 188,
+     "side": "L",
+     "target": "cement"
+    },
+    {
+     "text": "Trocar",
+     "x": 440,
+     "y": 116,
+     "tx": 552,
+     "ty": 120,
+     "side": "R",
+     "target": "kyphoNeedle"
+    },
+    {
+     "text": "Cement leak (risk)",
+     "x": 336,
+     "y": 146,
+     "tx": 124,
+     "ty": 150,
+     "side": "L",
+     "target": "cementLeak"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 336,
+     "y": 146,
+     "zone": "cementLeak",
+     "title": "Cement leakage",
+     "text": "Leak into the canal causes cord or root compression; into veins, pulmonary cement embolism."
+    },
+    {
+     "t": "p",
+     "x": 290,
+     "y": 150,
+     "zone": "wedgeL1",
+     "title": "Why it broke",
+     "text": "Treat osteoporosis after any fragility fracture; consider myeloma or metastasis if atypical."
+    }
+   ],
+   "table": {
+    "access": "Lying flat for a short period after",
+    "imaging": "Cement visible on X-ray and CT; cement in pulmonary arteries on CT",
+    "follow": "Bone health assessment, falls prevention"
+   },
+   "indication": "Painful osteoporotic or malignant vertebral compression fracture not settling with analgesia.",
+   "implications": {
+    "access": [
+     "Hold anticoagulation per proceduralist"
+    ],
+    "imaging": [
+     "Dense cement in vertebra; look for lung cement emboli on chest CT"
+    ],
+    "complications": [
+     {
+      "text": "Cement leak, embolism",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "New adjacent fractures",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New leg weakness or breathlessness after the procedure"
+    ]
+   },
+   "links": [
+    {
+     "spec": "endo",
+     "page": "physiology",
+     "id": "endo-calcium",
+     "label": "Calcium and bone physiology"
+    }
+   ],
+   "freq": 3
+  },
+  {
+   "id": "epidural-steroid",
+   "name": "Epidural steroid injection",
+   "category": "spine",
+   "title": "Epidural steroid injection",
+   "desc": "A needle from the back passes between the L4 and L5 laminae into the epidural space behind the dural sac, where steroid and local anesthetic are injected.",
+   "caption": "Interlaminar or transforaminal injection for radicular pain gives short-term relief for some patients. Risks are low: dural puncture headache, infection (epidural abscess), hematoma in anticoagulated patients, transient hyperglycemia from the steroid, and rare serious neurologic injury with particulate steroid in transforaminal injections.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT12",
+     "kind": "organ"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "esiInject",
+     "kind": "fluid"
+    },
+    {
+     "base": "esiNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "T12",
+     "x": 252,
+     "y": 95,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "vT12"
+    },
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Needle",
+     "x": 460,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "esiNeedle"
+    },
+    {
+     "text": "Epidural injectate",
+     "x": 382,
+     "y": 330,
+     "tx": 552,
+     "ty": 343,
+     "side": "R",
+     "target": "esiInject"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 382,
+     "y": 330,
+     "zone": "esiInject",
+     "title": "Epidural hematoma or abscess",
+     "text": "Increasing back pain and new weakness days after injection: urgent MRI."
+    },
+    {
+     "t": "p",
+     "x": 460,
+     "y": 320,
+     "zone": "esiNeedle",
+     "title": "Steroid effects",
+     "text": "Blood glucose rises for a few days in people with diabetes; adrenal suppression with repeated injections."
+    }
+   ],
+   "table": {
+    "access": "Anticoagulant and antiplatelet holding per ASRA-type guidance and the proceduralist",
+    "imaging": "Fluoroscopic guidance",
+    "follow": "Pain clinic"
+   },
+   "indication": "Radicular pain from disc herniation or stenosis.",
+   "implications": {
+    "access": [
+     "Warn patients with diabetes about high glucose for a few days"
+    ],
+    "imaging": [
+     "MRI for new deficit after injection"
+    ],
+    "complications": [
+     {
+      "text": "Post-dural puncture headache",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Transient hyperglycemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Epidural hematoma or abscess (rare)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Fever, severe back pain or new weakness after a spinal injection"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "mscc",
+   "name": "Metastatic spinal cord compression: decompression and fixation",
+   "category": "spine",
+   "title": "Metastatic spinal cord compression: decompression and fixation",
+   "desc": "A metastasis has destroyed the T12 body and extends back into the canal, compressing the spinal cord; posterior screws and rods span T11 to L1 after decompression, followed by radiotherapy.",
+   "caption": "An oncologic emergency: new back pain in someone with cancer, especially thoracic or worse lying down, can precede weakness. Give corticosteroids and get urgent whole-spine MRI. In selected patients, decompressive surgery plus radiotherapy kept more patients walking than radiotherapy alone (Patchell 2005). Others receive radiotherapy alone.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "backSkin",
+     "kind": "wall"
+    },
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT11",
+     "kind": "gb"
+    },
+    {
+     "base": "lamT11",
+     "kind": "organ"
+    },
+    {
+     "base": "spT11",
+     "kind": "organ"
+    },
+    {
+     "base": "dT12",
+     "kind": "gb"
+    },
+    {
+     "base": "spT12",
+     "kind": "organ"
+    },
+    {
+     "base": "vL1",
+     "kind": "organ"
+    },
+    {
+     "base": "dL1",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL1",
+     "kind": "organ"
+    },
+    {
+     "base": "spL1",
+     "kind": "organ"
+    },
+    {
+     "base": "vL2",
+     "kind": "organ"
+    },
+    {
+     "base": "dL2",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL2",
+     "kind": "organ"
+    },
+    {
+     "base": "spL2",
+     "kind": "organ"
+    },
+    {
+     "base": "vL3",
+     "kind": "organ"
+    },
+    {
+     "base": "dL3",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL3",
+     "kind": "organ"
+    },
+    {
+     "base": "spL3",
+     "kind": "organ"
+    },
+    {
+     "base": "vL4",
+     "kind": "organ"
+    },
+    {
+     "base": "dL4",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL4",
+     "kind": "organ"
+    },
+    {
+     "base": "spL4",
+     "kind": "organ"
+    },
+    {
+     "base": "vL5",
+     "kind": "organ"
+    },
+    {
+     "base": "dL5",
+     "kind": "gb"
+    },
+    {
+     "base": "lamL5",
+     "kind": "organ"
+    },
+    {
+     "base": "spL5",
+     "kind": "organ"
+    },
+    {
+     "base": "sacrum",
+     "kind": "organ"
+    },
+    {
+     "base": "duraS",
+     "kind": "fluid"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "caudaS",
+     "kind": "bile"
+    },
+    {
+     "base": "rootL5",
+     "kind": "bile"
+    },
+    {
+     "base": "vT12",
+     "kind": "organ"
+    },
+    {
+     "base": "lamT12",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "mets",
+     "kind": "mass"
+    },
+    {
+     "base": "mscc",
+     "kind": "mass"
+    },
+    {
+     "base": "rtFieldS",
+     "kind": "fluid"
+    },
+    {
+     "base": "msccRod",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "L1",
+     "x": 252,
+     "y": 145,
+     "tx": 124,
+     "ty": 149,
+     "side": "L",
+     "target": "vL1"
+    },
+    {
+     "text": "L3",
+     "x": 252,
+     "y": 245,
+     "tx": 124,
+     "ty": 249,
+     "side": "L",
+     "target": "vL3"
+    },
+    {
+     "text": "L4–5 disc",
+     "x": 256,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "dL4"
+    },
+    {
+     "text": "L5",
+     "x": 252,
+     "y": 345,
+     "tx": 124,
+     "ty": 349,
+     "side": "L",
+     "target": "vL5"
+    },
+    {
+     "text": "Sacrum",
+     "x": 262,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "sacrum"
+    },
+    {
+     "text": "Aorta",
+     "x": 200,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "L5 nerve root",
+     "x": 336,
+     "y": 362,
+     "tx": 124,
+     "ty": 368,
+     "side": "L",
+     "target": "rootL5"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 358,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (about L1)",
+     "x": 356,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 358,
+     "y": 250,
+     "tx": 552,
+     "ty": 263,
+     "side": "R",
+     "target": "caudaS"
+    },
+    {
+     "text": "Dural sac (CSF)",
+     "x": 370,
+     "y": 390,
+     "tx": 552,
+     "ty": 394,
+     "side": "R",
+     "target": "duraS"
+    },
+    {
+     "text": "Lamina",
+     "x": 382,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "lamL3"
+    },
+    {
+     "text": "Spinous process",
+     "x": 440,
+     "y": 196,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "spL2"
+    },
+    {
+     "text": "Metastasis (T12)",
+     "x": 260,
+     "y": 96,
+     "tx": 124,
+     "ty": 100,
+     "side": "L",
+     "target": "mets"
+    },
+    {
+     "text": "Cord compression",
+     "x": 360,
+     "y": 104,
+     "tx": 552,
+     "ty": 108,
+     "side": "R",
+     "target": "mscc"
+    },
+    {
+     "text": "Screws and rods",
+     "x": 430,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "msccRod"
+    },
+    {
+     "text": "Radiation field",
+     "x": 460,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "rtFieldS"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 350,
+     "y": 104,
+     "zone": "mscc",
+     "title": "Cord compression",
+     "text": "Leg weakness, sensory level, urinary retention. Ambulatory status at diagnosis predicts outcome: act before weakness."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 96,
+     "zone": "mets",
+     "title": "Instability",
+     "text": "Mechanical pain on movement and vertebral collapse suggest instability that radiotherapy alone does not fix."
+    }
+   ],
+   "table": {
+    "access": "Flat or log-roll until stability assessed (local protocol); VTE prophylaxis",
+    "imaging": "Urgent whole-spine MRI",
+    "follow": "Oncology, rehabilitation"
+   },
+   "indication": "Metastatic epidural compression with instability or neurologic deficit in a patient fit for surgery.",
+   "implications": {
+    "access": [
+     "Start corticosteroids once suspected, per local protocol; check glucose"
+    ],
+    "imaging": [
+     "Whole-spine MRI: there may be several levels"
+    ],
+    "complications": [
+     {
+      "text": "Wound breakdown after radiotherapy",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hardware failure",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrent compression",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Back pain plus any neurologic symptom in a patient with cancer: same-day MRI"
+    ]
+   },
+   "links": [
+    {
+     "spec": "onc",
+     "page": "physiology",
+     "id": "onc-mscc",
+     "label": "Oncologic emergencies"
+    }
+   ],
+   "freq": 2
   }
  ]
 }

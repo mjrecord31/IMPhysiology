@@ -144,7 +144,7 @@ export const views = [
     impl: { access: ['Fluid balance and renal function closely after aortic clamping'], imaging: ['Late: CT for graft infection (gas, fluid around graft) or anastomotic pseudoaneurysm'],
       complications: [['Bleeding, acute kidney injury, ileus', 'E'], ['Colonic ischemia', 'E'], ['Incisional hernia', 'L'], ['Graft infection, aortoenteric fistula', 'L']],
       redFlags: ['GI bleeding after aortic graft: aortoenteric fistula until proven otherwise', 'Fever or back pain years later: graft infection'] },
-    links: [L('cardio', 'anatomy', 'evar', 'EVAR (endovascular repair)')] }),
+    links: [L('cardio', 'anatomy', 'anat-evar', 'EVAR (endovascular repair)')] }),
 
   v({ id: 'abf', name: 'Aortobifemoral bypass', category: 'aortic', frame: 'legs', ref: 'normal-legs',
     desc: 'A bifurcated prosthetic graft runs from the infrarenal aorta to both common femoral arteries, bypassing occluded iliac arteries.',
