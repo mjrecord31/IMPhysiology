@@ -21,7 +21,7 @@ const NODES = [['bodyN', 'wall'], ['headN', 'wall'], ['spleenN', 'organ'], ['wal
 const nodeLabels = [['Waldeyer ring', 'waldeyer', 340, 70], ['Cervical', 'cervR', 318, 104], ['R supraclavicular', 'supraR', 296, 124], ['Axillary', 'axR', 244, 170], ['Mediastinal / hilar', 'medN', 330, 182], ['Epitrochlear', 'epiR', 210, 262], ['Iliac', 'iliacR', 306, 366], ['Inguinal', 'ingR', 290, 412],
   ['L supraclavicular', 'supraL', 384, 124], ['Spleen', 'spleenN', 408, 254], ['Para-aortic', 'paraAo', 344, 296], ['Mesenteric', 'mesN', 376, 304]];
 
-export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'spleen', name: 'Spleen' }, { id: 'ivc', name: 'IVC filters' }, { id: 'marrow', name: 'Marrow and node biopsy' }];
+export const categories = [{ id: 'reference', name: 'Reference' }, { id: 'spleen', name: 'Spleen' }, { id: 'ivc', name: 'Venous: filters and stents' }, { id: 'liver', name: 'Liver' }, { id: 'marrow', name: 'Marrow and node biopsy' }];
 
 export const views = [
   v({ id: 'normal-habdo', name: 'Spleen, splenic vessels and IVC', category: 'reference', frame: 'habdo', ref: 'normal-habdo',
@@ -111,4 +111,31 @@ export const views = [
     impl: { access: ['Ask the operator to send tissue fresh for flow cytometry when lymphoma is suspected; tell them the clinical question', 'Avoid steroids before biopsy when lymphoma is possible: they can shrink nodes and obscure the diagnosis'], imaging: ['PET-CT points to the most avid node for biopsy and stages lymphoma'],
       complications: [['Bleeding, hematoma', 'E'], ['Wound infection, seroma', 'E'], ['Spinal accessory nerve injury (posterior cervical triangle)', 'E'], ['Chyle leak (left supraclavicular)', 'E'], ['Non-diagnostic sample needing repeat biopsy', 'A']],
       redFlags: ['Shoulder drop or weak shoulder shrug after a neck node biopsy: spinal accessory nerve injury', 'Milky drainage from a left neck wound: chyle leak'], tell: ['Which node was taken, method (excision or core), whether fresh tissue went for flow cytometry'] } }),
+  v({ id: 'iliac-stent', name: 'Iliac vein compression (May–Thurner): thrombus removal and stent', category: 'ivc', frame: 'habdo', ref: 'normal-habdo',
+    desc: 'The right common iliac artery crosses and compresses the left common iliac vein against the spine; thrombus has formed below the narrowing, and a self-expanding venous stent now holds the vein open after catheter-directed clot removal.',
+    caption: 'Chronic pulsatile compression of the left common iliac vein by the overlying right common iliac artery causes a fibrotic narrowing. It explains why iliofemoral DVT is commoner on the left, and it should be suspected in a young patient (often a woman) with extensive left-leg DVT. Most DVTs are treated with anticoagulation alone; catheter-directed thrombolysis or mechanical thrombectomy, followed by stenting of the compressed segment, is reserved for selected patients with extensive iliofemoral DVT, severe symptoms or threatened limb (phlegmasia), and low bleeding risk. Anticoagulation continues afterward, often with an antiplatelet, and stents are followed with duplex.',
+    indication: 'Extensive symptomatic iliofemoral DVT with low bleeding risk; phlegmasia cerulea dolens; severe post-thrombotic syndrome with a culprit iliac lesion.',
+    layers: [...HABDO, ['leftIlDvt', 'mass'], ['ilStent', 'stent'], ['rciaH', 'arterial'], ['mtComp', 'mass']],
+    labels: [...keep(habdoLabels, 'iliacVRH'), ['R common iliac a.', 'rciaH', 318, 440], ['Compression point', 'mtComp', 334, 410], ['Left iliac vein stent', 'ilStent', 352, 432], ['Residual thrombus', 'leftIlDvt', 356, 450]],
+    effects: [ef('p', 390, 420, 'ilStent', 'Venous outflow restored', 'Less leg swelling and pain; may lower the risk of post-thrombotic syndrome in selected patients.'),
+      ef('c', 280, 400, 'iliacVRH', 'Bleeding', 'Thrombolysis carries a real risk of major and intracranial bleeding; patient selection matters.'),
+      ef('c', 400, 380, 'iliacVLH', 'Stent thrombosis', 'Recurrent swelling and pain; needs urgent duplex.')],
+    table: T('Popliteal or femoral venous access, often prone; anticoagulation continued afterward', 'Duplex ultrasound; CT or MR venography and intravascular ultrasound define the lesion', 'Duplex surveillance of the stent; anticoagulant duration per the thrombosis team'),
+    impl: { access: ['Do not stop anticoagulation after a venous stent without asking the vascular team'], imaging: ['Duplex ultrasound for recurrent leg swelling'],
+      complications: [['Major bleeding with thrombolysis, including intracranial', 'E'], ['Access-site hematoma', 'E'], ['Pulmonary embolism during clot removal', 'E'], ['Stent thrombosis', 'A'], ['Post-thrombotic syndrome', 'L']],
+      redFlags: ['Leg swollen, blue and painful with poor pulses: phlegmasia, urgent vascular review', 'Headache or neurological change during thrombolysis: stop the infusion, urgent CT'], tell: ['Thrombus extent, procedure date, stent location, anticoagulant and antiplatelet plan'] } }),
+  v({ id: 'tj-liver-biopsy', name: 'Transjugular liver biopsy', category: 'liver', frame: 'habdo', ref: 'normal-habdo',
+    desc: 'A catheter from the right internal jugular vein passes down through the right atrium into the IVC and a hepatic vein; a biopsy needle passes from inside the vein into the liver.',
+    caption: 'When coagulopathy, thrombocytopenia or ascites make a percutaneous liver biopsy risky, the transjugular route takes tissue from inside a hepatic vein, so any bleeding drains back into the circulation rather than into the peritoneum. Pressures can be measured at the same time: the hepatic venous pressure gradient (wedged minus free hepatic venous pressure) quantifies portal hypertension. Cores are smaller and more fragmented than percutaneous cores but usually adequate.',
+    indication: 'Liver biopsy in coagulopathy, low platelets, massive ascites or obesity; when portal pressure measurement is also wanted (acute liver failure, suspected cirrhosis, hematologic infiltration).',
+    layers: [...HABDO, ['hepVein', 'venous'], ['tjCath', 'device'], ['tjNeedle', 'device']],
+    anast: [[318, 20, 'From the right internal jugular vein', 'port'], [234, 104, 'Needle into liver from the hepatic vein', 'tip']],
+    labels: [...habdoLabels, ['Hepatic vein', 'hepVein', 280, 76], ['Transjugular catheter', 'tjCath', 318, 30]],
+    effects: [ef('p', 220, 130, 'liverH', 'Tissue plus pressures', 'Histology and the hepatic venous pressure gradient in one procedure.'),
+      ef('c', 180, 70, 'liverH', 'Capsular perforation', 'Uncommon; intraperitoneal bleeding if the needle exits the liver.'),
+      ef('c', 300, 40, 'ivcH', 'Arrhythmia and neck complications', 'Atrial ectopy as the catheter passes the right atrium; neck hematoma, carotid puncture.')],
+    table: T('Neck access; platelets and INR can be lower than for percutaneous biopsy (per local policy)', 'Ultrasound before for liver anatomy and hepatic vein patency', 'Histology; HVPG guides portal hypertension management'),
+    impl: { access: ['Correct only as the operator requests; the route is chosen because correction is difficult'], imaging: ['Ultrasound if abdominal pain or a falling hemoglobin afterward'],
+      complications: [['Neck hematoma, carotid puncture', 'E'], ['Arrhythmia while crossing the atrium', 'E'], ['Capsular perforation, hemoperitoneum', 'E'], ['Hemobilia (rare)', 'E'], ['Inadequate sample', 'A']],
+      redFlags: ['Abdominal pain with hypotension or a falling hemoglobin afterward: intraperitoneal bleeding'], tell: ['Indication, coagulation results, HVPG if measured'] } }),
 ];

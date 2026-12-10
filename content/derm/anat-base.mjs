@@ -106,5 +106,12 @@ export const base = {
   edcChar: { type: 'area', d: 'M238 124 C270 132 304 132 332 124 L332 132 C304 140 270 140 238 132 Z' },
   cryoBall: { type: 'area', d: 'M232 96 C232 156 340 156 340 96 Z' },
   cryoNozzle: { d: 'M286 20 L286 66', w: 8 },
-  cryoSpray: { d: 'M286 66 L262 88 M286 66 L286 90 M286 66 L310 88', w: 2 }
+  cryoSpray: { d: 'M286 66 L262 88 M286 66 L286 90 M286 66 L310 88', w: 2 },
+  // biopsy for blistering disease; epidermoid cyst excision
+  punchHE: { d: 'M368 76 L368 200 L392 200 L392 76', w: 2 },
+  punchDIF: { d: 'M440 92 L440 200 L464 200 L464 92', w: 2 },
+  epCyst: { type: 'area', d: 'M290 170 C290 132 390 132 390 170 C390 210 290 210 290 170 Z' },
+  cystPunctum: { d: 'M340 96 L340 134', w: 3 },
+  cystMargin: { d: 'M272 96 L280 224 L400 224 L408 96', w: 3 },
+  cystMarks: { type: 'staple', d: 'M272 90 L318 90 M362 90 L408 90' }
 };

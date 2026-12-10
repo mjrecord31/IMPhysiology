@@ -75,5 +75,9 @@ export const base = {
   paBalloon: { type: 'circle', x: 268, y: 184, r: 5 },
   paTooFar: { d: 'M270 184 C252 190 236 206 224 224', w: 4 },
   tvpWire: { d: 'M300 20 L312 96 L318 110 L318 200 C316 240 330 270 360 282 C384 292 404 298 420 300', w: 3 },
-  tvpTip: { type: 'circle', x: 420, y: 300, r: 5 }
+  tvpTip: { type: 'circle', x: 420, y: 300, r: 5 },
+  // left IJ line and loop recorder
+  lijCvc: { d: 'M382 20 L372 92 C352 100 332 104 320 112 L318 192', w: 4 },
+  lijShort: { d: 'M382 20 L372 92 C362 96 352 100 340 102', w: 4 },
+  ilr: { type: 'rect', x: 366, y: 206, w: 40, h: 12, rx: 5 }
 };

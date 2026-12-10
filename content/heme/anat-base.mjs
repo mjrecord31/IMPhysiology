@@ -79,5 +79,13 @@ export const base = {
   axLBig: { type: 'circle', x: 438, y: 170, r: 15 },
   supraLBig: { type: 'circle', x: 386, y: 124, r: 11 },
   nodeCore: { d: 'M506 148 L450 166', w: 3 },
-  nodeExcision: { d: 'M368 140 L404 140', w: 3 }
+  nodeExcision: { d: 'M368 140 L404 140', w: 3 },
+  // iliac vein stent and transjugular liver biopsy
+  rciaH: { d: 'M352 386 C342 404 326 428 312 456', w: 8 },
+  mtComp: { type: 'circle', x: 334, y: 410, r: 6 },
+  leftIlDvt: { d: 'M340 422 C348 434 354 446 357 456', w: 8 },
+  ilStent: { d: 'M322 390 C334 406 348 428 356 452', w: 13 },
+  hepVein: { d: 'M318 62 C296 70 270 82 240 98', w: 6 },
+  tjCath: { d: 'M318 20 L318 60 C300 68 276 80 250 92', w: 3 },
+  tjNeedle: { d: 'M250 92 L234 104', w: 2 }
 };

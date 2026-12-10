@@ -63,5 +63,12 @@ export const base = {
   spacerHead: { type: 'circle', x: 340, y: 228, r: 26 },
   spacerStem: { d: 'M330 250 C306 274 276 298 262 326 L258 380', w: 14 },
   subacBursa: { type: 'area', d: 'M272 94 C310 88 370 92 404 102 L398 114 C362 106 312 104 274 108 Z' },
-  shInjNeedle: { d: 'M150 104 L318 102', w: 3 }
+  shInjNeedle: { d: 'M150 104 L318 102', w: 3 },
+  // hip aspiration and dynamic hip screw
+  hipEff: { type: 'area', d: 'M276 236 C284 176 386 172 392 230 C394 284 340 304 298 292 C280 284 272 258 276 236 Z' },
+  hipNeedle: { d: 'M150 244 L300 252', w: 3 },
+  itFx: { d: 'M232 276 C246 310 266 336 290 352', w: 3 },
+  dhsScrew: { d: 'M214 344 L328 238', w: 9 },
+  dhsPlate: { d: 'M206 328 L218 440', w: 10 },
+  dhsCortical: { d: 'M210 372 L262 368 M214 404 L266 400 M216 432 L268 428', w: 4 }
 };

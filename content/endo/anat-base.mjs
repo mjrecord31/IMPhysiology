@@ -89,5 +89,10 @@ export const base = {
   flap: { d: sel('M180 300 C240 296 300 300 340 296 C380 290 404 240 420 214'), w: 4 },
   // thyroid nodule FNA
   thyNodule: { type: 'circle', x: 306, y: 236, r: 12 },
-  fnaNeedle: { d: 'M324 340 L308 250', w: 3 }
+  fnaNeedle: { d: 'M324 340 L308 250', w: 3 },
+  // pituitary apoplexy and thyroid nodule ablation
+  apoplexyBleed: { type: 'area', d: sel('M414 186 C406 160 420 138 442 140 C462 142 466 170 458 190 C448 204 422 204 414 186 Z') },
+  thyNoduleL: { type: 'circle', x: 378, y: 238, r: 16 },
+  rfaZone: { type: 'circle', x: 378, y: 238, r: 11 },
+  rfaProbe: { d: 'M326 228 L378 238', w: 4 }
 };

@@ -344,6 +344,30 @@
    "x": 268,
    "y": 220,
    "r": 5
+  },
+  "laminaRest": {
+   "d": "M412 40 L470 40 M412 112 L470 112 M412 328 L470 328 M412 400 L470 400",
+   "w": 26
+  },
+  "laminaGone": {
+   "d": "M412 184 L470 184 M412 256 L470 256",
+   "w": 26
+  },
+  "seaResidual": {
+   "type": "area",
+   "d": "M390 200 C398 206 398 244 392 252 C386 246 386 208 390 200 Z"
+  },
+  "spDrain": {
+   "d": "M540 230 L470 226 L402 224",
+   "w": 4
+  },
+  "prevAbsc": {
+   "type": "area",
+   "d": "M352 130 C372 144 374 250 358 278 C344 252 342 160 352 130 Z"
+  },
+  "cDiscitis": {
+   "type": "area",
+   "d": "M366 176 L420 176 L420 196 L366 196 Z"
   }
  },
  "categories": [
@@ -1804,6 +1828,319 @@
    "freq": 1
   },
   {
+   "id": "prevert-abscess",
+   "name": "Cervical discitis with prevertebral abscess",
+   "category": "neck",
+   "title": "Cervical discitis with prevertebral abscess",
+   "desc": "An infected cervical disc between two vertebral bodies has spread forward into a prevertebral abscess that bulges toward the pharynx and airway.",
+   "caption": "Cervical vertebral osteomyelitis and discitis can spread forward into the prevertebral space (behind the prevertebral fascia) or backward into the epidural space. Prevertebral swelling can compress the pharynx and airway and cause painful swallowing, neck pain and stiffness. The prevertebral space runs down to the coccyx, so infection can track inferiorly. Causes include bacteremia (S. aureus, gram-negatives in older adults, TB), and spread after neck surgery or esophageal injury. Management is antibiotics with drainage (often anterior surgical approach, sometimes with fusion) and close airway monitoring.",
+   "frame": "dneck",
+   "ref": "normal-dneck",
+   "svgLayers": [
+    {
+     "base": "skinFace",
+     "kind": "wall"
+    },
+    {
+     "base": "skullBase",
+     "kind": "wall"
+    },
+    {
+     "base": "mediastinum",
+     "kind": "organ"
+    },
+    {
+     "base": "heartN",
+     "kind": "organ"
+    },
+    {
+     "base": "vertebraeN",
+     "kind": "wall"
+    },
+    {
+     "base": "cordN",
+     "kind": "bile"
+    },
+    {
+     "base": "prevertSp",
+     "kind": "flow"
+    },
+    {
+     "base": "dangerSp",
+     "kind": "flow"
+    },
+    {
+     "base": "retroSp",
+     "kind": "flow"
+    },
+    {
+     "base": "pharynx",
+     "kind": "native"
+    },
+    {
+     "base": "tonsil",
+     "kind": "organ"
+    },
+    {
+     "base": "tongue",
+     "kind": "organ"
+    },
+    {
+     "base": "floorMouth",
+     "kind": "flow"
+    },
+    {
+     "base": "mandible",
+     "kind": "wall"
+    },
+    {
+     "base": "hyoid",
+     "kind": "wall"
+    },
+    {
+     "base": "larynxN",
+     "kind": "airway"
+    },
+    {
+     "base": "tracheaN",
+     "kind": "airway"
+    },
+    {
+     "base": "cDiscitis",
+     "kind": "collection"
+    },
+    {
+     "base": "prevAbsc",
+     "kind": "collection"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Tongue",
+     "x": 240,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "tongue"
+    },
+    {
+     "text": "Mandible",
+     "x": 200,
+     "y": 206,
+     "tx": 124,
+     "ty": 210,
+     "side": "L",
+     "target": "mandible"
+    },
+    {
+     "text": "Submandibular space",
+     "x": 230,
+     "y": 218,
+     "tx": 124,
+     "ty": 229,
+     "side": "L",
+     "target": "floorMouth"
+    },
+    {
+     "text": "Hyoid",
+     "x": 262,
+     "y": 248,
+     "tx": 124,
+     "ty": 252,
+     "side": "L",
+     "target": "hyoid"
+    },
+    {
+     "text": "Larynx",
+     "x": 262,
+     "y": 296,
+     "tx": 124,
+     "ty": 300,
+     "side": "L",
+     "target": "larynxN"
+    },
+    {
+     "text": "Trachea",
+     "x": 274,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tracheaN"
+    },
+    {
+     "text": "Mediastinum",
+     "x": 260,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "mediastinum"
+    },
+    {
+     "text": "Skull base",
+     "x": 420,
+     "y": 26,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "skullBase"
+    },
+    {
+     "text": "Palatine tonsil",
+     "x": 306,
+     "y": 150,
+     "tx": 124,
+     "ty": 173,
+     "side": "L",
+     "target": "tonsil"
+    },
+    {
+     "text": "Pharynx",
+     "x": 320,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "pharynx"
+    },
+    {
+     "text": "Retropharyngeal",
+     "x": 336,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "retroSp"
+    },
+    {
+     "text": "Danger space",
+     "x": 346,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "dangerSp"
+    },
+    {
+     "text": "Cervical vertebrae",
+     "x": 400,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "vertebraeN"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 450,
+     "y": 240,
+     "tx": 552,
+     "ty": 244,
+     "side": "R",
+     "target": "cordN"
+    },
+    {
+     "text": "Infected disc",
+     "x": 400,
+     "y": 186,
+     "tx": 552,
+     "ty": 190,
+     "side": "R",
+     "target": "cDiscitis"
+    },
+    {
+     "text": "Prevertebral abscess",
+     "x": 360,
+     "y": 210,
+     "tx": 552,
+     "ty": 214,
+     "side": "R",
+     "target": "prevAbsc"
+    },
+    {
+     "text": "Prevertebral space",
+     "x": 356,
+     "y": 430,
+     "tx": 552,
+     "ty": 434,
+     "side": "R",
+     "target": "prevertSp"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 310,
+     "y": 200,
+     "zone": "pharynx",
+     "title": "Airway compromise",
+     "text": "Anterior swelling narrows the pharynx: stridor, muffled voice, inability to swallow secretions."
+    },
+    {
+     "t": "c",
+     "x": 450,
+     "y": 200,
+     "zone": "cordN",
+     "title": "Epidural spread",
+     "text": "Backward spread compresses the cervical cord: weakness in arms and legs."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 330,
+     "zone": "prevertSp",
+     "title": "Tracking downward",
+     "text": "The prevertebral space continues into the chest; mediastinal extension is possible."
+    }
+   ],
+   "table": {
+    "access": "Airway assessment early; anesthesia involvement if swelling is large",
+    "imaging": "MRI cervical spine with gadolinium (and whole spine); CT neck shows prevertebral swelling",
+    "follow": "Antibiotics for weeks; repeat imaging if not improving"
+   },
+   "indication": "Teaching view: cervical spine infection threatening airway and cord.",
+   "implications": {
+    "access": [
+     "Airway first: senior anesthesia and ENT/spine review if stridor or drooling",
+     "Blood cultures before antibiotics"
+    ],
+    "imaging": [
+     "Lateral neck film or CT: widened prevertebral soft tissue"
+    ],
+    "complications": [
+     {
+      "text": "Airway obstruction",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Spinal cord compression",
+      "timing": "any time"
+     },
+     {
+      "text": "Mediastinitis",
+      "timing": "any time"
+     },
+     {
+      "text": "Cervical instability or kyphosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Stridor, drooling or inability to swallow: airway emergency",
+     "Limb weakness or numbness: cord compression, urgent MRI"
+    ],
+    "tellConsultant": [
+     "Airway status, neurological examination, organism, imaging extent"
+    ]
+   },
+   "freq": 1
+  },
+  {
    "id": "psoas-abscess",
    "name": "Psoas abscess",
    "category": "retro",
@@ -3013,6 +3350,286 @@
     ],
     "tellConsultant": [
      "Blood culture results, antibiotic exposure before biopsy, tests requested on the sample"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "laminectomy",
+   "name": "Decompressive laminectomy for spinal epidural abscess",
+   "category": "spine",
+   "title": "Decompressive laminectomy for spinal epidural abscess",
+   "desc": "Two laminae over a posterior epidural abscess have been removed, the pus drained and a drain left; the spinal cord is no longer compressed.",
+   "caption": "Spinal epidural abscess classically gives back pain, fever and then neurological deficit, but the full triad is often missing; risk factors include injection drug use, diabetes, recent spinal procedures and bacteremia (usually S. aureus). Surgical decompression (laminectomy over the abscess with drainage) plus antibiotics is standard when there is any neurological deficit or progression, because outcome depends on how long the cord has been compressed. Selected patients without deficit can be treated with antibiotics alone under close neurological observation, with surgery if they worsen. Antibiotics typically run 6–8 weeks; multi-level laminectomy can destabilize the spine and need fixation.",
+   "frame": "spine",
+   "ref": "normal-spine",
+   "svgLayers": [
+    {
+     "base": "aortaS",
+     "kind": "arterial"
+    },
+    {
+     "base": "vbodies",
+     "kind": "organ"
+    },
+    {
+     "base": "discsS",
+     "kind": "wall"
+    },
+    {
+     "base": "canalAnt",
+     "kind": "wall"
+    },
+    {
+     "base": "epidAnt",
+     "kind": "flow"
+    },
+    {
+     "base": "epidPost",
+     "kind": "flow"
+    },
+    {
+     "base": "dura",
+     "kind": "wall"
+    },
+    {
+     "base": "cordS",
+     "kind": "bile"
+    },
+    {
+     "base": "cauda",
+     "kind": "bile"
+    },
+    {
+     "base": "spinous",
+     "kind": "organ"
+    },
+    {
+     "base": "skinBack",
+     "kind": "wall"
+    },
+    {
+     "base": "laminaRest",
+     "kind": "organ"
+    },
+    {
+     "base": "laminaGone",
+     "kind": "ghost"
+    },
+    {
+     "base": "seaResidual",
+     "kind": "collection"
+    },
+    {
+     "base": "spDrain",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 540,
+     "y": 230,
+     "name": "Wound drain",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Aorta",
+     "x": 150,
+     "y": 80,
+     "tx": 124,
+     "ty": 84,
+     "side": "L",
+     "target": "aortaS"
+    },
+    {
+     "text": "Vertebral body",
+     "x": 240,
+     "y": 112,
+     "tx": 124,
+     "ty": 116,
+     "side": "L",
+     "target": "vbodies"
+    },
+    {
+     "text": "Disc",
+     "x": 240,
+     "y": 148,
+     "tx": 124,
+     "ty": 152,
+     "side": "L",
+     "target": "discsS"
+    },
+    {
+     "text": "Anterior epidural",
+     "x": 320,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "epidAnt"
+    },
+    {
+     "text": "Spinal cord",
+     "x": 359,
+     "y": 120,
+     "tx": 552,
+     "ty": 135,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Conus (≈ L1–L2)",
+     "x": 354,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "cordS"
+    },
+    {
+     "text": "Cauda equina",
+     "x": 356,
+     "y": 400,
+     "tx": 552,
+     "ty": 404,
+     "side": "R",
+     "target": "cauda"
+    },
+    {
+     "text": "Dura / thecal sac",
+     "x": 384,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "dura"
+    },
+    {
+     "text": "Spinous process",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "spinous"
+    },
+    {
+     "text": "Skin of back",
+     "x": 562,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "skinBack"
+    },
+    {
+     "text": "Laminae removed",
+     "x": 440,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "laminaGone"
+    },
+    {
+     "text": "Residual collection",
+     "x": 394,
+     "y": 226,
+     "tx": 552,
+     "ty": 230,
+     "side": "R",
+     "target": "seaResidual"
+    },
+    {
+     "text": "Wound drain",
+     "x": 500,
+     "y": 228,
+     "tx": 552,
+     "ty": 249,
+     "side": "R",
+     "target": "spDrain"
+    },
+    {
+     "text": "Lamina",
+     "x": 440,
+     "y": 112,
+     "tx": 552,
+     "ty": 116,
+     "side": "R",
+     "target": "laminaRest"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 330,
+     "y": 230,
+     "zone": "cordS",
+     "title": "Cord decompressed",
+     "text": "Neurological recovery is best when surgery happens before or within hours of a deficit."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 300,
+     "zone": "laminaRest",
+     "title": "Spinal instability",
+     "text": "Multi-level laminectomy, or bone destroyed by osteomyelitis, may need instrumentation."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 320,
+     "zone": "epidAnt",
+     "title": "Persistent infection",
+     "text": "Recurrent fever or rising CRP: residual abscess or untreated source (endocarditis, discitis)."
+    }
+   ],
+   "table": {
+    "access": "Neurological checks (power, sensation, bladder) frequently; spinal precautions per surgeon",
+    "imaging": "MRI with gadolinium of the whole spine (skip lesions); repeat if not improving",
+    "follow": "Antibiotics ~6–8 weeks guided by cultures; ESR/CRP trend"
+   },
+   "indication": "Spinal epidural abscess with neurological deficit, progression on antibiotics, or no organism and failure to improve.",
+   "implications": {
+    "access": [
+     "Blood cultures before antibiotics; then start promptly if any deficit",
+     "Look for the source: echo for endocarditis in S. aureus bacteremia"
+    ],
+    "imaging": [
+     "Whole-spine MRI; plain films or CT for stability after laminectomy"
+    ],
+    "complications": [
+     {
+      "text": "Wound infection, CSF leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Persistent or recurrent abscess",
+      "timing": "any time"
+     },
+     {
+      "text": "Permanent neurological deficit",
+      "timing": "any time"
+     },
+     {
+      "text": "Spinal instability",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Antibiotic toxicity on long courses",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Any new weakness, numbness or bladder change: urgent MRI and spine surgery the same day"
+    ],
+    "tellConsultant": [
+     "Neurological status timeline, organism, levels decompressed, antibiotic plan"
     ]
    },
    "freq": 2

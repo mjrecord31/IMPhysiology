@@ -643,6 +643,28 @@
   "ebusNeedle": {
    "d": "M322 170 L336 178",
    "w": 2
+  },
+  "balScope": {
+   "d": "M340 0 L340 150 L302 186 L290 228 L262 250",
+   "w": 9
+  },
+  "balFluid": {
+   "type": "area",
+   "d": "M258 246 C240 240 214 250 206 272 C204 290 224 300 246 290 C262 282 270 262 258 246 Z"
+  },
+  "navScope": {
+   "d": "M340 0 L340 150 L388 190 L416 178",
+   "w": 9
+  },
+  "navCath": {
+   "d": "M416 178 C440 166 456 148 466 130",
+   "w": 3
+  },
+  "pulmNodule": {
+   "type": "circle",
+   "x": 472,
+   "y": 122,
+   "r": 11
   }
  },
  "categories": [
@@ -5092,6 +5114,449 @@
     ]
    },
    "freq": 3
+  },
+  {
+   "id": "bal",
+   "name": "Bronchoscopy with bronchoalveolar lavage (BAL)",
+   "category": "airway",
+   "title": "Bronchoscopy with bronchoalveolar lavage (BAL)",
+   "desc": "A flexible bronchoscope passes down the trachea and is wedged in the right middle lobe bronchus; saline instilled through it washes the alveoli of that segment and is suctioned back for analysis.",
+   "caption": "The scope is wedged in a segmental bronchus (often the right middle lobe or lingula for diffuse disease, or the most abnormal segment on CT) so the instilled saline reaches the alveoli beyond, and the return is sent for cell count and differential, cultures (bacterial, mycobacterial, fungal), PCR panels (such as Pneumocystis), galactomannan and cytology. In ventilated patients the procedure raises PEEP needs briefly and can drop oxygen saturation. Transbronchial biopsy can be added for tissue but raises pneumothorax and bleeding risk.",
+   "frame": "airway",
+   "ref": "normal-airway",
+   "svgLayers": [
+    {
+     "base": "heartA",
+     "kind": "organ"
+    },
+    {
+     "base": "rul",
+     "kind": "organ"
+    },
+    {
+     "base": "rml",
+     "kind": "organ"
+    },
+    {
+     "base": "rll",
+     "kind": "organ"
+    },
+    {
+     "base": "lul",
+     "kind": "organ"
+    },
+    {
+     "base": "ling",
+     "kind": "organ"
+    },
+    {
+     "base": "lll",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rulB",
+     "kind": "airway"
+    },
+    {
+     "base": "bi",
+     "kind": "airway"
+    },
+    {
+     "base": "rmlB",
+     "kind": "airway"
+    },
+    {
+     "base": "rllB",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lulB",
+     "kind": "airway"
+    },
+    {
+     "base": "lingB",
+     "kind": "airway"
+    },
+    {
+     "base": "lllB",
+     "kind": "airway"
+    },
+    {
+     "base": "balFluid",
+     "kind": "fluid"
+    },
+    {
+     "base": "balScope",
+     "kind": "cannula"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 262,
+     "y": 250,
+     "name": "Scope wedged in RML bronchus",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bronchoscope",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "balScope"
+    },
+    {
+     "text": "Lavaged segment",
+     "x": 230,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "balFluid"
+    },
+    {
+     "text": "Right upper lobe",
+     "x": 230,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "rul"
+    },
+    {
+     "text": "Right lower lobe",
+     "x": 240,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "rll"
+    },
+    {
+     "text": "Left upper lobe",
+     "x": 450,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "lul"
+    },
+    {
+     "text": "Left lower lobe",
+     "x": 450,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "lll"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 230,
+     "y": 300,
+     "zone": "balFluid",
+     "title": "Transient hypoxemia and fever",
+     "text": "Saturation falls during and after lavage; a fever in the next 24 hours is common and usually not infection."
+    },
+    {
+     "t": "p",
+     "x": 200,
+     "y": 250,
+     "zone": "balFluid",
+     "title": "Diagnostic sampling",
+     "text": "Sterile-as-possible sample from the distal lung; progressively bloodier returns suggest diffuse alveolar hemorrhage."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 100,
+     "zone": "balScope",
+     "title": "Bleeding, bronchospasm, pneumothorax",
+     "text": "Mostly with added biopsies; bronchospasm in asthma."
+    }
+   ],
+   "table": {
+    "access": "Nil by mouth; hold anticoagulants if biopsies planned; in ventilated patients raise FiO₂ beforehand",
+    "imaging": "CT chooses the segment",
+    "follow": "Cultures, PCR, cytology; antimicrobials adjusted to results"
+   },
+   "indication": "Pneumonia in immunocompromised patients or not responding to treatment; suspected Pneumocystis, TB or fungal infection; diffuse lung disease (alveolar hemorrhage, eosinophilic pneumonia, proteinosis).",
+   "implications": {
+    "access": [
+     "Send cultures before changing antibiotics when possible",
+     "Ventilated patients: expect transient hypoxemia; check a gas afterward"
+    ],
+    "imaging": [
+     "CXR after transbronchial biopsy or if symptoms suggest pneumothorax"
+    ],
+    "complications": [
+     {
+      "text": "Hypoxemia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Post-bronchoscopy fever",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bronchospasm, laryngospasm",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding, pneumothorax (mostly with biopsy)",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Worsening breathlessness or chest pain after biopsy: pneumothorax"
+    ],
+    "tellConsultant": [
+     "Segment lavaged, tests sent, whether biopsies were taken"
+    ]
+   },
+   "freq": 4
+  },
+  {
+   "id": "nav-bronch",
+   "name": "Navigational bronchoscopy for a peripheral nodule",
+   "category": "airway",
+   "title": "Navigational bronchoscopy for a peripheral nodule",
+   "desc": "A bronchoscope enters the left main bronchus and an extended working channel is steered through small airways to a nodule in the periphery of the left upper lobe for biopsy.",
+   "caption": "Peripheral nodules lie beyond the reach of a standard bronchoscope. Electromagnetic navigation or robotic bronchoscopy plans a route through the airways on the CT, then steers a thin catheter along it; radial ultrasound or cone-beam CT confirms that the tool is in the lesion before needles, forceps or brushes sample it. EBUS staging of the mediastinum can be done at the same sitting. The alternative is CT-guided transthoracic needle biopsy, which has a higher yield for some peripheral lesions but more pneumothorax.",
+   "frame": "airway",
+   "ref": "normal-airway",
+   "svgLayers": [
+    {
+     "base": "heartA",
+     "kind": "organ"
+    },
+    {
+     "base": "rul",
+     "kind": "organ"
+    },
+    {
+     "base": "rml",
+     "kind": "organ"
+    },
+    {
+     "base": "rll",
+     "kind": "organ"
+    },
+    {
+     "base": "lul",
+     "kind": "organ"
+    },
+    {
+     "base": "ling",
+     "kind": "organ"
+    },
+    {
+     "base": "lll",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rulB",
+     "kind": "airway"
+    },
+    {
+     "base": "bi",
+     "kind": "airway"
+    },
+    {
+     "base": "rmlB",
+     "kind": "airway"
+    },
+    {
+     "base": "rllB",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lulB",
+     "kind": "airway"
+    },
+    {
+     "base": "lingB",
+     "kind": "airway"
+    },
+    {
+     "base": "lllB",
+     "kind": "airway"
+    },
+    {
+     "base": "pulmNodule",
+     "kind": "mass"
+    },
+    {
+     "base": "navScope",
+     "kind": "cannula"
+    },
+    {
+     "base": "navCath",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 466,
+     "y": 130,
+     "name": "Catheter tip confirmed in the nodule",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bronchoscope",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "navScope"
+    },
+    {
+     "text": "Steerable catheter",
+     "x": 446,
+     "y": 156,
+     "tx": 552,
+     "ty": 160,
+     "side": "R",
+     "target": "navCath"
+    },
+    {
+     "text": "Peripheral nodule",
+     "x": 472,
+     "y": 122,
+     "tx": 552,
+     "ty": 126,
+     "side": "R",
+     "target": "pulmNodule"
+    },
+    {
+     "text": "Right upper lobe",
+     "x": 230,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "rul"
+    },
+    {
+     "text": "Right lower lobe",
+     "x": 240,
+     "y": 350,
+     "tx": 124,
+     "ty": 354,
+     "side": "L",
+     "target": "rll"
+    },
+    {
+     "text": "Left lower lobe",
+     "x": 450,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "lll"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 500,
+     "y": 160,
+     "zone": "pulmNodule",
+     "title": "Tissue diagnosis and staging",
+     "text": "One procedure can diagnose the nodule and stage the mediastinum."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 210,
+     "zone": "lul",
+     "title": "Pneumothorax",
+     "text": "Less common than with CT-guided biopsy but possible, especially for pleural-based lesions."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 100,
+     "zone": "navCath",
+     "title": "Non-diagnostic result",
+     "text": "A negative biopsy does not exclude cancer; plan surveillance, repeat biopsy or resection."
+    }
+   ],
+   "table": {
+    "access": "General anesthesia or deep sedation; hold anticoagulants and P2Y12 inhibitors as agreed",
+    "imaging": "Thin-slice CT for planning; CXR afterward if pneumothorax is suspected",
+    "follow": "Pathology and molecular testing; tumor board"
+   },
+   "indication": "Peripheral lung nodule with intermediate or high risk of cancer, especially when combined with mediastinal staging, or when a CT-guided biopsy is risky (emphysema, central approach).",
+   "implications": {
+    "access": [
+     "Planning CT must be recent; nodules can change"
+    ],
+    "imaging": [
+     "A non-diagnostic biopsy still needs CT follow-up or another sample"
+    ],
+    "complications": [
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anesthesia-related complications",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Non-diagnostic sample",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Chest pain or breathlessness afterward: pneumothorax"
+    ],
+    "tellConsultant": [
+     "Nodule size and location, navigation confirmation, samples taken, result"
+    ]
+   },
+   "freq": 2
   },
   {
    "id": "chest-tube",

@@ -64,5 +64,12 @@ export const base = {
   psoasS: { type: 'area', d: 'M176 220 C196 230 200 330 180 380 C168 360 166 260 176 220 Z' },
   // CT-guided disc biopsy
   spBxNeedle: { d: 'M534 314 L274 222', w: 3 },
-  spBxTip: { type: 'circle', x: 268, y: 220, r: 5 }
+  spBxTip: { type: 'circle', x: 268, y: 220, r: 5 },
+  // laminectomy and prevertebral abscess
+  laminaRest: { d: 'M412 40 L470 40 M412 112 L470 112 M412 328 L470 328 M412 400 L470 400', w: 26 },
+  laminaGone: { d: 'M412 184 L470 184 M412 256 L470 256', w: 26 },
+  seaResidual: { type: 'area', d: 'M390 200 C398 206 398 244 392 252 C386 246 386 208 390 200 Z' },
+  spDrain: { d: 'M540 230 L470 226 L402 224', w: 4 },
+  prevAbsc: { type: 'area', d: 'M352 130 C372 144 374 250 358 278 C344 252 342 160 352 130 Z' },
+  cDiscitis: { type: 'area', d: 'M366 176 L420 176 L420 196 L366 196 Z' }
 };

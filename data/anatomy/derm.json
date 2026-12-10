@@ -480,6 +480,30 @@
   "cryoSpray": {
    "d": "M286 66 L262 88 M286 66 L286 90 M286 66 L310 88",
    "w": 2
+  },
+  "punchHE": {
+   "d": "M368 76 L368 200 L392 200 L392 76",
+   "w": 2
+  },
+  "punchDIF": {
+   "d": "M440 92 L440 200 L464 200 L464 92",
+   "w": 2
+  },
+  "epCyst": {
+   "type": "area",
+   "d": "M290 170 C290 132 390 132 390 170 C390 210 290 210 290 170 Z"
+  },
+  "cystPunctum": {
+   "d": "M340 96 L340 134",
+   "w": 3
+  },
+  "cystMargin": {
+   "d": "M272 96 L280 224 L400 224 L408 96",
+   "w": 3
+  },
+  "cystMarks": {
+   "type": "staple",
+   "d": "M272 90 L318 90 M362 90 L408 90"
   }
  },
  "categories": [
@@ -1175,6 +1199,251 @@
     }
    ],
    "freq": 4
+  },
+  {
+   "id": "bullous-biopsy",
+   "name": "Biopsy for blistering disease (H&E plus direct immunofluorescence)",
+   "category": "biopsy",
+   "title": "Biopsy for blistering disease (H&E plus direct immunofluorescence)",
+   "desc": "A tense subepidermal blister; one punch biopsy is taken from the blister edge for routine histology and a second from nearby normal-looking (perilesional) skin for direct immunofluorescence.",
+   "caption": "In suspected bullous pemphigoid, pemphigus, dermatitis herpetiformis or linear IgA disease, the diagnosis rests on two samples. Routine histology (in formalin) comes from the edge of an early, intact blister to show the level of the split (within the epidermis in pemphigus, below it in pemphigoid). Direct immunofluorescence needs skin next to the blister, not the blister itself, because inflammation and the split destroy the immune deposits; it goes in special transport medium (such as Michel's) or saline, never formalin. Serology (BP180, BP230, desmogleins) complements the biopsy.",
+   "frame": "skin",
+   "ref": "normal-skin",
+   "svgLayers": [
+    {
+     "base": "epi",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "derm",
+     "kind": "organ"
+    },
+    {
+     "base": "fat",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fol",
+     "kind": "lead"
+    },
+    {
+     "base": "folBulb",
+     "kind": "lead"
+    },
+    {
+     "base": "sweat",
+     "kind": "flow"
+    },
+    {
+     "base": "plexSup",
+     "kind": "arterial"
+    },
+    {
+     "base": "plexDeep",
+     "kind": "arterial"
+    },
+    {
+     "base": "veinDeep",
+     "kind": "venous"
+    },
+    {
+     "base": "perf",
+     "kind": "arterial"
+    },
+    {
+     "base": "nerve",
+     "kind": "bile"
+    },
+    {
+     "base": "blister",
+     "kind": "fluid"
+    },
+    {
+     "base": "punchHE",
+     "kind": "staple"
+    },
+    {
+     "base": "punchDIF",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Epidermis",
+     "x": 186,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "epi"
+    },
+    {
+     "text": "Dermis",
+     "x": 176,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "derm"
+    },
+    {
+     "text": "Subcutaneous fat",
+     "x": 186,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "fat"
+    },
+    {
+     "text": "Hair follicle",
+     "x": 226,
+     "y": 156,
+     "tx": 124,
+     "ty": 160,
+     "side": "L",
+     "target": "fol"
+    },
+    {
+     "text": "Sweat gland",
+     "x": 470,
+     "y": 206,
+     "tx": 552,
+     "ty": 232,
+     "side": "R",
+     "target": "sweat"
+    },
+    {
+     "text": "Superficial plexus",
+     "x": 508,
+     "y": 132,
+     "tx": 552,
+     "ty": 136,
+     "side": "R",
+     "target": "plexSup"
+    },
+    {
+     "text": "Deep plexus",
+     "x": 512,
+     "y": 222,
+     "tx": 552,
+     "ty": 251,
+     "side": "R",
+     "target": "plexDeep"
+    },
+    {
+     "text": "Subdermal vein",
+     "x": 520,
+     "y": 241,
+     "tx": 552,
+     "ty": 270,
+     "side": "R",
+     "target": "veinDeep"
+    },
+    {
+     "text": "Perforating artery",
+     "x": 300,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "perf"
+    },
+    {
+     "text": "Cutaneous nerve",
+     "x": 340,
+     "y": 166,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "nerve"
+    },
+    {
+     "text": "Subepidermal blister",
+     "x": 340,
+     "y": 84,
+     "tx": 552,
+     "ty": 88,
+     "side": "R",
+     "target": "blister"
+    },
+    {
+     "text": "H&E: blister edge",
+     "x": 380,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "punchHE"
+    },
+    {
+     "text": "DIF: perilesional skin",
+     "x": 452,
+     "y": 190,
+     "tx": 552,
+     "ty": 213,
+     "side": "R",
+     "target": "punchDIF"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 340,
+     "y": 60,
+     "zone": "blister",
+     "title": "Level of the split",
+     "text": "Intraepidermal (pemphigus) or subepidermal (pemphigoid and others) guides the diagnosis."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 120,
+     "zone": "punchDIF",
+     "title": "Wrong site or medium",
+     "text": "DIF from the blister itself, or a sample put in formalin, gives false negatives."
+    }
+   ],
+   "table": {
+    "access": "Formalin for H&E; transport medium or saline (not formalin) for DIF; label clearly",
+    "imaging": "—",
+    "follow": "Serology alongside; dermatology review of results"
+   },
+   "indication": "Suspected autoimmune blistering disease; also vasculitis and lupus, where direct immunofluorescence helps.",
+   "implications": {
+    "access": [
+     "Most skin biopsies and excisions are done without stopping anticoagulants or antiplatelets; ask the operator (larger flaps and grafts are individualized)",
+     "Write the clinical question and the two sites on the request; ask the lab which medium to use for DIF"
+    ],
+    "imaging": [
+     "None needed"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Poor healing in fragile, steroid-treated skin",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Mucosal erosions, skin pain and widespread detachment: SJS/TEN or pemphigus, urgent dermatology"
+    ],
+    "tellConsultant": [
+     "Clinical question, site (photograph or body map), duration, prior treatment",
+     "Drugs started in the last 2 months (drug-induced pemphigoid)"
+    ]
+   },
+   "freq": 3
   },
   {
    "id": "excision",
@@ -2600,6 +2869,266 @@
     ]
    },
    "freq": 4
+  },
+  {
+   "id": "cyst-excision",
+   "name": "Epidermoid cyst excision",
+   "category": "surgery",
+   "title": "Epidermoid cyst excision",
+   "desc": "A keratin-filled cyst in the dermis with a central punctum to the surface; an ellipse of skin including the punctum is excised with the intact cyst wall beneath it.",
+   "caption": "Epidermoid (\"sebaceous\") cysts are lined by epidermis and filled with keratin, often with a visible punctum. Removing the whole cyst wall prevents recurrence, so excision is done when the cyst is quiet, through an ellipse that includes the punctum. An inflamed or ruptured cyst is usually sterile inflammation from keratin leaking into the dermis rather than infection; if it is fluctuant it is incised and drained, and the wall is removed later once it has settled. Antibiotics are needed only for surrounding cellulitis.",
+   "frame": "skin",
+   "ref": "normal-skin",
+   "svgLayers": [
+    {
+     "base": "epi",
+     "kind": "rouxArea"
+    },
+    {
+     "base": "derm",
+     "kind": "organ"
+    },
+    {
+     "base": "fat",
+     "kind": "pancreas"
+    },
+    {
+     "base": "fol",
+     "kind": "lead"
+    },
+    {
+     "base": "folBulb",
+     "kind": "lead"
+    },
+    {
+     "base": "sweat",
+     "kind": "flow"
+    },
+    {
+     "base": "plexSup",
+     "kind": "arterial"
+    },
+    {
+     "base": "plexDeep",
+     "kind": "arterial"
+    },
+    {
+     "base": "veinDeep",
+     "kind": "venous"
+    },
+    {
+     "base": "perf",
+     "kind": "arterial"
+    },
+    {
+     "base": "nerve",
+     "kind": "bile"
+    },
+    {
+     "base": "epCyst",
+     "kind": "mass"
+    },
+    {
+     "base": "cystPunctum",
+     "kind": "staple"
+    },
+    {
+     "base": "cystMargin",
+     "kind": "cut"
+    },
+    {
+     "base": "cystMarks",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Epidermis",
+     "x": 186,
+     "y": 104,
+     "tx": 124,
+     "ty": 108,
+     "side": "L",
+     "target": "epi"
+    },
+    {
+     "text": "Dermis",
+     "x": 176,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "derm"
+    },
+    {
+     "text": "Subcutaneous fat",
+     "x": 186,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "fat"
+    },
+    {
+     "text": "Hair follicle",
+     "x": 226,
+     "y": 156,
+     "tx": 124,
+     "ty": 160,
+     "side": "L",
+     "target": "fol"
+    },
+    {
+     "text": "Sweat gland",
+     "x": 470,
+     "y": 206,
+     "tx": 552,
+     "ty": 221,
+     "side": "R",
+     "target": "sweat"
+    },
+    {
+     "text": "Superficial plexus",
+     "x": 508,
+     "y": 132,
+     "tx": 552,
+     "ty": 136,
+     "side": "R",
+     "target": "plexSup"
+    },
+    {
+     "text": "Deep plexus",
+     "x": 512,
+     "y": 222,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "plexDeep"
+    },
+    {
+     "text": "Subdermal vein",
+     "x": 520,
+     "y": 241,
+     "tx": 552,
+     "ty": 259,
+     "side": "R",
+     "target": "veinDeep"
+    },
+    {
+     "text": "Perforating artery",
+     "x": 300,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "perf"
+    },
+    {
+     "text": "Cutaneous nerve",
+     "x": 340,
+     "y": 166,
+     "tx": 552,
+     "ty": 183,
+     "side": "R",
+     "target": "nerve"
+    },
+    {
+     "text": "Cyst wall and keratin",
+     "x": 340,
+     "y": 172,
+     "tx": 552,
+     "ty": 202,
+     "side": "R",
+     "target": "epCyst"
+    },
+    {
+     "text": "Punctum",
+     "x": 340,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "cystPunctum"
+    },
+    {
+     "text": "Excision ellipse",
+     "x": 404,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "cystMargin"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 340,
+     "y": 210,
+     "zone": "epCyst",
+     "title": "Wall removed intact",
+     "text": "Complete removal of the lining prevents recurrence."
+    },
+    {
+     "t": "c",
+     "x": 260,
+     "y": 170,
+     "zone": "derm",
+     "title": "Recurrence",
+     "text": "If the wall ruptures and fragments are left, the cyst can recur."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 220,
+     "zone": "fat",
+     "title": "Infection, hematoma, scar",
+     "text": "Wound infection or hematoma in the dead space; scar longer than the cyst."
+    }
+   ],
+   "table": {
+    "access": "Local anesthetic; excise when not inflamed",
+    "imaging": "—",
+    "follow": "Suture removal; histology if atypical"
+   },
+   "indication": "Symptomatic, recurrently inflamed or cosmetically troublesome epidermoid cyst.",
+   "implications": {
+    "access": [
+     "Most skin biopsies and excisions are done without stopping anticoagulants or antiplatelets; ask the operator (larger flaps and grafts are individualized)",
+     "Inflamed cyst: drain if fluctuant; antibiotics only for spreading cellulitis"
+    ],
+    "imaging": [
+     "Ultrasound if the diagnosis is unclear (lipoma, lymph node, abscess)"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding, hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Wound infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrence",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Scar",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rapidly growing, hard or fixed lump: not a simple cyst, biopsy or image"
+    ],
+    "tellConsultant": [
+     "Clinical question, site (photograph or body map), duration, prior treatment"
+    ]
+   },
+   "freq": 3
   },
   {
    "id": "abscess",

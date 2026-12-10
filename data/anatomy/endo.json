@@ -478,6 +478,26 @@
   "fnaNeedle": {
    "d": "M324 340 L308 250",
    "w": 3
+  },
+  "apoplexyBleed": {
+   "type": "area",
+   "d": "M383.2 160.8 C376.8 140 388 122.4 405.6 124 C421.6 125.6 424.8 148 418.4 164 C410.4 175.2 389.6 175.2 383.2 160.8 Z"
+  },
+  "thyNoduleL": {
+   "type": "circle",
+   "x": 378,
+   "y": 238,
+   "r": 16
+  },
+  "rfaZone": {
+   "type": "circle",
+   "x": 378,
+   "y": 238,
+   "r": 11
+  },
+  "rfaProbe": {
+   "d": "M326 228 L378 238",
+   "w": 4
   }
  },
  "categories": [
@@ -2265,6 +2285,400 @@
    },
    "freq": 4,
    "freqNote": "Done in clinic for most thyroid nodules that meet size criteria"
+  },
+  {
+   "id": "thyroid-rfa",
+   "name": "Thyroid nodule radiofrequency ablation",
+   "category": "thyroid",
+   "title": "Thyroid nodule radiofrequency ablation",
+   "desc": "An electrode enters through the thyroid isthmus and is moved through a benign nodule in the left lobe, heating it in small overlapping zones; the nodule then shrinks over months.",
+   "caption": "For benign nodules (two benign cytology results, or one with low-risk ultrasound features) that cause pressure symptoms or cosmetic concern, radiofrequency ablation is an outpatient alternative to lobectomy that usually preserves thyroid function. Under local anesthetic and ultrasound guidance, the electrode is introduced through the isthmus (trans-isthmic approach, so it stays stable and away from the carotid) and moved through the nodule (\"moving-shot\" technique), treating it unit by unit while keeping away from the danger triangle where the recurrent laryngeal nerve runs between the trachea and the back of the lobe. Volume typically falls substantially over 6–12 months; regrowth may need retreatment. Autonomously functioning nodules can also be treated.",
+   "frame": "neck",
+   "ref": "normal-neck",
+   "svgLayers": [
+    {
+     "base": "ijR",
+     "kind": "venous"
+    },
+    {
+     "base": "ijL",
+     "kind": "venous"
+    },
+    {
+     "base": "arch",
+     "kind": "arterial"
+    },
+    {
+     "base": "innom",
+     "kind": "arterial"
+    },
+    {
+     "base": "subclR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidR",
+     "kind": "arterial"
+    },
+    {
+     "base": "carotidL",
+     "kind": "arterial"
+    },
+    {
+     "base": "clavR",
+     "kind": "wall"
+    },
+    {
+     "base": "clavL",
+     "kind": "wall"
+    },
+    {
+     "base": "thyCart",
+     "kind": "organ"
+    },
+    {
+     "base": "cricoid",
+     "kind": "organ"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "stAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "stAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "itAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "lobeR",
+     "kind": "organ"
+    },
+    {
+     "base": "lobeL",
+     "kind": "organ"
+    },
+    {
+     "base": "isthmus",
+     "kind": "organ"
+    },
+    {
+     "base": "rlnR",
+     "kind": "bile"
+    },
+    {
+     "base": "rlnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnR",
+     "kind": "bile"
+    },
+    {
+     "base": "ebslnL",
+     "kind": "bile"
+    },
+    {
+     "base": "ptSR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptSL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIR",
+     "kind": "pancreas"
+    },
+    {
+     "base": "ptIL",
+     "kind": "pancreas"
+    },
+    {
+     "base": "thyNoduleL",
+     "kind": "mass"
+    },
+    {
+     "base": "rfaZone",
+     "kind": "collection"
+    },
+    {
+     "base": "rfaProbe",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 326,
+     "y": 228,
+     "name": "Trans-isthmic entry",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Int. jugular vein",
+     "x": 240,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ijR"
+    },
+    {
+     "text": "Ext. laryngeal n.",
+     "x": 290,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "ebslnR"
+    },
+    {
+     "text": "Sup. thyroid a.",
+     "x": 296,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "stAR"
+    },
+    {
+     "text": "Sup. parathyroid",
+     "x": 306,
+     "y": 178,
+     "tx": 124,
+     "ty": 182,
+     "side": "L",
+     "target": "ptSR"
+    },
+    {
+     "text": "Right thyroid lobe",
+     "x": 296,
+     "y": 220,
+     "tx": 124,
+     "ty": 224,
+     "side": "L",
+     "target": "lobeR"
+    },
+    {
+     "text": "Inf. parathyroid",
+     "x": 304,
+     "y": 272,
+     "tx": 124,
+     "ty": 276,
+     "side": "L",
+     "target": "ptIR"
+    },
+    {
+     "text": "Inf. thyroid artery",
+     "x": 250,
+     "y": 320,
+     "tx": 124,
+     "ty": 324,
+     "side": "L",
+     "target": "itAR"
+    },
+    {
+     "text": "Right RLN",
+     "x": 300,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "rlnR"
+    },
+    {
+     "text": "R subclavian artery",
+     "x": 220,
+     "y": 404,
+     "tx": 124,
+     "ty": 408,
+     "side": "L",
+     "target": "subclR"
+    },
+    {
+     "text": "Thyroid cartilage",
+     "x": 350,
+     "y": 70,
+     "tx": 552,
+     "ty": 74,
+     "side": "R",
+     "target": "thyCart"
+    },
+    {
+     "text": "Cricoid",
+     "x": 350,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "cricoid"
+    },
+    {
+     "text": "Common carotid",
+     "x": 410,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "carotidL"
+    },
+    {
+     "text": "Isthmus",
+     "x": 350,
+     "y": 224,
+     "tx": 552,
+     "ty": 228,
+     "side": "R",
+     "target": "isthmus"
+    },
+    {
+     "text": "Trachea",
+     "x": 346,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left RLN",
+     "x": 384,
+     "y": 360,
+     "tx": 552,
+     "ty": 364,
+     "side": "R",
+     "target": "rlnL"
+    },
+    {
+     "text": "Aortic arch",
+     "x": 440,
+     "y": 446,
+     "tx": 552,
+     "ty": 450,
+     "side": "R",
+     "target": "arch"
+    },
+    {
+     "text": "Benign nodule",
+     "x": 386,
+     "y": 250,
+     "tx": 552,
+     "ty": 285,
+     "side": "R",
+     "target": "thyNoduleL"
+    },
+    {
+     "text": "Ablation zone",
+     "x": 380,
+     "y": 232,
+     "tx": 552,
+     "ty": 247,
+     "side": "R",
+     "target": "rfaZone"
+    },
+    {
+     "text": "RF electrode",
+     "x": 350,
+     "y": 234,
+     "tx": 552,
+     "ty": 266,
+     "side": "R",
+     "target": "rfaProbe"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 420,
+     "y": 240,
+     "zone": "thyNoduleL",
+     "title": "Nodule shrinks",
+     "text": "Gradual volume reduction over months; thyroid function usually preserved."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 360,
+     "zone": "rlnL",
+     "title": "Voice change",
+     "text": "Heat injury to the recurrent laryngeal nerve: hoarseness, usually temporary."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 200,
+     "zone": "lobeL",
+     "title": "Pain, hematoma, nodule rupture",
+     "text": "Neck pain during the procedure; rare delayed swelling from nodule rupture."
+    }
+   ],
+   "table": {
+    "access": "Two benign cytology results (or one with low-risk ultrasound) before ablation; check TSH",
+    "imaging": "Ultrasound volume before and at follow-up",
+    "follow": "Ultrasound at 1, 6 and 12 months then yearly; thyroid function"
+   },
+   "indication": "Benign, symptomatic or cosmetically troublesome thyroid nodule confirmed by cytology; selected autonomous nodules.",
+   "implications": {
+    "access": [
+     "Not for nodules with indeterminate or suspicious cytology"
+    ],
+    "imaging": [
+     "Ultrasound shows a shrinking, hypoechoic treated area"
+    ],
+    "complications": [
+     {
+      "text": "Pain, local swelling",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent laryngeal nerve palsy (usually transient)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Skin burn",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Nodule rupture with delayed swelling",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Regrowth needing retreatment",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Hypothyroidism (uncommon)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rapid neck swelling or breathing difficulty after ablation: hematoma, airway emergency",
+     "Persistent hoarseness: laryngoscopy"
+    ],
+    "tellConsultant": [
+     "Cytology results, nodule volume, ablation date"
+    ]
+   },
+   "freq": 2,
+   "freqNote": "Newer option offered in specialist thyroid centres"
   },
   {
    "id": "focused-ptx",
@@ -4620,6 +5034,249 @@
     ],
     "tellConsultant": [
      "Tumor type, intraoperative CSF leak, steroid plan, desmopressin needs"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "apoplexy",
+   "name": "Pituitary apoplexy",
+   "category": "pituitary",
+   "title": "Pituitary apoplexy",
+   "desc": "A pituitary macroadenoma has bled and swollen suddenly, pressing up on the optic chiasm and out toward the cavernous sinuses.",
+   "caption": "Hemorrhage or infarction in a pituitary adenoma, often previously unknown, causes sudden severe headache, vomiting, visual loss (bitemporal field loss, reduced acuity), ocular palsies (cranial nerves III, IV, VI in the cavernous sinus) and reduced consciousness. It can mimic subarachnoid hemorrhage or meningitis. The immediate threat is acute adrenal insufficiency from loss of ACTH: give hydrocortisone without waiting for results. Triggers include anticoagulation, surgery (especially cardiac), dynamic pituitary testing, pregnancy and dopamine agonists. Patients with severe or worsening visual loss or falling consciousness usually have early transsphenoidal decompression; others are managed conservatively with steroids and close neuro-ophthalmic monitoring.",
+   "frame": "sella",
+   "ref": "normal-sella",
+   "svgLayers": [
+    {
+     "base": "skull",
+     "kind": "wall"
+    },
+    {
+     "base": "brainBase",
+     "kind": "wall"
+    },
+    {
+     "base": "nasal",
+     "kind": "airway"
+    },
+    {
+     "base": "sphenoid",
+     "kind": "airway"
+    },
+    {
+     "base": "sellaFloor",
+     "kind": "wall"
+    },
+    {
+     "base": "dorsum",
+     "kind": "wall"
+    },
+    {
+     "base": "clivus",
+     "kind": "wall"
+    },
+    {
+     "base": "icaSag",
+     "kind": "arterial"
+    },
+    {
+     "base": "hypoth",
+     "kind": "native"
+    },
+    {
+     "base": "chiasm",
+     "kind": "bile"
+    },
+    {
+     "base": "stalk",
+     "kind": "organ"
+    },
+    {
+     "base": "adenomaP",
+     "kind": "collection"
+    },
+    {
+     "base": "apoplexyBleed",
+     "kind": "mass"
+    },
+    {
+     "base": "postPit",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Nasal cavity",
+     "x": 212,
+     "y": 218.4,
+     "tx": 124,
+     "ty": 235,
+     "side": "L",
+     "target": "nasal"
+    },
+    {
+     "text": "Sphenoid sinus",
+     "x": 316,
+     "y": 212,
+     "tx": 124,
+     "ty": 216,
+     "side": "L",
+     "target": "sphenoid"
+    },
+    {
+     "text": "Optic chiasm",
+     "x": 368.8,
+     "y": 120.8,
+     "tx": 552,
+     "ty": 125,
+     "side": "R",
+     "target": "chiasm"
+    },
+    {
+     "text": "Hypothalamus",
+     "x": 436,
+     "y": 95.2,
+     "tx": 552,
+     "ty": 99,
+     "side": "R",
+     "target": "hypoth"
+    },
+    {
+     "text": "Pituitary stalk",
+     "x": 404,
+     "y": 124,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "stalk"
+    },
+    {
+     "text": "Posterior pituitary",
+     "x": 413.6,
+     "y": 160.8,
+     "tx": 552,
+     "ty": 201,
+     "side": "R",
+     "target": "postPit"
+    },
+    {
+     "text": "Sella floor",
+     "x": 397.6,
+     "y": 180,
+     "tx": 552,
+     "ty": 220,
+     "side": "R",
+     "target": "sellaFloor"
+    },
+    {
+     "text": "Dorsum sellae",
+     "x": 426.4,
+     "y": 140,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "dorsum"
+    },
+    {
+     "text": "Clivus",
+     "x": 452,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "clivus"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 445.6,
+     "y": 276,
+     "tx": 552,
+     "ty": 280,
+     "side": "R",
+     "target": "icaSag"
+    },
+    {
+     "text": "Hemorrhage",
+     "x": 400.8,
+     "y": 148,
+     "tx": 552,
+     "ty": 182,
+     "side": "R",
+     "target": "apoplexyBleed"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 410,
+     "y": 120,
+     "zone": "chiasm",
+     "title": "Visual loss",
+     "text": "Upward pressure on the chiasm: bitemporal field loss and falling acuity; can be rapid."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 220,
+     "zone": "adenomaP",
+     "title": "Acute adrenal insufficiency",
+     "text": "Loss of ACTH: hypotension, hyponatremia, hypoglycemia. Give IV hydrocortisone immediately."
+    },
+    {
+     "t": "c",
+     "x": 500,
+     "y": 320,
+     "zone": "icaSag",
+     "title": "Cavernous sinus compression",
+     "text": "Double vision, ptosis, facial numbness (cranial nerves III, IV, V, VI)."
+    }
+   ],
+   "table": {
+    "access": "IV hydrocortisone after drawing cortisol, then other pituitary hormones",
+    "imaging": "MRI pituitary (CT may show hemorrhage); formal visual fields and acuity",
+    "follow": "Long-term pituitary hormone replacement often needed"
+   },
+   "indication": "Teaching view: endocrine and neurosurgical emergency.",
+   "implications": {
+    "access": [
+     "Hydrocortisone 100 mg IV then regular dosing; do not wait for cortisol results",
+     "Check sodium, glucose, cortisol, TSH, free T4, prolactin, IGF-1, LH/FSH, sex hormones"
+    ],
+    "imaging": [
+     "MRI pituitary; CT head is often first and may miss it"
+    ],
+    "complications": [
+     {
+      "text": "Acute adrenal crisis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Permanent visual loss",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hyponatremia (cortisol deficiency, SIADH)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Diabetes insipidus (less common)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hypopituitarism",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden severe headache with visual loss or eye movement problems: apoplexy until proven otherwise",
+     "Hypotension or hyponatremia in apoplexy: give hydrocortisone now"
+    ],
+    "tellConsultant": [
+     "Visual acuity and fields, cranial nerve findings, steroid timing, sodium"
     ]
    },
    "freq": 2

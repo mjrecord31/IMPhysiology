@@ -357,6 +357,30 @@
   "shInjNeedle": {
    "d": "M150 104 L318 102",
    "w": 3
+  },
+  "hipEff": {
+   "type": "area",
+   "d": "M276 236 C284 176 386 172 392 230 C394 284 340 304 298 292 C280 284 272 258 276 236 Z"
+  },
+  "hipNeedle": {
+   "d": "M150 244 L300 252",
+   "w": 3
+  },
+  "itFx": {
+   "d": "M232 276 C246 310 266 336 290 352",
+   "w": 3
+  },
+  "dhsScrew": {
+   "d": "M214 344 L328 238",
+   "w": 9
+  },
+  "dhsPlate": {
+   "d": "M206 328 L218 440",
+   "w": 10
+  },
+  "dhsCortical": {
+   "d": "M210 372 L262 368 M214 404 L266 400 M216 432 L268 428",
+   "w": 4
   }
  },
  "categories": [
@@ -1611,6 +1635,511 @@
     ]
    },
    "freq": 2
+  },
+  {
+   "id": "hip-aspiration",
+   "name": "Hip aspiration (image-guided)",
+   "category": "hip",
+   "title": "Hip aspiration (image-guided)",
+   "desc": "A hip effusion distends the joint capsule around the femoral head and neck; a needle guided by ultrasound or fluoroscopy enters from the lateral side to the head–neck junction, away from the femoral vessels on the medial side.",
+   "caption": "The hip is deep, so unlike the knee it is aspirated under ultrasound or fluoroscopy, usually by radiology or orthopedics. The femoral artery, vein and nerve lie anteromedially, so the needle approaches anterolaterally or laterally and aims for the head–neck junction where the capsule bulges. Fluid goes for cell count, Gram stain, culture (including inoculation into blood-culture bottles) and crystals. In a prosthetic hip, aspiration before antibiotics is key to diagnosing infection; synovial white cell counts that suggest prosthetic infection are much lower than in a native joint.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    },
+    {
+     "base": "hipEff",
+     "kind": "collection"
+    },
+    {
+     "base": "neckF",
+     "kind": "organ"
+    },
+    {
+     "base": "headF",
+     "kind": "organ"
+    },
+    {
+     "base": "hipNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 252,
+     "name": "Needle tip at the head–neck junction",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral neck",
+     "x": 280,
+     "y": 290,
+     "tx": 124,
+     "ty": 313,
+     "side": "L",
+     "target": "neckF"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Femoral head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 252,
+     "side": "R",
+     "target": "headF"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 233,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    },
+    {
+     "text": "Joint effusion",
+     "x": 380,
+     "y": 210,
+     "tx": 552,
+     "ty": 214,
+     "side": "R",
+     "target": "hipEff"
+    },
+    {
+     "text": "Aspiration needle",
+     "x": 180,
+     "y": 244,
+     "tx": 124,
+     "ty": 248,
+     "side": "L",
+     "target": "hipNeedle"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 300,
+     "y": 300,
+     "zone": "hipEff",
+     "title": "Diagnosis before antibiotics",
+     "text": "Culture yield falls quickly once antibiotics start; aspirate first when the patient is stable."
+    },
+    {
+     "t": "c",
+     "x": 430,
+     "y": 300,
+     "zone": "femVes",
+     "title": "Neurovascular injury",
+     "text": "The femoral vessels and nerve lie medially; image guidance keeps the needle lateral."
+    },
+    {
+     "t": "c",
+     "x": 200,
+     "y": 300,
+     "zone": "gtroch",
+     "title": "Dry tap",
+     "text": "A small or loculated effusion may need a saline lavage-aspirate or repeat."
+    }
+   ],
+   "table": {
+    "access": "Hold antibiotics if stable until aspirated; image-guided in radiology",
+    "imaging": "Ultrasound shows the effusion; MRI if osteomyelitis or abscess suspected",
+    "follow": "Cell count, Gram stain, culture, crystals; washout if septic"
+   },
+   "indication": "Suspected septic arthritis or prosthetic joint infection of the hip; crystal arthritis diagnosis; unexplained hip effusion.",
+   "implications": {
+    "access": [
+     "Septic arthritis of the hip is a surgical emergency: involve orthopedics early",
+     "Send fluid in blood-culture bottles as well as a sterile pot"
+    ],
+    "imaging": [
+     "Ultrasound for effusion; plain films for baseline and prosthesis loosening"
+    ],
+    "complications": [
+     {
+      "text": "Introduced infection (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bleeding, hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Neurovascular injury (rare with imaging)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Non-diagnostic tap",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Hot painful hip with fever and inability to bear weight: septic arthritis until proven otherwise"
+    ],
+    "tellConsultant": [
+     "Native or prosthetic joint, antibiotic exposure, fluid results"
+    ]
+   },
+   "freq": 3
+  },
+  {
+   "id": "dhs",
+   "name": "Hip fracture fixation: dynamic (sliding) hip screw",
+   "category": "hip",
+   "title": "Hip fracture fixation: dynamic (sliding) hip screw",
+   "desc": "An intertrochanteric fracture is fixed with a large lag screw passed up the femoral neck into the head, attached to a side plate screwed to the lateral femoral shaft.",
+   "caption": "Hip fractures are split by where they occur. Intracapsular (femoral neck) fractures can cut the head's blood supply, so displaced ones are usually replaced (hemiarthroplasty or total hip replacement). Extracapsular (intertrochanteric) fractures keep the blood supply and are fixed: a sliding hip screw for stable patterns, or an intramedullary nail for unstable and subtrochanteric ones. The screw slides in the plate barrel so the fracture compresses as the patient bears weight. Surgery within 36–48 hours, early mobilization with full weight-bearing, delirium prevention, analgesia (including nerve blocks), VTE prophylaxis and a bone-health and falls plan are the core of orthogeriatric care.",
+   "frame": "hip",
+   "ref": "normal-hip",
+   "svgLayers": [
+    {
+     "base": "pelvisH",
+     "kind": "organ"
+    },
+    {
+     "base": "pubis",
+     "kind": "organ"
+    },
+    {
+     "base": "sciaticH",
+     "kind": "bile"
+    },
+    {
+     "base": "femVes",
+     "kind": "arterial"
+    },
+    {
+     "base": "acetab",
+     "kind": "wall"
+    },
+    {
+     "base": "gtroch",
+     "kind": "organ"
+    },
+    {
+     "base": "shaftF",
+     "kind": "organ"
+    },
+    {
+     "base": "neckF",
+     "kind": "organ"
+    },
+    {
+     "base": "headF",
+     "kind": "organ"
+    },
+    {
+     "base": "ltroch",
+     "kind": "organ"
+    },
+    {
+     "base": "itFx",
+     "kind": "cut"
+    },
+    {
+     "base": "dhsPlate",
+     "kind": "device"
+    },
+    {
+     "base": "dhsCortical",
+     "kind": "device"
+    },
+    {
+     "base": "dhsScrew",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 328,
+     "y": 238,
+     "name": "Lag screw tip near the center of the head",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Greater trochanter",
+     "x": 210,
+     "y": 290,
+     "tx": 124,
+     "ty": 307,
+     "side": "L",
+     "target": "gtroch"
+    },
+    {
+     "text": "Femoral shaft",
+     "x": 250,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "shaftF"
+    },
+    {
+     "text": "Lesser trochanter",
+     "x": 292,
+     "y": 356,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "ltroch"
+    },
+    {
+     "text": "Ilium",
+     "x": 420,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "pelvisH"
+    },
+    {
+     "text": "Acetabulum",
+     "x": 340,
+     "y": 190,
+     "tx": 552,
+     "ty": 194,
+     "side": "R",
+     "target": "acetab"
+    },
+    {
+     "text": "Femoral head",
+     "x": 344,
+     "y": 236,
+     "tx": 552,
+     "ty": 243,
+     "side": "R",
+     "target": "headF"
+    },
+    {
+     "text": "Sciatic nerve",
+     "x": 440,
+     "y": 220,
+     "tx": 552,
+     "ty": 224,
+     "side": "R",
+     "target": "sciaticH"
+    },
+    {
+     "text": "Femoral vessels",
+     "x": 410,
+     "y": 320,
+     "tx": 552,
+     "ty": 324,
+     "side": "R",
+     "target": "femVes"
+    },
+    {
+     "text": "Pubis",
+     "x": 500,
+     "y": 280,
+     "tx": 552,
+     "ty": 284,
+     "side": "R",
+     "target": "pubis"
+    },
+    {
+     "text": "Fracture line",
+     "x": 262,
+     "y": 320,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "itFx"
+    },
+    {
+     "text": "Lag screw",
+     "x": 280,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "dhsScrew"
+    },
+    {
+     "text": "Side plate",
+     "x": 212,
+     "y": 400,
+     "tx": 124,
+     "ty": 423,
+     "side": "L",
+     "target": "dhsPlate"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 280,
+     "zone": "headF",
+     "title": "Early weight-bearing",
+     "text": "Stable fixation allows full weight-bearing straight away, which lowers complications."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 210,
+     "zone": "headF",
+     "title": "Screw cut-out",
+     "text": "The screw migrates out through the top of the head, more likely if it is not central and deep; new pain and shortening."
+    },
+    {
+     "t": "c",
+     "x": 170,
+     "y": 380,
+     "zone": "shaftF",
+     "title": "Systemic complications",
+     "text": "Delirium, pneumonia, VTE, AKI, pressure injury, anemia: often more threatening than the operation itself."
+    }
+   ],
+   "table": {
+    "access": "Full weight-bearing usually allowed; VTE prophylaxis; pressure-area care",
+    "imaging": "Films for screw position (center-center, deep in the head)",
+    "follow": "Orthogeriatric review, bone protection, falls assessment, rehabilitation"
+   },
+   "indication": "Intertrochanteric (extracapsular) hip fracture, stable pattern.",
+   "implications": {
+    "access": [
+     "Reverse or time anticoagulants so surgery is not delayed; aim for theatre within 36–48 hours",
+     "Fascia iliaca or femoral nerve block reduces opioid needs and delirium"
+    ],
+    "imaging": [
+     "Post-op films; new pain or shortening later needs repeat films for cut-out or non-union"
+    ],
+    "complications": [
+     {
+      "text": "Delirium",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hospital-acquired pneumonia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "VTE",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Blood loss anemia, transfusion",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Surgical site infection",
+      "timing": "any time"
+     },
+     {
+      "text": "Screw cut-out, non-union",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Avascular necrosis (rare with extracapsular fractures)",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New confusion after hip surgery: delirium, look for infection, retention, constipation, pain, drugs",
+     "Sudden breathlessness: PE until proven otherwise"
+    ],
+    "tellConsultant": [
+     "Fracture type, implant, weight-bearing status, anticoagulation and bone-health plan"
+    ]
+   },
+   "freq": 4,
+   "freqNote": "Hip fracture is one of the commonest reasons for an older adult's admission"
   },
   {
    "id": "knee-aspiration",

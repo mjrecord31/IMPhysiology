@@ -261,6 +261,28 @@
    "r": 15,
    "w": 3
   },
+  "ladLesion": {
+   "type": "area",
+   "d": "M398 168 C404 164 412 166 414 172 L416 196 C412 200 404 200 400 196 Z"
+  },
+  "pciGuide": {
+   "d": "M352 18 L352 96 C368 104 386 116 398 128 C406 150 406 178 406 206",
+   "w": 2.5
+  },
+  "extSheath": {
+   "d": "M446 118 C412 116 380 120 362 130 C344 140 336 164 333 204",
+   "w": 11
+  },
+  "pocketInf": {
+   "type": "area",
+   "d": "M440 100 C470 90 512 96 516 124 C518 152 486 158 456 152 C436 148 430 114 440 100 Z"
+  },
+  "leadVeg": {
+   "type": "circle",
+   "x": 333,
+   "y": 222,
+   "r": 8
+  },
   "avRing": {
    "type": "circle",
    "x": 363,
@@ -3136,6 +3158,262 @@
    ],
    "freq": 4,
    "freqNote": "Radial is now the default access in most centres"
+  },
+  {
+   "id": "pci-stent",
+   "name": "PCI with drug-eluting stent (LAD)",
+   "category": "cabg",
+   "title": "PCI with drug-eluting stent (LAD)",
+   "desc": "A guide catheter sits in the left main ostium; a wire crosses a tight proximal LAD stenosis and a drug-eluting stent is expanded across it.",
+   "caption": "Through radial or femoral access, a guide catheter engages the coronary ostium, a thin wire crosses the lesion, and a balloon-mounted stent is expanded to scaffold the artery open. Drug-eluting stents release an antiproliferative drug that limits in-stent restenosis, but the struts take weeks to months to be covered by endothelium, so dual antiplatelet therapy (aspirin plus a P2Y12 inhibitor) protects against stent thrombosis. Duration is set by the indication (ACS or stable disease) and bleeding risk. Stopping antiplatelets early, especially in the first month, is the strongest risk factor for stent thrombosis, which usually presents as STEMI.",
+   "frame": "coronary",
+   "ref": "normal-coronary",
+   "svgLayers": [
+    {
+     "base": "cHeart",
+     "kind": "organ"
+    },
+    {
+     "base": "cAorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "lm",
+     "kind": "arterial"
+    },
+    {
+     "base": "lad",
+     "kind": "arterial"
+    },
+    {
+     "base": "diag",
+     "kind": "arterial"
+    },
+    {
+     "base": "lcx",
+     "kind": "arterial"
+    },
+    {
+     "base": "om",
+     "kind": "arterial"
+    },
+    {
+     "base": "rca",
+     "kind": "arterial"
+    },
+    {
+     "base": "am",
+     "kind": "arterial"
+    },
+    {
+     "base": "pdaR",
+     "kind": "arterial"
+    },
+    {
+     "base": "ladLesion",
+     "kind": "mass"
+    },
+    {
+     "base": "pciGuide",
+     "kind": "cannula"
+    },
+    {
+     "base": "stentLAD",
+     "kind": "stent"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 352,
+     "y": 98,
+     "name": "Guide catheter in left main ostium",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Aortic root",
+     "x": 340,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "cAorta"
+    },
+    {
+     "text": "Right coronary",
+     "x": 262,
+     "y": 190,
+     "tx": 124,
+     "ty": 194,
+     "side": "L",
+     "target": "rca"
+    },
+    {
+     "text": "Acute marginal",
+     "x": 236,
+     "y": 300,
+     "tx": 124,
+     "ty": 304,
+     "side": "L",
+     "target": "am"
+    },
+    {
+     "text": "PDA (from RCA)",
+     "x": 350,
+     "y": 436,
+     "tx": 552,
+     "ty": 440,
+     "side": "R",
+     "target": "pdaR"
+    },
+    {
+     "text": "Left main",
+     "x": 378,
+     "y": 112,
+     "tx": 552,
+     "ty": 116,
+     "side": "R",
+     "target": "lm"
+    },
+    {
+     "text": "LAD",
+     "x": 402,
+     "y": 240,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "lad"
+    },
+    {
+     "text": "Diagonal",
+     "x": 452,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "diag"
+    },
+    {
+     "text": "Circumflex",
+     "x": 494,
+     "y": 196,
+     "tx": 552,
+     "ty": 207,
+     "side": "R",
+     "target": "lcx"
+    },
+    {
+     "text": "Obtuse marginal",
+     "x": 508,
+     "y": 236,
+     "tx": 552,
+     "ty": 253,
+     "side": "R",
+     "target": "om"
+    },
+    {
+     "text": "Guide catheter",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "pciGuide"
+    },
+    {
+     "text": "LAD stent",
+     "x": 410,
+     "y": 184,
+     "tx": 552,
+     "ty": 188,
+     "side": "R",
+     "target": "stentLAD"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 440,
+     "y": 200,
+     "zone": "stentLAD",
+     "title": "Restored flow",
+     "text": "Relieves ischemia; in STEMI, limits infarct size when done quickly."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 240,
+     "zone": "lad",
+     "title": "Stent thrombosis",
+     "text": "Sudden occlusion, usually STEMI; highest risk in the first month and when DAPT stops early."
+    },
+    {
+     "t": "c",
+     "x": 450,
+     "y": 150,
+     "zone": "ladLesion",
+     "title": "In-stent restenosis",
+     "text": "Gradual return of angina months later; less common with drug-eluting stents."
+    }
+   ],
+   "table": {
+    "access": "Check the radial or femoral access site",
+    "anticoag": "Aspirin plus a P2Y12 inhibitor; duration by indication and bleeding risk (often 6–12 months, shorter in high bleeding risk)",
+    "mri": "MR conditional (most coronary stents, any time after implant per labeling)",
+    "ie": "Not indicated"
+   },
+   "indication": "Acute coronary syndrome (primary PCI for STEMI); stable angina despite medical therapy; selected multivessel or left main disease after heart-team review.",
+   "implications": {
+    "access": [
+     "Do not stop either antiplatelet without speaking to cardiology, especially within the first months",
+     "Before elective surgery, ask cardiology about timing; defer non-urgent surgery during the early DAPT period"
+    ],
+    "imaging": [
+     "Repeat angiography for recurrent ischemia; stress testing for stable symptoms"
+    ],
+    "complications": [
+     {
+      "text": "Access-site hematoma, pseudoaneurysm, retroperitoneal bleed",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Contrast-associated AKI",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Periprocedural MI, coronary dissection or perforation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Bleeding on DAPT",
+      "timing": "any time"
+     },
+     {
+      "text": "In-stent restenosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Chest pain after a recent stent: ECG immediately, stent thrombosis presents as STEMI",
+     "Back or flank pain with hypotension after femoral access: retroperitoneal bleed"
+    ],
+    "tellConsultant": [
+     "Stent date, vessel, indication, current antiplatelets and planned end date"
+    ]
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ],
+   "freq": 4,
+   "freqNote": "The commonest cardiac procedure in most hospitals"
   },
   {
    "id": "savr",
@@ -8668,6 +8946,269 @@
    ],
    "freq": 4,
    "freqNote": "One of the commonest electrophysiology procedures"
+  },
+  {
+   "id": "lead-extraction",
+   "name": "Transvenous lead extraction (device infection)",
+   "category": "rhythm",
+   "title": "Transvenous lead extraction (device infection)",
+   "desc": "An infected pacemaker pocket and a vegetation on the RV lead; a powered sheath is advanced over the lead to free it from scar tissue so the whole system can be removed.",
+   "caption": "Leads become encased in fibrous tissue along the veins and in the heart, so after the first year they cannot simply be pulled out. Extraction uses locking stylets and sheaths (mechanical, laser or rotating) passed over the lead to cut through adhesions, in a center with cardiac surgical backup because tearing the SVC or heart is the main serious risk. For device infection, pocket infection or any CIED-related bacteremia or endocarditis, guidelines recommend removing the entire system (generator and all leads); antibiotics alone usually fail. A new device is placed once blood cultures clear, often on the other side or as a leadless or subcutaneous system, with temporary pacing if the patient is pacemaker-dependent.",
+   "frame": "chest",
+   "ref": "normal-chest",
+   "svgLayers": [
+    {
+     "base": "thorax",
+     "kind": "organ"
+    },
+    {
+     "base": "cardiac",
+     "kind": "organ"
+    },
+    {
+     "base": "raC",
+     "kind": "venous"
+    },
+    {
+     "base": "rvC",
+     "kind": "venous"
+    },
+    {
+     "base": "lvC",
+     "kind": "arterial"
+    },
+    {
+     "base": "lAxV",
+     "kind": "venous"
+    },
+    {
+     "base": "rBrV",
+     "kind": "venous"
+    },
+    {
+     "base": "svcC",
+     "kind": "venous"
+    },
+    {
+     "base": "cs",
+     "kind": "venous"
+    },
+    {
+     "base": "pocketInf",
+     "kind": "collection"
+    },
+    {
+     "base": "pocket",
+     "kind": "device"
+    },
+    {
+     "base": "leadRA",
+     "kind": "ghost"
+    },
+    {
+     "base": "leadRV",
+     "kind": "ghost"
+    },
+    {
+     "base": "extSheath",
+     "kind": "stent"
+    },
+    {
+     "base": "leadVeg",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 446,
+     "y": 118,
+     "name": "Sheath entry at the venous access",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right brachiocephalic",
+     "x": 240,
+     "y": 108,
+     "tx": 124,
+     "ty": 112,
+     "side": "L",
+     "target": "rBrV"
+    },
+    {
+     "text": "SVC",
+     "x": 328,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "svcC"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 250,
+     "tx": 124,
+     "ty": 254,
+     "side": "L",
+     "target": "raC"
+    },
+    {
+     "text": "Left axillary vein",
+     "x": 520,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "lAxV"
+    },
+    {
+     "text": "Right ventricle",
+     "x": 400,
+     "y": 300,
+     "tx": 552,
+     "ty": 304,
+     "side": "R",
+     "target": "rvC"
+    },
+    {
+     "text": "Coronary sinus",
+     "x": 456,
+     "y": 262,
+     "tx": 552,
+     "ty": 273,
+     "side": "R",
+     "target": "cs"
+    },
+    {
+     "text": "Left ventricle",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "lvC"
+    },
+    {
+     "text": "Infected pocket",
+     "x": 500,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "pocketInf"
+    },
+    {
+     "text": "Extraction sheath",
+     "x": 390,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "extSheath"
+    },
+    {
+     "text": "Lead vegetation",
+     "x": 333,
+     "y": 222,
+     "tx": 124,
+     "ty": 226,
+     "side": "L",
+     "target": "leadVeg"
+    },
+    {
+     "text": "Leads being removed",
+     "x": 380,
+     "y": 300,
+     "tx": 552,
+     "ty": 323,
+     "side": "R",
+     "target": "leadRV"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 300,
+     "y": 150,
+     "zone": "svcC",
+     "title": "SVC or cardiac tear",
+     "text": "Sudden hypotension during extraction: SVC tear or tamponade; needs immediate surgery or an occlusion balloon."
+    },
+    {
+     "t": "c",
+     "x": 360,
+     "y": 236,
+     "zone": "leadVeg",
+     "title": "Septic emboli",
+     "text": "Vegetations can embolize to the lungs during or after extraction."
+    },
+    {
+     "t": "p",
+     "x": 470,
+     "y": 160,
+     "zone": "pocketInf",
+     "title": "Source control",
+     "text": "Removing all hardware is what cures device infection; antibiotics continue afterward."
+    }
+   ],
+   "table": {
+    "access": "Pacemaker-dependent patients need temporary pacing until reimplantation",
+    "anticoag": "Per indication; anticoagulation held around extraction",
+    "mri": "Depends on the new system",
+    "ie": "After device endocarditis, follow the endocarditis plan"
+   },
+   "indication": "Pocket or systemic device infection, lead endocarditis, S. aureus bacteremia in a device patient, malfunctioning or abandoned leads causing problems.",
+   "implications": {
+    "access": [
+     "Take at least two sets of blood cultures before antibiotics in any device patient with fever",
+     "S. aureus bacteremia with a CIED: TEE and involve the device team; most need full extraction"
+    ],
+    "imaging": [
+     "TEE looks for lead and valve vegetations; PET-CT can help when the diagnosis is unclear"
+    ],
+    "complications": [
+     {
+      "text": "SVC or right heart laceration, tamponade (rare but life-threatening)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hemothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pulmonary embolism of vegetation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Loss of pacing in dependent patients",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retained lead fragments",
+      "timing": "any time"
+     },
+     {
+      "text": "Reinfection of the new system",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, a red or eroding pocket, or bacteremia in a device patient: device infection until proven otherwise",
+     "Hypotension after extraction: tamponade or hemothorax"
+    ],
+    "tellConsultant": [
+     "Organism, blood culture dates, pacing dependence, TEE findings, planned reimplant"
+    ]
+   },
+   "omit": [
+    "clavR",
+    "clavL"
+   ],
+   "freq": 2
   },
   {
    "id": "laao",

@@ -451,6 +451,36 @@
   "nodeExcision": {
    "d": "M368 140 L404 140",
    "w": 3
+  },
+  "rciaH": {
+   "d": "M352 386 C342 404 326 428 312 456",
+   "w": 8
+  },
+  "mtComp": {
+   "type": "circle",
+   "x": 334,
+   "y": 410,
+   "r": 6
+  },
+  "leftIlDvt": {
+   "d": "M340 422 C348 434 354 446 357 456",
+   "w": 8
+  },
+  "ilStent": {
+   "d": "M322 390 C334 406 348 428 356 452",
+   "w": 13
+  },
+  "hepVein": {
+   "d": "M318 62 C296 70 270 82 240 98",
+   "w": 6
+  },
+  "tjCath": {
+   "d": "M318 20 L318 60 C300 68 276 80 250 92",
+   "w": 3
+  },
+  "tjNeedle": {
+   "d": "M250 92 L234 104",
+   "w": 2
   }
  },
  "categories": [
@@ -464,7 +494,11 @@
   },
   {
    "id": "ivc",
-   "name": "IVC filters"
+   "name": "Venous: filters and stents"
+  },
+  {
+   "id": "liver",
+   "name": "Liver"
   },
   {
    "id": "marrow",
@@ -2591,6 +2625,645 @@
     ],
     "redFlags": [
      "Flank pain with hematuria or new AKI: thrombus extending into renal veins"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "iliac-stent",
+   "name": "Iliac vein compression (May–Thurner): thrombus removal and stent",
+   "category": "ivc",
+   "title": "Iliac vein compression (May–Thurner): thrombus removal and stent",
+   "desc": "The right common iliac artery crosses and compresses the left common iliac vein against the spine; thrombus has formed below the narrowing, and a self-expanding venous stent now holds the vein open after catheter-directed clot removal.",
+   "caption": "Chronic pulsatile compression of the left common iliac vein by the overlying right common iliac artery causes a fibrotic narrowing. It explains why iliofemoral DVT is commoner on the left, and it should be suspected in a young patient (often a woman) with extensive left-leg DVT. Most DVTs are treated with anticoagulation alone; catheter-directed thrombolysis or mechanical thrombectomy, followed by stenting of the compressed segment, is reserved for selected patients with extensive iliofemoral DVT, severe symptoms or threatened limb (phlegmasia), and low bleeding risk. Anticoagulation continues afterward, often with an antiplatelet, and stents are followed with duplex.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "leftIlDvt",
+     "kind": "mass"
+    },
+    {
+     "base": "ilStent",
+     "kind": "stent"
+    },
+    {
+     "base": "rciaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "mtComp",
+     "kind": "mass"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 94,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "R common iliac a.",
+     "x": 318,
+     "y": 440,
+     "tx": 124,
+     "ty": 444,
+     "side": "L",
+     "target": "rciaH"
+    },
+    {
+     "text": "Compression point",
+     "x": 334,
+     "y": 410,
+     "tx": 124,
+     "ty": 414,
+     "side": "L",
+     "target": "mtComp"
+    },
+    {
+     "text": "Left iliac vein stent",
+     "x": 352,
+     "y": 432,
+     "tx": 552,
+     "ty": 433,
+     "side": "R",
+     "target": "ilStent"
+    },
+    {
+     "text": "Residual thrombus",
+     "x": 356,
+     "y": 450,
+     "tx": 552,
+     "ty": 452,
+     "side": "R",
+     "target": "leftIlDvt"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 390,
+     "y": 420,
+     "zone": "ilStent",
+     "title": "Venous outflow restored",
+     "text": "Less leg swelling and pain; may lower the risk of post-thrombotic syndrome in selected patients."
+    },
+    {
+     "t": "c",
+     "x": 280,
+     "y": 400,
+     "zone": "iliacVRH",
+     "title": "Bleeding",
+     "text": "Thrombolysis carries a real risk of major and intracranial bleeding; patient selection matters."
+    },
+    {
+     "t": "c",
+     "x": 400,
+     "y": 380,
+     "zone": "iliacVLH",
+     "title": "Stent thrombosis",
+     "text": "Recurrent swelling and pain; needs urgent duplex."
+    }
+   ],
+   "table": {
+    "access": "Popliteal or femoral venous access, often prone; anticoagulation continued afterward",
+    "imaging": "Duplex ultrasound; CT or MR venography and intravascular ultrasound define the lesion",
+    "follow": "Duplex surveillance of the stent; anticoagulant duration per the thrombosis team"
+   },
+   "indication": "Extensive symptomatic iliofemoral DVT with low bleeding risk; phlegmasia cerulea dolens; severe post-thrombotic syndrome with a culprit iliac lesion.",
+   "implications": {
+    "access": [
+     "Do not stop anticoagulation after a venous stent without asking the vascular team"
+    ],
+    "imaging": [
+     "Duplex ultrasound for recurrent leg swelling"
+    ],
+    "complications": [
+     {
+      "text": "Major bleeding with thrombolysis, including intracranial",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Access-site hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pulmonary embolism during clot removal",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent thrombosis",
+      "timing": "any time"
+     },
+     {
+      "text": "Post-thrombotic syndrome",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Leg swollen, blue and painful with poor pulses: phlegmasia, urgent vascular review",
+     "Headache or neurological change during thrombolysis: stop the infusion, urgent CT"
+    ],
+    "tellConsultant": [
+     "Thrombus extent, procedure date, stent location, anticoagulant and antiplatelet plan"
+    ]
+   },
+   "freq": 2
+  },
+  {
+   "id": "tj-liver-biopsy",
+   "name": "Transjugular liver biopsy",
+   "category": "liver",
+   "title": "Transjugular liver biopsy",
+   "desc": "A catheter from the right internal jugular vein passes down through the right atrium into the IVC and a hepatic vein; a biopsy needle passes from inside the vein into the liver.",
+   "caption": "When coagulopathy, thrombocytopenia or ascites make a percutaneous liver biopsy risky, the transjugular route takes tissue from inside a hepatic vein, so any bleeding drains back into the circulation rather than into the peritoneum. Pressures can be measured at the same time: the hepatic venous pressure gradient (wedged minus free hepatic venous pressure) quantifies portal hypertension. Cores are smaller and more fragmented than percutaneous cores but usually adequate.",
+   "frame": "habdo",
+   "ref": "normal-habdo",
+   "svgLayers": [
+    {
+     "base": "liverH",
+     "kind": "liver"
+    },
+    {
+     "base": "stomachH",
+     "kind": "native"
+    },
+    {
+     "base": "aortaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "celiac",
+     "kind": "arterial"
+    },
+    {
+     "base": "splenicA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivcH",
+     "kind": "venous"
+    },
+    {
+     "base": "portal",
+     "kind": "venous"
+    },
+    {
+     "base": "splenicV",
+     "kind": "venous"
+    },
+    {
+     "base": "pancreasH",
+     "kind": "pancreas"
+    },
+    {
+     "base": "spleen",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyRH",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyLH",
+     "kind": "organ"
+    },
+    {
+     "base": "renalVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVRH",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVLH",
+     "kind": "venous"
+    },
+    {
+     "base": "hepVein",
+     "kind": "venous"
+    },
+    {
+     "base": "tjCath",
+     "kind": "device"
+    },
+    {
+     "base": "tjNeedle",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 20,
+     "name": "From the right internal jugular vein",
+     "type": "port"
+    },
+    {
+     "x": 234,
+     "y": 104,
+     "name": "Needle into liver from the hepatic vein",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 220,
+     "y": 90,
+     "tx": 124,
+     "ty": 99,
+     "side": "L",
+     "target": "liverH"
+    },
+    {
+     "text": "Portal vein",
+     "x": 310,
+     "y": 176,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "portal"
+    },
+    {
+     "text": "IVC",
+     "x": 318,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ivcH"
+    },
+    {
+     "text": "Right kidney",
+     "x": 214,
+     "y": 290,
+     "tx": 124,
+     "ty": 301,
+     "side": "L",
+     "target": "kidneyRH"
+    },
+    {
+     "text": "Right renal vein",
+     "x": 270,
+     "y": 278,
+     "tx": 124,
+     "ty": 282,
+     "side": "L",
+     "target": "renalVRH"
+    },
+    {
+     "text": "Iliac veins",
+     "x": 296,
+     "y": 420,
+     "tx": 124,
+     "ty": 424,
+     "side": "L",
+     "target": "iliacVRH"
+    },
+    {
+     "text": "Aorta",
+     "x": 352,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aortaH"
+    },
+    {
+     "text": "Stomach",
+     "x": 392,
+     "y": 120,
+     "tx": 552,
+     "ty": 124,
+     "side": "R",
+     "target": "stomachH"
+    },
+    {
+     "text": "Splenic artery",
+     "x": 410,
+     "y": 128,
+     "tx": 552,
+     "ty": 143,
+     "side": "R",
+     "target": "splenicA"
+    },
+    {
+     "text": "Spleen",
+     "x": 484,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "spleen"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 410,
+     "y": 190,
+     "tx": 552,
+     "ty": 199,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "Pancreatic tail",
+     "x": 424,
+     "y": 176,
+     "tx": 552,
+     "ty": 180,
+     "side": "R",
+     "target": "pancreasH"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 400,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "renalVLH"
+    },
+    {
+     "text": "Left kidney",
+     "x": 474,
+     "y": 290,
+     "tx": 552,
+     "ty": 294,
+     "side": "R",
+     "target": "kidneyLH"
+    },
+    {
+     "text": "Hepatic vein",
+     "x": 280,
+     "y": 76,
+     "tx": 124,
+     "ty": 80,
+     "side": "L",
+     "target": "hepVein"
+    },
+    {
+     "text": "Transjugular catheter",
+     "x": 318,
+     "y": 30,
+     "tx": 124,
+     "ty": 34,
+     "side": "L",
+     "target": "tjCath"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 220,
+     "y": 130,
+     "zone": "liverH",
+     "title": "Tissue plus pressures",
+     "text": "Histology and the hepatic venous pressure gradient in one procedure."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 70,
+     "zone": "liverH",
+     "title": "Capsular perforation",
+     "text": "Uncommon; intraperitoneal bleeding if the needle exits the liver."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 40,
+     "zone": "ivcH",
+     "title": "Arrhythmia and neck complications",
+     "text": "Atrial ectopy as the catheter passes the right atrium; neck hematoma, carotid puncture."
+    }
+   ],
+   "table": {
+    "access": "Neck access; platelets and INR can be lower than for percutaneous biopsy (per local policy)",
+    "imaging": "Ultrasound before for liver anatomy and hepatic vein patency",
+    "follow": "Histology; HVPG guides portal hypertension management"
+   },
+   "indication": "Liver biopsy in coagulopathy, low platelets, massive ascites or obesity; when portal pressure measurement is also wanted (acute liver failure, suspected cirrhosis, hematologic infiltration).",
+   "implications": {
+    "access": [
+     "Correct only as the operator requests; the route is chosen because correction is difficult"
+    ],
+    "imaging": [
+     "Ultrasound if abdominal pain or a falling hemoglobin afterward"
+    ],
+    "complications": [
+     {
+      "text": "Neck hematoma, carotid puncture",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Arrhythmia while crossing the atrium",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Capsular perforation, hemoperitoneum",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hemobilia (rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Inadequate sample",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Abdominal pain with hypotension or a falling hemoglobin afterward: intraperitoneal bleeding"
+    ],
+    "tellConsultant": [
+     "Indication, coagulation results, HVPG if measured"
     ]
    },
    "freq": 2

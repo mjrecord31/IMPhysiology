@@ -533,6 +533,34 @@
   "mcaRisk": {
    "type": "area",
    "d": "M188 196 C196 166 228 156 256 172 C278 196 284 236 270 274 C244 296 204 290 186 260 C180 240 182 214 188 196 Z"
+  },
+  "aneurysm": {
+   "type": "circle",
+   "x": 318,
+   "y": 284,
+   "r": 10
+  },
+  "aneurysmCoil": {
+   "d": "M312 280 C316 274 324 278 320 284 C316 290 310 286 314 282 C320 278 326 286 318 290",
+   "w": 2
+  },
+  "coilCath": {
+   "d": "M300 460 C300 404 306 336 322 304 C322 298 320 294 318 292",
+   "w": 3
+  },
+  "sahBlood": {
+   "type": "area",
+   "d": "M260 300 C290 290 320 296 340 310 C360 296 392 290 420 300 C400 318 370 322 340 320 C310 322 280 318 260 300 Z"
+  },
+  "itbPump": {
+   "type": "circle",
+   "x": 404,
+   "y": 372,
+   "r": 20
+  },
+  "itbCath": {
+   "d": "M386 380 C370 392 356 398 346 398 L346 290",
+   "w": 3
   }
  },
  "categories": [
@@ -3578,6 +3606,321 @@
    "freq": 3
   },
   {
+   "id": "coiling",
+   "name": "Ruptured aneurysm: endovascular coiling (vs clipping)",
+   "category": "vascular",
+   "title": "Ruptured aneurysm: endovascular coiling (vs clipping)",
+   "desc": "Subarachnoid blood fills the basal cisterns from a ruptured aneurysm near the right MCA origin; a microcatheter from the groin or wrist packs the aneurysm with soft platinum coils, excluding it from the circulation.",
+   "caption": "Aneurysmal subarachnoid hemorrhage presents with a sudden \"worst ever\" headache; the early danger is re-bleeding, so the aneurysm is secured as soon as possible, ideally within 24 hours. Endovascular coiling fills the sac with detachable platinum coils (sometimes with a stent or flow diverter); surgical clipping places a titanium clip across the neck through a craniotomy. The choice depends on aneurysm shape and location and on the patient; for aneurysms suitable for both, coiling gave better functional outcomes in trials, with slightly more recurrence, so coiled aneurysms are re-imaged. After securing the aneurysm, the main threats are delayed cerebral ischemia from vasospasm (days 3–14), hydrocephalus and hyponatremia.",
+   "frame": "head",
+   "ref": "normal-ventricles",
+   "svgLayers": [
+    {
+     "base": "skullA",
+     "kind": "wall"
+    },
+    {
+     "base": "skullB",
+     "kind": "wall"
+    },
+    {
+     "base": "brain",
+     "kind": "organ"
+    },
+    {
+     "base": "falx",
+     "kind": "wall"
+    },
+    {
+     "base": "sss",
+     "kind": "vein"
+    },
+    {
+     "base": "latVentR",
+     "kind": "flow"
+    },
+    {
+     "base": "latVentL",
+     "kind": "flow"
+    },
+    {
+     "base": "thirdV",
+     "kind": "flow"
+    },
+    {
+     "base": "monro",
+     "kind": "flow"
+    },
+    {
+     "base": "brainstem",
+     "kind": "organ"
+    },
+    {
+     "base": "sylvian",
+     "kind": "wall"
+    },
+    {
+     "base": "mcaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "acaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "sahBlood",
+     "kind": "mass"
+    },
+    {
+     "base": "icaH",
+     "kind": "arterial"
+    },
+    {
+     "base": "aneurysm",
+     "kind": "arterial"
+    },
+    {
+     "base": "aneurysmCoil",
+     "kind": "device"
+    },
+    {
+     "base": "coilCath",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 456,
+     "name": "From femoral or radial artery",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Skull",
+     "x": 190,
+     "y": 120,
+     "tx": 124,
+     "ty": 124,
+     "side": "L",
+     "target": "skullA"
+    },
+    {
+     "text": "Right lat. ventricle",
+     "x": 280,
+     "y": 150,
+     "tx": 124,
+     "ty": 154,
+     "side": "L",
+     "target": "latVentR"
+    },
+    {
+     "text": "Sylvian fissure",
+     "x": 210,
+     "y": 228,
+     "tx": 124,
+     "ty": 232,
+     "side": "L",
+     "target": "sylvian"
+    },
+    {
+     "text": "MCA",
+     "x": 230,
+     "y": 244,
+     "tx": 124,
+     "ty": 251,
+     "side": "L",
+     "target": "mcaH"
+    },
+    {
+     "text": "Sup. sagittal sinus",
+     "x": 346,
+     "y": 50,
+     "tx": 552,
+     "ty": 54,
+     "side": "R",
+     "target": "sss"
+    },
+    {
+     "text": "Falx cerebri",
+     "x": 340,
+     "y": 100,
+     "tx": 552,
+     "ty": 104,
+     "side": "R",
+     "target": "falx"
+    },
+    {
+     "text": "Left lat. ventricle",
+     "x": 400,
+     "y": 150,
+     "tx": 552,
+     "ty": 154,
+     "side": "R",
+     "target": "latVentL"
+    },
+    {
+     "text": "Foramen of Monro",
+     "x": 344,
+     "y": 192,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "monro"
+    },
+    {
+     "text": "Third ventricle",
+     "x": 346,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "thirdV"
+    },
+    {
+     "text": "ACA",
+     "x": 336,
+     "y": 270,
+     "tx": 124,
+     "ty": 274,
+     "side": "L",
+     "target": "acaH"
+    },
+    {
+     "text": "Brain",
+     "x": 470,
+     "y": 250,
+     "tx": 552,
+     "ty": 254,
+     "side": "R",
+     "target": "brain"
+    },
+    {
+     "text": "Aneurysm with coils",
+     "x": 318,
+     "y": 284,
+     "tx": 124,
+     "ty": 293,
+     "side": "L",
+     "target": "aneurysm"
+    },
+    {
+     "text": "Subarachnoid blood",
+     "x": 400,
+     "y": 306,
+     "tx": 552,
+     "ty": 310,
+     "side": "R",
+     "target": "sahBlood"
+    },
+    {
+     "text": "Microcatheter",
+     "x": 300,
+     "y": 430,
+     "tx": 124,
+     "ty": 434,
+     "side": "L",
+     "target": "coilCath"
+    },
+    {
+     "text": "Internal carotid",
+     "x": 304,
+     "y": 380,
+     "tx": 124,
+     "ty": 384,
+     "side": "L",
+     "target": "icaH"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 280,
+     "y": 260,
+     "zone": "aneurysm",
+     "title": "Re-bleeding prevented",
+     "text": "Securing the aneurysm removes the main early cause of death."
+    },
+    {
+     "t": "c",
+     "x": 230,
+     "y": 250,
+     "zone": "mcaH",
+     "title": "Vasospasm and delayed ischemia",
+     "text": "Days 3–14: new confusion or focal deficit. Nimodipine, keep euvolemic, avoid hypotension."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 160,
+     "zone": "latVentR",
+     "title": "Hydrocephalus",
+     "text": "Blood blocks CSF absorption: drowsiness, may need an EVD."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 330,
+     "zone": "sahBlood",
+     "title": "Hyponatremia",
+     "text": "Cerebral salt wasting or SIADH; do not fluid-restrict in SAH."
+    }
+   ],
+   "table": {
+    "access": "Arterial access site checks; BP targets from neurocritical care",
+    "imaging": "CT, CTA or catheter angiography; transcranial Doppler for vasospasm",
+    "follow": "Follow-up angiography (coiled aneurysms can recanalize)"
+   },
+   "indication": "Ruptured intracranial aneurysm (subarachnoid hemorrhage); selected unruptured aneurysms with high rupture risk.",
+   "implications": {
+    "access": [
+     "Nimodipine by mouth or tube for 21 days (watch for hypotension)",
+     "Check sodium at least daily; avoid fluid restriction",
+     "Keep euvolemic; avoid hypotension"
+    ],
+    "imaging": [
+     "Urgent CT for any drop in consciousness: re-bleed, hydrocephalus or infarction"
+    ],
+    "complications": [
+     {
+      "text": "Re-bleeding before the aneurysm is secured",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thromboembolism or aneurysm perforation during coiling",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vasospasm and delayed cerebral ischemia (days 3–14)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hydrocephalus",
+      "timing": "any time"
+     },
+     {
+      "text": "Hyponatremia",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Aneurysm recurrence after coiling",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New confusion or weakness days after SAH: vasospasm, urgent neuro review",
+     "Sodium falling: investigate, do not restrict fluids"
+    ],
+    "tellConsultant": [
+     "Ictus date (SAH day count), method used, nimodipine, sodium trend, EVD status"
+    ]
+   },
+   "freq": 2
+  },
+  {
    "id": "craniectomy",
    "name": "Decompressive craniectomy",
    "category": "cranial",
@@ -4354,6 +4697,246 @@
      "label": "Device-infection index (ID)"
     }
    ],
+   "freq": 2
+  },
+  {
+   "id": "itb-pump",
+   "name": "Intrathecal baclofen pump",
+   "category": "neuromod",
+   "title": "Intrathecal baclofen pump",
+   "desc": "A programmable drug pump sits under the skin of the lower abdomen; its catheter is tunneled around the flank and enters the lumbar thecal sac, with the tip higher in the intrathecal space.",
+   "caption": "Delivering baclofen directly into the CSF treats severe spasticity (spinal cord injury, multiple sclerosis, cerebral palsy) at a fraction of the oral dose, with fewer sedating side effects. The pump is refilled through the skin every few months and must be reprogrammed or replaced before the battery runs out (low-reservoir and low-battery alarms). The key danger for the internist is abrupt baclofen withdrawal from an empty pump, a kinked or disconnected catheter, or a missed refill: within hours to days, rebound spasticity, itching, fever, autonomic instability, seizures, rhabdomyolysis and multi-organ failure, which can be fatal and mimics sepsis or neuroleptic malignant syndrome. Overdose causes drowsiness, hypotonia, respiratory depression and coma.",
+   "frame": "body",
+   "ref": "normal-trunk",
+   "svgLayers": [
+    {
+     "base": "trunk",
+     "kind": "organ"
+    },
+    {
+     "base": "headB",
+     "kind": "organ"
+    },
+    {
+     "base": "ventB",
+     "kind": "flow"
+    },
+    {
+     "base": "clav",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "periton",
+     "kind": "fluid"
+    },
+    {
+     "base": "thecal",
+     "kind": "flow"
+    },
+    {
+     "base": "ijB",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "heartB",
+     "kind": "arterial"
+    },
+    {
+     "base": "raB",
+     "kind": "venous"
+    },
+    {
+     "base": "carB",
+     "kind": "arterial"
+    },
+    {
+     "base": "vagusB",
+     "kind": "bile"
+    },
+    {
+     "base": "itbPump",
+     "kind": "device"
+    },
+    {
+     "base": "itbCath",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 346,
+     "y": 290,
+     "name": "Catheter tip in the thecal sac",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Lateral ventricles",
+     "x": 310,
+     "y": 56,
+     "tx": 124,
+     "ty": 60,
+     "side": "L",
+     "target": "ventB"
+    },
+    {
+     "text": "Peritoneal cavity",
+     "x": 260,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "periton"
+    },
+    {
+     "text": "Left carotid",
+     "x": 350,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "carB"
+    },
+    {
+     "text": "Left vagus nerve",
+     "x": 368,
+     "y": 180,
+     "tx": 552,
+     "ty": 184,
+     "side": "R",
+     "target": "vagusB"
+    },
+    {
+     "text": "Heart",
+     "x": 380,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heartB"
+    },
+    {
+     "text": "Left lung",
+     "x": 420,
+     "y": 230,
+     "tx": 552,
+     "ty": 234,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Lumbar thecal sac",
+     "x": 344,
+     "y": 410,
+     "tx": 552,
+     "ty": 414,
+     "side": "R",
+     "target": "thecal"
+    },
+    {
+     "text": "Baclofen pump",
+     "x": 404,
+     "y": 372,
+     "tx": 552,
+     "ty": 376,
+     "side": "R",
+     "target": "itbPump"
+    },
+    {
+     "text": "Intrathecal catheter",
+     "x": 346,
+     "y": 330,
+     "tx": 552,
+     "ty": 334,
+     "side": "R",
+     "target": "itbCath"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 440,
+     "y": 340,
+     "zone": "itbPump",
+     "title": "Withdrawal",
+     "text": "Empty pump, missed refill, catheter break or disconnection: rebound spasticity, pruritus, fever, autonomic instability, seizures. Give oral baclofen and call the pump team urgently."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 410,
+     "zone": "itbCath",
+     "title": "Overdose",
+     "text": "Programming or refill error: drowsiness, hypotonia, bradycardia, respiratory depression."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 400,
+     "zone": "thecal",
+     "title": "Infection and CSF leak",
+     "text": "Pocket infection, meningitis, CSF collection around the catheter."
+    }
+   ],
+   "table": {
+    "access": "Never let the pump run empty; know the refill date; MRI can stop the pump temporarily (check it afterward)",
+    "imaging": "X-ray series traces the catheter; dye study through the side port checks patency",
+    "follow": "Refills every 1–6 months; battery replacement every several years"
+   },
+   "indication": "Severe spasticity not controlled by oral drugs or with intolerable side effects; selected pain syndromes (other intrathecal drugs).",
+   "implications": {
+    "access": [
+     "Admitted patients: record pump drug, concentration, dose and refill date; contact the pump clinic",
+     "Suspected withdrawal: high-dose oral baclofen (plus benzodiazepines) while the pump is assessed"
+    ],
+    "imaging": [
+     "Plain films of the catheter for kinks, breaks or migration; interrogate the pump"
+    ],
+    "complications": [
+     {
+      "text": "Pocket infection, meningitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "CSF leak, post-dural headache",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Catheter kink, break or migration",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Baclofen withdrawal (can be fatal)",
+      "timing": "any time"
+     },
+     {
+      "text": "Overdose from refill or programming error",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever, itching, rising spasticity and autonomic instability in a pump patient: baclofen withdrawal until proven otherwise",
+     "Drowsiness and respiratory depression after a refill: overdose"
+    ],
+    "tellConsultant": [
+     "Pump model, drug and concentration, daily dose, last refill and alarm date"
+    ]
+   },
    "freq": 2
   }
  ]

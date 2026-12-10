@@ -439,6 +439,22 @@
    "x": 420,
    "y": 300,
    "r": 5
+  },
+  "lijCvc": {
+   "d": "M382 20 L372 92 C352 100 332 104 320 112 L318 192",
+   "w": 4
+  },
+  "lijShort": {
+   "d": "M382 20 L372 92 C362 96 352 100 340 102",
+   "w": 4
+  },
+  "ilr": {
+   "type": "rect",
+   "x": 366,
+   "y": 206,
+   "w": 40,
+   "h": 12,
+   "rx": 5
   }
  },
  "categories": [
@@ -6103,6 +6119,380 @@
    ]
   },
   {
+   "id": "lij-cvc",
+   "name": "Left internal jugular central line",
+   "category": "vascular",
+   "title": "Left internal jugular central line",
+   "desc": "The catheter enters the left internal jugular vein, turns across the mediastinum in the left brachiocephalic vein and runs down the SVC to a tip in the lower SVC; a too-short catheter ending in the brachiocephalic vein is shown faintly.",
+   "caption": "Left-sided catheters take a longer, angled route. A tip left in the left brachiocephalic vein or high SVC tends to point at the vein wall, which raises the risk of wall erosion, perforation and thrombosis, so left lines need to be long enough to lie parallel to the wall in the lower SVC. A catheter that runs straight down the left side of the mediastinum may be in a persistent left SVC (draining to the coronary sinus), the left internal mammary vein, the pericardiophrenic vein or an artery. Confirm venous placement and review the film before use.",
+   "frame": "cxr",
+   "ref": "ij-cvc",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "lijShort",
+     "kind": "ghost"
+    },
+    {
+     "base": "lijCvc",
+     "kind": "cannula"
+    },
+    {
+     "base": "tipCvc",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 318,
+     "y": 192,
+     "name": "Tip in lower SVC, parallel to the wall",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 215,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Left IJ catheter",
+     "x": 380,
+     "y": 40,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "lijCvc"
+    },
+    {
+     "text": "Too short (avoid)",
+     "x": 344,
+     "y": 100,
+     "tx": 552,
+     "ty": 115,
+     "side": "R",
+     "target": "lijShort"
+    },
+    {
+     "text": "Tip: lower SVC",
+     "x": 318,
+     "y": 192,
+     "tx": 124,
+     "ty": 196,
+     "side": "L",
+     "target": "tipCvc"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 360,
+     "y": 120,
+     "zone": "lijShort",
+     "title": "Wall erosion and perforation",
+     "text": "A short left-sided catheter tip abutting the SVC wall can erode into the mediastinum or pleura: new effusion or widened mediastinum."
+    },
+    {
+     "t": "c",
+     "x": 420,
+     "y": 200,
+     "zone": "heart",
+     "title": "Left-sided course",
+     "text": "A line that stays left of the spine may be in a persistent left SVC, left internal mammary vein or an artery: check with gas, transduction or contrast."
+    }
+   ],
+   "table": {
+    "access": "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax",
+    "imaging": "Tip in lower SVC, catheter parallel to the wall; no pneumothorax",
+    "follow": "Remove as soon as it is no longer needed: each line-day adds bloodstream infection and thrombosis risk"
+   },
+   "indication": "Central access when the right IJ is unavailable (thrombosis, existing lines, local infection or surgery).",
+   "implications": {
+    "access": [
+     "Before infusing, confirm venous placement (pressure transduction, blood gas or ultrasound at insertion) and check the film for tip position and pneumothorax"
+    ],
+    "imaging": [
+     "A tip that points sideways into the SVC wall needs repositioning"
+    ],
+    "complications": [
+     {
+      "text": "Arterial puncture or cannulation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Thoracic duct injury (left side, rare)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Vessel wall erosion with mediastinal or pleural infusion",
+      "timing": "any time"
+     },
+     {
+      "text": "Bloodstream infection, thrombosis",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New pleural effusion, chest pain or widened mediastinum with a left-sided line: possible extravascular infusion, stop infusions and image"
+    ],
+    "tellConsultant": [
+     "Side, length inserted, confirmation method, film review"
+    ]
+   },
+   "freq": 3,
+   "omit": [
+    "ribs",
+    "clavR",
+    "clavL",
+    "spine"
+   ]
+  },
+  {
    "id": "port",
    "name": "Implanted port",
    "category": "vascular",
@@ -7220,6 +7610,348 @@
    ],
    "freq": 4,
    "omit": [
+    "clavR",
+    "clavL",
+    "spine"
+   ]
+  },
+  {
+   "id": "ilr",
+   "name": "Implantable loop recorder",
+   "category": "cardiac",
+   "title": "Implantable loop recorder",
+   "desc": "A small device the size of a USB stick lies under the skin to the left of the sternum, over the heart, recording the ECG continuously.",
+   "caption": "The loop recorder is inserted through a tiny incision under local anesthetic and records the ECG for about 3 years, saving episodes automatically (pauses, fast or slow rates, AF) or when the patient presses an activator. Data go to the clinic remotely. It is used when symptoms are too infrequent for Holter or patch monitoring: unexplained syncope, and looking for AF after cryptogenic stroke. On a chest film it looks like a small rectangular metal object over the left chest; it has no leads, so it is not a pacemaker and does not treat rhythms.",
+   "frame": "cxr",
+   "ref": "normal-cxr",
+   "svgLayers": [
+    {
+     "base": "skin",
+     "kind": "wall"
+    },
+    {
+     "base": "lungR",
+     "kind": "airway"
+    },
+    {
+     "base": "lungL",
+     "kind": "airway"
+    },
+    {
+     "base": "heart",
+     "kind": "organ"
+    },
+    {
+     "base": "ra",
+     "kind": "venous"
+    },
+    {
+     "base": "trachea",
+     "kind": "airway"
+    },
+    {
+     "base": "rmb",
+     "kind": "airway"
+    },
+    {
+     "base": "lmb",
+     "kind": "airway"
+    },
+    {
+     "base": "rllb",
+     "kind": "airway"
+    },
+    {
+     "base": "esoph",
+     "kind": "native"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "rij",
+     "kind": "venous"
+    },
+    {
+     "base": "lij",
+     "kind": "venous"
+    },
+    {
+     "base": "subVR",
+     "kind": "venous"
+    },
+    {
+     "base": "subVL",
+     "kind": "venous"
+    },
+    {
+     "base": "bcvL",
+     "kind": "venous"
+    },
+    {
+     "base": "svc",
+     "kind": "venous"
+    },
+    {
+     "base": "diaphR",
+     "kind": "wall"
+    },
+    {
+     "base": "diaphL",
+     "kind": "wall"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "duod",
+     "kind": "native"
+    },
+    {
+     "base": "iliacV",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacA",
+     "kind": "arterial"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "ilr",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Right int. jugular",
+     "x": 304,
+     "y": 50,
+     "tx": 124,
+     "ty": 54,
+     "side": "L",
+     "target": "rij"
+    },
+    {
+     "text": "Right subclavian v.",
+     "x": 220,
+     "y": 94,
+     "tx": 124,
+     "ty": 98,
+     "side": "L",
+     "target": "subVR"
+    },
+    {
+     "text": "Carina",
+     "x": 334,
+     "y": 154,
+     "tx": 124,
+     "ty": 158,
+     "side": "L",
+     "target": "rmb"
+    },
+    {
+     "text": "SVC",
+     "x": 318,
+     "y": 170,
+     "tx": 124,
+     "ty": 177,
+     "side": "L",
+     "target": "svc"
+    },
+    {
+     "text": "Right lung",
+     "x": 230,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "lungR"
+    },
+    {
+     "text": "Right atrium",
+     "x": 300,
+     "y": 240,
+     "tx": 124,
+     "ty": 244,
+     "side": "L",
+     "target": "ra"
+    },
+    {
+     "text": "Right hemidiaphragm",
+     "x": 220,
+     "y": 284,
+     "tx": 124,
+     "ty": 288,
+     "side": "L",
+     "target": "diaphR"
+    },
+    {
+     "text": "IVC",
+     "x": 322,
+     "y": 360,
+     "tx": 124,
+     "ty": 364,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Duodenum",
+     "x": 310,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "duod"
+    },
+    {
+     "text": "Trachea",
+     "x": 340,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "trachea"
+    },
+    {
+     "text": "Left subclavian v.",
+     "x": 440,
+     "y": 92,
+     "tx": 552,
+     "ty": 96,
+     "side": "R",
+     "target": "subVL"
+    },
+    {
+     "text": "Aortic knob",
+     "x": 392,
+     "y": 130,
+     "tx": 552,
+     "ty": 134,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Left lung",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "lungL"
+    },
+    {
+     "text": "Esophagus",
+     "x": 352,
+     "y": 236,
+     "tx": 552,
+     "ty": 240,
+     "side": "R",
+     "target": "esoph"
+    },
+    {
+     "text": "Heart",
+     "x": 410,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "heart"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 350,
+     "tx": 552,
+     "ty": 354,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Bladder",
+     "x": 360,
+     "y": 440,
+     "tx": 552,
+     "ty": 444,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Loop recorder",
+     "x": 386,
+     "y": 212,
+     "tx": 552,
+     "ty": 216,
+     "side": "R",
+     "target": "ilr"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 420,
+     "y": 190,
+     "zone": "ilr",
+     "title": "Continuous rhythm monitoring",
+     "text": "Captures rare events weeks or months apart; correlate symptoms with recordings."
+    },
+    {
+     "t": "c",
+     "x": 440,
+     "y": 230,
+     "zone": "ilr",
+     "title": "Pocket infection or erosion",
+     "text": "Uncommon; redness, discharge or a device poking through the skin."
+    }
+   ],
+   "table": {
+    "access": "No restrictions for most care; tell the device clinic about admissions for syncope",
+    "imaging": "Small radiopaque rectangle over the left chest without leads",
+    "follow": "Remote monitoring; removed when no longer needed or battery depleted"
+   },
+   "indication": "Recurrent unexplained syncope; AF detection after cryptogenic stroke; infrequent palpitations.",
+   "implications": {
+    "access": [
+     "After a syncope or stroke admission, ask the device clinic to download the recorder"
+    ],
+    "imaging": [
+     "MR conditional for most models"
+    ],
+    "complications": [
+     {
+      "text": "Pocket infection",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Device migration or erosion",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Missed or false detections (noise, undersensing)",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Syncope in a patient with a loop recorder: interrogate it before further work-up"
+    ],
+    "tellConsultant": [
+     "Implant date and indication; recent recorded events"
+    ]
+   },
+   "freq": 3,
+   "omit": [
+    "ribs",
     "clavR",
     "clavL",
     "spine"

@@ -106,4 +106,10 @@ export const base = {
   ebusScope: { d: 'M340 0 L340 146 C336 156 326 164 318 170', w: 9 },
   ebusProbe: { type: 'circle', x: 318, y: 170, r: 7 },
   ebusNeedle: { d: 'M322 170 L336 178', w: 2 },
+  // BAL and navigational bronchoscopy
+  balScope: { d: 'M340 0 L340 150 L302 186 L290 228 L262 250', w: 9 },
+  balFluid: { type: 'area', d: 'M258 246 C240 240 214 250 206 272 C204 290 224 300 246 290 C262 282 270 262 258 246 Z' },
+  navScope: { d: 'M340 0 L340 150 L388 190 L416 178', w: 9 },
+  navCath: { d: 'M416 178 C440 166 456 148 466 130', w: 3 },
+  pulmNodule: { type: 'circle', x: 472, y: 122, r: 11 }
 };

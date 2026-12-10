@@ -148,5 +148,12 @@ export const base = {
   hdTip: { type: 'circle', x: 318, y: 276, r: 6, w: 2 },
   hdLimbs: { d: 'M374 236 L392 268 M374 236 L404 258', w: 4 },
   fibrinSheath: { type: 'area', d: 'M306 236 L326 236 L328 286 L308 286 Z' },
-  svcStenosis: { type: 'circle', x: 310, y: 206, r: 9 }
+  svcStenosis: { type: 'circle', x: 310, y: 206, r: 9 },
+  // fistula angioplasty and ureteroscopy
+  archSten: { type: 'circle', x: 286, y: 55, r: 8 },
+  avBalloon: { d: 'M278 76 L292 36', w: 14 },
+  avSheath: { d: 'M252 176 C258 140 266 112 274 92', w: 4 },
+  stoneL: { type: 'circle', x: 410, y: 322, r: 7 },
+  ursScope: { d: 'M340 458 L340 410 C356 398 372 390 386 376 C400 360 406 346 409 332', w: 5 },
+  ursLaser: { d: 'M409 332 L410 322', w: 2 }
 };

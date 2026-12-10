@@ -27,6 +27,12 @@ export const base = {
   ablCath: { d: 'M331 172 C380 158 450 150 492 148', w: 4 },
   pviRing1: { type: 'circle', x: 500, y: 146, r: 15, w: 3 },
   pviRing2: { type: 'circle', x: 500, y: 198, r: 15, w: 3 },
+  // PCI stent and lead extraction
+  ladLesion: { type: 'area', d: 'M398 168 C404 164 412 166 414 172 L416 196 C412 200 404 200 400 196 Z' },
+  pciGuide: { d: 'M352 18 L352 96 C368 104 386 116 398 128 C406 150 406 178 406 206', w: 2.5 },
+  extSheath: { d: 'M446 118 C412 116 380 120 362 130 C344 140 336 164 333 204', w: 11 },
+  pocketInf: { type: 'area', d: 'M440 100 C470 90 512 96 516 124 C518 152 486 158 456 152 C436 148 430 114 440 100 Z' },
+  leadVeg: { type: 'circle', x: 333, y: 222, r: 8 },
   // section devices
   avRing: { type: 'circle', x: 363, y: 232, r: 12, w: 4 },
   avDisc: { d: 'M354 238 L372 226', w: 3 },

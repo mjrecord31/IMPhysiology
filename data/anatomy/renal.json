@@ -734,6 +734,34 @@
    "x": 310,
    "y": 206,
    "r": 9
+  },
+  "archSten": {
+   "type": "circle",
+   "x": 286,
+   "y": 55,
+   "r": 8
+  },
+  "avBalloon": {
+   "d": "M278 76 L292 36",
+   "w": 14
+  },
+  "avSheath": {
+   "d": "M252 176 C258 140 266 112 274 92",
+   "w": 4
+  },
+  "stoneL": {
+   "type": "circle",
+   "x": 410,
+   "y": 322,
+   "r": 7
+  },
+  "ursScope": {
+   "d": "M340 458 L340 410 C356 398 372 390 386 376 C400 360 406 346 409 332",
+   "w": 5
+  },
+  "ursLaser": {
+   "d": "M409 332 L410 322",
+   "w": 2
   }
  },
  "categories": [
@@ -3607,6 +3635,265 @@
     ]
    },
    "freq": 4
+  },
+  {
+   "id": "avf-angioplasty",
+   "name": "Fistula angioplasty (fistulogram and balloon)",
+   "category": "hd",
+   "title": "Fistula angioplasty (fistulogram and balloon)",
+   "desc": "Through a sheath in a brachiocephalic fistula, a balloon is inflated across a stenosis in the cephalic arch, where the vein turns to join the axillary vein.",
+   "caption": "Stenosis is the commonest cause of fistula dysfunction and thrombosis. It forms where flow is turbulent: near the arteriovenous anastomosis (typical of radiocephalic fistulas), in the cephalic arch (typical of brachiocephalic fistulas), or in the central veins. Warning signs are a change in thrill or bruit, prolonged bleeding after needle removal, high venous pressures on dialysis, falling clearance (Kt/V), or arm swelling. A fistulogram maps the circuit and high-pressure balloon angioplasty treats the narrowing; stents or stent-grafts are used for recurrent or elastic lesions. Stenoses often recur, so repeat procedures are common.",
+   "frame": "arm",
+   "ref": "normal-arm",
+   "svgLayers": [
+    {
+     "base": "armOut",
+     "kind": "organ"
+    },
+    {
+     "base": "elbow",
+     "kind": "wall"
+    },
+    {
+     "base": "wrist",
+     "kind": "wall"
+    },
+    {
+     "base": "brachA",
+     "kind": "arterial"
+    },
+    {
+     "base": "radialA",
+     "kind": "arterial"
+    },
+    {
+     "base": "ulnarA",
+     "kind": "arterial"
+    },
+    {
+     "base": "axV",
+     "kind": "venous"
+    },
+    {
+     "base": "basV",
+     "kind": "venous"
+    },
+    {
+     "base": "medCub",
+     "kind": "venous"
+    },
+    {
+     "base": "cephV",
+     "kind": "venous"
+    },
+    {
+     "base": "cephFistU",
+     "kind": "venous"
+    },
+    {
+     "base": "bcAnast",
+     "kind": "arterial"
+    },
+    {
+     "base": "archSten",
+     "kind": "mass"
+    },
+    {
+     "base": "avSheath",
+     "kind": "cannula"
+    },
+    {
+     "base": "avBalloon",
+     "kind": "stent"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 252,
+     "y": 176,
+     "name": "Sheath in fistula",
+     "type": "port"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Elbow crease",
+     "x": 230,
+     "y": 222,
+     "tx": 124,
+     "ty": 237,
+     "side": "L",
+     "target": "elbow"
+    },
+    {
+     "text": "Median cubital v.",
+     "x": 290,
+     "y": 232,
+     "tx": 124,
+     "ty": 256,
+     "side": "L",
+     "target": "medCub"
+    },
+    {
+     "text": "Radial artery",
+     "x": 300,
+     "y": 340,
+     "tx": 124,
+     "ty": 344,
+     "side": "L",
+     "target": "radialA"
+    },
+    {
+     "text": "Wrist crease",
+     "x": 250,
+     "y": 408,
+     "tx": 124,
+     "ty": 412,
+     "side": "L",
+     "target": "wrist"
+    },
+    {
+     "text": "Axillary vein",
+     "x": 382,
+     "y": 36,
+     "tx": 552,
+     "ty": 40,
+     "side": "R",
+     "target": "axV"
+    },
+    {
+     "text": "Brachial artery",
+     "x": 352,
+     "y": 110,
+     "tx": 552,
+     "ty": 114,
+     "side": "R",
+     "target": "brachA"
+    },
+    {
+     "text": "Basilic vein",
+     "x": 398,
+     "y": 160,
+     "tx": 552,
+     "ty": 164,
+     "side": "R",
+     "target": "basV"
+    },
+    {
+     "text": "Ulnar artery",
+     "x": 372,
+     "y": 340,
+     "tx": 552,
+     "ty": 344,
+     "side": "R",
+     "target": "ulnarA"
+    },
+    {
+     "text": "Arterialized vein",
+     "x": 266,
+     "y": 140,
+     "tx": 124,
+     "ty": 144,
+     "side": "L",
+     "target": "cephFistU"
+    },
+    {
+     "text": "Arch stenosis",
+     "x": 286,
+     "y": 55,
+     "tx": 124,
+     "ty": 63,
+     "side": "L",
+     "target": "archSten"
+    },
+    {
+     "text": "Angioplasty balloon",
+     "x": 286,
+     "y": 40,
+     "tx": 124,
+     "ty": 44,
+     "side": "L",
+     "target": "avBalloon"
+    },
+    {
+     "text": "Anastomosis",
+     "x": 296,
+     "y": 214,
+     "tx": 124,
+     "ty": 218,
+     "side": "L",
+     "target": "bcAnast"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 330,
+     "y": 70,
+     "zone": "avBalloon",
+     "title": "Restored flow",
+     "text": "Better dialysis clearance, lower venous pressure, less thrombosis risk."
+    },
+    {
+     "t": "c",
+     "x": 250,
+     "y": 100,
+     "zone": "cephFistU",
+     "title": "Vein rupture or recurrence",
+     "text": "Contained rupture can need a stent-graft; restenosis within months is common."
+    },
+    {
+     "t": "c",
+     "x": 230,
+     "y": 250,
+     "zone": "cephFistU",
+     "title": "Thrombosis",
+     "text": "Loss of thrill: urgent declot within about 48 hours gives the best chance of salvage."
+    }
+   ],
+   "table": {
+    "access": "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+    "imaging": "Fistulogram maps the whole circuit including central veins",
+    "follow": "Surveillance by clinical exam each dialysis session; repeat intervention as needed"
+   },
+   "indication": "Clinical signs of access dysfunction, an access that fails to mature, or thrombosis (with thrombectomy).",
+   "implications": {
+    "access": [
+     "No blood pressure cuffs, venipuncture, IV cannulas or PICCs in the access arm",
+     "Check thrill and bruit after the procedure and before discharge"
+    ],
+    "imaging": [
+     "Duplex ultrasound shows flow volume and stenosis; fistulogram when intervention is likely"
+    ],
+    "complications": [
+     {
+      "text": "Vein rupture or hematoma",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Acute thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Restenosis",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Contrast reaction",
+      "timing": "early (<30 d)"
+     }
+    ],
+    "redFlags": [
+     "Loss of thrill or bruit: thrombosed access, contact the access team the same day",
+     "Arm swelling with dilated chest veins: central venous stenosis"
+    ],
+    "tellConsultant": [
+     "Access type, date of last intervention, current thrill, recent dialysis pressures and clearance"
+    ]
+   },
+   "freq": 3
   },
   {
    "id": "pd-cath",
@@ -6552,6 +6839,334 @@
     ]
    },
    "freq": 3
+  },
+  {
+   "id": "ureteroscopy",
+   "name": "Ureteroscopy and laser lithotripsy",
+   "category": "drainage",
+   "title": "Ureteroscopy and laser lithotripsy",
+   "desc": "A thin ureteroscope passes through the urethra and bladder up the left ureter to a stone, which a laser fiber breaks into fragments; a stent is often left afterward.",
+   "caption": "Ureteroscopy is the most common definitive treatment for ureteric stones that will not pass. Under general anesthesia, a semi-rigid or flexible scope is passed retrogradely; a holmium or thulium laser dusts or fragments the stone and larger pieces are removed with a basket. A double-J stent is often left for days to weeks to prevent obstruction from swelling or fragments. Stones under about 5 mm usually pass spontaneously, and an alpha-blocker can help distal stones. Shock-wave lithotripsy and percutaneous nephrolithotomy are alternatives, the latter for large kidney stones.",
+   "frame": "abdo",
+   "ref": "normal-kidneys",
+   "svgLayers": [
+    {
+     "base": "skinR",
+     "kind": "wall"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "aorta",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "iliacAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAR",
+     "kind": "arterial"
+    },
+    {
+     "base": "renalAL",
+     "kind": "arterial"
+    },
+    {
+     "base": "ivc",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVR",
+     "kind": "venous"
+    },
+    {
+     "base": "iliacVL",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVR",
+     "kind": "venous"
+    },
+    {
+     "base": "renalVL",
+     "kind": "venous"
+    },
+    {
+     "base": "adrenalR",
+     "kind": "organ"
+    },
+    {
+     "base": "adrenalL",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyR",
+     "kind": "organ"
+    },
+    {
+     "base": "kidneyL",
+     "kind": "organ"
+    },
+    {
+     "base": "pelvisR",
+     "kind": "urine"
+    },
+    {
+     "base": "pelvisL",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterR",
+     "kind": "urine"
+    },
+    {
+     "base": "ureterL",
+     "kind": "urine"
+    },
+    {
+     "base": "bladder",
+     "kind": "urine"
+    },
+    {
+     "base": "urethra",
+     "kind": "urine"
+    },
+    {
+     "base": "pubis",
+     "kind": "wall"
+    },
+    {
+     "base": "stoneL",
+     "kind": "mass"
+    },
+    {
+     "base": "ursScope",
+     "kind": "cannula"
+    },
+    {
+     "base": "ursLaser",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 409,
+     "y": 332,
+     "name": "Scope tip at the stone",
+     "type": "tip"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Right kidney",
+     "x": 204,
+     "y": 160,
+     "tx": 124,
+     "ty": 164,
+     "side": "L",
+     "target": "kidneyR"
+    },
+    {
+     "text": "Renal pelvis",
+     "x": 240,
+     "y": 168,
+     "tx": 124,
+     "ty": 183,
+     "side": "L",
+     "target": "pelvisR"
+    },
+    {
+     "text": "IVC",
+     "x": 316,
+     "y": 60,
+     "tx": 124,
+     "ty": 64,
+     "side": "L",
+     "target": "ivc"
+    },
+    {
+     "text": "Right ureter",
+     "x": 262,
+     "y": 290,
+     "tx": 124,
+     "ty": 294,
+     "side": "L",
+     "target": "ureterR"
+    },
+    {
+     "text": "Ext. iliac vein",
+     "x": 258,
+     "y": 400,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "iliacVR"
+    },
+    {
+     "text": "Aorta",
+     "x": 350,
+     "y": 60,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "aorta"
+    },
+    {
+     "text": "Adrenal gland",
+     "x": 462,
+     "y": 70,
+     "tx": 552,
+     "ty": 83,
+     "side": "R",
+     "target": "adrenalL"
+    },
+    {
+     "text": "Left kidney",
+     "x": 476,
+     "y": 140,
+     "tx": 552,
+     "ty": 144,
+     "side": "R",
+     "target": "kidneyL"
+    },
+    {
+     "text": "Left renal vein",
+     "x": 392,
+     "y": 155,
+     "tx": 552,
+     "ty": 163,
+     "side": "R",
+     "target": "renalVL"
+    },
+    {
+     "text": "Ext. iliac artery",
+     "x": 414,
+     "y": 380,
+     "tx": 552,
+     "ty": 384,
+     "side": "R",
+     "target": "iliacAL"
+    },
+    {
+     "text": "Bladder",
+     "x": 350,
+     "y": 410,
+     "tx": 552,
+     "ty": 422,
+     "side": "R",
+     "target": "bladder"
+    },
+    {
+     "text": "Ureteric stone",
+     "x": 414,
+     "y": 318,
+     "tx": 552,
+     "ty": 322,
+     "side": "R",
+     "target": "stoneL"
+    },
+    {
+     "text": "Ureteroscope",
+     "x": 380,
+     "y": 384,
+     "tx": 552,
+     "ty": 403,
+     "side": "R",
+     "target": "ursScope"
+    },
+    {
+     "text": "Left ureter",
+     "x": 420,
+     "y": 260,
+     "tx": 552,
+     "ty": 264,
+     "side": "R",
+     "target": "ureterL"
+    }
+   ],
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 460,
+     "y": 330,
+     "zone": "stoneL",
+     "title": "Stone cleared",
+     "text": "Relieves obstruction and pain; send fragments for analysis to guide prevention."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 150,
+     "zone": "kidneyL",
+     "title": "Infection and sepsis",
+     "text": "Higher risk when the urine was infected; obstructed infected kidneys are drained first, then treated later."
+    },
+    {
+     "t": "c",
+     "x": 450,
+     "y": 260,
+     "zone": "ureterL",
+     "title": "Ureteric injury or stricture",
+     "text": "Perforation at the time; stricture months later can cause silent obstruction."
+    }
+   ],
+   "table": {
+    "access": "Treat urinary infection first; an obstructed infected kidney needs a stent or nephrostomy before definitive treatment",
+    "imaging": "Non-contrast CT for size and position; ultrasound or CT afterward for residual stone or hydronephrosis",
+    "follow": "Stent removal on schedule; stone analysis and metabolic work-up for recurrent formers"
+   },
+   "indication": "Ureteric stone that fails to pass, causes uncontrolled pain, or obstructs a solitary or transplanted kidney; after an infected obstructed system has been drained and treated.",
+   "implications": {
+    "access": [
+     "Make sure any stent left in has a documented removal date"
+    ],
+    "imaging": [
+     "Low-dose non-contrast CT is the standard test for stones; follow-up imaging checks for silent hydronephrosis"
+    ],
+    "complications": [
+     {
+      "text": "Urinary infection, urosepsis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Hematuria",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Stent discomfort",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ureteric perforation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Ureteric stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Residual fragments, recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever and rigors after ureteroscopy: urosepsis, cultures and antibiotics",
+     "Flank pain weeks after a stent is removed: residual fragment or stricture"
+    ],
+    "tellConsultant": [
+     "Stone size and side, whether a stent was left and when it comes out"
+    ]
+   },
+   "freq": 4
   },
   {
    "id": "native-biopsy",
