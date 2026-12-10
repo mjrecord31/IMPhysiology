@@ -12,13 +12,13 @@
   const K=k=>'var(--k-'+k+')';
   const C={native:K('native'),roux:K('roux'),bile:K('bile'),panc:K('panc'),anast:K('anast'),liver:K('liver'),pduct:K('pduct'),vein:K('vein'),cut:K('cut'),phys:K('phys'),comp:K('comp'),physZ:K('physZ'),compZ:K('compZ'),organ:K('organ')};
   // stroke colour for tube-type kinds; any kind not listed falls back to --k-<kind>
-  const STROKE={native:C.native,roux:C.roux,bile:C.bile,pduct:C.pduct,vein:C.vein,cut:C.cut,device:K('device'),stent:K('device'),sysvein:K('sysvein'),wall:'var(--muted)'};
-  const LEG={native:'native',roux:'roux',rouxArea:'roux',bile:'bile',pduct:'pduct',papilla:'papilla',pancreas:'pancreas',gb:'gb',collection:'collection',mass:'collection',organ:'organ',liver:'organ',ghost:'ghost',ghostOutline:'ghost',staple:'staple',device:'device',stent:'device',cut:'cut',vein:'vein',sysvein:'sysvein',wall:'wall',
+  const STROKE={artery:K('arterial'),native:C.native,roux:C.roux,bile:C.bile,pduct:C.pduct,vein:C.vein,cut:C.cut,device:K('device'),stent:K('device'),sysvein:K('sysvein'),wall:'var(--muted)'};
+  const LEG={artery:'artery',native:'native',roux:'roux',rouxArea:'roux',bile:'bile',pduct:'pduct',papilla:'papilla',pancreas:'pancreas',gb:'gb',collection:'collection',mass:'collection',organ:'organ',liver:'organ',ghost:'ghost',ghostOutline:'ghost',staple:'staple',device:'device',stent:'device',cut:'cut',vein:'vein',sysvein:'sysvein',wall:'wall',
     arterial:'arterial',venous:'venous',graft:'graft',conduit:'conduit',lead:'lead',cannula:'cannula',airway:'airway',urine:'urine',fluid:'fluid',flow:'flow'};
   // legend swatches (reference markup, colours tokenized)
   const line=(col,w,o)=>'<svg width="34" height="14" aria-hidden="true"><line x1="5" y1="7" x2="29" y2="7" style="stroke:'+col+'" stroke-width="'+w+'" stroke-linecap="'+((o&&o.cap)||'round')+'" opacity="'+((o&&o.op)||1)+'"'+(o&&o.dash?' stroke-dasharray="'+o.dash+'"':'')+'/></svg>';
   const pill=(fill,stroke,op)=>'<svg width="34" height="14" aria-hidden="true"><rect x="3" y="2" width="28" height="10" rx="5" style="fill:'+fill+';stroke:'+stroke+'" fill-opacity="'+op+'" stroke-width="1.5"/></svg>';
-  const SW={native:line(C.native,8),roux:line(C.roux,8),bile:line(C.bile,4),pduct:line(C.pduct,4),
+  const SW={artery:line(K('arterial'),5),native:line(C.native,8),roux:line(C.roux,8),bile:line(C.bile,4),pduct:line(C.pduct,4),
     papilla:'<svg width="34" height="14" aria-hidden="true"><circle cx="17" cy="7" r="4" fill="none" style="stroke:'+C.bile+'" stroke-width="2.5"/></svg>',
     pancreas:pill(C.panc,C.panc,0.45),gb:pill(C.bile,C.bile,0.22),collection:pill(C.organ,C.native,0.5),organ:pill(C.liver,C.liver,0.3),
     ghost:line(C.native,8,{cap:'butt',op:.5,dash:'2 7'}),anast:'<svg width="34" height="14" aria-hidden="true"><circle cx="17" cy="7" r="6" style="fill:'+C.anast+'"/></svg>',
@@ -30,6 +30,29 @@
   const EL=Object.assign({p:{switch:'Physiology changes',list:'Physiology changes',none:'No major physiology change for this view.'},c:{switch:'Complications & risks',list:'Complications & new risks',none:'No procedure-specific complications listed for this view.'}},DATA.effectLabels||{});
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const VB=DATA.viewBox||'0 0 680 460',LBL=esc(DATA.explorerLabel||'Anatomy diagram');
+  // ---------- how common each procedure is (v.freq 1-4, optional v.freqNote; ported from the GI reference) ----------
+  const FREQ=Object.assign({4:['Very common','Met regularly in hospital and clinic practice'],3:['Common','Met often in hospital practice'],
+    2:['Uncommon','Met occasionally; more often in referral centres'],1:['Rare or historic','Rarely performed now, or done only in specialist centres']},DATA.freqLabels||{});
+  const HASFREQ=DATA.views.some(v=>v.freq);
+  function freqBars(n){const sp=document.createElement('span');sp.className='anat-fbars';sp.setAttribute('aria-hidden','true');
+    for(let i=1;i<=4;i++){const b=document.createElement('i');if(i<=n)b.className='on';sp.appendChild(b);}return sp;}
+  const barsHTML=n=>'<span class="anat-fbars" aria-hidden="true">'+[1,2,3,4].map(i=>'<i'+(i<=n?' class="on"':'')+'></i>').join('')+'</span>';
+  function freqMark(btn,v){if(!v.freq)return;btn.insertBefore(freqBars(v.freq),btn.firstChild);btn.setAttribute('aria-label',v.name+' ('+FREQ[v.freq][0].toLowerCase()+')');}
+  function freqChip(c,v){
+    let note=c.nameEl.nextElementSibling;if(!note||!note.classList.contains('anat-freqnote')){note=document.createElement('p');note.className='anat-freqnote';c.nameEl.after(note);}
+    note.hidden=true;if(!v.freq)return;
+    const ch=document.createElement('span');ch.className='anat-freqchip f'+v.freq;ch.appendChild(freqBars(v.freq));ch.appendChild(document.createTextNode(FREQ[v.freq][0]));c.nameEl.appendChild(ch);
+    note.textContent=FREQ[v.freq][1]+'.'+(v.freqNote?' '+v.freqNote:'');note.hidden=false;}
+  // ---------- stomach drawn as a rounded organ, not a tube (GI reference geometry; GI data only) ----------
+  const GASTRIC=new Set(DATA.spec==='gi'?['stomach','antrum','gastricRemnant','b1Remnant','pouch','excludedStomach']:[]);
+  const STOMACH='M333 92 C335 128 354 164 384 182 C364 196 344 210 324 219 L322 233 C346 243 378 248 404 246 '+
+    'C440 244 466 222 468 188 C470 150 458 108 434 88 C414 72 376 68 360 78 C352 83 348 88 347 92 Z';
+  const POUCH='M333 92 C330 114 338 130 357 132 C374 133 383 120 378 106 C373 95 360 90 347 92 Z';
+  const B1TAIL='M436 200 C432 214 418 224 400 226 C370 230 342 230 320 226';
+  const cutY=x=>168+0.3507*(x-352);
+  const GCLIP={gastricRemnant:[[280,0],[620,0],[620,cutY(620)],[280,cutY(280)]],b1Remnant:[[280,0],[620,0],[620,cutY(620)],[280,cutY(280)]],
+    antrum:[[280,cutY(280)+3],[620,cutY(620)+3],[620,420],[280,420]],excludedStomach:[[388,20],[620,20],[620,420],[280,420],[280,141],[366,141],[390,122]],
+    oagbExcluded:[[373,20],[620,20],[620,420],[280,420],[280,214],[373,214]]};
 
   // ---------- skeleton (reference markup) ----------
   const fig=s=>'<figure class="anat-figure" id="anat-fig'+s+'"'+(s?' hidden':'')+'>\n<div class="anat-panel-tag" id="anat-tag'+s+'"></div>\n<div class="anat-scroll">\n'+
@@ -42,6 +65,7 @@
   const legendItems=(DATA.legend||[]).filter(l=>SW[l.key]).map(l=>'<li data-key="'+l.key+'">'+SW[l.key]+esc(l.label)+'</li>').join('');
   mountEl.outerHTML=
     '<div class="anat-cattabs" id="anat-cattabs" role="group" aria-label="Procedure categories"></div>\n<div class="anat-cats" id="anat-cats"></div>\n'+
+    (HASFREQ?'<div class="anat-freqbar" id="anat-freqbar"><div class="anat-freqkey" aria-label="How common each procedure is"><b>How common:</b>'+[4,3,2,1].map(n=>'<span>'+barsHTML(n)+esc(FREQ[n][0])+'</span>').join('')+'</div><button type="button" class="anat-freqsort" id="anat-freqsort" aria-pressed="false">Most common first</button></div>\n':'')+
     '<div class="anat-tools">\n<div class="anat-seg" role="group" aria-label="Compare mode"><button type="button" class="anat-mode" data-mode="single" aria-pressed="true">Single</button><button type="button" class="anat-mode" data-mode="side" aria-pressed="false">Side by side</button><button type="button" class="anat-mode" data-mode="overlay" aria-pressed="false">Overlay normal</button><button type="button" class="anat-mode" data-mode="diff" aria-pressed="false">Highlight changes</button></div>\n'+
     '<label class="anat-refpick" for="anat-ref">Compare with <select id="anat-ref"><option value="" id="anat-ref-auto">Matching normal anatomy</option></select></label>\n</div>\n'+
     '<div class="anat-switches">\n<button type="button" role="switch" aria-checked="false" id="anat-tog-p" class="anat-switch sw-p"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-icon" aria-hidden="true">1</span>'+esc(EL.p.switch)+'</button>\n'+
@@ -82,8 +106,21 @@
   const GHOST={class:'anat-ghost',fill:'none',stroke:C.native,'stroke-width':2.5,'stroke-dasharray':'2 7','stroke-linecap':'round'};
   // stroke patterns that make kinds distinguishable without colour
   const DASH={graft:'10 3',cannula:'8 3',flow:'5 4'};
+  function gClip(svg,base){if(!GCLIP[base])return null;const id=svg.id+'-gclip-'+base;
+    if(!document.getElementById(id)){let defs=svg.querySelector(':scope>defs');if(!defs){defs=el('defs',{});svg.insertBefore(defs,svg.firstChild);}
+      const cp=el('clipPath',{id:id},defs);el('polygon',{points:GCLIP[base].map(q=>q.join(',')).join(' ')},cp);}
+    return 'url(#'+id+')';}
+  function gastricShape(base,attrs,parent,clipKey){const svg=parent.ownerSVGElement||parent;const cp=gClip(svg,clipKey||base);
+    const g=cp?el('g',{'clip-path':cp},parent):parent;el('path',Object.assign({d:base==='pouch'?POUCH:STOMACH},attrs),g);
+    if(base==='b1Remnant'&&attrs.fill&&attrs.fill!=='none')el('path',{d:B1TAIL,fill:'none',stroke:attrs.fill,'stroke-opacity':attrs['fill-opacity']||null,'stroke-width':20,'stroke-linecap':'round',class:attrs.class||null},parent);
+    return g;}
   function drawLayer(L,gL,same){
     const b=DATA.base[L.base];const g=el('g',{class:'anat-layer'+(same?' same':''),'data-id':L.base},gL);const t=b.type||'path';const k=L.kind;
+    if(GASTRIC.has(L.base)&&(k==='native'||k==='ghost')){
+      gastricShape(L.base,{class:'anat-halo','stroke-width':12},g,L.clip);
+      if(k==='ghost'){gastricShape(L.base,Object.assign({},GHOST),g,L.clip);return;}
+      if(L.over)gastricShape(L.base,{class:'anat-bridge',fill:'none','stroke-width':8,'stroke-linejoin':'round'},g,L.clip);
+      gastricShape(L.base,{fill:C.native,stroke:C.native,'stroke-width':1.5,'stroke-linejoin':'round'},g,L.clip);return;}
     if(t==='rect'){
       el('rect',{class:'anat-halo',x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx,'stroke-width':10},g);
       if(k==='ghostOutline')el('rect',Object.assign({x:b.x,y:b.y,width:b.w,height:b.h,rx:b.rx},GHOST),g);
@@ -234,7 +271,7 @@
     v.labels.forEach(lb=>drawLabel(c,lb,lb.target&&layerSame[lb.target]));
     ['p','c'].forEach(t=>{if(state[t])(v.effects||[]).filter(e=>e.t===t).forEach((e,i)=>drawMarker(e,i+1,c.gM));});
     c.tEl.textContent=v.title;c.dEl.textContent=v.desc+(v.indication?' Indications: '+v.indication:'')+(state.p||state.c?' Annotations: '+(v.effects||[]).filter(e=>state[e.t]).map(e=>e.title).join('; ')+'.':'');
-    c.nameEl.textContent=v.name;c.indEl.innerHTML='';if(v.indication){const b=document.createElement('b');b.textContent=v.category==='reference'?'Purpose: ':'Why it\'s done: ';c.indEl.appendChild(b);c.indEl.appendChild(document.createTextNode(v.indication));}c.indEl.hidden=!v.indication;c.capEl.textContent=v.caption;
+    c.nameEl.textContent=v.name;freqChip(c,v);c.indEl.innerHTML='';if(v.indication){const b=document.createElement('b');b.textContent=v.category==='reference'?'Purpose: ':'Why it\'s done: ';c.indEl.appendChild(b);c.indEl.appendChild(document.createTextNode(v.indication));}c.indEl.hidden=!v.indication;c.capEl.textContent=v.caption;
     drawNotes(c,v);drawEffectsList(c,v);drawImplications(c,v);drawLinks(c,v);
   }
   // ---------- state ----------
@@ -293,7 +330,7 @@
     tb.innerHTML='<span></span> <small></small>';tb.firstChild.textContent=c.name;tb.lastChild.textContent=vs.length;
     tb.addEventListener('click',()=>{setCategory(c.id);select(vs[0].id,true);});tabs.appendChild(tb);
     const grp=document.createElement('div');grp.className='anat-group';grp.dataset.cat=c.id;grp.setAttribute('role','group');grp.setAttribute('aria-label',c.name+' procedures');grp.hidden=true;
-    vs.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='anat-btn';b.id='anat-'+v.id;b.dataset.view=v.id;b.textContent=v.name;b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','anat-svg');b.addEventListener('click',()=>select(v.id,true));grp.appendChild(b);});
+    vs.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='anat-btn';b.id='anat-'+v.id;b.dataset.view=v.id;b.textContent=v.name;freqMark(b,v);b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','anat-svg');b.addEventListener('click',()=>select(v.id,true));grp.appendChild(b);});
     cats.appendChild(grp);
     const og=document.createElement('optgroup');og.label=c.name;vs.forEach(v=>{const o=document.createElement('option');o.value=v.id;o.textContent=v.name;og.appendChild(o);});sel.appendChild(og);
   });
@@ -302,11 +339,46 @@
   [['anat-tog-p','p'],['anat-tog-c','c']].forEach(([id,k])=>$(id).addEventListener('click',()=>{state[k]=!state[k];save();render();}));
   const tb=$('anat-tbody');
   const cols=((DATA.compare||{}).columns)||[];
+  if(tb&&HASFREQ){const hr=tb.closest('table').querySelector('thead tr');if(hr&&![...hr.children].some(th=>th.textContent.trim()==='How common')){const th=document.createElement('th');th.textContent='How common';hr.insertBefore(th,hr.children[1]||null);}}
   if(tb)DATA.views.forEach(v=>{const tr=document.createElement('tr');tr.dataset.view=v.id;tr.dataset.cat=v.category;
     const td=document.createElement('td');const a=document.createElement('a');a.href='#anat-'+v.id;a.textContent=v.name;a.addEventListener('click',()=>select(v.id,false));td.appendChild(a);tr.appendChild(td);
+    if(HASFREQ){const f=document.createElement('td');f.className='anat-ftd';if(v.freq){f.appendChild(freqBars(v.freq));f.appendChild(document.createTextNode(FREQ[v.freq][0]));}else f.textContent='Reference';tr.dataset.freq=v.freq||0;tr.appendChild(f);}
     cols.forEach(c=>{const x=document.createElement('td');x.textContent=(v.table||{})[c.key]||'';tr.appendChild(x);});tb.appendChild(tr);});
   const tog=$('anat-showall');
   if(tog)tog.addEventListener('click',()=>{showAll=!showAll;tog.setAttribute('aria-pressed',String(showAll));tog.textContent=showAll?'Show current category only':'Show all procedures';filterTable();});
+  // "Most common first": reorders the buttons in every category and the comparison table; remembered per page
+  (function(){const btn=$('anat-freqsort');if(!btn)return;const KEY='atlas-anat-sort-'+SPECID;let on=false;try{on=localStorage.getItem(KEY)==='freq'}catch(_){}
+    const groups=[...document.querySelectorAll('.anat-group')],orig=new Map(groups.map(g=>[g,[...g.children]]));const torig=tb?[...tb.children]:[];
+    function apply(){btn.setAttribute('aria-pressed',String(on));btn.textContent=on?'Most common first ✓':'Most common first';
+      orig.forEach((kids,g)=>{const list=on?[...kids].sort((a,b)=>(byId[b.dataset.view].freq||0)-(byId[a.dataset.view].freq||0)):kids;list.forEach(k=>g.appendChild(k));});
+      if(tb)(on?[...torig].sort((a,b)=>(+b.dataset.freq)-(+a.dataset.freq)):torig).forEach(r=>tb.appendChild(r));}
+    btn.addEventListener('click',()=>{on=!on;try{localStorage.setItem(KEY,on?'freq':'')}catch(_){}apply();});apply();})();
+  // The two annotation switches and the colour key inside each figure's zoom toolbar, shown only in full screen,
+  // so the overlays can be turned on and off without leaving full screen. They drive the main switches.
+  (function addFullScreenSwitches(tries){
+    const bars=[...document.querySelectorAll('.anat-figure .vz-bar')];
+    if(!bars.length){if(tries<60)setTimeout(()=>addFullScreenSwitches(tries+1),50);return;}
+    const mini=[];
+    bars.forEach(bar=>{if(bar.querySelector('.anat-fsw'))return;
+      [['anat-tog-p','sw-p',EL.p.short||'Physiology',EL.p.switch],['anat-tog-c','sw-c',EL.c.short||'Complications',EL.c.switch]].forEach(([id,cls,text,full])=>{
+        const main=$(id),b=document.createElement('button');b.type='button';b.className='anat-switch anat-fsw '+cls;b.setAttribute('role','switch');b.title=full;b.setAttribute('aria-label',full);
+        b.innerHTML='<span class="sw-track"><span class="sw-knob"></span></span><span></span>';b.lastChild.textContent=text;
+        b.addEventListener('click',()=>main.click());b.__main=main;mini.push(b);
+        const hint=bar.querySelector('.vz-hint');bar.insertBefore(b,hint?hint.nextSibling:bar.firstChild);});
+      const fs=bar.querySelectorAll('.anat-fsw');if(fs.length===2&&fs[0].classList.contains('sw-c'))bar.insertBefore(fs[1],fs[0]);});
+    const legend=document.querySelector('.anat-legend:not(.anat-fslegend)');let showKey=true;const keys=[];
+    if(legend)bars.forEach(bar=>{const fig=bar.closest('.anat-figure'),t=bar.nextElementSibling;if(!fig||!t||fig.querySelector('.anat-fslegend'))return;
+      const box=document.createElement('div');box.className='anat-legend anat-fslegend';box.setAttribute('role','group');box.setAttribute('aria-label','Diagram legend');t.after(box);
+      const k=document.createElement('button');k.type='button';k.className='anat-fskey';k.title='Show or hide the colour key';
+      k.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/></svg><span>Key</span>';
+      k.addEventListener('click',()=>{showKey=!showKey;drawKeys();});
+      const sw=bar.querySelectorAll('.anat-fsw');bar.insertBefore(k,sw.length?sw[sw.length-1].nextSibling:bar.firstChild);keys.push({box,k});});
+    function drawKeys(){if(!legend)return;const html=legend.innerHTML;
+      keys.forEach(({box,k})=>{if(box.innerHTML!==html)box.innerHTML=html;box.hidden=!showKey;k.setAttribute('aria-pressed',String(showKey));k.setAttribute('aria-label',showKey?'Hide colour key':'Show colour key');});}
+    drawKeys();if(legend)new MutationObserver(drawKeys).observe(legend,{subtree:true,attributes:true,childList:true,characterData:true});
+    const sync=()=>mini.forEach(b=>b.setAttribute('aria-checked',b.__main.getAttribute('aria-checked')||'false'));sync();
+    const mo=new MutationObserver(sync);['anat-tog-p','anat-tog-c'].forEach(id=>mo.observe($(id),{attributes:true,attributeFilter:['aria-checked']}));
+  })(0);
   function fromHash(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('anat-')&&byId[h.slice(5)]){select(h.slice(5),false);if(typeof window.reveal==='function')window.reveal('anat-explorer',true);}}
   window.addEventListener('hashchange',fromHash);
   document.addEventListener('click',e=>{const l=e.target.closest&&e.target.closest('a[href^="#anat-"]');if(!l||l.closest('.anat-table'))return;const id=decodeURIComponent(l.getAttribute('href').slice(6));if(byId[id])select(id,false);},true);

@@ -420,3 +420,37 @@ body.pd-modal{overflow:hidden}
 @media (prefers-reduced-motion: reduce){.pd-recent{scroll-behavior:auto}}
 #pd-reset[hidden],.pd-v-row .btn[hidden]{display:none}
 .pd-addnote{font-size:13px;color:var(--muted);margin:4px 2px 18px}
+
+/* ---- anatomy explorer: how common each procedure is (ported from the GI reference) ---- */
+.anat-fbars{display:inline-flex;align-items:flex-end;gap:1.5px;height:11px;margin-right:6px;vertical-align:-1px}
+.anat-fbars i{display:block;width:3px;border-radius:1px;background:currentColor;opacity:.22}
+.anat-fbars i:nth-child(1){height:4px}.anat-fbars i:nth-child(2){height:6px}.anat-fbars i:nth-child(3){height:8.5px}.anat-fbars i:nth-child(4){height:11px}
+.anat-fbars i.on{opacity:1}
+.anat-btn .anat-fbars{opacity:.9}
+.anat-freqbar{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;margin:-4px 0 14px;font-size:12.5px;color:var(--muted)}
+.anat-freqkey{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.anat-freqkey span{display:inline-flex;align-items:center;white-space:nowrap}
+.anat-freqkey b{color:var(--ink);font-weight:700;margin-right:2px}
+.anat-freqsort{cursor:pointer;font:inherit;font-size:12.5px;font-weight:700;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);border-radius:8px;padding:5px 10px;white-space:nowrap}
+.anat-freqsort:hover{background:var(--hover)}
+.anat-freqsort[aria-pressed="true"]{background:var(--soft);border-color:var(--blue);color:var(--blue2)}
+.anat-freqsort:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.anat-freqchip{display:inline-flex;align-items:center;font-size:12px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px 2px 8px;margin-left:10px;vertical-align:3px;white-space:nowrap}
+.anat-freqchip.f4,.anat-freqchip.f3{color:var(--blue2);border-color:var(--blue)}
+.anat-freqnote{font-size:13px;color:var(--muted);margin:2px 0 6px}
+.anat-freqnote[hidden]{display:none}
+.anat-table td.anat-ftd{white-space:nowrap;font-size:13px}
+
+/* ---- anatomy explorer in full screen: annotation switches and colour key in the toolbar ---- */
+.vz-bar .anat-fsw{display:none}
+.vz-full .vz-bar .anat-fsw{display:inline-flex;background:none;border:0;padding:0 6px;height:32px;color:var(--ink);font-size:13px}
+.vz-bar .anat-fskey{display:none}
+.vz-full .vz-bar .anat-fskey{display:inline-flex}
+.vz-full .vz-bar .anat-fskey[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:var(--paper)}
+.anat-fslegend{display:none}
+.vz-full .anat-fslegend:not([hidden]){display:block;margin:8px 0 4px;padding:8px 12px}
+.vz-full .anat-fslegend h4{margin:0 0 6px}
+.vz-full .anat-fslegend ul{display:flex;flex-wrap:wrap;gap:6px 18px}
+.vz-full .vz-bar .anat-fsw .sw-track{width:34px;height:20px}
+.vz-full .vz-bar .anat-fsw .sw-knob{width:14px;height:14px}
+.vz-full .vz-bar .anat-fsw[aria-checked="true"] .sw-knob{left:17px}

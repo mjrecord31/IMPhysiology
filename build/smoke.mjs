@@ -152,7 +152,7 @@ export async function run({ browser, url, quick = false }) {
         for (const v of A.data.views) { document.getElementById('anat-' + v.id).click();
           const n = document.querySelectorAll('#anat-labels .anat-label').length;
           if (n !== v.labels.length) out.push(v.id + ': ' + n + '/' + v.labels.length + ' labels');
-          if (document.getElementById('anat-name').textContent !== v.name) out.push(v.id + ': name not shown');
+          if ((document.getElementById('anat-name').firstChild||{}).textContent !== v.name) out.push(v.id + ': name not shown');
           const im = document.getElementById('anat-impl');
           if (v.implications && (im.hidden || im.querySelectorAll('dt').length < 4)) out.push(v.id + ': implications block not rendered'); }
         for (const m of ['side', 'overlay', 'diff', 'single']) { document.querySelector('.anat-mode[data-mode="' + m + '"]').click();
@@ -166,7 +166,7 @@ export async function run({ browser, url, quick = false }) {
       res.out.forEach(e => errors.push(at + ': anatomy ' + e));
       const v = await pg.evaluate(() => window.AtlasAnatomy.data.views[Math.min(6, window.AtlasAnatomy.data.views.length - 1)]);
       await pg.goto(url + p.rel + '#anat-' + v.id); await pg.waitForTimeout(250);
-      const name = await pg.$eval('#anat-name', e => e.textContent);
+      const name = await pg.$eval('#anat-name', e => (e.firstChild || {}).textContent);
       if (name !== v.name) errors.push(at + ': deep link #anat-' + v.id + ' showed "' + name + '"');
       await (await pg.$('#anat-explorer')).screenshot({ path: path.join(SHOTS, tag(p) + '-' + w + '-' + theme + '-explorer-' + v.id + '.png') });
       notes.push(p.rel + ': ' + res.n + ' anatomy views rendered');

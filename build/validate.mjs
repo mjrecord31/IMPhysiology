@@ -24,9 +24,9 @@ function check(schema, v, at, out) {
 const SCHEMA = readJSON(path.join(ROOT, 'data/schema/anatomy.schema.json'));
 const BASE_TYPES = new Set(['path', 'area', 'rect', 'circle', 'point', 'staple', 'dots', 'lams', 'lead', 'cannula', 'coil']);
 const KINDS = new Set(['native', 'liver', 'pancreas', 'bile', 'papilla', 'vein', 'organ', 'sysvein', 'ghost', 'roux', 'ghostOutline', 'staple', 'wall', 'device', 'pduct', 'collection', 'mass', 'gb', 'stent', 'cut', 'rouxArea',
-  'arterial', 'venous', 'graft', 'conduit', 'lead', 'cannula', 'airway', 'urine', 'fluid', 'flow']);
+  'arterial', 'artery', 'venous', 'graft', 'conduit', 'lead', 'cannula', 'airway', 'urine', 'fluid', 'flow']);
 const LEGEND_KEYS = new Set(['native', 'roux', 'bile', 'pduct', 'papilla', 'pancreas', 'gb', 'collection', 'organ', 'ghost', 'anast', 'staple', 'device', 'cut', 'vein', 'sysvein', 'wall', 'phys', 'comp', 'overlay',
-  'arterial', 'venous', 'graft', 'conduit', 'lead', 'cannula', 'airway', 'urine', 'fluid', 'flow']);
+  'arterial', 'artery', 'venous', 'graft', 'conduit', 'lead', 'cannula', 'airway', 'urine', 'fluid', 'flow']);
 
 export function validateAnatomyFile(file) {
   const rel = path.relative(ROOT, file);
@@ -49,6 +49,8 @@ export function validateAnatomyFile(file) {
   for (const v of D.views) {
     const at = rel + ' view ' + v.id;
     if (!catIds.has(v.category)) err(at, 'unknown category ' + v.category);
+    if (v.freq != null && ![1, 2, 3, 4].includes(v.freq)) err(at, 'freq must be 1-4');
+    if (v.freqNote != null && v.freq == null) err(at, 'freqNote without freq');
     v.svgLayers.forEach(l => { if (!D.base[l.base]) err(at, 'svgLayers base "' + l.base + '" not in base'); if (!KINDS.has(l.kind)) err(at, 'unknown render kind "' + l.kind + '"'); });
     v.labels.forEach(l => { if (l.target && !D.base[l.target]) err(at, 'label target "' + l.target + '" not in base'); });
     (v.effects || []).forEach(e => { if (e.zone && !D.base[e.zone]) err(at, 'effect zone "' + e.zone + '" not in base'); });

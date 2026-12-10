@@ -94,6 +94,10 @@
    "label": "Portal / splanchnic vein"
   },
   {
+   "key": "artery",
+   "label": "Hepatic artery"
+  },
+  {
    "key": "sysvein",
    "label": "Systemic vein (IVC, hepatic, renal)"
   },
@@ -115,6 +119,24 @@
   }
  ],
  "legendHint": "Hover or tap a label to highlight its structure; hover a numbered marker for its note. A gap around a limb shows it crossing in front of another structure. Faded legend items are not used in this view. Close-up views (fundoplication, strictureplasty, ostomies and others) use their own panel layouts.",
+ "freqLabels": {
+  "1": [
+   "Rare or historic",
+   "Rarely performed now, or done only in specialist centres"
+  ],
+  "2": [
+   "Uncommon",
+   "Met occasionally; more often in referral centres"
+  ],
+  "3": [
+   "Common",
+   "Met often in hospital and endoscopy practice"
+  ],
+  "4": [
+   "Very common",
+   "Met regularly in GI, hepatology and endoscopy practice"
+  ]
+ },
  "synonyms": {
   "rygb": "gastric bypass",
   "ipaa": "pouch",
@@ -271,7 +293,7 @@
    "w": 14
   },
   "rouxGastric": {
-   "d": "M364 118 C410 72 500 80 520 150 C538 220 522 318 480 360 C462 378 446 390 430 400",
+   "d": "M364 118 C372 66 452 40 494 70 C526 94 530 180 522 240 C514 300 500 340 480 360 C462 378 446 390 430 400",
    "w": 14
   },
   "rouxEsophageal": {
@@ -373,39 +395,39 @@
    "w": 6
   },
   "esgSutures": {
-   "d": "M418 128 L446 150 L426 168 L456 186 L434 206 L456 222 L420 236",
+   "d": "M412 124 L440 144 L418 162 L446 180 L422 198 L444 216 L412 230",
    "w": 2.5
   },
   "esgAnchors": {
    "type": "dots",
    "pts": [
     [
+     412,
+     124
+    ],
+    [
+     440,
+     144
+    ],
+    [
      418,
-     128
+     162
     ],
     [
      446,
-     150
+     180
     ],
     [
-     426,
-     168
+     422,
+     198
     ],
     [
-     456,
-     186
+     444,
+     216
     ],
     [
-     434,
-     206
-    ],
-    [
-     456,
-     222
-    ],
-    [
-     420,
-     236
+     412,
+     230
     ]
    ],
    "r": 3.5
@@ -419,11 +441,11 @@
    "w": 14
   },
   "pegTube": {
-   "d": "M474 176 L530 176",
+   "d": "M458 176 L530 176",
    "w": 5
   },
   "pegInternal": {
-   "d": "M474 164 L474 188",
+   "d": "M458 164 L458 188",
    "w": 5
   },
   "pegExternal": {
@@ -431,7 +453,7 @@
    "w": 5
   },
   "pegJ": {
-   "d": "M474 176 C470 210 440 236 404 240 C370 244 340 236 322 228 C292 220 250 220 238 246 C224 278 230 326 262 344 C290 358 326 354 352 338 C376 340 392 346 404 356",
+   "d": "M458 176 C456 208 436 234 404 238 C370 244 340 236 322 228 C292 220 250 220 238 246 C224 278 230 326 262 344 C290 358 326 354 352 338 C376 340 392 346 404 356",
    "w": 3
   },
   "pgLoop": {
@@ -644,7 +666,7 @@
    "y2": 228
   },
   "colonConduit": {
-   "d": "M342 24 C380 40 394 80 374 104 C368 110 362 114 356 116",
+   "d": "M342 24 C390 20 424 34 416 70",
    "w": 20
   },
   "tgPouchArm": {
@@ -1285,42 +1307,42 @@
   },
   "balloon": {
    "type": "circle",
-   "x": 470,
+   "x": 456,
    "y": 176,
    "r": 7
   },
   "irTube": {
-   "d": "M470 176 L530 176",
+   "d": "M456 176 L530 176",
    "w": 5
   },
   "tFasteners": {
    "type": "dots",
    "pts": [
     [
-     492,
+     488,
      156
     ],
     [
-     492,
+     488,
      196
     ]
    ],
    "r": 4
   },
   "tLines": {
-   "d": "M478 156 L512 156 M478 196 L512 196",
+   "d": "M466 156 L512 156 M466 196 L512 196",
    "w": 2
   },
   "stammRing": {
    "type": "circle",
-   "x": 472,
+   "x": 458,
    "y": 176,
    "r": 11,
    "w": 1.8
   },
   "stammPexy": {
    "type": "staple",
-   "d": "M484 158 L512 158 M484 194 L512 194"
+   "d": "M468 158 L512 158 M468 194 L512 194"
   },
   "dpejTube": {
    "d": "M430 392 L530 392",
@@ -1349,6 +1371,280 @@
   "rygbgExt": {
    "d": "M542 166 L542 186",
    "w": 5
+  },
+  "transProxGhost": {
+   "d": "M262 116 C278 114 292 113 306 113",
+   "w": 24
+  },
+  "transDistal": {
+   "d": "M306 113 C350 110 410 110 452 118",
+   "w": 24
+  },
+  "ileumRH": {
+   "d": "M330 170 C390 170 410 200 380 220 C340 244 300 230 300 260 C300 284 262 284 250 254 C240 224 262 168 300 128",
+   "w": 14
+  },
+  "transProx": {
+   "d": "M262 116 C300 112 340 111 372 111",
+   "w": 24
+  },
+  "transDistGhost": {
+   "d": "M372 111 C400 111 430 113 452 118",
+   "w": 24
+  },
+  "colonPulledLH": {
+   "d": "M372 111 C420 114 440 150 444 200 C448 260 452 310 470 340",
+   "w": 24
+  },
+  "sigmoidDistal": {
+   "d": "M470 340 C450 356 420 360 402 348 C376 336 362 352 362 376",
+   "w": 24
+  },
+  "descToRect": {
+   "d": "M452 118 C478 122 488 142 488 172 C490 230 488 290 470 320 C444 358 384 350 364 376",
+   "w": 24
+  },
+  "perinealClosure": {
+   "type": "staple",
+   "d": "M328 452 L378 452"
+  },
+  "tpcIleum": {
+   "d": "M330 170 C390 170 410 200 380 220 C340 244 300 230 300 260 C300 292 240 300 162 300",
+   "w": 14
+  },
+  "endIleostomy": {
+   "d": "M162 300 L146 300",
+   "w": 22
+  },
+  "tamisLesion": {
+   "type": "area",
+   "d": "M366 394 C376 392 382 402 378 412 C374 420 362 420 358 412 C354 404 358 396 366 394 Z"
+  },
+  "tamisClosure": {
+   "type": "staple",
+   "d": "M352 404 L380 410"
+  },
+  "tamisPort": {
+   "d": "M342 458 L346 432 M366 458 L362 432",
+   "w": 3
+  },
+  "sigMass": {
+   "type": "area",
+   "d": "M418 340 C430 334 446 338 450 350 C454 362 444 372 430 372 C416 372 408 360 410 350 C412 344 414 342 418 340 Z"
+  },
+  "colStent": {
+   "d": "M470 336 C458 352 440 360 420 358 C410 356 404 352 398 348",
+   "w": 30
+  },
+  "vagusAnt": {
+   "d": "M331 14 L331 86",
+   "w": 3
+  },
+  "vagusPost": {
+   "d": "M349 14 L349 86",
+   "w": 3
+  },
+  "vagCut": {
+   "type": "staple",
+   "d": "M324 50 L338 50 M342 58 L356 58"
+  },
+  "pyloroplasty": {
+   "type": "staple",
+   "d": "M310 214 L334 238"
+  },
+  "gpoemTunnel": {
+   "d": "M410 240 C384 244 356 238 332 226",
+   "w": 2.5
+  },
+  "gpoemCut": {
+   "d": "M354 236 L326 224",
+   "w": 3
+  },
+  "gpoemClips": {
+   "type": "dots",
+   "pts": [
+    [
+     412,
+     240
+    ],
+    [
+     420,
+     238
+    ]
+   ],
+   "r": 3
+  },
+  "gesLeads": {
+   "d": "M446 226 C470 250 500 254 526 244",
+   "w": 3
+  },
+  "gesBox": {
+   "type": "circle",
+   "x": 538,
+   "y": 240,
+   "r": 11
+  },
+  "cholePigtail": {
+   "type": "circle",
+   "x": 214,
+   "y": 162,
+   "r": 7,
+   "w": 2.5
+  },
+  "cholTube": {
+   "d": "M208 156 C196 140 180 124 160 116 C150 112 140 110 118 110",
+   "w": 3
+  },
+  "skinL": {
+   "d": "M131 40 L131 220",
+   "w": 3
+  },
+  "rhdPT": {
+   "d": "M184 92 C208 104 234 118 252 132",
+   "w": 5
+  },
+  "ptbdDrain": {
+   "d": "M118 90 L170 90 C196 96 228 114 251 136 C253 180 250 236 238 282 C232 300 238 316 252 326",
+   "w": 3
+  },
+  "ptbdTip": {
+   "type": "dots",
+   "pts": [
+    [
+     252,
+     326
+    ]
+   ],
+   "r": 4
+  },
+  "ampLesion": {
+   "type": "area",
+   "d": "M224 283 C224 273 230 268 238 268 C247 268 252 275 252 283 C252 292 246 298 238 298 C230 298 224 292 224 283 Z"
+  },
+  "pancStent": {
+   "d": "M240 286 C250 292 262 296 278 298",
+   "w": 4
+  },
+  "graftDuo": {
+   "d": "M204 334 C178 338 166 362 170 386 C174 408 196 424 224 432",
+   "w": 12
+  },
+  "graftDuoStaple": {
+   "type": "staple",
+   "d": "M196 326 L212 342"
+  },
+  "graftPanc": {
+   "type": "area",
+   "d": "M192 354 C214 346 248 350 270 360 C284 368 280 386 264 390 C242 394 214 402 196 394 C182 384 180 364 192 354 Z"
+  },
+  "itxStub": {
+   "d": "M262 146 C290 146 316 156 330 170",
+   "w": 14
+  },
+  "itxGraft": {
+   "d": "M330 170 C390 170 410 200 380 220 C340 244 300 230 300 260 C300 290 360 280 360 310 C360 336 290 340 248 330 C236 326 226 326 214 326",
+   "w": 14
+  },
+  "itxChimney": {
+   "d": "M300 284 C260 292 214 300 162 304",
+   "w": 12
+  },
+  "itxStoma": {
+   "type": "circle",
+   "x": 154,
+   "y": 304,
+   "r": 9
+  },
+  "hepArt": {
+   "d": "M330 440 L330 300 C326 262 318 228 304 204 C288 180 262 150 236 118",
+   "w": 5
+  },
+  "hccR": {
+   "type": "area",
+   "d": "M212 96 C210 82 224 74 238 78 C252 82 256 98 246 108 C236 118 214 112 212 96 Z"
+  },
+  "hccL": {
+   "type": "area",
+   "d": "M396 78 C396 68 406 62 416 64 C426 66 430 78 424 86 C418 94 398 90 396 78 Z"
+  },
+  "taceCath": {
+   "d": "M338 460 L338 302 C334 262 326 230 312 206 C296 182 270 150 244 118",
+   "w": 2.5
+  },
+  "embolics": {
+   "type": "dots",
+   "pts": [
+    [
+     230,
+     92
+    ],
+    [
+     236,
+     98
+    ],
+    [
+     224,
+     100
+    ],
+    [
+     240,
+     88
+    ],
+    [
+     228,
+     84
+    ]
+   ],
+   "r": 2.5
+  },
+  "ablProbe": {
+   "d": "M440 0 L414 76",
+   "w": 3
+  },
+  "ablZone": {
+   "type": "circle",
+   "x": 412,
+   "y": 77,
+   "r": 22,
+   "w": 2.5
+  },
+  "haiCath": {
+   "d": "M316 226 C370 252 450 320 506 380",
+   "w": 2.5
+  },
+  "haiPump": {
+   "type": "circle",
+   "x": 516,
+   "y": 392,
+   "r": 13
+  },
+  "diaphragm": {
+   "d": "M276 72 L330 72 M352 72 L540 72",
+   "w": 4
+  },
+  "cruraSut": {
+   "type": "staple",
+   "d": "M326 64 L326 80 M356 64 L356 80"
+  },
+  "pehGhost": {
+   "type": "area",
+   "d": "M354 68 C350 38 392 14 434 20 C470 26 476 56 452 68 C420 74 384 72 354 68 Z"
+  },
+  "pehWrap": {
+   "d": "M324 84 C328 98 354 98 358 84",
+   "w": 8
+  },
+  "gastropexy": {
+   "type": "staple",
+   "d": "M470 150 L500 150 M470 172 L500 172"
+  },
+  "esoMass": {
+   "type": "area",
+   "d": "M330 46 C330 36 350 36 350 46 L352 80 C352 90 328 90 328 80 Z"
+  },
+  "esoStent": {
+   "d": "M340 28 L340 100",
+   "w": 22
   }
  },
  "categories": [
@@ -2232,6 +2528,7 @@
     }
    ],
    "indication": "Bile duct injury (often after cholecystectomy), benign biliary stricture, choledochal cyst excision, or bile duct resection for tumor; also biliary bypass for unresectable distal obstruction.",
+   "freq": 2,
    "implications": {
     "access": [
      "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot",
@@ -2536,6 +2833,7 @@
     }
    ],
    "indication": "Pancreatic head adenocarcinoma, distal cholangiocarcinoma, ampullary or duodenal cancer, neuroendocrine tumors and cystic neoplasms (IPMN) of the head; occasionally severe head-dominant chronic pancreatitis or trauma.",
+   "freq": 3,
    "implications": {
     "access": [
      "No papilla: the HJ and PJ are reached only by enteroscopy-assisted ERCP or PTC; EGD reaches the GJ",
@@ -2858,6 +3156,7 @@
     }
    ],
    "indication": "Same indications as the classic Whipple (periampullary and pancreatic head tumors) when the pylorus and proximal duodenum can be safely kept; chosen to reduce dumping and preserve the gastric reservoir.",
+   "freq": 3,
    "implications": {
     "access": [
      "No papilla: enteroscopy-assisted ERCP or PTC for the HJ and PJ; EGD reaches the duodenojejunostomy"
@@ -3176,6 +3475,7 @@
     }
    ],
    "indication": "Obesity (BMI ≥35, or ≥30 with metabolic disease per 2022 ASMBS/IFSO criteria), especially with GERD, type 2 diabetes or Barrett's; also revision after failed sleeve or band.",
+   "freq": 4,
    "implications": {
     "access": [
      "EGD reaches only the pouch, Roux limb and jejunojejunostomy; the excluded stomach, duodenum and papilla need EDGE, laparoscopy-assisted ERCP or enteroscopy",
@@ -3424,6 +3724,8 @@
     }
    ],
    "indication": "Distal gastric cancer or benign antral/pyloric disease (refractory or complicated peptic ulcer, gastric outlet obstruction) when the duodenum can reach the remnant without tension.",
+   "freq": 1,
+   "freqNote": "Still a standard reconstruction after distal gastrectomy for cancer in East Asia; in Western practice now met mainly in older patients after ulcer surgery.",
    "implications": {
     "access": [
      "Standard EGD and ERCP through the gastroduodenostomy; the papilla is in its usual position"
@@ -3729,6 +4031,8 @@
     }
    ],
    "indication": "Distal gastrectomy for cancer or complicated peptic ulcer disease when a gastroduodenal anastomosis isn't feasible (scarred or short duodenum); now largely replaced by Roux-en-Y.",
+   "freq": 2,
+   "freqNote": "Common in older patients who had ulcer surgery decades ago and after distal gastrectomy for cancer; rarely done new for ulcers.",
    "implications": {
     "access": [
      "EGD reaches the remnant and GJ; ERCP must go up the afferent limb and meets the papilla upside down, with a higher perforation risk (forward-viewing scope or enteroscope often used)",
@@ -3766,6 +4070,525 @@
     ],
     "tellConsultant": [
      "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
+    ]
+   }
+  },
+  {
+   "id": "vagpyl",
+   "name": "Truncal vagotomy + pyloroplasty",
+   "category": "gastric",
+   "title": "Truncal vagotomy and pyloroplasty",
+   "desc": "Both vagal trunks are divided at the lower esophagus to cut acid secretion, and the pylorus is opened lengthwise and closed crosswise (Heineke–Mikulicz) so the denervated stomach can empty.",
+   "caption": "Vagotomy removes vagal stimulation of acid and of antral motility, so a drainage procedure is needed: pyloroplasty here, or a gastrojejunostomy. Vagotomy with antrectomy is the Billroth I or II reconstruction (see those views). The stomach and papilla are in normal position, so standard upper endoscopy and ERCP are possible; the pylorus looks wide and scarred. Selective and highly selective vagotomy spare the vagal branches to the pylorus and gut and need no drainage, but are now rarely performed.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "vagusAnt",
+     "kind": "cut"
+    },
+    {
+     "base": "vagusPost",
+     "kind": "cut"
+    },
+    {
+     "base": "vagCut",
+     "kind": "staple"
+    },
+    {
+     "base": "pyloroplasty",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Anterior vagal trunk",
+     "x": 331,
+     "y": 40,
+     "tx": 124,
+     "ty": 30,
+     "side": "L",
+     "target": "vagusAnt"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 186,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Pyloroplasty",
+     "x": 318,
+     "y": 224,
+     "tx": 124,
+     "ty": 236,
+     "side": "L",
+     "target": "pyloroplasty"
+    },
+    {
+     "text": "Major papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Posterior vagal trunk",
+     "x": 350,
+     "y": 30,
+     "tx": 552,
+     "ty": 30,
+     "side": "R",
+     "target": "vagusPost"
+    },
+    {
+     "text": "Divided trunks",
+     "x": 354,
+     "y": 58,
+     "tx": 552,
+     "ty": 66,
+     "side": "R",
+     "target": "vagCut"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Yes",
+    "limbs": "Not applicable",
+    "ercp": "Standard duodenoscope; wide, scarred pylorus"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 420,
+     "y": 150,
+     "zone": "stomach",
+     "title": "Less acid; slower solid emptying",
+     "text": "Acid output falls by about half; solid emptying slows while liquids empty fast through the opened pylorus."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 238,
+     "zone": null,
+     "title": "Dumping",
+     "text": "Rapid entry of sugary liquids into the duodenum causes early dumping (cramps, flushing, diarrhea) and late hypoglycemia."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 110,
+     "zone": null,
+     "title": "Post-vagotomy diarrhea",
+     "text": "Episodic watery diarrhea after truncal vagotomy; bile acid sequestrants can help."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 222,
+     "zone": null,
+     "title": "Gastric stasis and bezoars",
+     "text": "Incomplete emptying can leave food residue at endoscopy."
+    }
+   ],
+   "indication": "Historic operation for peptic ulcer disease; still used occasionally for bleeding or perforated ulcer that persists despite PPI and H. pylori treatment. Pyloroplasty alone is also used for gastroparesis.",
+   "freq": 1,
+   "freqNote": "A historic ulcer operation; met mainly in older patients. Pyloroplasty alone is used for gastroparesis.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP: the stomach and papilla are in normal position; the pyloroplasty makes the pylorus wide and easy to pass"
+    ],
+    "imaging": [
+     "Gastric emptying can be slow for solids and fast for liquids; a large food residue at EGD is common and not by itself an obstruction"
+    ],
+    "complications": [
+     {
+      "text": "Dumping and post-vagotomy diarrhea",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Gastric stasis, bezoars",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrent ulcer if the vagotomy was incomplete",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "New ulcer after a vagotomy: check H. pylori, NSAIDs and gastrin (Zollinger–Ellison) before blaming an incomplete vagotomy"
+    ],
+    "tellConsultant": [
+     "Year and indication of the ulcer operation, current acid suppression and NSAID use"
+    ]
+   }
+  },
+  {
+   "id": "gparesis",
+   "name": "Gastroparesis: G-POEM, pyloroplasty, stimulator",
+   "category": "gastric",
+   "title": "Gastroparesis procedures: G-POEM, pyloroplasty and gastric electrical stimulator",
+   "desc": "G-POEM cuts the pyloric muscle from inside a submucosal tunnel entered in the antrum; surgical pyloroplasty or pyloromyotomy opens the pylorus from outside; a gastric electrical stimulator has two leads in the antral muscle and a pulse generator under the skin.",
+   "caption": "In G-POEM, the endoscopist makes a mucosal entry on the greater curvature or posterior wall of the antrum about 3–5 cm from the pylorus, tunnels to the pylorus in the submucosa, divides the pyloric muscle, then closes the entry with clips. The stomach otherwise stays normal, so later endoscopy and ERCP are standard. A stimulator's leads sit in the antral muscle and the generator in the abdominal wall: avoid diathermy near the leads, and check MRI conditions before any scan.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "gpoemTunnel",
+     "kind": "device"
+    },
+    {
+     "base": "gpoemCut",
+     "kind": "cut"
+    },
+    {
+     "base": "gpoemClips",
+     "kind": "device"
+    },
+    {
+     "base": "wallRight",
+     "kind": "wall"
+    },
+    {
+     "base": "gesLeads",
+     "kind": "device"
+    },
+    {
+     "base": "gesBox",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 196,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Pyloric myotomy",
+     "x": 330,
+     "y": 226,
+     "tx": 124,
+     "ty": 236,
+     "side": "L",
+     "target": "gpoemCut"
+    },
+    {
+     "text": "Major papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Esophagus",
+     "x": 344,
+     "y": 50,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Stomach",
+     "x": 460,
+     "y": 160,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Stimulator leads",
+     "x": 476,
+     "y": 248,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "gesLeads"
+    },
+    {
+     "text": "Pulse generator",
+     "x": 538,
+     "y": 240,
+     "tx": 552,
+     "ty": 232,
+     "side": "R",
+     "target": "gesBox"
+    },
+    {
+     "text": "Antral tunnel entry",
+     "x": 414,
+     "y": 242,
+     "tx": 552,
+     "ty": 268,
+     "side": "R",
+     "target": "gpoemClips"
+    },
+    {
+     "text": "Submucosal tunnel",
+     "x": 380,
+     "y": 244,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "gpoemTunnel"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Yes",
+    "limbs": "Not applicable",
+    "ercp": "Standard duodenoscope"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [
+    {
+     "title": "Pyloric and device options",
+     "head": [
+      "Option",
+      "Approach",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "G-POEM",
+       "Endoscopic, submucosal tunnel",
+       "Short stay; capnoperitoneum, bleeding, mucosal injury; symptom response about 60–80% in uncontrolled series"
+      ],
+      [
+       "Surgical pyloroplasty / pyloromyotomy",
+       "Laparoscopic, from the serosa",
+       "Often combined with a stimulator or feeding jejunostomy"
+      ],
+      [
+       "Gastric electrical stimulator",
+       "Leads in antral muscle, generator in the abdominal wall",
+       "Helps nausea and vomiting more than emptying; infection, lead migration, battery change"
+      ],
+      [
+       "Pyloric botulinum toxin",
+       "Endoscopic injection",
+       "Not better than sham in controlled trials; sometimes used to predict response"
+      ]
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "t": "p",
+     "x": 360,
+     "y": 212,
+     "zone": "stomach",
+     "title": "Faster gastric emptying",
+     "text": "Pyloric therapies speed solid emptying; the stimulator mainly reduces nausea and vomiting."
+    },
+    {
+     "t": "c",
+     "x": 402,
+     "y": 228,
+     "zone": null,
+     "title": "Tunnel complications",
+     "text": "Capnoperitoneum, bleeding, mucosal perforation or delayed leak at the entry site."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 240,
+     "zone": null,
+     "title": "Dumping or bile reflux",
+     "text": "A wide-open pylorus can cause dumping or bile reflux."
+    },
+    {
+     "t": "c",
+     "x": 528,
+     "y": 262,
+     "zone": null,
+     "title": "Device problems",
+     "text": "Pocket infection, lead dislodgement or erosion; avoid diathermy near the leads."
+    }
+   ],
+   "indication": "Refractory gastroparesis with delayed gastric emptying on scintigraphy despite diet, glycemic control and medicines. Pyloric therapies suit nausea and vomiting with evidence of pyloric dysfunction; the stimulator is used mainly for refractory nausea and vomiting in diabetic gastroparesis (humanitarian device exemption).",
+   "freq": 2,
+   "freqNote": "G-POEM is increasingly available; stimulators and surgical pyloroplasty are done in selected centres.",
+   "implications": {
+    "access": [
+     "Standard EGD and ERCP after G-POEM; the clipped mucosal entry heals within weeks",
+     "Gastric electrical stimulator: the pulse generator sits in the abdominal wall with leads in the antral muscle"
+    ],
+    "imaging": [
+     "Gastric emptying scintigraphy is the reference test before and after pyloric therapy",
+     "Stimulator leads are visible on plain films; check position if symptoms return suddenly"
+    ],
+    "complications": [
+     {
+      "text": "Capnoperitoneum, bleeding or mucosal leak after G-POEM",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Dumping or bile reflux after a wide pylorus",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Stimulator pocket infection, lead migration or bowel wrapping around the leads",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever, peritonism or rising inflammatory markers after G-POEM: CT for leak",
+     "Stimulator: diathermy and MRI need device-specific precautions; check with the implanting team before any procedure"
+    ],
+    "tellConsultant": [
+     "Diabetes control, opioid and GLP-1 receptor agonist use (both slow emptying), and prior emptying studies"
     ]
    }
   },
@@ -4029,6 +4852,7 @@
     }
    ],
    "indication": "Proximal, diffuse or signet-ring gastric cancer; hereditary diffuse gastric cancer (CDH1) prophylaxis; large proximal GIST or lymphoma not suitable for partial resection.",
+   "freq": 2,
    "implications": {
     "access": [
      "EGD reaches the esophagojejunostomy and Roux limb only; the papilla is in the biliopancreatic limb (enteroscopy, laparoscopy-assisted ERCP or PTC)",
@@ -4280,6 +5104,7 @@
     }
    ],
    "indication": "Obesity meeting bariatric criteria; the most common bariatric operation, often chosen for simplicity, no bypass, preserved endoscopic access, or as the first stage before duodenal switch.",
+   "freq": 4,
    "implications": {
     "access": [
      "Standard EGD and ERCP; the papilla is untouched",
@@ -4597,6 +5422,7 @@
     }
    ],
    "indication": "Severe obesity (often BMI ≥50) or poorly controlled type 2 diabetes where maximal weight loss is needed; also revision after inadequate response to a sleeve (SADI-S as a simpler single-anastomosis version).",
+   "freq": 2,
    "implications": {
     "access": [
      "EGD reaches the sleeve, duodenoileostomy and alimentary limb; the papilla sits in the long biliopancreatic limb and usually needs laparoscopy-assisted ERCP or PTC"
@@ -4860,6 +5686,7 @@
     }
    ],
    "indication": "Esophageal cancer (adenocarcinoma or squamous), high-grade dysplasia not suitable for endoscopic therapy, end-stage achalasia, or severe benign stricture/caustic injury.",
+   "freq": 3,
    "implications": {
     "access": [
      "Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon",
@@ -5106,6 +5933,7 @@
     }
    ],
    "indication": "End-stage liver disease, acute liver failure or HCC within criteria; duct-to-duct is the default biliary reconstruction when recipient and donor ducts are healthy and match in size.",
+   "freq": 3,
    "implications": {
     "access": [
      "Standard ERCP reaches the duct-to-duct anastomosis through the native papilla (the usual way to treat strictures and leaks)",
@@ -5365,6 +6193,7 @@
     }
    ],
    "indication": "Liver transplant when the recipient duct is diseased or unusable: PSC, biliary atresia, prior biliary surgery, major size mismatch, retransplant, or many pediatric and split grafts.",
+   "freq": 2,
    "implications": {
     "access": [
      "The biliary anastomosis is on a Roux limb: enteroscopy-assisted ERCP or PTC; the papilla drains only the pancreas"
@@ -5426,7 +6255,8 @@
     },
     {
      "base": "excludedStomach",
-     "kind": "native"
+     "kind": "native",
+     "clip": "oagbExcluded"
     },
     {
      "base": "oagbPouch",
@@ -5640,6 +6470,8 @@
     }
    ],
    "indication": "Obesity meeting bariatric criteria, often with diabetes; chosen as a simpler single-anastomosis bypass, or for revision after sleeve; avoided with significant reflux.",
+   "freq": 2,
+   "freqNote": "Widely performed in Europe, the Middle East and Asia; less common in the United States.",
    "implications": {
     "access": [
      "EGD reaches the pouch and both limbs at the single GJ; the papilla is in the long biliopancreatic limb (EDGE, laparoscopy-assisted ERCP or enteroscopy)"
@@ -5934,6 +6766,7 @@
     }
    ],
    "indication": "Failed primary bariatric surgery: refractory GERD or Barrett's after sleeve, inadequate weight loss or regain, band complications (slippage, erosion, intolerance), or sleeve stricture/leak.",
+   "freq": 2,
    "implications": {
     "access": [
      "As for RYGB: the excluded remnant (old sleeve) and papilla are not reachable with a standard scope"
@@ -6210,6 +7043,8 @@
     }
    ],
    "indication": "Obesity meeting bariatric criteria (historically); now rarely placed because of high long-term reoperation rates, but still seen in patients treated in the 2000s–2010s.",
+   "freq": 2,
+   "freqNote": "Rarely placed now, but many patients still have a band or need its removal.",
    "implications": {
     "access": [
      "Standard EGD and ERCP pass through the band if it is deflated; the bariatric team adjusts or empties the band through the subcutaneous port",
@@ -6466,6 +7301,8 @@
     }
    ],
    "indication": "Obesity (historical, 1980s–1990s); no longer performed because of poor long-term weight loss and complications, but seen in older patients and often revised to RYGB.",
+   "freq": 1,
+   "freqNote": "Largely abandoned; met in patients operated in the 1980s–90s, often needing revision.",
    "implications": {
     "access": [
      "EGD reaches the pouch and through the banded outlet if it is wide enough; standard ERCP beyond it is usually possible but the outlet may need dilation"
@@ -6614,8 +7451,8 @@
     },
     {
      "text": "Plication sutures",
-     "x": 446,
-     "y": 150,
+     "x": 440,
+     "y": 144,
      "tx": 552,
      "ty": 146,
      "side": "R",
@@ -6686,6 +7523,8 @@
     }
    ],
    "indication": "Obesity (often BMI 30–40) in patients who want or need a less invasive, non-surgical option, or who are not surgical candidates; FDA-authorized endoscopic suturing.",
+   "freq": 2,
+   "freqNote": "Growing quickly; availability depends on local expertise.",
    "implications": {
     "access": [
      "Standard EGD and ERCP; sutures may narrow the gastric lumen and limit maneuvering"
@@ -6992,6 +7831,7 @@
     }
    ],
    "indication": "Distal gastric cancer or complicated benign disease; Roux-en-Y preferred over Billroth II to prevent bile reflux, or when the duodenum can't reach the remnant.",
+   "freq": 2,
    "implications": {
     "access": [
      "EGD reaches the remnant, GJ and Roux limb; papilla in the biliopancreatic limb (enteroscopy or laparoscopy-assisted ERCP)"
@@ -7287,6 +8127,7 @@
     }
    ],
    "indication": "Early cancer of the upper third of the stomach or gastroesophageal junction (especially in East Asian practice), allowing the distal stomach to be kept.",
+   "freq": 1,
    "implications": {
     "access": [
      "EGD reaches the Roux limb and, through the side-to-side jejunogastrostomy, the distal stomach; ERCP to the native papilla may be possible through the distal stomach but is difficult"
@@ -7571,6 +8412,7 @@
     }
    ],
    "indication": "Same tumors as a Whipple; pancreaticogastrostomy chosen by some surgeons (especially with a soft gland or small duct) as an alternative to PJ, with endoscopic access to the pancreatic anastomosis.",
+   "freq": 2,
    "implications": {
     "access": [
      "The pancreatic remnant opens into the posterior stomach and can be seen (and sometimes cannulated) with an endoscope; the HJ still needs enteroscopy or PTC"
@@ -7838,6 +8680,8 @@
     }
    ],
    "indication": "Intractable painful chronic pancreatitis or recurrent acute pancreatitis (often hereditary, e.g., PRSS1, SPINK1, CFTR) failing medical and endoscopic therapy, with the aim of preserving insulin production.",
+   "freq": 1,
+   "freqNote": "Done in a small number of specialist centres.",
    "implications": {
     "access": [
      "No pancreas, duodenum or spleen; the HJ is reached by enteroscopy or PTC"
@@ -8097,6 +8941,7 @@
     }
    ],
    "indication": "Tumors of the pancreatic body or tail (adenocarcinoma, neuroendocrine tumors, mucinous cystic neoplasms, IPMN), trauma to the body/tail, or localized chronic pancreatitis; splenectomy for oncologic clearance or splenic involvement.",
+   "freq": 3,
    "implications": {
     "access": [
      "Standard EGD and ERCP; the papilla and pancreatic head are intact"
@@ -8412,6 +9257,7 @@
     }
    ],
    "indication": "Painful chronic pancreatitis with a dilated main duct (Puestow), an inflammatory head mass (Frey, Beger), or complications such as duct stones, biliary or duodenal obstruction after failed endoscopic therapy.",
+   "freq": 1,
    "implications": {
     "access": [
      "The native papilla is intact for ERCP; the opened duct drains into a Roux limb that a standard scope cannot reach"
@@ -8690,6 +9536,7 @@
     }
    ],
    "indication": "Benign or low-grade lesions of the pancreatic neck (neuroendocrine tumors, solid pseudopapillary neoplasm, IPMN, cystic tumors) where sparing parenchyma avoids diabetes and exocrine failure.",
+   "freq": 1,
    "implications": {
     "access": [
      "Standard EGD and ERCP to the papilla and head; the body-tail remnant drains into a Roux limb or the stomach"
@@ -8903,6 +9750,7 @@
     }
    ],
    "indication": "Symptomatic or infected mature pseudocyst or walled-off necrosis (usually ≥4 weeks) adherent to the stomach; surgical route chosen when endoscopic drainage fails or another operation is needed.",
+   "freq": 1,
    "implications": {
     "access": [
      "EGD can see the cystgastrostomy opening on the posterior gastric wall; standard ERCP for the papilla"
@@ -9121,6 +9969,7 @@
     }
    ],
    "indication": "CBD stones that cannot be cleared endoscopically (large, recurrent, many), benign distal CBD stricture, or (EUS-guided) malignant distal biliary obstruction when ERCP fails.",
+   "freq": 1,
    "implications": {
     "access": [
      "The choledochoduodenostomy and papilla are both reachable with a standard duodenoscope"
@@ -9422,6 +10271,8 @@
     }
    ],
    "indication": "Choledochal cyst (Todani I and IV) because of cholangitis, pancreatitis, stones and a high lifetime risk of cholangiocarcinoma.",
+   "freq": 1,
+   "freqNote": "More common in East Asian populations; usually done in childhood.",
    "implications": {
     "access": [
      "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot"
@@ -9654,6 +10505,7 @@
     }
    ],
    "indication": "After extrahepatic bile duct excision (mainly choledochal cyst, more often in some pediatric centers) when a short, simple reconstruction is preferred over a Roux limb.",
+   "freq": 1,
    "implications": {
     "access": [
      "The hepaticoduodenostomy is usually reachable with a standard endoscope in the duodenum"
@@ -9953,6 +10805,7 @@
     }
    ],
    "indication": "Perihilar cholangiocarcinoma (Klatskin tumor), hilar bile duct injury or benign hilar stricture, gallbladder cancer involving the hilum.",
+   "freq": 2,
    "implications": {
     "access": [
      "Several separate HJs on a Roux limb: PTC is often the most reliable access; enteroscopy can reach some anastomoses"
@@ -10214,6 +11067,8 @@
     }
    ],
    "indication": "Biliary atresia diagnosed in infancy, ideally before about 60 days of age, to restore bile flow and delay or avoid transplant.",
+   "freq": 1,
+   "freqNote": "Rare overall but the standard operation for biliary atresia; adult survivors with native livers are increasing.",
    "implications": {
     "access": [
      "The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot",
@@ -10534,6 +11389,7 @@
     }
    ],
    "indication": "Symptomatic gallstones, acute or chronic cholecystitis, gallstone pancreatitis, polyps ≥10 mm; subtotal cholecystectomy when severe inflammation prevents a safe critical view of safety.",
+   "freq": 4,
    "implications": {
     "access": [
      "After standard cholecystectomy, ERCP is unaffected; a bile leak is usually treated by ERCP with sphincterotomy and/or a stent"
@@ -10570,6 +11426,242 @@
     ],
     "tellConsultant": [
      "Operative note: complete vs subtotal (fenestrating or reconstituting), intraoperative cholangiogram, drain"
+    ]
+   }
+  },
+  {
+   "id": "ampullectomy",
+   "name": "Ampullectomy (endoscopic papillectomy)",
+   "category": "biliary",
+   "title": "Endoscopic papillectomy (ampullectomy)",
+   "desc": "An ampullary adenoma is removed with a snare at ERCP, usually en bloc, and a pancreatic stent is placed to prevent pancreatitis; a biliary stent may be added. Surgical transduodenal ampullectomy or sphincteroplasty opens the duodenum and excises or widens the papilla.",
+   "caption": "Afterwards the papilla is a flat scar with separate biliary and pancreatic orifices. The pancreatic stent is removed or checked for spontaneous passage within 1–2 weeks. Surveillance duodenoscopy with a side-viewing scope and biopsies is done at about 3 months, then every 6–12 months, because residual or recurrent adenoma is common (about 15–30%). Cannulation at later ERCP is usually easy, but the orifices can stenose.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "ampLesion",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "pductHead",
+     "kind": "pduct"
+    },
+    {
+     "base": "pancStent",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Resected adenoma",
+     "x": 226,
+     "y": 276,
+     "tx": 124,
+     "ty": 262,
+     "side": "L",
+     "target": "ampLesion"
+    },
+    {
+     "text": "Papillectomy scar",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 296,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 330,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Pancreatic stent",
+     "x": 270,
+     "y": 297,
+     "tx": 552,
+     "ty": 310,
+     "side": "R",
+     "target": "pancStent"
+    },
+    {
+     "text": "Pancreatic duct",
+     "x": 330,
+     "y": 298,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pductHead"
+    },
+    {
+     "text": "Esophagus",
+     "x": 344,
+     "y": 50,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Excised (separate bile and pancreatic orifices)",
+    "limbs": "Not applicable",
+    "ercp": "Duodenoscope surveillance with biopsy"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "c",
+     "x": 214,
+     "y": 296,
+     "zone": "papilla",
+     "title": "Pancreatitis",
+     "text": "About 5–15%; reduced by prophylactic pancreatic stenting and rectal NSAID."
+    },
+    {
+     "t": "c",
+     "x": 210,
+     "y": 260,
+     "zone": null,
+     "title": "Bleeding",
+     "text": "Immediate or delayed (up to about 2 weeks); usually managed endoscopically."
+    },
+    {
+     "t": "c",
+     "x": 258,
+     "y": 312,
+     "zone": null,
+     "title": "Perforation",
+     "text": "Retroperitoneal perforation in a few percent."
+    },
+    {
+     "t": "c",
+     "x": 290,
+     "y": 330,
+     "zone": null,
+     "title": "Recurrence and stenosis",
+     "text": "Residual or recurrent adenoma, and biliary or pancreatic orifice stenosis."
+    }
+   ],
+   "indication": "Ampullary adenomas without intraductal extension of more than about 1 cm (or growth that can be treated), and selected small T1 cancers; familial adenomatous polyposis. Surgical transduodenal ampullectomy for larger or unresectable lesions in poor surgical candidates; sphincteroplasty for papillary stenosis.",
+   "freq": 2,
+   "implications": {
+    "access": [
+     "Side-viewing duodenoscope; the papilla becomes a flat scar with separate biliary and pancreatic openings",
+     "A temporary pancreatic stent is usually left; confirm it has passed or been removed"
+    ],
+    "imaging": [
+     "Abdominal X-ray shows whether the pancreatic stent is still in place",
+     "Surveillance is endoscopic with biopsies; CT or EUS for suspected recurrence or cancer"
+    ],
+    "complications": [
+     {
+      "text": "Post-procedure pancreatitis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Delayed bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Retroperitoneal perforation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Papillary stenosis, cholangitis and recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Abdominal pain with raised lipase after ampullectomy: pancreatitis; back pain with free retroperitoneal air on CT: perforation",
+     "Jaundice or cholangitis months later: papillary stenosis or recurrence; arrange ERCP"
+    ],
+    "tellConsultant": [
+     "Antithrombotic plan (high bleeding risk procedure), FAP status, date the pancreatic stent is due out"
     ]
    }
   },
@@ -10793,6 +11885,8 @@
     }
    ],
    "indication": "Biliary obstruction (usually malignant) when ERCP fails or the papilla is inaccessible (duodenal obstruction, altered anatomy); EUS-GBD for acute cholecystitis in patients unfit for cholecystectomy.",
+   "freq": 2,
+   "freqNote": "Increasingly used where EUS expertise is available; numbers vary widely between centres.",
    "implications": {
     "access": [
      "EUS-CDS: the LAMS in the duodenal bulb can be entered with a scope; EUS-HGS: a stent runs from the stomach into the left hepatic duct; EUS-GBD: a LAMS from the duodenum or stomach into the gallbladder"
@@ -10825,6 +11919,507 @@
     ],
     "tellConsultant": [
      "Which route (CDS, HGS, GBD) was used; the papilla may also have a stent"
+    ]
+   }
+  },
+  {
+   "id": "pcchole",
+   "name": "Percutaneous cholecystostomy",
+   "category": "biliary",
+   "title": "Percutaneous cholecystostomy",
+   "desc": "Under ultrasound or CT guidance a pigtail drain is placed through the skin into the gallbladder, usually crossing a short segment of liver (transhepatic) to lower the risk of bile leak.",
+   "caption": "The drain decompresses the gallbladder and controls sepsis; it is usually left for at least 2–6 weeks so a tract matures before removal (transhepatic tracts mature faster). A cholangiogram through the tube before removal checks cystic duct patency. Cholecystectomy is advised once fit; otherwise long-term tube, removal with recurrence risk, or conversion to EUS-guided gallbladder drainage. EUS-GBD with a lumen-apposing stent is the main alternative in experienced centres and in one randomised trial had fewer adverse events, reinterventions and recurrent cholecystitis at 1 year.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "gallbladder",
+     "kind": "gb"
+    },
+    {
+     "base": "cysticDuct",
+     "kind": "bile"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "cholTube",
+     "kind": "device"
+    },
+    {
+     "base": "cholePigtail",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 131,
+     "y": 160,
+     "tx": 124,
+     "ty": 160,
+     "side": "L",
+     "target": "skinL"
+    },
+    {
+     "text": "Transhepatic drain",
+     "x": 150,
+     "y": 114,
+     "tx": 124,
+     "ty": 96,
+     "side": "L",
+     "target": "cholTube"
+    },
+    {
+     "text": "Liver",
+     "x": 160,
+     "y": 50,
+     "tx": 124,
+     "ty": 50,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Gallbladder",
+     "x": 200,
+     "y": 176,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "gallbladder"
+    },
+    {
+     "text": "Pigtail in gallbladder",
+     "x": 214,
+     "y": 168,
+     "tx": 124,
+     "ty": 236,
+     "side": "L",
+     "target": "cholePigtail"
+    },
+    {
+     "text": "Major papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Cystic duct",
+     "x": 244,
+     "y": 178,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "cysticDuct"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 220,
+     "tx": 552,
+     "ty": 220,
+     "side": "R",
+     "target": "cbd"
+    },
+    {
+     "text": "Esophagus",
+     "x": 344,
+     "y": 50,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Yes",
+    "limbs": "Not applicable",
+    "ercp": "Standard duodenoscope; cholangiogram via the tube"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 196,
+     "y": 136,
+     "zone": "cholTube",
+     "title": "Bile drains externally",
+     "text": "Drain output is usually small once the cystic duct is patent; large outputs suggest CBD obstruction."
+    },
+    {
+     "t": "c",
+     "x": 180,
+     "y": 192,
+     "zone": null,
+     "title": "Dislodgement or bile leak",
+     "text": "Tube displacement is the commonest problem; bile peritonitis if the tract has not matured."
+    },
+    {
+     "t": "c",
+     "x": 226,
+     "y": 140,
+     "zone": null,
+     "title": "Bleeding",
+     "text": "Hepatic or gallbladder wall bleeding, especially with coagulopathy."
+    },
+    {
+     "t": "c",
+     "x": 160,
+     "y": 230,
+     "zone": null,
+     "title": "Recurrent cholecystitis",
+     "text": "Common after tube removal without cholecystectomy."
+    }
+   ],
+   "indication": "Acute cholecystitis in patients too unwell or high-risk for cholecystectomy (Tokyo grade II–III with organ failure or major comorbidity); acalculous cholecystitis in critical illness; bridge to surgery.",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "The tube enters the gallbladder through the right upper quadrant, often through the liver; flush and record output as instructed by IR",
+     "Before removal, a tube cholangiogram checks that the cystic duct is open"
+    ],
+    "imaging": [
+     "Ultrasound or CT confirms the pigtail coiled in the gallbladder; a tube outside the gallbladder with pericholecystic fluid suggests dislodgement"
+    ],
+    "complications": [
+     {
+      "text": "Bile leak or peritonitis from dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Bleeding (transhepatic route)",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent cholecystitis after removal if no cholecystectomy",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Sudden drop in output with new right upper quadrant pain or fever: tube blocked or dislodged; urgent IR review",
+     "Generalised abdominal pain after tube manipulation: bile peritonitis"
+    ],
+    "tellConsultant": [
+     "Fitness for interval cholecystectomy, output trend, cholangiogram result and planned tube removal date"
+    ]
+   }
+  },
+  {
+   "id": "ptbd",
+   "name": "Percutaneous transhepatic biliary drain (PTBD)",
+   "category": "biliary",
+   "title": "Percutaneous transhepatic biliary drainage (PTBD)",
+   "desc": "A drain is placed through the skin and liver into a bile duct above an obstruction. An internal–external drain crosses the obstruction and papilla into the duodenum, with side holes above and below the stricture; an external drain ends above it.",
+   "caption": "Bile can be drained into the bag (capped tube open) or, once the stricture is crossed, internally into the duodenum by capping the tube. The tract can later be used to place a metal stent across the obstruction and remove the tube, or to pass a wire to the papilla for a rendezvous ERCP. Compared with EUS-guided biliary drainage, PTBD has more adverse events and reinterventions in pooled data, but needs no endoscopic access.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "headMass",
+     "kind": "mass"
+    },
+    {
+     "base": "rhdPT",
+     "kind": "bile"
+    },
+    {
+     "base": "skinL",
+     "kind": "wall"
+    },
+    {
+     "base": "ptbdDrain",
+     "kind": "device"
+    },
+    {
+     "base": "ptbdTip",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 131,
+     "y": 180,
+     "tx": 124,
+     "ty": 180,
+     "side": "L",
+     "target": "skinL"
+    },
+    {
+     "text": "PTBD drain",
+     "x": 150,
+     "y": 90,
+     "tx": 124,
+     "ty": 100,
+     "side": "L",
+     "target": "ptbdDrain"
+    },
+    {
+     "text": "Liver",
+     "x": 160,
+     "y": 50,
+     "tx": 124,
+     "ty": 50,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Right hepatic duct",
+     "x": 210,
+     "y": 108,
+     "tx": 124,
+     "ty": 140,
+     "side": "L",
+     "target": "rhdPT"
+    },
+    {
+     "text": "Obstructing mass",
+     "x": 252,
+     "y": 290,
+     "tx": 124,
+     "ty": 290,
+     "side": "L",
+     "target": "headMass"
+    },
+    {
+     "text": "Drain tip",
+     "x": 252,
+     "y": 326,
+     "tx": 124,
+     "ty": 330,
+     "side": "L",
+     "target": "ptbdTip"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 230,
+     "tx": 124,
+     "ty": 240,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Esophagus",
+     "x": 344,
+     "y": 50,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Crossed by the drain",
+    "limbs": "Not applicable",
+    "ercp": "Rendezvous ERCP over a PTBD wire, or stent via the tract"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 270,
+     "y": 186,
+     "zone": "ptbdDrain",
+     "title": "Bile can go in or out",
+     "text": "Capped, bile flows internally and is absorbed; open, it drains to the bag and fluid, sodium and bicarbonate are lost."
+    },
+    {
+     "t": "c",
+     "x": 186,
+     "y": 74,
+     "zone": null,
+     "title": "Bleeding and hemobilia",
+     "text": "Arterial injury can cause hemobilia (blood in the tube, melena, anemia); needs angiography."
+    },
+    {
+     "t": "c",
+     "x": 222,
+     "y": 120,
+     "zone": null,
+     "title": "Cholangitis and leak",
+     "text": "Fever with a blocked or displaced tube; pericatheter bile leak."
+    },
+    {
+     "t": "c",
+     "x": 138,
+     "y": 210,
+     "zone": null,
+     "title": "Tube care",
+     "text": "Pain at the skin site, dislodgement, and routine exchange every 2–3 months."
+    }
+   ],
+   "indication": "Biliary obstruction when ERCP fails or is not possible (altered anatomy, duodenal obstruction); complex hilar strictures; bile leaks; access for rendezvous ERCP, stone removal, cholangioscopy or metal stent placement.",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "The drain enters through the right lateral or subxiphoid abdominal wall into an intrahepatic duct; internal–external drains have side holes above and below the stricture",
+     "Capped tube: bile flows internally; open to the bag if cholangitis or leakage develops"
+    ],
+    "imaging": [
+     "Cholangiogram through the tube shows position and the stricture",
+     "Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection"
+    ],
+    "complications": [
+     {
+      "text": "Hemobilia or hepatic artery injury",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Cholangitis, especially when the tube blocks",
+      "timing": "any time"
+     },
+     {
+      "text": "Bile leak around the tube, skin irritation, dislodgement",
+      "timing": "any time"
+     },
+     {
+      "text": "Electrolyte and fluid loss with high external output",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever or rigors in a patient with a biliary drain: cholangitis; blood cultures, antibiotics and an IR tube check",
+     "Blood in the drain or melena with falling hemoglobin: hemobilia; CT angiography"
+    ],
+    "tellConsultant": [
+     "Whether the tube is capped or draining, daily output, date of last exchange (usually every few months)"
     ]
    }
   },
@@ -11064,6 +12659,8 @@
     }
    ],
    "indication": "Same liver transplant indications, using a living-donor right or left lobe or a split cadaveric graft to overcome organ shortage (common in pediatric and Asian practice).",
+   "freq": 2,
+   "freqNote": "Common in Asia, where deceased donors are scarce; a minority of transplants in the West.",
    "implications": {
     "access": [
      "Duct-to-duct reconstruction: standard ERCP, but strictures are often multiple and harder to treat; Roux reconstruction: enteroscopy or PTC"
@@ -11099,6 +12696,493 @@
     ],
     "tellConsultant": [
      "Graft type (right lobe, left lobe, split) and number of duct anastomoses"
+    ]
+   }
+  },
+  {
+   "id": "panctx",
+   "name": "Pancreas transplant (enteric drainage)",
+   "category": "transplant",
+   "title": "Pancreas transplant with enteric exocrine drainage",
+   "desc": "A donor pancreas with a short segment of donor duodenum is placed, usually in the right iliac fossa; the donor duodenum is joined to the recipient small bowel to drain pancreatic juice. The native pancreas stays in place.",
+   "caption": "Graft arteries go to the iliac artery on a Y-graft and the portal vein to the iliac vein or (less often) the portal system. The donor duodenal segment is closed at both ends and joined side-to-side to the jejunum or ileum (duodenojejunostomy), or in older bladder-drained grafts to the bladder. The graft papilla is not used for ERCP: the native papilla and bile duct are unchanged. The donor duodenum can be reached with enteroscopy for biopsy (rejection, CMV) or to treat bleeding from the duodenojejunostomy, which can recur late.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "graftDuo",
+     "kind": "roux"
+    },
+    {
+     "base": "graftDuoStaple",
+     "kind": "staple"
+    },
+    {
+     "base": "graftPanc",
+     "kind": "pancreas"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 226,
+     "y": 432,
+     "name": "Duodenojejunostomy (donor duodenum to recipient bowel)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Native papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 270,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Native duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 306,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Closed duodenal end",
+     "x": 204,
+     "y": 334,
+     "tx": 124,
+     "ty": 340,
+     "side": "L",
+     "target": "graftDuoStaple"
+    },
+    {
+     "text": "Donor duodenum",
+     "x": 170,
+     "y": 386,
+     "tx": 124,
+     "ty": 380,
+     "side": "L",
+     "target": "graftDuo"
+    },
+    {
+     "text": "Duodenojejunostomy",
+     "x": 222,
+     "y": 432,
+     "tx": 124,
+     "ty": 420,
+     "side": "L",
+     "target": "graftDuo"
+    },
+    {
+     "text": "Esophagus",
+     "x": 344,
+     "y": 50,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Native pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Pancreas graft",
+     "x": 270,
+     "y": 370,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "graftPanc"
+    },
+    {
+     "text": "Recipient jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Native papilla intact; graft papilla not accessible for ERCP",
+    "limbs": "Donor duodenum ~10 cm",
+    "ercp": "Standard duodenoscope for native ducts; enteroscopy for the graft duodenum"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 240,
+     "y": 372,
+     "zone": "graftPanc",
+     "title": "Insulin from the graft",
+     "text": "Graft insulin drains to systemic (iliac) veins in most cases, so peripheral insulin levels are high."
+    },
+    {
+     "t": "c",
+     "x": 248,
+     "y": 440,
+     "zone": null,
+     "title": "Bleeding at the anastomosis",
+     "text": "GI bleeding from the duodenojejunostomy or donor duodenal ulcers (CMV, rejection, ischemia)."
+    },
+    {
+     "t": "c",
+     "x": 150,
+     "y": 360,
+     "zone": null,
+     "title": "Leak or graft thrombosis",
+     "text": "Early duodenal stump leak or vascular thrombosis may need graft removal."
+    },
+    {
+     "t": "c",
+     "x": 290,
+     "y": 392,
+     "zone": null,
+     "title": "Graft pancreatitis and rejection",
+     "text": "Rising lipase or amylase and hyperglycemia; biopsy via enteroscopy or percutaneously."
+    }
+   ],
+   "indication": "Type 1 diabetes with kidney failure (simultaneous pancreas–kidney transplant), after a kidney transplant, or alone for severe hypoglycemia unawareness.",
+   "freq": 2,
+   "implications": {
+    "access": [
+     "The graft lies in the pelvis, usually on the right; the donor duodenum joins the recipient small bowel, out of reach of standard endoscopy unless close to the ligament of Treitz",
+     "Bladder-drained grafts: exocrine juice goes into the urine"
+    ],
+    "imaging": [
+     "Doppler ultrasound or CT angiography for graft vessels; graft thrombosis is the main early cause of loss"
+    ],
+    "complications": [
+     {
+      "text": "Graft thrombosis",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic leak or bleeding from the duodenojejunostomy",
+      "timing": "any time"
+     },
+     {
+      "text": "Graft pancreatitis and rejection",
+      "timing": "any time"
+     },
+     {
+      "text": "Infection and malignancy from immunosuppression",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Rising glucose or amylase/lipase with graft tenderness: rejection, pancreatitis or thrombosis; same-day transplant team review",
+     "GI bleeding in a pancreas recipient: consider bleeding from the donor duodenum (can occur years later)"
+    ],
+    "tellConsultant": [
+     "Immunosuppressant levels and drug interactions, kidney graft status in SPK recipients"
+    ]
+   }
+  },
+  {
+   "id": "itx",
+   "name": "Intestinal / multivisceral transplant",
+   "category": "transplant",
+   "title": "Intestinal and multivisceral transplant",
+   "desc": "A donor small bowel is joined proximally to the recipient jejunum (or duodenum) and distally to the recipient colon; a temporary loop (\"chimney\") ileostomy allows repeated endoscopy and biopsy. Multivisceral grafts also include stomach, duodenum, pancreas and sometimes liver.",
+   "caption": "Rejection is common and silent early, so the graft ileum is examined through the stoma with ileoscopy and biopsies, typically 1–2 times a week at first and then less often; the stoma is closed later. Endoscopic signs of rejection are friable or ulcerated mucosa, loss of villi and reduced peristalsis; CMV and EBV-related lymphoproliferative disease are other causes of bleeding and ulcers.",
+   "svgLayers": [
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transverse",
+     "kind": "native"
+    },
+    {
+     "base": "descending",
+     "kind": "native"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "itxStub",
+     "kind": "native"
+    },
+    {
+     "base": "itxGraft",
+     "kind": "roux"
+    },
+    {
+     "base": "wallL",
+     "kind": "wall"
+    },
+    {
+     "base": "itxChimney",
+     "kind": "roux"
+    },
+    {
+     "base": "itxStoma",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 330,
+     "y": 170,
+     "name": "Proximal anastomosis (recipient jejunum to graft)"
+    },
+    {
+     "x": 214,
+     "y": 326,
+     "name": "Distal anastomosis (graft ileum to colon)"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 160,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "wallL"
+    },
+    {
+     "text": "Chimney ileostomy",
+     "x": 154,
+     "y": 304,
+     "tx": 124,
+     "ty": 290,
+     "side": "L",
+     "target": "itxStoma"
+    },
+    {
+     "text": "Graft ileocolic anast.",
+     "x": 216,
+     "y": 326,
+     "tx": 124,
+     "ty": 332,
+     "side": "L",
+     "target": "itxGraft"
+    },
+    {
+     "text": "Recipient colon",
+     "x": 206,
+     "y": 372,
+     "tx": 124,
+     "ty": 372,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Recipient jejunum",
+     "x": 290,
+     "y": 150,
+     "tx": 552,
+     "ty": 140,
+     "side": "R",
+     "target": "itxStub"
+    },
+    {
+     "text": "Proximal anast.",
+     "x": 332,
+     "y": 172,
+     "tx": 552,
+     "ty": 176,
+     "side": "R",
+     "target": "itxGraft"
+    },
+    {
+     "text": "Donor small bowel",
+     "x": 396,
+     "y": 200,
+     "tx": 552,
+     "ty": 216,
+     "side": "R",
+     "target": "itxGraft"
+    },
+    {
+     "text": "Descending colon",
+     "x": 490,
+     "y": 236,
+     "tx": 552,
+     "ty": 256,
+     "side": "R",
+     "target": "descending"
+    },
+    {
+     "text": "Sigmoid colon",
+     "x": 470,
+     "y": 340,
+     "tx": 552,
+     "ty": 340,
+     "side": "R",
+     "target": "sigmoid"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 400,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Native (isolated graft); donor papilla in multivisceral grafts",
+    "limbs": "Graft small bowel length varies",
+    "ercp": "Ileoscopy via the chimney stoma; enteroscopy"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 384,
+     "y": 222,
+     "zone": "itxGraft",
+     "title": "Graft adaptation",
+     "text": "Absorption recovers over weeks to months as PN is weaned; lymphatic drainage is interrupted, so fat absorption recovers last."
+    },
+    {
+     "t": "c",
+     "x": 330,
+     "y": 300,
+     "zone": null,
+     "title": "Acute rejection",
+     "text": "Watch for rising stoma output, fever and bleeding; biopsy through the stoma."
+    },
+    {
+     "t": "c",
+     "x": 186,
+     "y": 270,
+     "zone": null,
+     "title": "Infection and PTLD",
+     "text": "CMV enteritis and EBV-driven lymphoproliferative disease cause ulcers and bleeding."
+    },
+    {
+     "t": "c",
+     "x": 254,
+     "y": 340,
+     "zone": null,
+     "title": "Leak, stricture, GVHD",
+     "text": "Anastomotic leak or stricture; graft-versus-host disease is more common than after solid organ transplant."
+    }
+   ],
+   "indication": "Intestinal failure with life-threatening complications of parenteral nutrition (loss of venous access, recurrent line sepsis, PN-associated liver disease), ultrashort bowel, unresectable desmoid or mesenteric tumours; multivisceral for diffuse dysmotility or extensive portomesenteric thrombosis.",
+   "freq": 1,
+   "implications": {
+    "access": [
+     "Graft ileum is examined through the stoma with ileoscopy and biopsies, frequently in the first months",
+     "Central venous access is usually limited after years of parenteral nutrition; protect remaining veins"
+    ],
+    "imaging": [
+     "CT for leaks, collections and lymphadenopathy; endoscopic biopsies diagnose rejection"
+    ],
+    "complications": [
+     {
+      "text": "Acute rejection, often silent at first",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bacterial translocation and sepsis",
+      "timing": "any time"
+     },
+     {
+      "text": "Post-transplant lymphoproliferative disorder (PTLD)",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Graft-versus-host disease",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Rising stoma output, fever or abdominal pain: rejection or infection; contact the transplant centre the same day",
+     "New lymphadenopathy, fever or weight loss: consider PTLD"
+    ],
+    "tellConsultant": [
+     "Stoma output trend, immunosuppression levels, nutrition plan and remaining venous access"
     ]
    }
   },
@@ -11158,8 +13242,8 @@
      "name": "Esophagocolic anastomosis"
     },
     {
-     "x": 356,
-     "y": 116,
+     "x": 416,
+     "y": 72,
      "name": "Cologastric anastomosis"
     }
    ],
@@ -11229,8 +13313,8 @@
     },
     {
      "text": "Colon conduit",
-     "x": 392,
-     "y": 72,
+     "x": 412,
+     "y": 40,
      "tx": 552,
      "ty": 80,
      "side": "R",
@@ -11238,8 +13322,8 @@
     },
     {
      "text": "Lower anastomosis",
-     "x": 358,
-     "y": 118,
+     "x": 416,
+     "y": 72,
      "tx": 552,
      "ty": 112,
      "side": "R",
@@ -11294,46 +13378,47 @@
    "effects": [
     {
      "t": "p",
-     "x": 408,
-     "y": 104,
+     "x": 440,
+     "y": 60,
      "zone": "colonConduit",
      "title": "Colon conduit",
      "text": "No LES and slow, passive transit through the conduit."
     },
     {
      "t": "c",
-     "x": 392,
-     "y": 84,
+     "x": 426,
+     "y": 32,
      "zone": null,
      "title": "Graft ischemia",
      "text": "Early ischemia or necrosis."
     },
     {
      "t": "c",
-     "x": 358,
-     "y": 32,
+     "x": 350,
+     "y": 40,
      "zone": null,
      "title": "Anastomotic leak or stricture",
      "text": "Dysphagia from stricture."
     },
     {
      "t": "c",
-     "x": 380,
-     "y": 112,
+     "x": 400,
+     "y": 50,
      "zone": null,
      "title": "Redundancy",
      "text": "A redundant conduit causes food stasis and dysphagia."
     },
     {
      "t": "c",
-     "x": 384,
-     "y": 56,
+     "x": 376,
+     "y": 46,
      "zone": null,
      "title": "Late adenoma",
      "text": "Adenoma or cancer can develop in the colon conduit."
     }
    ],
    "indication": "Esophageal replacement when the stomach is unavailable or unsuitable: prior gastrectomy, caustic injury involving the stomach, failed gastric conduit, or long-gap esophageal atresia.",
+   "freq": 1,
    "implications": {
     "access": [
      "EGD through the graft is possible but the colon segment can be redundant and tortuous",
@@ -11641,6 +13726,7 @@
     }
    ],
    "indication": "Total gastrectomy (cancer or CDH1 prophylaxis) where a reservoir is added to improve intake, weight and dumping symptoms.",
+   "freq": 1,
    "implications": {
     "access": [
      "As for total gastrectomy: EGD reaches the pouch; papilla in the biliopancreatic limb",
@@ -11858,6 +13944,7 @@
     }
    ],
    "indication": "Symptomatic or infected walled-off necrosis or pseudocyst (usually ≥4 weeks after onset): pain, gastric outlet or biliary obstruction, infection, or failure to thrive.",
+   "freq": 2,
    "implications": {
     "access": [
      "Repeat necrosectomy goes through the LAMS; the stent is planned for removal once the cavity resolves (protocols vary, often within about 4–6 weeks), so make sure removal is scheduled"
@@ -12088,6 +14175,8 @@
     }
    ],
    "indication": "Malignant (and selected benign) gastric outlet obstruction in patients unfit for or not wanting surgical gastrojejunostomy, as an alternative to duodenal stenting.",
+   "freq": 2,
+   "freqNote": "Increasingly used where EUS expertise is available; numbers vary widely between centres.",
    "implications": {
     "access": [
      "EGD can pass into the jejunum through the LAMS; the papilla remains accessible behind the obstruction only if the duodenum allows"
@@ -12299,6 +14388,7 @@
     }
    ],
    "indication": "Malignant gastric outlet or duodenal obstruction with limited life expectancy, where rapid relief of vomiting and return to eating matter most.",
+   "freq": 3,
    "implications": {
     "access": [
      "The stent usually covers the papilla, so later ERCP is difficult; EUS-guided biliary drainage or PTC are alternatives",
@@ -12330,6 +14420,436 @@
     ],
     "tellConsultant": [
      "Whether a biliary stent is already in place and its type"
+    ]
+   }
+  },
+  {
+   "id": "esostent",
+   "name": "Esophageal stent",
+   "category": "endoscopic",
+   "title": "Esophageal self-expanding metal stent",
+   "desc": "A covered or partially covered self-expanding metal stent is placed across an esophageal stricture, fistula or leak under endoscopic and fluoroscopic guidance.",
+   "caption": "Stents crossing the GE junction abolish the lower sphincter barrier, so reflux and aspiration follow: advise sitting up, PPI, and anti-reflux valve stents in some cases. Stents for malignant dysphagia relieve symptoms faster than brachytherapy but the effect lasts less; avoid stenting before curative surgery. Food bolus impaction, tumour ingrowth or overgrowth and migration (most with fully covered stents) are managed endoscopically. Benign-disease stents are removed by about 6–8 weeks to limit embedding.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "esoMass",
+     "kind": "mass"
+    },
+    {
+     "base": "esoStent",
+     "kind": "stent"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Major papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Esophagus",
+     "x": 342,
+     "y": 16,
+     "tx": 552,
+     "ty": 16,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Covered metal stent",
+     "x": 350,
+     "y": 36,
+     "tx": 552,
+     "ty": 38,
+     "side": "R",
+     "target": "esoStent"
+    },
+    {
+     "text": "Obstructing tumour",
+     "x": 350,
+     "y": 64,
+     "tx": 552,
+     "ty": 64,
+     "side": "R",
+     "target": "esoMass"
+    },
+    {
+     "text": "Stent end in stomach",
+     "x": 344,
+     "y": 98,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "esoStent"
+    },
+    {
+     "text": "Stomach",
+     "x": 476,
+     "y": 190,
+     "tx": 552,
+     "ty": 186,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Yes",
+    "limbs": "Not applicable",
+    "ercp": "Duodenoscope passed carefully through the stent"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 370,
+     "y": 112,
+     "zone": "esoStent",
+     "title": "Reflux across the GE junction",
+     "text": "A stent across the cardia keeps it open: reflux and aspiration risk."
+    },
+    {
+     "t": "c",
+     "x": 312,
+     "y": 30,
+     "zone": null,
+     "title": "Migration",
+     "text": "Most common with fully covered stents, often into the stomach."
+    },
+    {
+     "t": "c",
+     "x": 368,
+     "y": 40,
+     "zone": null,
+     "title": "Recurrent dysphagia",
+     "text": "Tumour ingrowth or overgrowth, or food bolus impaction; treat endoscopically."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 92,
+     "zone": null,
+     "title": "Pain, bleeding, fistula",
+     "text": "Chest pain is common early; late erosion can cause bleeding or fistula."
+    }
+   ],
+   "indication": "Dysphagia from malignant esophageal or GE junction obstruction (palliation); malignant tracheoesophageal fistula; leaks or perforations; refractory benign strictures (temporary, fully covered stents).",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "Avoid blind nasogastric tubes; they can dislodge or pass through the stent mesh",
+     "Endoscopy can pass through the stent with care; tell the endoscopist about any planned imaging or radiotherapy"
+    ],
+    "imaging": [
+     "Chest X-ray shows the stent position; compare with the post-procedure film for migration"
+    ],
+    "complications": [
+     {
+      "text": "Chest pain, bleeding or perforation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Migration, especially fully covered stents across the GE junction",
+      "timing": "any time"
+     },
+     {
+      "text": "Food bolus obstruction or tumour ingrowth",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Reflux and aspiration when the stent crosses the GE junction",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Return of dysphagia: food bolus, migration or tumour growth; arrange endoscopy",
+     "Cough with drinking: new tracheoesophageal fistula"
+    ],
+    "tellConsultant": [
+     "Diet advice given (soft food, sitting up, fizzy drinks after meals is common local advice), PPI use, and goals of care"
+    ]
+   }
+  },
+  {
+   "id": "colstent",
+   "name": "Colonic stent (SEMS)",
+   "category": "endoscopic",
+   "title": "Colonic self-expanding metal stent",
+   "desc": "An uncovered self-expanding metal stent is placed across an obstructing colonic tumour, usually in the left colon, under endoscopic and fluoroscopic guidance.",
+   "caption": "Decompression lets the colon be cleaned and the patient optimised so a single-stage resection can follow, typically within 2 weeks. ESGE advises against stenting for prevention of obstruction or with bevacizumab therapy (higher perforation risk), and against balloon dilation before or after stent placement. Afterwards, colonoscopy cannot pass the stent easily; a CT colonography or colonoscopy after resection completes evaluation of the proximal colon.",
+   "svgLayers": [
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transverse",
+     "kind": "native"
+    },
+    {
+     "base": "descending",
+     "kind": "native"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "ileumTerminal",
+     "kind": "native"
+    },
+    {
+     "base": "sigMass",
+     "kind": "mass"
+    },
+    {
+     "base": "colStent",
+     "kind": "stent"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Ascending colon",
+     "x": 204,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Cecum",
+     "x": 206,
+     "y": 372,
+     "tx": 124,
+     "ty": 372,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Anal canal",
+     "x": 351,
+     "y": 446,
+     "tx": 124,
+     "ty": 450,
+     "side": "L",
+     "target": "analCanal"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 360,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transverse"
+    },
+    {
+     "text": "Descending colon",
+     "x": 490,
+     "y": 236,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "descending"
+    },
+    {
+     "text": "Colonic stent",
+     "x": 456,
+     "y": 348,
+     "tx": 552,
+     "ty": 316,
+     "side": "R",
+     "target": "colStent"
+    },
+    {
+     "text": "Obstructing tumour",
+     "x": 432,
+     "y": 366,
+     "tx": 552,
+     "ty": 366,
+     "side": "R",
+     "target": "sigMass"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 410,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Flexible sigmoidoscopy to the stent; avoid pushing the scope through"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 480,
+     "y": 270,
+     "zone": "descending",
+     "title": "Proximal decompression",
+     "text": "The dilated colon empties within 24–48 h; then bowel prep becomes possible."
+    },
+    {
+     "t": "c",
+     "x": 404,
+     "y": 330,
+     "zone": null,
+     "title": "Perforation",
+     "text": "The most feared complication; higher with bevacizumab and steroid therapy."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 370,
+     "zone": null,
+     "title": "Migration or re-obstruction",
+     "text": "Tumour ingrowth or overgrowth, or stool impaction; manage with stent-in-stent or surgery."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 360,
+     "zone": null,
+     "title": "Tenesmus and pain",
+     "text": "Stents near the rectum cause pain and urgency; avoid placing in the low rectum."
+    }
+   ],
+   "indication": "Palliation of malignant left-sided colonic obstruction; bridge to elective surgery in selected patients with obstructing left-sided colon cancer (instead of an emergency stoma); extracolonic malignant compression in selected cases.",
+   "freq": 2,
+   "implications": {
+    "access": [
+     "Colonoscopy beyond the stent is usually avoided until resection; the scope should not be forced through a fresh stent"
+    ],
+    "imaging": [
+     "Abdominal X-ray shows stent position and expansion and whether the proximal colon has decompressed"
+    ],
+    "complications": [
+     {
+      "text": "Perforation, often early",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Migration",
+      "timing": "any time"
+     },
+     {
+      "text": "Re-obstruction from tumour or stool",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Tenesmus and pain with low stents",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Abdominal pain, peritonism or free air after colonic stenting: perforation; urgent surgical review",
+     "Constipation and distension returning: re-obstruction; X-ray and stool softeners"
+    ],
+    "tellConsultant": [
+     "Whether the stent is a bridge to surgery or palliative, and any plan for bevacizumab (raises perforation risk)"
     ]
    }
   },
@@ -12498,6 +15018,8 @@
     }
    ],
    "indication": "Investigational for type 2 diabetes (and fatty liver disease) poorly controlled on oral therapy; available only in clinical trials.",
+   "freq": 1,
+   "freqNote": "Investigational; offered mainly in trials.",
    "implications": {
     "access": [
      "Standard EGD and ERCP; anatomy is unchanged"
@@ -12741,6 +15263,7 @@
     }
    ],
    "indication": "GERD with objective reflux (abnormal pH study, LA grade C/D esophagitis) failing or intolerant of PPI, regurgitation-predominant disease, or large hiatal/paraesophageal hernia repair; Toupet for weaker motility, Dor after Heller myotomy, LINX for selected patients with small hernias.",
+   "freq": 4,
    "implications": {
     "access": [
      "EGD passes the wrap with gentle pressure; a blind NG tube can be difficult and should not be forced",
@@ -12778,6 +15301,271 @@
     ],
     "tellConsultant": [
      "Type of wrap and any prior revision"
+    ]
+   }
+  },
+  {
+   "id": "pehr",
+   "name": "Paraesophageal hernia repair ± gastropexy",
+   "category": "esophageal",
+   "title": "Paraesophageal hernia repair with fundoplication and gastropexy",
+   "desc": "The stomach is reduced from the chest, the hernia sac is excised, the widened hiatus is closed with sutures (sometimes reinforced with mesh), usually with a fundoplication; a gastropexy or gastrostomy may anchor the stomach to the abdominal wall.",
+   "caption": "After repair the GE junction should sit below the diaphragm with a wrap around the distal esophagus. At endoscopy look for the wrap (an intact fundoplication is seen on retroflexion hugging the scope), recurrence of the hernia (common on imaging, often asymptomatic), or a slipped wrap. A gastropexy is a row of sutures or T-fasteners from the anterior stomach to the abdominal wall; a PEG used as a pexy leaves the stomach fixed at the tube site.",
+   "svgLayers": [
+    {
+     "base": "liver",
+     "kind": "liver"
+    },
+    {
+     "base": "esophagus",
+     "kind": "native"
+    },
+    {
+     "base": "stomach",
+     "kind": "native"
+    },
+    {
+     "base": "pancreas",
+     "kind": "pancreas"
+    },
+    {
+     "base": "duodenalCLoop",
+     "kind": "native"
+    },
+    {
+     "base": "cbd",
+     "kind": "bile"
+    },
+    {
+     "base": "papilla",
+     "kind": "papilla"
+    },
+    {
+     "base": "jejunum",
+     "kind": "native"
+    },
+    {
+     "base": "pehGhost",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "diaphragm",
+     "kind": "wall"
+    },
+    {
+     "base": "cruraSut",
+     "kind": "staple"
+    },
+    {
+     "base": "pehWrap",
+     "kind": "roux"
+    },
+    {
+     "base": "wallRight",
+     "kind": "wall"
+    },
+    {
+     "base": "gastropexy",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 142,
+     "y": 62,
+     "tx": 124,
+     "ty": 66,
+     "side": "L",
+     "target": "liver"
+    },
+    {
+     "text": "Cruroplasty",
+     "x": 326,
+     "y": 72,
+     "tx": 124,
+     "ty": 96,
+     "side": "L",
+     "target": "cruraSut"
+    },
+    {
+     "text": "Fundoplication",
+     "x": 326,
+     "y": 90,
+     "tx": 124,
+     "ty": 130,
+     "side": "L",
+     "target": "pehWrap"
+    },
+    {
+     "text": "Common bile duct",
+     "x": 251,
+     "y": 200,
+     "tx": 124,
+     "ty": 204,
+     "side": "L",
+     "target": "cbd"
+    },
+    {
+     "text": "Major papilla",
+     "x": 236,
+     "y": 283,
+     "tx": 124,
+     "ty": 287,
+     "side": "L",
+     "target": "papilla"
+    },
+    {
+     "text": "Duodenum",
+     "x": 232,
+     "y": 322,
+     "tx": 124,
+     "ty": 326,
+     "side": "L",
+     "target": "duodenalCLoop"
+    },
+    {
+     "text": "Esophagus",
+     "x": 340,
+     "y": 30,
+     "tx": 552,
+     "ty": 20,
+     "side": "R",
+     "target": "esophagus"
+    },
+    {
+     "text": "Reduced hernia",
+     "x": 430,
+     "y": 30,
+     "tx": 552,
+     "ty": 44,
+     "side": "R",
+     "target": "pehGhost"
+    },
+    {
+     "text": "Diaphragm",
+     "x": 500,
+     "y": 72,
+     "tx": 552,
+     "ty": 80,
+     "side": "R",
+     "target": "diaphragm"
+    },
+    {
+     "text": "Gastropexy",
+     "x": 486,
+     "y": 160,
+     "tx": 552,
+     "ty": 150,
+     "side": "R",
+     "target": "gastropexy"
+    },
+    {
+     "text": "Stomach",
+     "x": 440,
+     "y": 200,
+     "tx": 552,
+     "ty": 196,
+     "side": "R",
+     "target": "stomach"
+    },
+    {
+     "text": "Pancreas",
+     "x": 486,
+     "y": 268,
+     "tx": 552,
+     "ty": 272,
+     "side": "R",
+     "target": "pancreas"
+    },
+    {
+     "text": "Jejunum",
+     "x": 434,
+     "y": 404,
+     "tx": 552,
+     "ty": 408,
+     "side": "R",
+     "target": "jejunum"
+    }
+   ],
+   "table": {
+    "papilla": "Yes",
+    "limbs": "Not applicable",
+    "ercp": "Standard duodenoscope; gentle passage through the wrap"
+   },
+   "frame": "upper",
+   "ref": "normal",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 380,
+     "y": 120,
+     "zone": "pehWrap",
+     "title": "Reflux barrier restored",
+     "text": "The wrap and hiatal closure reduce reflux; belching and vomiting may be limited."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 56,
+     "zone": null,
+     "title": "Recurrence",
+     "text": "Radiologic recurrence is common (up to about a quarter to a half long term), mostly small and asymptomatic."
+    },
+    {
+     "t": "c",
+     "x": 368,
+     "y": 100,
+     "zone": null,
+     "title": "Dysphagia and gas bloat",
+     "text": "A tight wrap or narrow hiatus causes dysphagia; dilation helps some patients."
+    },
+    {
+     "t": "c",
+     "x": 512,
+     "y": 180,
+     "zone": null,
+     "title": "Gastropexy site",
+     "text": "Pain, leak or infection at fixation points."
+    }
+   ],
+   "indication": "Symptomatic paraesophageal (type II–IV) hiatal hernia: obstructive symptoms, anemia or Cameron lesions, aspiration, or acute gastric volvulus; gastropexy alone for frail patients.",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "Standard EGD; on retroflexion the wrap hugs the scope",
+     "Avoid blind nasogastric tubes soon after repair; discuss with the surgeon",
+     "Gastropexy may leave a gastrostomy tube or T-fasteners on the abdominal wall"
+    ],
+    "imaging": [
+     "Contrast swallow or CT shows recurrence (common on imaging and often without symptoms) or a slipped wrap"
+    ],
+    "complications": [
+     {
+      "text": "Dysphagia and gas bloat",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Pneumothorax or esophageal injury at operation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Recurrent hernia",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Acute recurrent volvulus",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Retching without vomiting, chest or epigastric pain and inability to pass a tube: acute gastric volvulus; emergency surgical review"
+    ],
+    "tellConsultant": [
+     "Recurrent anemia or reflux symptoms, and whether a gastropexy tube is in place"
     ]
    }
   },
@@ -12997,6 +15785,7 @@
     }
    ],
    "indication": "Achalasia confirmed by high-resolution manometry (types I–III) and other outflow obstruction disorders; POEM preferred for type III and long myotomies, Heller + Dor when reflux risk is a concern.",
+   "freq": 2,
    "implications": {
     "access": [
      "EGD is routine after myotomy; avoid forceful balloon dilation without the treating team"
@@ -13214,6 +16003,7 @@
     }
    ],
    "indication": "Symptomatic Zenker's diverticulum: dysphagia, regurgitation, aspiration or weight loss; flexible approaches for small to medium pouches and frail patients, open surgery for large pouches.",
+   "freq": 2,
    "implications": {
     "access": [
      "Blind NG or endoscope passage can enter the pouch and perforate it; place tubes under direct vision",
@@ -13369,6 +16159,8 @@
     }
    ],
    "indication": "GERD with small or no hiatal hernia (≤2 cm) in patients who want to avoid long-term PPI or surgery; combined with laparoscopic hernia repair for larger hernias.",
+   "freq": 1,
+   "freqNote": "Performed in a limited number of centres.",
    "implications": {
     "access": [
      "Standard EGD and ERCP; the valve is seen on retroflexion"
@@ -13675,6 +16467,7 @@
     }
    ],
    "indication": "Ulcerative colitis refractory to medical therapy or with dysplasia/cancer, and familial adenomatous polyposis; generally avoided in Crohn's disease.",
+   "freq": 3,
    "implications": {
     "access": [
      "Pouchoscopy with a flexible endoscope through the anus; no colon or rectum remains except the anal transition zone or short cuff",
@@ -13969,6 +16762,7 @@
     }
    ],
    "indication": "Terminal ileal or ileocecal Crohn's disease with stricture, fistula, abscess or failure of medical therapy; increasingly as an early alternative to biologics (LIR!C trial); also right-sided tumors (as right hemicolectomy).",
+   "freq": 3,
    "implications": {
     "access": [
      "Colonoscopy reaches the ileocolic anastomosis and neo-terminal ileum",
@@ -14005,6 +16799,627 @@
     ],
     "tellConsultant": [
      "Length of ileum resected; plan for postoperative Crohn's prophylaxis"
+    ]
+   }
+  },
+  {
+   "id": "rhemi",
+   "name": "Right hemicolectomy",
+   "category": "colorectal",
+   "title": "Right hemicolectomy",
+   "desc": "The terminal ileum, cecum, ascending colon and proximal transverse colon are removed and the ileum is joined to the transverse colon (ileocolic or ileotransverse anastomosis).",
+   "caption": "The right colon is removed with its ileocolic, right colic and right branch of the middle colic vessels and their lymph nodes (complete mesocolic excision in some centres). The ileum is joined to the transverse colon, usually side-to-side and stapled. At colonoscopy there is no cecum, appendiceal orifice or ileocecal valve: the anastomosis is the end of the colon, often with a short blind end beside it, and the small bowel is entered straight through it. Surveillance colonoscopy after cancer resection is at 1 year, then per guideline intervals.",
+   "svgLayers": [
+    {
+     "base": "cecumAsc",
+     "kind": "ghost"
+    },
+    {
+     "base": "tiGhost",
+     "kind": "ghost"
+    },
+    {
+     "base": "transProxGhost",
+     "kind": "ghost"
+    },
+    {
+     "base": "transDistal",
+     "kind": "native"
+    },
+    {
+     "base": "descending",
+     "kind": "native"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "ileumRH",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 300,
+     "y": 126,
+     "name": "Ileotransverse anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Resected right colon",
+     "x": 204,
+     "y": 230,
+     "tx": 124,
+     "ty": 230,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Ileotransverse anast.",
+     "x": 296,
+     "y": 128,
+     "tx": 124,
+     "ty": 140,
+     "side": "L",
+     "target": "ileumRH"
+    },
+    {
+     "text": "Resected TI/cecum",
+     "x": 206,
+     "y": 360,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Anal canal",
+     "x": 351,
+     "y": 446,
+     "tx": 124,
+     "ty": 450,
+     "side": "L",
+     "target": "analCanal"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 380,
+     "y": 110,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transDistal"
+    },
+    {
+     "text": "Small bowel",
+     "x": 396,
+     "y": 200,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "ileumRH"
+    },
+    {
+     "text": "Descending colon",
+     "x": 490,
+     "y": 236,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "descending"
+    },
+    {
+     "text": "Sigmoid colon",
+     "x": 470,
+     "y": 340,
+     "tx": 552,
+     "ty": 340,
+     "side": "R",
+     "target": "sigmoid"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 400,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Colonoscopy; the ileotransverse anastomosis is the end of the colon"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 260,
+     "y": 250,
+     "zone": "ileumRH",
+     "title": "Loss of the ileocecal valve",
+     "text": "Faster transit and small bowel bacterial overgrowth are more likely; looser stools are common early."
+    },
+    {
+     "t": "p",
+     "x": 410,
+     "y": 200,
+     "zone": null,
+     "title": "Bile acid diarrhea",
+     "text": "Removing more than a short length of terminal ileum can cause bile acid diarrhea (responds to bile acid sequestrants). B12 is rarely affected after a standard resection."
+    },
+    {
+     "t": "c",
+     "x": 314,
+     "y": 140,
+     "zone": null,
+     "title": "Anastomotic leak or bleeding",
+     "text": "Leak in roughly 1–4%; staple-line bleeding presents early as maroon stool and usually settles."
+    },
+    {
+     "t": "c",
+     "x": 222,
+     "y": 290,
+     "zone": null,
+     "title": "Missing landmarks",
+     "text": "No valve or appendiceal orifice to confirm a complete colonoscopy; photograph the anastomosis instead."
+    }
+   ],
+   "indication": "Cancer of the cecum, ascending colon or hepatic flexure (extended right hemicolectomy for the transverse colon); large polyps not removable endoscopically; right-sided Crohn's disease; cecal volvulus; appendiceal neoplasm.",
+   "freq": 4,
+   "implications": {
+    "access": [
+     "Colonoscopy passes the anastomosis; mark its distance and position in the report so later scopes and imaging can find it",
+     "There is no cecum, ileocecal valve or appendiceal orifice: the ileocolic anastomosis is the landmark of a complete colonoscopy"
+    ],
+    "imaging": [
+     "CT shows the staple line in the right abdomen; distinguish postoperative change from recurrence by comparing with the first postoperative scan"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak or bleeding",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Postoperative ileus",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Bile acid diarrhea and B12 deficiency if much terminal ileum was removed",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Adhesive small-bowel obstruction",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review",
+     "Watery diarrhea after a right hemicolectomy: consider bile acid diarrhea (trial of a bile acid sequestrant) after excluding infection"
+    ],
+    "tellConsultant": [
+     "Length of terminal ileum removed, Crohn's disease status, and cancer surveillance plan",
+     "After resection for cancer, follow the surveillance plan in the oncology note (colonoscopy, CEA and CT at set intervals)"
+    ]
+   }
+  },
+  {
+   "id": "lhemi",
+   "name": "Left hemicolectomy",
+   "category": "colorectal",
+   "title": "Left hemicolectomy",
+   "desc": "The distal transverse colon, splenic flexure and descending colon are removed; the transverse colon is brought down and joined to the sigmoid colon.",
+   "caption": "The left colon is removed with the left colic vessels; the splenic flexure is mobilised so the transverse colon reaches the pelvis without tension. The anastomosis (colocolic or colosigmoid) is usually stapled. Colonoscopy passes the anastomosis in the left abdomen; the remaining colon is shorter and the route straighter, so the cecum is often reached quickly.",
+   "svgLayers": [
+    {
+     "base": "transDistGhost",
+     "kind": "ghost"
+    },
+    {
+     "base": "descending",
+     "kind": "ghost"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "ghost"
+    },
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transProx",
+     "kind": "native"
+    },
+    {
+     "base": "colonPulledLH",
+     "kind": "native"
+    },
+    {
+     "base": "sigmoidDistal",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "ileumTerminal",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 470,
+     "y": 340,
+     "name": "Colosigmoid anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Ascending colon",
+     "x": 204,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Ileocecal valve",
+     "x": 214,
+     "y": 326,
+     "tx": 124,
+     "ty": 312,
+     "side": "L",
+     "target": "ileumTerminal"
+    },
+    {
+     "text": "Cecum",
+     "x": 206,
+     "y": 372,
+     "tx": 124,
+     "ty": 372,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Anal canal",
+     "x": 351,
+     "y": 446,
+     "tx": 124,
+     "ty": 450,
+     "side": "L",
+     "target": "analCanal"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 320,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transProx"
+    },
+    {
+     "text": "Resected left colon",
+     "x": 488,
+     "y": 200,
+     "tx": 552,
+     "ty": 172,
+     "side": "R",
+     "target": "descending"
+    },
+    {
+     "text": "Colon brought down",
+     "x": 446,
+     "y": 240,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "colonPulledLH"
+    },
+    {
+     "text": "Colosigmoid anast.",
+     "x": 474,
+     "y": 344,
+     "tx": 552,
+     "ty": 316,
+     "side": "R",
+     "target": "colonPulledLH"
+    },
+    {
+     "text": "Remaining sigmoid",
+     "x": 420,
+     "y": 356,
+     "tx": 552,
+     "ty": 360,
+     "side": "R",
+     "target": "sigmoidDistal"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 400,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Colonoscopy past the colosigmoid anastomosis"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 446,
+     "y": 280,
+     "zone": "colonPulledLH",
+     "title": "Little absorptive change",
+     "text": "Water and salt absorption is largely preserved; stool may be looser for some weeks."
+    },
+    {
+     "t": "c",
+     "x": 484,
+     "y": 360,
+     "zone": null,
+     "title": "Leak or anastomotic stricture",
+     "text": "Leak risk is higher than for a right-sided join; a narrowed anastomosis can be dilated endoscopically."
+    },
+    {
+     "t": "c",
+     "x": 404,
+     "y": 140,
+     "zone": null,
+     "title": "Splenic injury",
+     "text": "Splenic flexure mobilisation can tear the splenic capsule (rare)."
+    }
+   ],
+   "indication": "Cancer of the distal transverse colon, splenic flexure or descending colon; complicated diverticular disease or ischemic stricture of the left colon.",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "Colonoscopy passes the anastomosis; mark its distance and position in the report so later scopes and imaging can find it"
+    ],
+    "imaging": [
+     "CT: the splenic flexure has been mobilised, so the transverse colon runs down the left side to the anastomosis"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Splenic injury at mobilisation",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Incisional hernia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review"
+    ],
+    "tellConsultant": [
+     "After resection for cancer, follow the surveillance plan in the oncology note (colonoscopy, CEA and CT at set intervals)"
+    ]
+   }
+  },
+  {
+   "id": "sigcol",
+   "name": "Sigmoid colectomy",
+   "category": "colorectal",
+   "title": "Sigmoid colectomy (high anterior resection)",
+   "desc": "The sigmoid colon is removed and the descending colon is joined to the upper rectum (colorectal anastomosis), usually with a circular stapler passed through the anus.",
+   "caption": "The sigmoid colon is removed down to the rectosigmoid junction, where the taenia coli splay out, because leaving distal sigmoid raises the risk of recurrent diverticulitis. The descending colon is joined to the top of the rectum (about 12–15 cm from the anal verge on rigid measurement) with a circular stapler. Flexible sigmoidoscopy reaches the anastomosis within the first 15–20 cm; a doughnut-shaped staple ring is normal.",
+   "svgLayers": [
+    {
+     "base": "sigmoid",
+     "kind": "ghost"
+    },
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transverse",
+     "kind": "native"
+    },
+    {
+     "base": "descToRect",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "ileumTerminal",
+     "kind": "native"
+    }
+   ],
+   "anastomoses": [
+    {
+     "x": 364,
+     "y": 376,
+     "name": "Colorectal anastomosis"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Ascending colon",
+     "x": 204,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Cecum",
+     "x": 206,
+     "y": 372,
+     "tx": 124,
+     "ty": 372,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Anal canal",
+     "x": 351,
+     "y": 446,
+     "tx": 124,
+     "ty": 450,
+     "side": "L",
+     "target": "analCanal"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 360,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transverse"
+    },
+    {
+     "text": "Descending colon",
+     "x": 490,
+     "y": 236,
+     "tx": 552,
+     "ty": 236,
+     "side": "R",
+     "target": "descToRect"
+    },
+    {
+     "text": "Resected sigmoid",
+     "x": 470,
+     "y": 340,
+     "tx": 552,
+     "ty": 316,
+     "side": "R",
+     "target": "sigmoid"
+    },
+    {
+     "text": "Colorectal anast.",
+     "x": 368,
+     "y": 378,
+     "tx": 552,
+     "ty": 368,
+     "side": "R",
+     "target": "descToRect"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 410,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Flexible sigmoidoscopy reaches the anastomosis at ~15–20 cm"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 470,
+     "y": 290,
+     "zone": "descToRect",
+     "title": "Bowel function",
+     "text": "Usually near normal; some patients have more frequent or urgent stools for months."
+    },
+    {
+     "t": "c",
+     "x": 380,
+     "y": 362,
+     "zone": null,
+     "title": "Leak or stricture",
+     "text": "Colorectal anastomoses leak more often than colocolic ones; strictures respond to balloon dilation."
+    },
+    {
+     "t": "c",
+     "x": 404,
+     "y": 330,
+     "zone": null,
+     "title": "Recurrent diverticulitis",
+     "text": "More likely if distal sigmoid is left behind."
+    }
+   ],
+   "indication": "Sigmoid cancer; recurrent or complicated diverticulitis (fistula, stricture, abscess after drainage); sigmoid volvulus after detorsion.",
+   "freq": 4,
+   "implications": {
+    "access": [
+     "Colonoscopy passes the anastomosis; mark its distance and position in the report so later scopes and imaging can find it",
+     "The anastomosis is in the upper rectum and is reached with flexible sigmoidoscopy"
+    ],
+    "imaging": [
+     "Water-soluble contrast enema or CT with rectal contrast for a suspected leak"
+    ],
+    "complications": [
+     {
+      "text": "Anastomotic leak",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Anastomotic stricture: thin stools, straining",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Recurrent diverticulitis in the remaining colon",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surgical review",
+     "Pneumaturia, fecaluria or recurrent urinary infections after diverticular surgery: colovesical fistula recurrence"
+    ],
+    "tellConsultant": [
+     "Whether a covering stoma was made and when reversal is planned",
+     "After resection for cancer, follow the surveillance plan in the oncology note (colonoscopy, CEA and CT at set intervals)"
     ]
    }
   },
@@ -14177,6 +17592,7 @@
     }
    ],
    "indication": "Fibrostenotic Crohn's strictures of the small bowel, especially multiple or in patients at risk of short bowel; contraindicated with abscess, phlegmon, fistula or suspected cancer at the site.",
+   "freq": 2,
    "implications": {
     "access": [
      "Enteroscopy or capsule (with patency capsule first) for strictureplasty sites beyond colonoscope reach"
@@ -14461,6 +17877,7 @@
     }
    ],
    "indication": "End ileostomy after proctocolectomy or colectomy (UC, Crohn's, FAP, emergencies); loop ileostomy to protect a distal anastomosis (IPAA, LAR); colostomy for distal obstruction, perforation or APR; Kock pouch for patients wanting continence who can't have or failed IPAA.",
+   "freq": 4,
    "implications": {
     "access": [
      "Endoscopy through the stoma is possible (ileoscopy or colonoscopy via stoma); never force a scope or catheter",
@@ -14674,6 +18091,7 @@
     }
    ],
    "indication": "Emergency sigmoid resection when a primary anastomosis is unsafe: perforated diverticulitis with purulent or feculent peritonitis, obstructing cancer, volvulus, or unstable patients.",
+   "freq": 3,
    "implications": {
     "access": [
      "Colonoscopy through the colostomy for the proximal colon; flexible sigmoidoscopy through the anus for the rectal stump"
@@ -14859,6 +18277,7 @@
     }
    ],
    "indication": "Colonic Crohn's disease with rectal sparing, FAP with few rectal polyps, attenuated polyposis or Lynch syndrome colon cancer, slow-transit constipation; also UC in selected patients wishing to avoid a pouch.",
+   "freq": 2,
    "implications": {
     "access": [
      "Flexible proctoscopy or sigmoidoscopy reaches the rectum and anastomosis"
@@ -15087,6 +18506,7 @@
     }
    ],
    "indication": "Mid to low rectal cancer (after neoadjuvant therapy when indicated) where the sphincter can be preserved; diverting ileostomy to reduce the impact of anastomotic leak.",
+   "freq": 3,
    "implications": {
     "access": [
      "Flexible sigmoidoscopy reaches the low anastomosis; contrast enema checks it before ileostomy closure",
@@ -15123,6 +18543,610 @@
     ],
     "tellConsultant": [
      "Date of planned ileostomy closure and oncologic follow-up plan"
+    ]
+   }
+  },
+  {
+   "id": "apr",
+   "name": "Abdominoperineal resection (APR)",
+   "category": "colorectal",
+   "title": "Abdominoperineal resection (APR)",
+   "desc": "The sigmoid colon, rectum and anus are removed through the abdomen and perineum; the perineum is closed and the descending colon is brought out as a permanent end colostomy.",
+   "caption": "There is no rectum or anus afterwards: the perineal wound is closed (sometimes with a muscle flap after radiation) and all stool comes out of the left-sided end colostomy. Endoscopy is only through the stoma. Surveillance after cancer resection is colonoscopy via the stoma at 1 year plus imaging and CEA; any perineal pain, mass or non-healing wound needs examination for recurrence.",
+   "svgLayers": [
+    {
+     "base": "sigmoid",
+     "kind": "ghost"
+    },
+    {
+     "base": "rectum",
+     "kind": "ghost"
+    },
+    {
+     "base": "analCanal",
+     "kind": "ghost"
+    },
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transverse",
+     "kind": "native"
+    },
+    {
+     "base": "descToStoma",
+     "kind": "native"
+    },
+    {
+     "base": "ileumTerminal",
+     "kind": "native"
+    },
+    {
+     "base": "wallR",
+     "kind": "wall"
+    },
+    {
+     "base": "colostomy",
+     "kind": "native"
+    },
+    {
+     "base": "perinealClosure",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Ascending colon",
+     "x": 204,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Small bowel",
+     "x": 300,
+     "y": 262,
+     "tx": 124,
+     "ty": 262,
+     "side": "L",
+     "target": "ileumTerminal"
+    },
+    {
+     "text": "Resected rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 124,
+     "ty": 400,
+     "side": "L",
+     "target": "rectum"
+    },
+    {
+     "text": "Closed perineum",
+     "x": 340,
+     "y": 452,
+     "tx": 124,
+     "ty": 446,
+     "side": "L",
+     "target": "perinealClosure"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 360,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transverse"
+    },
+    {
+     "text": "Descending colon",
+     "x": 490,
+     "y": 200,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "descToStoma"
+    },
+    {
+     "text": "Abdominal wall",
+     "x": 512,
+     "y": 250,
+     "tx": 552,
+     "ty": 250,
+     "side": "R",
+     "target": "wallR"
+    },
+    {
+     "text": "End colostomy",
+     "x": 524,
+     "y": 304,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "colostomy"
+    },
+    {
+     "text": "Resected sigmoid",
+     "x": 430,
+     "y": 358,
+     "tx": 552,
+     "ty": 350,
+     "side": "R",
+     "target": "sigmoid"
+    },
+    {
+     "text": "Resected anus",
+     "x": 353,
+     "y": 440,
+     "tx": 552,
+     "ty": 420,
+     "side": "R",
+     "target": "analCanal"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Colonoscopy via the colostomy only"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 498,
+     "y": 330,
+     "zone": "colostomy",
+     "title": "Permanent colostomy",
+     "text": "Formed stool; some patients irrigate the colostomy to control output."
+    },
+    {
+     "t": "c",
+     "x": 352,
+     "y": 432,
+     "zone": "perinealClosure",
+     "title": "Perineal wound",
+     "text": "Slow healing, infection, sinus or perineal hernia, especially after radiation."
+    },
+    {
+     "t": "c",
+     "x": 540,
+     "y": 330,
+     "zone": null,
+     "title": "Stoma problems",
+     "text": "Parastomal hernia (common), prolapse, retraction, stenosis."
+    },
+    {
+     "t": "c",
+     "x": 396,
+     "y": 410,
+     "zone": null,
+     "title": "Urinary and sexual dysfunction",
+     "text": "Pelvic nerve injury can cause bladder and erectile or ejaculatory dysfunction."
+    }
+   ],
+   "indication": "Low rectal cancer involving the sphincters or where a functional low anastomosis is not possible; anal cancer persisting or recurring after chemoradiation; some patients with poor baseline continence.",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "No anus or rectum: never give rectal medicines, enemas or rectal temperatures",
+     "Endoscopy and contrast studies go through the colostomy"
+    ],
+    "imaging": [
+     "CT for perineal or pelvic collections; recurrence surveillance by CT and stoma colonoscopy"
+    ],
+    "complications": [
+     {
+      "text": "Perineal wound infection or breakdown",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Parastomal hernia or stoma prolapse",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Urinary retention and sexual dysfunction from pelvic nerve injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Perineal hernia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Dark or black stoma: ischemia; urgent surgical review",
+     "Persistent perineal discharge or a non-healing sinus months later"
+    ],
+    "tellConsultant": [
+     "Prior pelvic radiation, urinary function and stoma nurse involvement",
+     "After resection for cancer, follow the surveillance plan in the oncology note (colonoscopy, CEA and CT at set intervals)"
+    ]
+   }
+  },
+  {
+   "id": "tpc",
+   "name": "Total proctocolectomy, end ileostomy",
+   "category": "colorectal",
+   "title": "Total proctocolectomy with end ileostomy",
+   "desc": "The whole colon, rectum and anus are removed and the terminal ileum is brought out as a permanent end (Brooke) ileostomy in the right lower abdomen.",
+   "caption": "No colon or rectum remains, so there is no colorectal cancer risk from the large bowel and no colitis. All output comes from the ileostomy, which is spouted 2–3 cm so it drains cleanly into the bag. The perineum is closed, or an intersphincteric dissection keeps the sphincter muscles to help wound healing. Endoscopy is ileoscopy through the stoma (for Crohn's recurrence or bleeding). A subtotal colectomy with end ileostomy is the emergency first stage; it leaves a rectal stump that still needs surveillance.",
+   "svgLayers": [
+    {
+     "base": "cecumAsc",
+     "kind": "ghost"
+    },
+    {
+     "base": "transverse",
+     "kind": "ghost"
+    },
+    {
+     "base": "descending",
+     "kind": "ghost"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "ghost"
+    },
+    {
+     "base": "rectum",
+     "kind": "ghost"
+    },
+    {
+     "base": "analCanal",
+     "kind": "ghost"
+    },
+    {
+     "base": "wallL",
+     "kind": "wall"
+    },
+    {
+     "base": "tpcIleum",
+     "kind": "native"
+    },
+    {
+     "base": "endIleostomy",
+     "kind": "native"
+    },
+    {
+     "base": "perinealClosure",
+     "kind": "staple"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Abdominal wall",
+     "x": 160,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "wallL"
+    },
+    {
+     "text": "End ileostomy",
+     "x": 152,
+     "y": 300,
+     "tx": 124,
+     "ty": 290,
+     "side": "L",
+     "target": "endIleostomy"
+    },
+    {
+     "text": "Resected colon",
+     "x": 206,
+     "y": 360,
+     "tx": 124,
+     "ty": 360,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Closed perineum",
+     "x": 340,
+     "y": 452,
+     "tx": 124,
+     "ty": 446,
+     "side": "L",
+     "target": "perinealClosure"
+    },
+    {
+     "text": "Resected colon",
+     "x": 360,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transverse"
+    },
+    {
+     "text": "Small bowel",
+     "x": 396,
+     "y": 200,
+     "tx": 552,
+     "ty": 200,
+     "side": "R",
+     "target": "tpcIleum"
+    },
+    {
+     "text": "Resected rectum",
+     "x": 362,
+     "y": 400,
+     "tx": 552,
+     "ty": 400,
+     "side": "R",
+     "target": "rectum"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Ileoscopy via the ileostomy"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 196,
+     "y": 300,
+     "zone": "tpcIleum",
+     "title": "High-volume liquid output",
+     "text": "Normal output 0.5–1.2 L/day; above 1.5–2 L/day causes dehydration, low sodium and magnesium, and acute kidney injury."
+    },
+    {
+     "t": "p",
+     "x": 300,
+     "y": 230,
+     "zone": null,
+     "title": "Kidney stones and gallstones",
+     "text": "Chronic low urine volume and salt loss raise uric acid and calcium oxalate stone risk."
+    },
+    {
+     "t": "c",
+     "x": 140,
+     "y": 330,
+     "zone": null,
+     "title": "Stoma problems",
+     "text": "Peristomal skin injury, retraction, prolapse, parastomal hernia, blockage by food."
+    },
+    {
+     "t": "c",
+     "x": 362,
+     "y": 430,
+     "zone": "perinealClosure",
+     "title": "Perineal wound",
+     "text": "Delayed healing or persistent sinus, particularly in Crohn's disease."
+    }
+   ],
+   "indication": "Ulcerative colitis or Crohn's colitis not suited to a pouch (patient choice, age, poor sphincters, low rectal cancer, Crohn's disease); familial adenomatous polyposis with rectal cancer.",
+   "freq": 2,
+   "implications": {
+    "access": [
+     "No colon or rectum: endoscopy through the ileostomy only",
+     "Give medicines that are absorbed in the small bowel; avoid enteric-coated or slow-release forms that may pass unabsorbed"
+    ],
+    "imaging": [
+     "CT for obstruction usually shows the transition point near the stoma or at adhesions"
+    ],
+    "complications": [
+     {
+      "text": "High stoma output with dehydration and low sodium and magnesium",
+      "timing": "any time"
+     },
+     {
+      "text": "Kidney stones (uric acid, oxalate) and gallstones",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Small-bowel obstruction, often at the stoma",
+      "timing": "any time"
+     },
+     {
+      "text": "Stoma retraction, prolapse or parastomal hernia",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Output well above the usual for the patient, or symptoms of dehydration: oral rehydration solution, loperamide before meals and check electrolytes and creatinine",
+     "No output with cramping and vomiting: obstruction"
+    ],
+    "tellConsultant": [
+     "Usual daily output, fluid and electrolyte plan, and whether a pouch may still be considered"
+    ]
+   }
+  },
+  {
+   "id": "tamis",
+   "name": "Transanal local excision (TAMIS / TEM)",
+   "category": "colorectal",
+   "title": "Transanal local excision (TAMIS / TEM)",
+   "desc": "A rectal tumour is removed full-thickness through the anus using a port (TAMIS) or rigid operating proctoscope (TEM); the wall defect is closed or left open. No bowel is removed.",
+   "caption": "Only a disc of rectal wall is removed, so bowel function is preserved. ESD is the endoscopic alternative for many of the same lesions. The scar is the key surveillance site: flexible sigmoidoscopy or rectal MRI and endoscopic ultrasound at intervals of 3–6 months early on, because local recurrence after excision of a cancer is higher than after radical resection. A high-risk pathology result (deep submucosal invasion, lymphovascular invasion, poor differentiation, positive margin) usually means completion TME surgery or chemoradiation.",
+   "svgLayers": [
+    {
+     "base": "cecumAsc",
+     "kind": "native"
+    },
+    {
+     "base": "transverse",
+     "kind": "native"
+    },
+    {
+     "base": "descending",
+     "kind": "native"
+    },
+    {
+     "base": "sigmoid",
+     "kind": "native"
+    },
+    {
+     "base": "rectum",
+     "kind": "native"
+    },
+    {
+     "base": "analCanal",
+     "kind": "native"
+    },
+    {
+     "base": "ileumTerminal",
+     "kind": "native"
+    },
+    {
+     "base": "tamisLesion",
+     "kind": "ghostOutline"
+    },
+    {
+     "base": "tamisClosure",
+     "kind": "staple"
+    },
+    {
+     "base": "tamisPort",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Ascending colon",
+     "x": 204,
+     "y": 200,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "cecumAsc"
+    },
+    {
+     "text": "Excision closure",
+     "x": 356,
+     "y": 404,
+     "tx": 124,
+     "ty": 404,
+     "side": "L",
+     "target": "tamisClosure"
+    },
+    {
+     "text": "Transanal port",
+     "x": 344,
+     "y": 446,
+     "tx": 124,
+     "ty": 446,
+     "side": "L",
+     "target": "tamisPort"
+    },
+    {
+     "text": "Transverse colon",
+     "x": 360,
+     "y": 112,
+     "tx": 552,
+     "ty": 100,
+     "side": "R",
+     "target": "transverse"
+    },
+    {
+     "text": "Sigmoid colon",
+     "x": 470,
+     "y": 340,
+     "tx": 552,
+     "ty": 340,
+     "side": "R",
+     "target": "sigmoid"
+    },
+    {
+     "text": "Rectum",
+     "x": 362,
+     "y": 380,
+     "tx": 552,
+     "ty": 376,
+     "side": "R",
+     "target": "rectum"
+    },
+    {
+     "text": "Excised tumour",
+     "x": 378,
+     "y": 404,
+     "tx": 552,
+     "ty": 410,
+     "side": "R",
+     "target": "tamisLesion"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Flexible sigmoidoscopy of the scar (with EUS or MRI for cancer)"
+   },
+   "frame": "lower",
+   "ref": "normal-lower",
+   "texts": [],
+   "notes": [],
+   "effects": [
+    {
+     "t": "p",
+     "x": 336,
+     "y": 380,
+     "zone": null,
+     "title": "Bowel function preserved",
+     "text": "Temporary urgency or soiling from the port stretch is usually short-lived."
+    },
+    {
+     "t": "c",
+     "x": 388,
+     "y": 396,
+     "zone": "tamisLesion",
+     "title": "Local recurrence",
+     "text": "Survey the scar closely; recurrence after excised cancer may be salvaged by radical surgery."
+    },
+    {
+     "t": "c",
+     "x": 330,
+     "y": 420,
+     "zone": null,
+     "title": "Bleeding, stricture, or entry into the peritoneum",
+     "text": "Upper anterior rectal lesions lie above the peritoneal reflection; a full-thickness defect there needs secure closure."
+    }
+   ],
+   "indication": "Large rectal adenomas not suitable for endoscopic resection; selected early (T1, low-risk) rectal cancers; rectal neuroendocrine tumours; after a good response to neoadjuvant therapy in selected patients.",
+   "freq": 2,
+   "implications": {
+    "access": [
+     "Flexible sigmoidoscopy reaches the scar; avoid rectal tubes and enemas in the first weeks unless the surgeon agrees"
+    ],
+    "imaging": [
+     "Rectal MRI and endorectal ultrasound at intervals to look for local recurrence, which is more likely than after radical resection"
+    ],
+    "complications": [
+     {
+      "text": "Bleeding from the excision site",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Entry into the peritoneal cavity with high anterior lesions",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Rectal stricture",
+      "timing": "late (months–years)"
+     },
+     {
+      "text": "Local recurrence",
+      "timing": "late (months–years)"
+     }
+    ],
+    "redFlags": [
+     "Heavy rectal bleeding in the first 2 weeks: secondary bleeding from the excision bed; urgent review",
+     "New tenesmus, bleeding or a palpable mass at follow-up: recurrence until proven otherwise"
+    ],
+    "tellConsultant": [
+     "Final histology (depth, margins, lymphovascular invasion) decides whether radical surgery is still needed"
     ]
    }
   },
@@ -15268,6 +19292,8 @@
     }
    ],
    "indication": "Ileocolic or small-bowel resection for Crohn's disease, designed to reduce anastomotic recurrence.",
+   "freq": 1,
+   "freqNote": "Newer technique for Crohn's disease; adoption is growing.",
    "implications": {
     "access": [
      "Colonoscopy reaches the wide anastomosis (ileocolic Kono-S)"
@@ -15492,6 +19518,7 @@
     }
    ],
    "indication": "Short bowel after massive resection (Crohn's, mesenteric ischemia, volvulus, trauma, necrotizing enterocolitis in children); lengthening (STEP, Bianchi) for dilated remnant bowel to reduce parenteral nutrition dependence; transplant for intestinal failure with complications.",
+   "freq": 1,
    "implications": {
     "access": [
      "Most patients have a central venous catheter for parenteral nutrition: treat fever as a line infection until proven otherwise"
@@ -15740,6 +19767,7 @@
     }
    ],
    "indication": "Variceal bleeding not controlled by endoscopy (rescue) or pre-emptive in high-risk patients (Child C 10–13 or Child B with active bleeding), refractory ascites or hydrothorax, Budd-Chiari syndrome, portal vein recanalization.",
+   "freq": 3,
    "implications": {
     "access": [
      "Paracentesis, EGD and ERCP are unaffected",
@@ -15988,6 +20016,7 @@
     }
    ],
    "indication": "Recurrent variceal bleeding with preserved liver function (Child A) when TIPS is unsuitable, or in noncirrhotic portal hypertension; rarely done today.",
+   "freq": 1,
    "implications": {
     "access": [
      "Paracentesis, EGD and ERCP are unaffected; the splenorenal anastomosis is reached only by IR via the left renal vein"
@@ -16212,6 +20241,7 @@
     }
    ],
    "indication": "Variceal bleeding when TIPS is not feasible, including some cases of Budd-Chiari syndrome or extrahepatic portal hypertension; rarely done today.",
+   "freq": 1,
    "implications": {
     "access": [
      "Paracentesis, EGD and ERCP are unaffected; the graft can be reached by IR from the IVC"
@@ -16477,6 +20507,7 @@
     }
    ],
    "indication": "Bleeding or high-risk gastric fundal varices (GOV2/IGV1) with a gastrorenal shunt; also refractory hepatic encephalopathy from a large spontaneous shunt.",
+   "freq": 2,
    "implications": {
     "access": [
      "EGD is unaffected and is used to watch esophageal varices after the procedure"
@@ -16752,6 +20783,7 @@
     }
    ],
    "indication": "Primary or metastatic liver tumors (HCC, colorectal metastases, cholangiocarcinoma), large symptomatic benign lesions, living liver donation, or hilar biliary disease.",
+   "freq": 3,
    "implications": {
     "access": [
      "Standard EGD and ERCP; ERCP is the usual treatment for a postoperative bile leak"
@@ -16788,6 +20820,323 @@
     ],
     "tellConsultant": [
      "Extent of resection and pre-existing liver disease"
+    ]
+   }
+  },
+  {
+   "id": "ldt",
+   "name": "Liver-directed therapy (TACE, Y-90, ablation, HAI)",
+   "category": "portal",
+   "title": "Liver-directed therapy: TACE, radioembolization, ablation and hepatic artery infusion",
+   "desc": "Liver tumours draw blood mainly from the hepatic artery. TACE and radioembolization (Y-90) deliver chemotherapy-loaded or radioactive particles through a catheter in the hepatic artery; thermal ablation destroys small tumours with a needle probe; a hepatic artery infusion (HAI) pump delivers chemotherapy into the hepatic artery.",
+   "caption": "Embolization works because tumours are fed by the hepatic artery whereas normal liver gets about 75% of its blood from the portal vein, so portal vein flow should be adequate (main portal vein thrombosis is a relative contraindication for TACE). Before Y-90, a mapping angiogram embolizes vessels to the stomach and duodenum, such as the gastroduodenal and right gastric arteries, and measures lung shunting, because particles reaching the gut cause radiation ulcers. HAI pump catheters sit in the gastroduodenal artery. After any of these, ERCP and the papilla are unchanged; new gastric or duodenal ulcers after Y-90 or HAI should raise suspicion of misplaced particles or drug.",
+   "svgLayers": [
+    {
+     "base": "liverP",
+     "kind": "liver"
+    },
+    {
+     "base": "pv",
+     "kind": "vein"
+    },
+    {
+     "base": "rpv",
+     "kind": "vein"
+    },
+    {
+     "base": "lpv",
+     "kind": "vein"
+    },
+    {
+     "base": "smv",
+     "kind": "vein"
+    },
+    {
+     "base": "splenicV",
+     "kind": "vein"
+    },
+    {
+     "base": "spleenP",
+     "kind": "organ"
+    },
+    {
+     "base": "ivc",
+     "kind": "sysvein"
+    },
+    {
+     "base": "rhv",
+     "kind": "sysvein"
+    },
+    {
+     "base": "mhv",
+     "kind": "sysvein"
+    },
+    {
+     "base": "lhv",
+     "kind": "sysvein"
+    },
+    {
+     "base": "hccR",
+     "kind": "mass"
+    },
+    {
+     "base": "hccL",
+     "kind": "mass"
+    },
+    {
+     "base": "hepArt",
+     "kind": "artery"
+    },
+    {
+     "base": "taceCath",
+     "kind": "device"
+    },
+    {
+     "base": "embolics",
+     "kind": "device"
+    },
+    {
+     "base": "ablProbe",
+     "kind": "device"
+    },
+    {
+     "base": "ablZone",
+     "kind": "cut"
+    },
+    {
+     "base": "haiCath",
+     "kind": "device"
+    },
+    {
+     "base": "haiPump",
+     "kind": "device"
+    }
+   ],
+   "anastomoses": [],
+   "labels": [
+    {
+     "text": "Liver",
+     "x": 156,
+     "y": 46,
+     "tx": 124,
+     "ty": 46,
+     "side": "L",
+     "target": "liverP"
+    },
+    {
+     "text": "Tumour (TACE/Y-90)",
+     "x": 214,
+     "y": 94,
+     "tx": 124,
+     "ty": 90,
+     "side": "L",
+     "target": "hccR"
+    },
+    {
+     "text": "Embolic particles",
+     "x": 224,
+     "y": 100,
+     "tx": 124,
+     "ty": 122,
+     "side": "L",
+     "target": "embolics"
+    },
+    {
+     "text": "Hepatic artery",
+     "x": 300,
+     "y": 206,
+     "tx": 124,
+     "ty": 200,
+     "side": "L",
+     "target": "hepArt"
+    },
+    {
+     "text": "Portal vein",
+     "x": 296,
+     "y": 230,
+     "tx": 124,
+     "ty": 236,
+     "side": "L",
+     "target": "pv"
+    },
+    {
+     "text": "Catheter from groin",
+     "x": 338,
+     "y": 400,
+     "tx": 124,
+     "ty": 400,
+     "side": "L",
+     "target": "taceCath"
+    },
+    {
+     "text": "IVC",
+     "x": 362,
+     "y": 160,
+     "tx": 552,
+     "ty": 170,
+     "side": "R",
+     "target": "ivc"
+    },
+    {
+     "text": "Ablation probe",
+     "x": 430,
+     "y": 24,
+     "tx": 552,
+     "ty": 24,
+     "side": "R",
+     "target": "ablProbe"
+    },
+    {
+     "text": "Ablation zone",
+     "x": 432,
+     "y": 80,
+     "tx": 552,
+     "ty": 70,
+     "side": "R",
+     "target": "ablZone"
+    },
+    {
+     "text": "Tumour (ablated)",
+     "x": 422,
+     "y": 86,
+     "tx": 552,
+     "ty": 110,
+     "side": "R",
+     "target": "hccL"
+    },
+    {
+     "text": "Splenic vein",
+     "x": 440,
+     "y": 242,
+     "tx": 552,
+     "ty": 232,
+     "side": "R",
+     "target": "splenicV"
+    },
+    {
+     "text": "HAI catheter",
+     "x": 420,
+     "y": 300,
+     "tx": 552,
+     "ty": 300,
+     "side": "R",
+     "target": "haiCath"
+    },
+    {
+     "text": "HAI pump",
+     "x": 516,
+     "y": 392,
+     "tx": 552,
+     "ty": 380,
+     "side": "R",
+     "target": "haiPump"
+    }
+   ],
+   "table": {
+    "papilla": "Not affected",
+    "limbs": "Not applicable",
+    "ercp": "Standard duodenoscope; check for post-Y-90 or HAI gastroduodenal ulcers"
+   },
+   "frame": "portal",
+   "ref": "normal-portal",
+   "texts": [],
+   "notes": [
+    {
+     "title": "Comparing the options",
+     "head": [
+      "Therapy",
+      "How it works",
+      "Main risks"
+     ],
+     "rows": [
+      [
+       "TACE (conventional or drug-eluting beads)",
+       "Chemotherapy plus embolic particles into tumour-feeding arteries",
+       "Post-embolization syndrome (pain, fever, nausea), liver decompensation, abscess (higher after biliary-enteric anastomosis or sphincterotomy)"
+      ],
+      [
+       "Radioembolization (Y-90)",
+       "Radioactive microspheres; little embolic effect",
+       "Radiation-induced liver disease, GI ulcers from non-target spread, radiation pneumonitis if lung shunt is high"
+      ],
+      [
+       "Thermal ablation (RFA, microwave)",
+       "Percutaneous needle probe heats the tumour and a margin",
+       "Bleeding, bile duct injury near the hilum, abscess, tract seeding"
+      ],
+      [
+       "HAI pump",
+       "Floxuridine infused into the gastroduodenal artery",
+       "Chemical cholangitis and biliary sclerosis, gastroduodenal ulcer, pump pocket or catheter problems"
+      ]
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "t": "p",
+     "x": 256,
+     "y": 156,
+     "zone": "hepArt",
+     "title": "Dual blood supply",
+     "text": "Tumour is fed by the hepatic artery while normal liver relies mostly on the portal vein, so arterial therapy spares the liver."
+    },
+    {
+     "t": "c",
+     "x": 192,
+     "y": 72,
+     "zone": null,
+     "title": "Post-embolization syndrome",
+     "text": "Pain, fever and nausea for several days after TACE; transaminases rise transiently."
+    },
+    {
+     "t": "c",
+     "x": 300,
+     "y": 300,
+     "zone": null,
+     "title": "Non-target embolization",
+     "text": "Particles or drug reaching the stomach, duodenum, gallbladder or pancreas cause ulcers, cholecystitis or pancreatitis."
+    },
+    {
+     "t": "c",
+     "x": 470,
+     "y": 128,
+     "zone": null,
+     "title": "Liver decompensation and biliary injury",
+     "text": "Ascites, jaundice or encephalopathy in borderline liver function; bilomas or biliary strictures after ablation or HAI."
+    }
+   ],
+   "indication": "HCC that cannot be resected or transplanted, or as a bridge or downstaging to transplant (TACE, Y-90); small HCC up to about 3 cm (ablation); colorectal liver metastases (ablation, HAI pump, Y-90 in selected patients).",
+   "freq": 3,
+   "implications": {
+    "access": [
+     "TACE and Y-90 are given by IR through the femoral or radial artery; HAI uses an implanted pump with a catheter in the hepatic artery",
+     "Ablation is percutaneous under ultrasound or CT guidance"
+    ],
+    "imaging": [
+     "Response is judged on multiphase CT or MRI (LI-RADS treatment response); lipiodol after TACE is dense on CT and can hide residual tumour"
+    ],
+    "complications": [
+     {
+      "text": "Post-embolization syndrome: fever, pain, nausea, raised transaminases for a few days",
+      "timing": "early (<30 d)"
+     },
+     {
+      "text": "Liver decompensation, abscess or biliary injury",
+      "timing": "any time"
+     },
+     {
+      "text": "Non-target embolization: gastroduodenal ulcer, cholecystitis, radiation pneumonitis after Y-90",
+      "timing": "any time"
+     }
+    ],
+    "redFlags": [
+     "Fever beyond the first days or rising bilirubin after TACE: liver abscess or decompensation; CT and blood cultures",
+     "New epigastric pain or GI bleeding after Y-90: radiation ulcer; EGD"
+    ],
+    "tellConsultant": [
+     "Child–Pugh class, bilirubin, portal vein patency, and prior biliary procedures (a bilioenteric anastomosis raises abscess risk)",
+     "Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team"
     ]
    }
   },
@@ -17064,6 +21413,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 4,
    "implications": {
     "access": [
      "Confirm the tip below the diaphragm in the stomach on X-ray before the first feed or medication; pH testing and auscultation alone are not reliable",
@@ -17363,6 +21713,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 3,
    "implications": {
     "access": [
      "Placed endoscopically or under fluoroscopy; repositioning usually needs the same",
@@ -17502,7 +21853,7 @@
     },
     {
      "text": "Internal bumper",
-     "x": 474,
+     "x": 458,
      "y": 164,
      "tx": 552,
      "ty": 130,
@@ -17663,6 +22014,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 4,
    "implications": {
     "access": [
      "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
@@ -17821,7 +22173,7 @@
     },
     {
      "text": "T-fastener",
-     "x": 492,
+     "x": 488,
      "y": 156,
      "tx": 552,
      "ty": 124,
@@ -17830,7 +22182,7 @@
     },
     {
      "text": "Retention balloon",
-     "x": 466,
+     "x": 454,
      "y": 176,
      "tx": 552,
      "ty": 144,
@@ -17987,6 +22339,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 3,
    "implications": {
     "access": [
      "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
@@ -18131,7 +22484,7 @@
     },
     {
      "text": "Purse-string sutures",
-     "x": 472,
+     "x": 458,
      "y": 165,
      "tx": 552,
      "ty": 124,
@@ -18289,6 +22642,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 2,
    "implications": {
     "access": [
      "Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and contact the team that placed it (risk of peritonitis)",
@@ -18432,7 +22786,7 @@
     },
     {
      "text": "Internal bumper",
-     "x": 474,
+     "x": 458,
      "y": 164,
      "tx": 552,
      "ty": 130,
@@ -18597,6 +22951,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 3,
    "implications": {
     "access": [
      "The jejunal arm cannot be replaced at the bedside; repositioning needs endoscopy or fluoroscopy",
@@ -18907,6 +23262,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 2,
    "implications": {
     "access": [
      "Direct jejunal tube: replacement and troubleshooting need endoscopy; do not reinsert blindly",
@@ -19199,6 +23555,7 @@
    "category": "feeding",
    "frame": "upper",
    "ref": "normal",
+   "freq": 2,
    "implications": {
     "access": [
      "Needle-catheter jejunostomies are narrow and clog easily; never use them for crushed tablets",
@@ -19530,6 +23887,7 @@
    "texts": [],
    "category": "feeding",
    "frame": "upper",
+   "freq": 2,
    "implications": {
     "access": [
      "Gastrostomy into the excluded stomach can also be used for decompression or as a route for ERCP; a dislodged tube needs IR or the surgical team",

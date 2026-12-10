@@ -3,4 +3,5 @@
 import upper from './upper.mjs';
 import hpb from './hpb.mjs';
 import lower from './lower.mjs';
-export default { ...upper, ...hpb, ...lower };
+import added from './added.mjs';
+export default { ...upper, ...hpb, ...lower, ...added };

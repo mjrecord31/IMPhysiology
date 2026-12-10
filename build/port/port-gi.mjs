@@ -80,6 +80,8 @@ const gi = {
   },
   compare: { columns: [{ key: 'papilla', label: 'Papilla intact?' }, { key: 'limbs', label: 'Limb lengths / tube position' }, { key: 'ercp', label: 'Preferred ERCP / endoscopic approach' }] },
   legend: legendKeys, legendHint: hint,
+  freqLabels: { 4: ['Very common', 'Met regularly in GI, hepatology and endoscopy practice'], 3: ['Common', 'Met often in hospital and endoscopy practice'],
+    2: ['Uncommon', 'Met occasionally; more often in referral centres'], 1: ['Rare or historic', 'Rarely performed now, or done only in specialist centres'] },
   synonyms: { rygb: 'gastric bypass', ipaa: 'pouch', tips: 'tips', ercp: 'ercp', mrcp: 'mrcp', eus: 'eus', peg: 'gastrostomy', ng: 'nasogastric', nj: 'nasojejunal', mmc: 'migrating motor complex', icc: 'interstitial cells', les: 'esophageal sphincter', ues: 'esophageal sphincter', zes: 'zollinger', sibo: 'bacterial overgrowth', hvpg: 'hvpg', saag: 'saag', sbp: 'spontaneous bacterial peritonitis', hrs: 'hepatorenal', he: 'hepatic encephalopathy', pvt: 'portal vein thrombosis', psc: 'primary sclerosing cholangitis', pbc: 'primary biliary cholangitis', hcc: 'hepatocellular carcinoma', ibd: 'inflammatory bowel disease', gerd: 'reflux', egd: 'endoscopy', ppi: 'proton pump', lt: 'liver transplant', uc: 'ulcerative colitis', cd: 'crohn' },
   base: rest.base, categories: rest.categories, views: rest.views
 };

@@ -96,19 +96,14 @@ Added in the port:
 
 ## gi/anatomy.html
 
-Reference lines: 1549 · Port lines: 2150 · Missing: 0
+Reference lines: 1405 · Port lines: 2619 · Missing: 0
 
 Intentional changes:
 - "GI QUICK REFERENCE": old-site kicker (CSS uppercase) replaced with "Gastroenterology & hepatology"
 
 Added in the port:
 - GASTROENTEROLOGY & HEPATOLOGY
-- Ctrl/⌘ + scroll, pinch or double-click to zoom
-- 100%
-- Reset
-- Hide labels
 - Show blanks
-- Full screen
 - Esophagus, stomach, duodenal C-loop around the pancreatic head, common bile duct draining at the major papilla, and jejunum beyond the ligament of Treitz. Indic
 - Implications for the internist
 - Access
@@ -125,14 +120,27 @@ Added in the port:
 - De Cruz P, et al. Crohn's disease management after intestinal resection: a randomised trial (POCER). Lancet 2015;385:1406-1417
 - Ahmad W, et al. Protocol of early lumen apposing metal stent removal for pseudocysts and walled off necrosis avoids bleeding complications. Scand J Gastroentero
 - The "Implications for the internist" blocks are teaching summaries of standard practice; local protocols vary. Specific numbers are referenced above.
+- Stomach: acid and intrinsic factor: Acid frees dietary B12 and helps non-heme iron absorption; parietal cells make intrinsic factor, which carries B12 to the te
+- Duodenum: iron and calcium: Main site of iron and active (vitamin D–dependent) calcium absorption, plus copper, zinc and thiamine; food mixes with bile and panc
+- Jejunum: macronutrients: Most carbohydrate, protein and fat absorption; folate; fat-soluble vitamins A, D, E and K in bile micelles.
+- Terminal ileum (off-diagram): B12–intrinsic factor complex and bile acids are absorbed in the terminal ileum (enterohepatic circulation).
+- Pancreas: digestive enzymes: Lipase, proteases, amylase and bicarbonate; essential for fat and fat-soluble vitamin digestion.
+- Bile: fat digestion: Bile acids form micelles needed for fat and vitamin A, D, E, K absorption.
 - Colonoscopy reaches the terminal ileum through the ileocecal valve
 - Rectal tubes, enemas and suppositories act only on the distal colon
 - The ileocecal valve sits in the right lower quadrant; the cecum is the widest, thinnest part of the colon and the usual site of perforation in distal obstructio
 - Cecal diameter on X-ray rising on serial films in large-bowel obstruction or pseudo-obstruction: involve surgery early
+- Terminal ileum: B12 and bile acids: Absorbs the B12–intrinsic factor complex and ~95% of bile acids; the ileal brake slows upstream transit.
+- Colon: water and salt: Absorbs about 1–1.5 L of water a day plus sodium, and salvages calories as short-chain fatty acids from fermented fiber.
+- Ileocecal valve: Slows ileal emptying and limits backflow of colonic bacteria into the small bowel.
+- Rectum and anal canal: Stores stool; rectal sensation and the anal sphincters provide continence.
 - TIPS goes from a hepatic vein to a portal branch; transjugular liver biopsy and HVPG use the same jugular-to-hepatic-vein route
 - Paracentesis targets the flank or infraumbilical midline lateral to the rectus sheath (inferior epigastric vessels)
 - Doppler ultrasound: hepatopetal (toward the liver) portal flow is normal; reversed (hepatofugal) flow suggests significant portal hypertension
 - New ascites, variceal bleeding or encephalopathy in known liver disease: look for portal vein thrombosis on Doppler or contrast CT
+- Portal vein: ~75% of liver inflow: Nutrient-rich blood from the gut, pancreas and spleen; ammonia and drugs undergo first-pass metabolism in the liver.
+- Hepatic veins → IVC: Normal portosystemic (hepatic venous pressure) gradient is ≤5 mmHg; ≥10 mmHg is clinically significant portal hypertension.
+- Splenic vein: Drains spleen and pancreas; in portal hypertension, short gastric and left gastric veins become varices.
 - EGD reaches only the pouch, Roux limb and jejunojejunostomy; the excluded stomach, duodenum and papilla need EDGE, laparoscopy-assisted ERCP or enteroscopy
 - Avoid blind nasogastric tube placement through a fresh upper-GI anastomosis; place under endoscopic or fluoroscopic guidance after discussing with the surgeon
 - Upper GI bleeding with a normal pouch on EGD can come from the excluded stomach or duodenum, which a standard scope cannot see
@@ -149,6 +157,18 @@ Added in the port:
 - Tell the consultant
 - Date and type of bypass, limb lengths if known, any marginal ulcer history
 - Avoid NSAIDs; if unavoidable, add a PPI and tell the surgical team
+- Gastrojejunostomy
+- Jejunojejunostomy
+- Small pouch: B12: Little acid or intrinsic factor in the pouch: lifelong B12 supplementation needed.
+- Duodenum bypassed: Food skips the duodenum and proximal jejunum: iron, calcium, vitamin D, folate, thiamine, copper and zinc deficiencies (anemia, metabolic bon
+- BP limb: Bile and enzymes meet food only at the JJ; longer BP limbs raise fat and vitamin A, D, E, K malabsorption.
+- Common channel: Most absorption now happens here; a very short channel risks protein-calorie malnutrition.
+- Dumping and hypoglycemia: Rapid emptying into the Roux limb causes early dumping and late post-prandial hyperinsulinemic hypoglycemia.
+- GJ: ulcer, stricture, leak: Marginal ulcer (smoking, NSAIDs), anastomotic stricture, and early leak.
+- Gastro-gastric fistula: Connection between pouch and excluded stomach → ulcer, weight regain.
+- Internal hernia: Petersen's space or JJ mesenteric defect → closed-loop obstruction; CT can be subtle.
+- Excluded stomach: Cannot be inspected by standard endoscopy (bleeding, ulcer, cancer); distends if the BP limb obstructs.
+- Gallstones: Rapid weight loss causes gallstones; CBD stones are hard to reach endoscopically.
 - Standard EGD and ERCP; the papilla is untouched
 - Blind NG placement is usually avoided in the early postoperative period
 - A leak is classically at the top of the staple line near the angle of His; CT with oral contrast or an upper GI series
@@ -161,6 +181,12 @@ Added in the port:
 - Tachycardia, fever or left shoulder pain in the first weeks: leak until proven otherwise
 - Persistent vomiting with dehydration: thiamine, IV fluids and early bariatric review
 - Reflux symptoms and any prior EGD (Barrett's screening is often recommended after sleeve)
+- Fundus removed: Ghrelin-rich fundus removed: appetite falls; less acid and intrinsic factor → milder B12 and iron deficiency than bypass.
+- Fast emptying: The high-pressure tube empties quickly; dumping is possible.
+- Staple-line leak: Usually high, near the angle of His; early bleeding from the staple line.
+- GERD and Barrett's: New or worse reflux; Barrett's reported, so surveillance EGD is reasonable.
+- Stenosis or twist: Often at the incisura → dysphagia, vomiting.
+- Gallstones: From rapid weight loss.
 - EGD reaches the sleeve, duodenoileostomy and alimentary limb; the papilla sits in the long biliopancreatic limb and usually needs laparoscopy-assisted ERCP or P
 - CT: the duodenal stump and closed distal duodenum near the pancreatic head can mimic a collection early after surgery
 - Leak at the sleeve or duodenoileostomy; duodenal stump leakEARLY (<30 D)
@@ -169,12 +195,30 @@ Added in the port:
 - Diarrhea and steatorrheaANY TIME
 - Edema with low albumin, night blindness or bleeding with a high INR: malabsorption beyond what supplements cover; refer back to the bariatric program
 - Lifelong labs: vitamins A, D, E, K, B12, iron studies, zinc, copper, PTH, albumin
+- Duodeno-ileostomy
+- Sleeve: Restriction; less acid and intrinsic factor.
+- Long BP limb: Bile and enzymes meet food only in the short common channel: marked fat malabsorption, vitamin A, D, E, K deficiency, steatorrhea, oxalate kidney 
+- Short common channel: DS ~75–100 cm: protein-calorie malnutrition risk; SADI-S's longer channel lowers it.
+- Duodenum bypassed: Iron, calcium, zinc and copper malabsorption; secondary hyperparathyroidism.
+- Pylorus kept: Less dumping and marginal ulceration than RYGB.
+- DI anastomosis: Leak, ulcer or stricture at the duodeno-ileostomy.
+- Duodenal stump leak: Early, serious.
+- Sleeve leak: High staple-line leak.
+- Internal hernia: Mesenteric defects → obstruction.
 - EGD reaches the pouch and both limbs at the single GJ; the papilla is in the long biliopancreatic limb (EDGE, laparoscopy-assisted ERCP or enteroscopy)
 - A single loop on CT, without a jejunojejunostomy; bile in the pouch on contrast study suggests bile reflux
 - Leak at the GJEARLY (<30 D)
 - Bile reflux gastritis and esophagitisLATE (MONTHS–YEARS)
 - Protein and micronutrient deficiency (long biliopancreatic limb)LATE (MONTHS–YEARS)
 - Bilious vomiting or bile-stained esophagitis that does not settle with medical therapy: refer for revision to Roux-en-Y
+- Gastrojejunostomy (single)
+- Long pouch: B12: Less acid and intrinsic factor → B12 deficiency.
+- Duodenum and 150–200 cm jejunum bypassed: Iron, calcium, vitamin D and protein deficiencies; more malabsorption than standard RYGB.
+- Long BP limb: Fat and fat-soluble vitamin malabsorption, steatorrhea, protein malnutrition.
+- Bile reflux: Bile flows up to the GJ → bile gastritis and esophagitis; may need conversion to RYGB.
+- Marginal ulcer (GJ): Ulcer, stricture or leak.
+- Excluded stomach: Not reachable by standard endoscopy.
+- Internal hernia: Petersen's space hernia.
 - As for RYGB: the excluded remnant (old sleeve) and papilla are not reachable with a standard scope
 - Expect more staple lines and adhesions than after a primary bypass; leaks can come from old or new staple lines
 - Leak, with a higher rate than after primary bypassEARLY (<30 D)
@@ -182,6 +226,10 @@ Added in the port:
 - Micronutrient deficiencies as after RYGBLATE (MONTHS–YEARS)
 - Upper abdominal pain with hiccups or a distended remnant on CT: excluded-stomach obstruction needs decompression
 - Sequence and dates of all previous bariatric operations
+- Pouch: B12: Lifelong B12 needed.
+- BP limb: Late mixing with bile and enzymes.
+- GJ ulcer or leak: Leak and ulcer risk is higher in revisional surgery (scarred, reoperative field).
+- Excluded sleeve: Narrow excluded sleeve: hard to inspect or target for EDGE; leak.
 - Standard EGD and ERCP pass through the band if it is deflated; the bariatric team adjusts or empties the band through the subcutaneous port
 - Do not puncture the port for anything else; it needs a non-coring needle
 - Plain X-ray or contrast study: the band normally lies obliquely, pointing toward the left shoulder; a phi angle above about 58°, an "O"-shaped band, or an air-f
@@ -193,6 +241,11 @@ Added in the port:
 - Cannot swallow saliva, or pain with vomiting: urgent band deflation and bariatric surgery review (slippage can strangulate the stomach)
 - Port-site infection late after placement suggests band erosion
 - Last adjustment date and volume in the band
+- Restriction only: No bypass, so no malabsorption; intake limited by the band.
+- Slippage or prolapse: Band slips → pouch dilation, obstruction, vomiting.
+- Band erosion: Band erodes into the stomach (visible endoscopically).
+- Esophageal dilation: Esophageal dilation, pseudo-achalasia and reflux.
+- Port and tubing: Port infection, flipping, tubing leak or disconnection.
 - EGD reaches the pouch and through the banded outlet if it is wide enough; standard ERCP beyond it is usually possible but the outlet may need dilation
 - Contrast study shows a vertical pouch with a narrow banded outlet; staple-line disruption appears as contrast filling the main stomach directly
 - Outlet stenosis: vomiting, food intoleranceLATE (MONTHS–YEARS)
@@ -201,6 +254,11 @@ Added in the port:
 - Severe reflux and esophagitisLATE (MONTHS–YEARS)
 - Persistent vomiting with weight loss in a patient with a historical VBG: outlet stenosis or erosion, refer for revision (usually to RYGB)
 - Most patients with VBG were operated on decades ago; obtain old records if possible
+- Restriction only: No malabsorption.
+- Outlet stenosis: Narrowed banded outlet → vomiting, food intolerance.
+- Staple-line disruption: Weight regain; gastro-gastric fistula.
+- Band erosion: Mesh or band erosion into the lumen.
+- Reflux: Reflux esophagitis.
 - Standard EGD and ERCP; sutures may narrow the gastric lumen and limit maneuvering
 - CT shows a smaller, tubular stomach without staple lines; suture material is not visible
 - Pain, nausea and vomiting in the first daysEARLY (<30 D)
@@ -208,6 +266,9 @@ Added in the port:
 - Suture loosening with weight regainLATE (MONTHS–YEARS)
 - Fever with severe abdominal pain after ESG: CT for perigastric collection or leak
 - ESG is an endoscopic procedure; the endoscopy team, not a surgeon, usually manages early problems
+- Smaller, slower stomach: Earlier satiety and slower emptying; no malabsorption.
+- Suture loosening: Sutures loosen over time → weight regain.
+- Rare serious events: Perigastric leak or collection, bleeding.
 - Standard EGD and ERCP through the gastroduodenostomy; the papilla is in its usual position
 - Short gastric remnant joined directly to the duodenum; bile in the remnant is common and expected
 - Leak at the gastroduodenostomyEARLY (<30 D)
@@ -217,6 +278,12 @@ Added in the port:
 - Gastric remnant cancerLATE (MONTHS–YEARS)
 - New dyspepsia, anemia or weight loss years after gastrectomy: EGD to look for remnant cancer
 - Indication for the original operation (ulcer vs cancer) and pathology if available
+- Gastroduodenostomy
+- Smaller stomach: B12 and iron: Less acid and intrinsic factor; vagotomy (if done) adds diarrhea.
+- No pylorus: Early and late dumping.
+- GD anastomosis: Marginal ulcer, leak or stricture.
+- Remnant cancer: Gastric stump cancer risk rises years later.
+- Bile reflux gastritis: Less than after Billroth II.
 - EGD reaches the remnant and GJ; ERCP must go up the afferent limb and meets the papilla upside down, with a higher perforation risk (forward-viewing scope or en
 - A dilated, fluid-filled afferent limb beside the pancreas on CT suggests afferent loop syndrome
 - The closed duodenal stump lies near the pancreatic head
@@ -226,6 +293,40 @@ Added in the port:
 - Stump cancer at the GJLATE (MONTHS–YEARS)
 - Right upper quadrant pain after surgery with jaundice or pancreatitis and a dilated afferent limb: afferent loop obstruction, surgical emergency
 - Sudden severe pain in the first week: duodenal stump leak
+- Duodenum bypassed: Food bypasses the duodenum: iron and calcium malabsorption, and poor mixing with bile and enzymes.
+- Smaller stomach: B12 and iron: Reduced acid and intrinsic factor.
+- Dumping: Rapid emptying into the efferent limb.
+- Blind loop: Bacterial overgrowth in a long afferent limb deconjugates bile acids → fat and B12 malabsorption.
+- Duodenal stump blowout: Early stump leak: serious.
+- Afferent loop syndrome: Acute obstruction → pancreatitis, cholangitis, duodenal perforation; chronic → post-prandial pain relieved by bilious vomiting.
+- Bile reflux and stump cancer: Bile reflux gastritis or esophagitis; higher gastric stump cancer risk after 15–20 years.
+- Marginal ulcer (GJ): Ulcer and bleeding at the gastrojejunostomy.
+- ERCP risk: Afferent-limb ERCP has a higher perforation risk; the papilla is seen upside down.
+- Standard EGD and ERCP: the stomach and papilla are in normal position; the pyloroplasty makes the pylorus wide and easy to pass
+- Gastric emptying can be slow for solids and fast for liquids; a large food residue at EGD is common and not by itself an obstruction
+- Dumping and post-vagotomy diarrheaLATE (MONTHS–YEARS)
+- Gastric stasis, bezoarsLATE (MONTHS–YEARS)
+- Recurrent ulcer if the vagotomy was incompleteLATE (MONTHS–YEARS)
+- New ulcer after a vagotomy: check H. pylori, NSAIDs and gastrin (Zollinger–Ellison) before blaming an incomplete vagotomy
+- Year and indication of the ulcer operation, current acid suppression and NSAID use
+- Less acid; slower solid emptying: Acid output falls by about half; solid emptying slows while liquids empty fast through the opened pylorus.
+- Dumping: Rapid entry of sugary liquids into the duodenum causes early dumping (cramps, flushing, diarrhea) and late hypoglycemia.
+- Post-vagotomy diarrhea: Episodic watery diarrhea after truncal vagotomy; bile acid sequestrants can help.
+- Gastric stasis and bezoars: Incomplete emptying can leave food residue at endoscopy.
+- Standard EGD and ERCP after G-POEM; the clipped mucosal entry heals within weeks
+- Gastric electrical stimulator: the pulse generator sits in the abdominal wall with leads in the antral muscle
+- Gastric emptying scintigraphy is the reference test before and after pyloric therapy
+- Stimulator leads are visible on plain films; check position if symptoms return suddenly
+- Capnoperitoneum, bleeding or mucosal leak after G-POEMEARLY (<30 D)
+- Dumping or bile reflux after a wide pylorusLATE (MONTHS–YEARS)
+- Stimulator pocket infection, lead migration or bowel wrapping around the leadsANY TIME
+- Fever, peritonism or rising inflammatory markers after G-POEM: CT for leak
+- Stimulator: diathermy and MRI need device-specific precautions; check with the implanting team before any procedure
+- Diabetes control, opioid and GLP-1 receptor agonist use (both slow emptying), and prior emptying studies
+- Faster gastric emptying: Pyloric therapies speed solid emptying; the stimulator mainly reduces nausea and vomiting.
+- Tunnel complications: Capnoperitoneum, bleeding, mucosal perforation or delayed leak at the entry site.
+- Dumping or bile reflux: A wide-open pylorus can cause dumping or bile reflux.
+- Device problems: Pocket infection, lead dislodgement or erosion; avoid diathermy near the leads.
 - EGD reaches the esophagojejunostomy and Roux limb only; the papilla is in the biliopancreatic limb (enteroscopy, laparoscopy-assisted ERCP or PTC)
 - No stomach on CT; the Roux limb lies in the left upper quadrant at the hiatus
 - Duodenal stump near the pancreatic head
@@ -236,9 +337,22 @@ Added in the port:
 - Bile reflux esophagitisLATE (MONTHS–YEARS)
 - Fever, tachycardia, new abdominal or shoulder pain, or rising CRP in the first 1–2 weeks: think anastomotic leak and get CT with oral and IV contrast and a surg
 - B12 replacement must be parenteral or high-dose oral for life
+- Esophagojejunostomy
+- No stomach: No acid, intrinsic factor or reservoir: universal B12 deficiency (lifelong B12), iron deficiency, early satiety, weight loss.
+- Late mixing with bile: Bile and enzymes meet food only at the JJ: fat malabsorption, relative pancreatic insufficiency.
+- Dumping: Early dumping and late hypoglycemia.
+- EJ leak or stricture: Early esophagojejunal leak; later stricture with dysphagia.
+- Bile reflux esophagitis: If the Roux limb is too short (<~40 cm).
+- Internal hernia: Mesenteric defects → closed-loop obstruction.
 - EGD reaches the remnant, GJ and Roux limb; papilla in the biliopancreatic limb (enteroscopy or laparoscopy-assisted ERCP)
 - Gastric remnant draining into a Roux limb; closed duodenal stump near the pancreatic head
 - Roux stasis syndrome: postprandial fullness, vomiting, slow emptyingLATE (MONTHS–YEARS)
+- Smaller stomach: B12 and iron: Less acid and intrinsic factor.
+- Late mixing with bile: Bile and enzymes meet food at the JJ.
+- Dumping: Rapid emptying into the Roux limb.
+- Roux stasis syndrome: Nausea, pain and slow Roux limb emptying.
+- Marginal ulcer (GJ): Ulcer or stricture.
+- Internal hernia: Mesenteric defects.
 - EGD reaches the Roux limb and, through the side-to-side jejunogastrostomy, the distal stomach; ERCP to the native papilla may be possible through the distal sto
 - Two food routes on contrast study: directly down the Roux limb, and through the distal stomach and duodenum
 - EJ leak or strictureEARLY (<30 D)
@@ -246,6 +360,12 @@ Added in the port:
 - Stasis in the distal stomach remnantLATE (MONTHS–YEARS)
 - B12 and iron deficiencyLATE (MONTHS–YEARS)
 - Pathology and surveillance plan for the gastric remnant
+- Gastrojejunostomy (double tract)
+- Distal stomach kept: Some acid and intrinsic factor remain; fewer deficiencies than total gastrectomy.
+- Duodenum still used: Part of the food passes the duodenum → better iron and calcium absorption than total gastrectomy.
+- EJ leak or stricture: Early leak; later dysphagia.
+- Reflux: Reflux esophagitis (less with double tract).
+- Remnant stasis: Food stasis or delayed emptying of the distal stomach.
 - No papilla: the HJ and PJ are reached only by enteroscopy-assisted ERCP or PTC; EGD reaches the GJ
 - Blind NG placement is usually acceptable after the early postoperative period; discuss before placing through a fresh GJ
 - Pneumobilia is expected after a bilioenteric anastomosis or sphincterotomy and is not by itself a sign of infection
@@ -260,6 +380,17 @@ Added in the port:
 - Fever with rigors or rising ALP after a hepaticojejunostomy: cholangitis from stricture or stones; blood cultures, antibiotics, and imaging (MRCP or CT), then i
 - Pathology (cancer vs other), date of surgery and whether drains are still in
 - Most patients need pancreatic enzyme replacement taken with meals
+- Pancreaticojejunostomy
+- Hepaticojejunostomy
+- Exocrine insufficiency: Less pancreas and poor mixing: steatorrhea, weight loss, fat-soluble vitamin deficiency; most need enzyme replacement (PERT).
+- Duodenum removed: Food skips the duodenum and proximal jejunum: iron, calcium, vitamin D, folate, thiamine, copper and zinc deficiencies (anemia, metabolic bone
+- Antrum removed: Dumping, and less acid and intrinsic factor → B12 and iron deficiency over time.
+- New diabetes: Loss of islet mass: new or worse pancreatogenic (type 3c) diabetes.
+- Pancreatic fistula (PJ): The most common major complication: leak, collections, abscess, and pseudoaneurysm bleeding.
+- Delayed gastric emptying: Common early; usually resolves.
+- HJ stricture: Stricture, stones and cholangitis; also early bile leak.
+- Afferent loop syndrome: Kinking, adhesions or recurrence obstruct the afferent loop → cholangitis, pancreatitis, pain; bacterial overgrowth.
+- Hemorrhage: Late (post-pancreatectomy) bleeding from a GDA-stump pseudoaneurysm; a sentinel bleed needs urgent CTA.
 - No papilla: enteroscopy-assisted ERCP or PTC for the HJ and PJ; EGD reaches the duodenojejunostomy
 - Pancreatic fistulaEARLY (<30 D)
 - Delayed gastric emptying (more common than after the classic Whipple in some series)EARLY (<30 D)
@@ -267,6 +398,15 @@ Added in the port:
 - Marginal ulcer at the duodenojejunostomyANY TIME
 - HJ strictureLATE (MONTHS–YEARS)
 - Enzyme replacement with meals; screen for diabetes
+- Exocrine insufficiency: Steatorrhea and fat-soluble vitamin deficiency; enzyme replacement usually needed.
+- Stomach and pylorus kept: Less dumping and better B12 and iron status than the classic Whipple.
+- New diabetes: Pancreatogenic (type 3c) diabetes can develop.
+- Pancreatic fistula (PJ): Leak, collections and pseudoaneurysm bleeding.
+- Delayed gastric emptying: More common after pylorus-preserving resection.
+- Marginal ulcer (DJ): Ulcer at the duodenojejunostomy.
+- HJ stricture: Stricture, stones, cholangitis; early bile leak.
+- Afferent loop syndrome: Obstructed afferent loop → cholangitis or pancreatitis; bacterial overgrowth.
+- Hemorrhage: Late bleeding from a pseudoaneurysm (GDA stump).
 - The pancreatic remnant opens into the posterior stomach and can be seen (and sometimes cannulated) with an endoscope; the HJ still needs enteroscopy or PTC
 - Pancreatic remnant indenting the posterior gastric wall can look like a gastric mass on CT
 - Bleeding from the pancreaticogastrostomy into the stomachEARLY (<30 D)
@@ -274,6 +414,13 @@ Added in the port:
 - PG stenosis with recurrent pancreatitisLATE (MONTHS–YEARS)
 - Hematemesis in the first weeks: PG bleeding or pseudoaneurysm; EGD and early CT angiography
 - That the reconstruction is a pancreaticogastrostomy (changes where endoscopists look)
+- Pancreaticogastrostomy
+- Exocrine insufficiency: Enzyme replacement usually needed; PG stenosis can worsen it.
+- New diabetes: Pancreatogenic diabetes.
+- PG leak or bleeding: Pancreatic fistula, or intragastric bleeding from the cut pancreas (visible endoscopically).
+- Delayed gastric emptying: Common early.
+- HJ stricture: Stricture or leak.
+- PG stenosis: Pancreatic duct stenosis at the PG → pancreatitis, worse exocrine function.
 - No pancreas, duodenum or spleen; the HJ is reached by enteroscopy or PTC
 - No pancreas or spleen on CT; islets are not visible
 - Doppler ultrasound of the portal vein is used early because islets are infused into it
@@ -286,6 +433,10 @@ Added in the port:
 - Hypoglycemia with poor awareness: these patients lack glucagon reserve; glucagon kits and a diabetes plan are essential
 - No spleen: pneumococcal, meningococcal and Hib vaccination, and an emergency plan for fever (treat as possible overwhelming post-splenectomy infection)
 - Islet function (insulin requirement, C-peptide) and the endocrine team contact
+- No exocrine pancreas: Complete exocrine insufficiency: lifelong enzymes and fat-soluble vitamins.
+- Diabetes: Islet graft function varies; many patients need insulin.
+- No spleen: Overwhelming post-splenectomy infection risk: pneumococcal, meningococcal and Hib vaccines.
+- Portal vein thrombosis: Risk during and after islet infusion; portal pressure is monitored.
 - Standard EGD and ERCP; the papilla and pancreatic head are intact
 - Fluid at the pancreatic stump in the first weeks may be a pancreatic fistula; a stable small collection is common
 - Pancreatic fistula from the stump (the most common complication)EARLY (<30 D)
@@ -294,6 +445,10 @@ Added in the port:
 - New diabetesLATE (MONTHS–YEARS)
 - Fever with a growing collection at the stump: CT and drainage (often endoscopic or IR)
 - Whether the spleen was removed and vaccines given
+- Less pancreas: Risk of new diabetes and exocrine insufficiency (lower than after a Whipple).
+- Pancreatic fistula: Stump leak → collection, abscess.
+- No spleen: Post-splenectomy infection risk: vaccinate.
+- Hemorrhage: Late bleeding from a splenic-artery-stump pseudoaneurysm.
 - The native papilla is intact for ERCP; the opened duct drains into a Roux limb that a standard scope cannot reach
 - The Roux limb overlies the pancreas along its length; calcifications of chronic pancreatitis persist
 - PJ leakEARLY (<30 D)
@@ -302,12 +457,26 @@ Added in the port:
 - Pancreatic cancer risk of chronic pancreatitis persistsLATE (MONTHS–YEARS)
 - New jaundice, weight loss or a head mass: biliary stricture or cancer; imaging and HPB review
 - Which operation (Puestow, Frey or Beger) and enzyme and diabetes status
+- Lateral PJ (end)
+- Lateral PJ (side-to-side)
+- Lateral PJ (head end)
+- Ongoing gland failure: Exocrine insufficiency and diabetes progress with the underlying disease.
+- Head disease: Pain persists if an inflamed head is not drained (Frey or Beger address the head).
+- PJ leak: Leak from the long lateral pancreaticojejunostomy.
+- Pancreatic cancer: Chronic pancreatitis carries an ongoing cancer risk.
+- Biliary stricture: Distal CBD stricture from head fibrosis.
+- Internal hernia: At the JJ mesenteric defect.
 - Standard EGD and ERCP to the papilla and head; the body-tail remnant drains into a Roux limb or the stomach
 - Two pancreatic cut surfaces; fluid at either in the first weeks may be a fistula
 - Pancreatic fistula, more often than after distal pancreatectomy (two cut surfaces)EARLY (<30 D)
 - Lower risk of diabetes than larger resectionsLATE (MONTHS–YEARS)
 - Fever and rising drain amylase or a collection: fistula with infection, CT and drainage
 - Pathology (central pancreatectomy is for benign or low-grade lesions)
+- Pancreaticojejunostomy (tail)
+- Most pancreas kept: Low risk of diabetes and exocrine insufficiency.
+- Two cut surfaces: Higher pancreatic fistula rate (head stump and PJ).
+- PJ leak: Leak at the pancreaticojejunostomy.
+- Internal hernia: At the JJ.
 - EGD can see the cystgastrostomy opening on the posterior gastric wall; standard ERCP for the papilla
 - The collection should shrink on follow-up CT; gas inside soon after surgery is expected
 - Bleeding from the anastomosis or a pseudoaneurysmEARLY (<30 D)
@@ -315,6 +484,9 @@ Added in the port:
 - Recurrent collection with a disconnected pancreatic ductLATE (MONTHS–YEARS)
 - GI bleeding after cystgastrostomy: CT angiography for pseudoaneurysm before or alongside endoscopy
 - Whether the pancreatic duct is disconnected (predicts recurrence)
+- Bleeding: Bleeding at the cystgastrostomy, including pseudoaneurysm.
+- Recurrence or infection: Residual or recurrent collection; infected necrosis.
+- Disconnected duct: A disconnected pancreatic duct feeds recurrent collections.
 - The bilioenteric anastomosis is at the end of a Roux limb: reach it with enteroscopy-assisted ERCP or PTC; a standard duodenoscope cannot
 - The native papilla still drains the pancreatic duct and is reachable by standard ERCP
 - Intrahepatic duct dilation with a stricture at the HJ on MRCP
@@ -322,6 +494,10 @@ Added in the port:
 - HJ stricture and intrahepatic stonesLATE (MONTHS–YEARS)
 - Reflux cholangitisLATE (MONTHS–YEARS)
 - Indication (bile duct injury, stricture, cyst) and date
+- Bile enters downstream: Bile reaches food only at the jejunojejunostomy; pancreatic juice still enters at the papilla, so fat digestion is usually adequate.
+- HJ stricture and stones: Anastomotic stricture with intrahepatic stones and cholangitis, sometimes years later; early bile leak.
+- Reflux cholangitis: Food or bacteria refluxing up a short or obstructed Roux limb causes cholangitis.
+- Internal hernia at the JJ: Mesenteric defects can cause internal hernia or limb obstruction; an obstructed biliary limb presents with cholangitis.
 - The choledochoduodenostomy and papilla are both reachable with a standard duodenoscope
 - Debris in the blind distal duct below the anastomosis on MRCP or CT suggests sump syndrome
 - Anastomotic leakEARLY (<30 D)
@@ -329,17 +505,29 @@ Added in the port:
 - Anastomotic strictureLATE (MONTHS–YEARS)
 - Cholangitis or pancreatitis after CDD: ERCP via the anastomosis or papilla to clear the sump
 - Surgical or EUS-guided (LAMS) choledochoduodenostomy
+- Sump syndrome: Food and debris collect in the blind distal duct → cholangitis, pancreatitis, abscess.
+- Anastomotic stricture: Narrowing of the choledochoduodenostomy.
+- Reflux cholangitis: Duodenal contents reflux into the bile duct.
 - A residual intrapancreatic cyst remnant may be visible on MRCP
 - HJ leakEARLY (<30 D)
 - HJ stricture, stones and cholangitisLATE (MONTHS–YEARS)
 - Cholangiocarcinoma in remaining ducts or a remnant cyst, even years laterLATE (MONTHS–YEARS)
 - New jaundice, weight loss or a biliary mass years after cyst excision: evaluate for cancer
 - Lifelong imaging and liver test surveillance is usually advised
+- Bile enters downstream: Bile meets food at the JJ.
+- HJ stricture: Stricture, stones, cholangitis.
+- Residual cancer risk: Cholangiocarcinoma can arise in remaining ducts: long-term follow-up.
+- Cholangitis: Reflux or limb obstruction.
+- Remnant distal cyst: Incomplete excision → intrapancreatic remnant, stones, pancreatitis.
 - The hepaticoduodenostomy is usually reachable with a standard endoscope in the duodenum
 - Reflux of duodenal contents: cholangitisLATE (MONTHS–YEARS)
 - Residual cancer risk if done for a choledochal cystLATE (MONTHS–YEARS)
 - Recurrent cholangitis with a patent anastomosis: reflux cholangitis, may need conversion to Roux-en-Y
 - Indication and surveillance plan
+- Reflux cholangitis: Duodenal contents reflux directly into the ducts.
+- Bile gastritis: Bile refluxes into the stomach.
+- Anastomotic stricture: Narrowing of the hepaticoduodenostomy.
+- Cancer surveillance: Residual biliary cancer risk after cyst excision.
 - Several separate HJs on a Roux limb: PTC is often the most reliable access; enteroscopy can reach some anastomoses
 - Segmental duct dilation in one part of the liver suggests a single anastomotic stricture or tumor recurrence
 - Post-hepatectomy liver failureEARLY (<30 D)
@@ -349,6 +537,13 @@ Added in the port:
 - Tumor recurrenceLATE (MONTHS–YEARS)
 - Rising bilirubin and INR in the first postoperative week: liver failure; HPB team now
 - Extent of liver resection and number of ductal anastomoses
+- HJ (right anterior duct)
+- HJ (right posterior duct)
+- HJ (left duct)
+- Multiple HJ strictures: Small, multiple anastomoses stricture often.
+- Tumor recurrence: Recurrence at the hilum or resection margin.
+- Cholangitis and abscess: Recurrent cholangitis and liver abscess.
+- Liver failure: Post-hepatectomy liver failure if a major hepatectomy was added.
 - Adults who had a Kasai in infancy usually have cirrhosis and portal hypertension; many need transplant evaluation
 - Cirrhotic liver with splenomegaly; intrahepatic bile lakes may appear as cysts
 - Recurrent cholangitisANY TIME
@@ -358,6 +553,11 @@ Added in the port:
 - Fever with rising bilirubin: cholangitis; treat early
 - Adult survivor with decompensation: refer to a transplant center
 - Transition records from pediatric hepatology if available
+- Cholestasis: Fat and fat-soluble vitamin (A, D, E, K) malabsorption, growth failure.
+- Cholangitis: Recurrent cholangitis, especially early.
+- Portal hypertension: Cirrhosis with varices, splenomegaly and hypersplenism.
+- Intrahepatic bile lakes: Cystic bile lakes and stones.
+- HCC and liver failure: Progressive cirrhosis; transplant often needed.
 - After standard cholecystectomy, ERCP is unaffected; a bile leak is usually treated by ERCP with sphincterotomy and/or a stent
 - A small amount of fluid in the gallbladder fossa is common early; a growing collection or bile on HIDA scan means a leak
 - Clips at the cystic duct are seen on CT; a clip across the common duct with upstream dilation suggests injury
@@ -369,6 +569,26 @@ Added in the port:
 - Jaundice, pain or fever in the first weeks after cholecystectomy: imaging and liver tests now; suspected major duct injury goes to an HPB center rather than rep
 - Bile in a drain or bilious ascites: ERCP and drainage
 - Operative note: complete vs subtotal (fenestrating or reconstituting), intraoperative cholangiogram, drain
+- Continuous bile flow: Post-cholecystectomy bile acid diarrhea in some patients.
+- Bile leak (Strasberg A): Cystic duct stump or liver-bed (Luschka) leak.
+- Remnant stones: A reconstituted gallbladder remnant can form stones → colic, cholecystitis.
+- Duct injury or stricture: Major duct injury or later stricture (Strasberg E / Bismuth).
+- Retained CBD stones: Retained or recurrent common duct stones.
+- Side-viewing duodenoscope; the papilla becomes a flat scar with separate biliary and pancreatic openings
+- A temporary pancreatic stent is usually left; confirm it has passed or been removed
+- Abdominal X-ray shows whether the pancreatic stent is still in place
+- Surveillance is endoscopic with biopsies; CT or EUS for suspected recurrence or cancer
+- Post-procedure pancreatitisEARLY (<30 D)
+- Delayed bleedingEARLY (<30 D)
+- Retroperitoneal perforationEARLY (<30 D)
+- Papillary stenosis, cholangitis and recurrenceLATE (MONTHS–YEARS)
+- Abdominal pain with raised lipase after ampullectomy: pancreatitis; back pain with free retroperitoneal air on CT: perforation
+- Jaundice or cholangitis months later: papillary stenosis or recurrence; arrange ERCP
+- Antithrombotic plan (high bleeding risk procedure), FAP status, date the pancreatic stent is due out
+- Pancreatitis: About 5–15%; reduced by prophylactic pancreatic stenting and rectal NSAID.
+- Bleeding: Immediate or delayed (up to about 2 weeks); usually managed endoscopically.
+- Perforation: Retroperitoneal perforation in a few percent.
+- Recurrence and stenosis: Residual or recurrent adenoma, and biliary or pancreatic orifice stenosis.
 - EUS-CDS: the LAMS in the duodenal bulb can be entered with a scope; EUS-HGS: a stent runs from the stomach into the left hepatic duct; EUS-GBD: a LAMS from the 
 - Stents visible on CT and X-ray; contrast in the duct on CT can come from the bowel through the stent
 - Bile leak or peritonitis from stent misdeploymentEARLY (<30 D)
@@ -378,6 +598,37 @@ Added in the port:
 - Fever and rising bilirubin with a LAMS: food or tumor occlusion; endoscopy to clear or replace it
 - Abdominal pain with peritonism within days: stent misdeployment
 - Which route (CDS, HGS, GBD) was used; the papilla may also have a stent
+- EUS-CDS problems: LAMS migration, bile leak, food impaction or sump.
+- EUS-HGS problems: Stent migration, bile leak, capsular pain.
+- EUS-GBD problems: LAMS occlusion by food → recurrent cholecystitis; bleeding.
+- Tumor progression: Ingrowth or overgrowth → recurrent obstruction.
+- The tube enters the gallbladder through the right upper quadrant, often through the liver; flush and record output as instructed by IR
+- Before removal, a tube cholangiogram checks that the cystic duct is open
+- Ultrasound or CT confirms the pigtail coiled in the gallbladder; a tube outside the gallbladder with pericholecystic fluid suggests dislodgement
+- Bile leak or peritonitis from dislodgementANY TIME
+- Bleeding (transhepatic route)EARLY (<30 D)
+- Recurrent cholecystitis after removal if no cholecystectomyLATE (MONTHS–YEARS)
+- Sudden drop in output with new right upper quadrant pain or fever: tube blocked or dislodged; urgent IR review
+- Generalised abdominal pain after tube manipulation: bile peritonitis
+- Fitness for interval cholecystectomy, output trend, cholangiogram result and planned tube removal date
+- Bile drains externally: Drain output is usually small once the cystic duct is patent; large outputs suggest CBD obstruction.
+- Dislodgement or bile leak: Tube displacement is the commonest problem; bile peritonitis if the tract has not matured.
+- Bleeding: Hepatic or gallbladder wall bleeding, especially with coagulopathy.
+- Recurrent cholecystitis: Common after tube removal without cholecystectomy.
+- The drain enters through the right lateral or subxiphoid abdominal wall into an intrahepatic duct; internal–external drains have side holes above and below the 
+- Capped tube: bile flows internally; open to the bag if cholangitis or leakage develops
+- Cholangiogram through the tube shows position and the stricture
+- Hemobilia or hepatic artery injuryEARLY (<30 D)
+- Cholangitis, especially when the tube blocksANY TIME
+- Bile leak around the tube, skin irritation, dislodgementANY TIME
+- Electrolyte and fluid loss with high external outputANY TIME
+- Fever or rigors in a patient with a biliary drain: cholangitis; blood cultures, antibiotics and an IR tube check
+- Blood in the drain or melena with falling hemoglobin: hemobilia; CT angiography
+- Whether the tube is capped or draining, daily output, date of last exchange (usually every few months)
+- Bile can go in or out: Capped, bile flows internally and is absorbed; open, it drains to the bag and fluid, sodium and bicarbonate are lost.
+- Bleeding and hemobilia: Arterial injury can cause hemobilia (blood in the tube, melena, anemia); needs angiography.
+- Cholangitis and leak: Fever with a blocked or displaced tube; pericatheter bile leak.
+- Tube care: Pain at the skin site, dislodgement, and routine exchange every 2–3 months.
 - EGD and ERCP through the conduit are usually possible; the pylorus is often widened (pyloroplasty or pyloromyotomy)
 - No LES and the conduit sits in the chest: keep the head of the bed at 30–45° and avoid lying flat after meals
 - The gastric conduit in the posterior mediastinum or retrosternal space can mimic a mass or hiatal hernia on CXR, with an air-fluid level
@@ -390,6 +641,13 @@ Added in the port:
 - Fever, new atrial fibrillation or respiratory deterioration in the first two weeks: anastomotic leak or conduit necrosis until proven otherwise
 - Hoarse voice or coughing with liquids: recurrent laryngeal nerve injury, keep NPO until swallow assessment
 - Location of the anastomosis (neck vs chest) and the route of the conduit
+- Esophagogastric anastomosis
+- Vagotomy: Vagal nerves are divided: delayed conduit emptying or dumping, diarrhea.
+- Anastomotic leak or stricture: Leak (more common with cervical anastomosis) and later stricture with dysphagia.
+- No LES: Bile and acid reflux, aspiration (sleep head-up), Barrett's in the remnant esophagus.
+- Conduit ischemia: Tip ischemia or necrosis, early.
+- Chyle leak and nerve injury: Chylothorax; recurrent laryngeal nerve injury → hoarseness, aspiration.
+- Pyloric outlet delay: Gastric outlet delay at the pylorus (dilation, botox, pyloroplasty).
 - EGD through the graft is possible but the colon segment can be redundant and tortuous
 - Colon interposition shows haustral markings in the chest on contrast study or CT
 - Graft ischemiaEARLY (<30 D)
@@ -398,11 +656,24 @@ Added in the port:
 - Adenoma or cancer in a colonic graftLATE (MONTHS–YEARS)
 - Sepsis or foul drainage in the first week: graft necrosis is a surgical emergency
 - Colonic grafts may need endoscopic surveillance like the native colon
+- Esophagocolic anastomosis
+- Cologastric anastomosis
+- Colon conduit: No LES and slow, passive transit through the conduit.
+- Graft ischemia: Early ischemia or necrosis.
+- Anastomotic leak or stricture: Dysphagia from stricture.
+- Redundancy: A redundant conduit causes food stasis and dysphagia.
+- Late adenoma: Adenoma or cancer can develop in the colon conduit.
 - As for total gastrectomy: EGD reaches the pouch; papilla in the biliopancreatic limb
 - A short jejunal reservoir below the hiatus on contrast study
 - Pouch stasis and bezoarLATE (MONTHS–YEARS)
 - Lifelong B12 and iron deficiencyLATE (MONTHS–YEARS)
 - Same nutritional follow-up as total gastrectomy
+- Esophagojejunostomy (pouch)
+- No stomach: Universal B12 deficiency; iron deficiency.
+- Pouch reservoir: Better intake and less dumping than a straight Roux.
+- EJ leak or stricture: Early leak; later stricture.
+- Pouch stasis: Food stasis or bezoar in the pouch.
+- Bile reflux: If the Roux limb is too short.
 - EGD passes the wrap with gentle pressure; a blind NG tube can be difficult and should not be forced
 - LINX: MRI-conditional with model-specific field-strength limits; check the device card before any MRI
 - Contrast study: wrap below the diaphragm; a wrap above the diaphragm means herniation, and a "two-compartment" stomach suggests slippage
@@ -415,6 +686,25 @@ Added in the port:
 - Retching or vomiting with chest or epigastric pain after fundoplication: acute wrap herniation, which can strangulate; urgent surgical review
 - Total dysphagia to liquids: urgent EGD
 - Type of wrap and any prior revision
+- LES barrier restored: Reflux is controlled; belching and vomiting may become difficult.
+- Dysphagia and gas-bloat: A tight or long wrap: dysphagia, bloating, inability to belch.
+- Slipped or herniated wrap: Recurrent reflux or dysphagia.
+- Vagal injury: Delayed gastric emptying or diarrhea.
+- LINX erosion: Device erosion or migration; dysphagia.
+- Standard EGD; on retroflexion the wrap hugs the scope
+- Avoid blind nasogastric tubes soon after repair; discuss with the surgeon
+- Gastropexy may leave a gastrostomy tube or T-fasteners on the abdominal wall
+- Contrast swallow or CT shows recurrence (common on imaging and often without symptoms) or a slipped wrap
+- Dysphagia and gas bloatEARLY (<30 D)
+- Pneumothorax or esophageal injury at operationEARLY (<30 D)
+- Recurrent herniaLATE (MONTHS–YEARS)
+- Acute recurrent volvulusANY TIME
+- Retching without vomiting, chest or epigastric pain and inability to pass a tube: acute gastric volvulus; emergency surgical review
+- Recurrent anemia or reflux symptoms, and whether a gastropexy tube is in place
+- Reflux barrier restored: The wrap and hiatal closure reduce reflux; belching and vomiting may be limited.
+- Recurrence: Radiologic recurrence is common (up to about a quarter to a half long term), mostly small and asymptomatic.
+- Dysphagia and gas bloat: A tight wrap or narrow hiatus causes dysphagia; dilation helps some patients.
+- Gastropexy site: Pain, leak or infection at fixation points.
 - EGD is routine after myotomy; avoid forceful balloon dilation without the treating team
 - A small capnoperitoneum or capnomediastinum after POEM is common and not by itself an emergency; correlate with the patient
 - Barium swallow (timed) is used to judge emptying after treatment
@@ -426,6 +716,11 @@ Added in the port:
 - Fever, chest pain or rising inflammatory markers after POEM: CT with oral contrast for leak or mediastinitis
 - Recurrent dysphagia with weight loss in an older patient: exclude cancer before attributing it to the old myotomy
 - Achalasia subtype and which procedure was done; post-POEM patients often need a PPI and surveillance EGD for reflux
+- Aperistaltic esophagus: Peristalsis is not restored; emptying relies on gravity.
+- Mucosal perforation: During myotomy.
+- Recurrent dysphagia: Incomplete myotomy or scarring; Dor wrap too tight.
+- Tunnel complications: Capnoperitoneum, bleeding or leak from the submucosal tunnel.
+- Reflux after POEM: GERD and esophagitis are common: PPI and surveillance EGD.
 - Blind NG or endoscope passage can enter the pouch and perforate it; place tubes under direct vision
 - Aspiration risk is highest when lying flat; elevate the head of the bed
 - Barium swallow shows the posterior pouch above the cricopharyngeus; after septotomy a shallow residual pouch is common
@@ -435,6 +730,10 @@ Added in the port:
 - Open surgery: recurrent laryngeal nerve injury, fistulaEARLY (<30 D)
 - Neck or chest pain, fever or subcutaneous emphysema after septotomy: CT and keep NPO
 - Type of procedure (flexible septotomy, Z-POEM, stapled or open)
+- Untreated pouch: Regurgitation of undigested food, aspiration, halitosis.
+- Perforation: Perforation or mediastinitis after septotomy; bleeding.
+- Recurrence: Residual septum → recurrent symptoms.
+- Open-surgery risks: Recurrent laryngeal nerve injury, fistula, leak.
 - Standard EGD and ERCP; the valve is seen on retroflexion
 - Fasteners are not usually visible on CT; anatomy is otherwise normal
 - Transient epigastric or left shoulder pain and dysphagiaEARLY (<30 D)
@@ -442,6 +741,10 @@ Added in the port:
 - Recurrent reflux as the valve loosensLATE (MONTHS–YEARS)
 - Fever or severe pain after TIF: CT for perforation
 - Recurrent reflux after TIF still needs objective testing before escalation
+- New valve: Recreates a flap valve; no effect on absorption.
+- Recurrence: Fasteners pull through over time → recurrent reflux.
+- Perforation or bleeding: Rare.
+- Transient dysphagia: Usually short-lived.
 - Standard ERCP reaches the duct-to-duct anastomosis through the native papilla (the usual way to treat strictures and leaks)
 - Doppler ultrasound is the first test for the hepatic artery
 - Hepatic artery thrombosis on Doppler (absent arterial flow) threatens the bile ducts
@@ -454,12 +757,22 @@ Added in the port:
 - Fever or new jaundice on immunosuppression: cholangitis or infection, early cultures and imaging
 - Transplant center contact, immunosuppressants and levels
 - Check drug interactions with tacrolimus or cyclosporine (azoles, macrolides, some antiepileptics)
+- Duct-to-duct anastomosis
+- Graft physiology: Normal bile flow and GI absorption; lifelong immunosuppression (infection, skin cancer, kidney injury, diabetes, hypertension).
+- Anastomotic stricture: The most common biliary complication; treated by ERCP dilation and stents.
+- Bile leak: Early leak at the anastomosis or T-tube site.
+- Non-anastomotic strictures: Ischemic strictures (hepatic artery thrombosis, DCD grafts): diffuse and hard to treat.
+- Casts and stones: Biliary casts, sludge and stones.
 - The biliary anastomosis is on a Roux limb: enteroscopy-assisted ERCP or PTC; the papilla drains only the pancreas
 - Doppler for the hepatic artery as after any liver transplant
 - HJ stricture and cholangitisLATE (MONTHS–YEARS)
 - Non-anastomotic strictures (and recurrent PSC if that was the indication)LATE (MONTHS–YEARS)
 - Rising liver tests: Doppler ultrasound and transplant team
 - Transplant center contact and immunosuppression; check drug interactions
+- Graft physiology: Lifelong immunosuppression; bile enters the Roux limb downstream.
+- HJ stricture or leak: Anastomotic stricture or early leak; needs enteroscopy-assisted ERCP or PTC.
+- Non-anastomotic strictures: Ischemic strictures from hepatic artery problems.
+- Cholangitis: Reflux up the Roux limb or limb obstruction.
 - Duct-to-duct reconstruction: standard ERCP, but strictures are often multiple and harder to treat; Roux reconstruction: enteroscopy or PTC
 - Partial graft with a cut surface; small fluid collections along the cut surface are common early
 - Doppler for the hepatic artery and hepatic venous outflow
@@ -469,6 +782,43 @@ Added in the port:
 - Multiple biliary stricturesLATE (MONTHS–YEARS)
 - Rising bilirubin with ascites in the first weeks: small-for-size syndrome or outflow problem; transplant team now
 - Graft type (right lobe, left lobe, split) and number of duct anastomoses
+- HJ (duct 1)
+- HJ (duct 2)
+- Partial graft: Regenerates to full size over weeks; lifelong immunosuppression.
+- Multiple duct anastomoses: Strictures and leaks far more common than with whole grafts.
+- Cut-surface leak: Bile leak from the graft's cut surface.
+- Cholangitis: Reflux or Roux limb obstruction.
+- The graft lies in the pelvis, usually on the right; the donor duodenum joins the recipient small bowel, out of reach of standard endoscopy unless close to the l
+- Bladder-drained grafts: exocrine juice goes into the urine
+- Doppler ultrasound or CT angiography for graft vessels; graft thrombosis is the main early cause of loss
+- Graft thrombosisEARLY (<30 D)
+- Anastomotic leak or bleeding from the duodenojejunostomyANY TIME
+- Graft pancreatitis and rejectionANY TIME
+- Infection and malignancy from immunosuppressionLATE (MONTHS–YEARS)
+- Rising glucose or amylase/lipase with graft tenderness: rejection, pancreatitis or thrombosis; same-day transplant team review
+- GI bleeding in a pancreas recipient: consider bleeding from the donor duodenum (can occur years later)
+- Immunosuppressant levels and drug interactions, kidney graft status in SPK recipients
+- Duodenojejunostomy (donor duodenum to recipient bowel)
+- Insulin from the graft: Graft insulin drains to systemic (iliac) veins in most cases, so peripheral insulin levels are high.
+- Bleeding at the anastomosis: GI bleeding from the duodenojejunostomy or donor duodenal ulcers (CMV, rejection, ischemia).
+- Leak or graft thrombosis: Early duodenal stump leak or vascular thrombosis may need graft removal.
+- Graft pancreatitis and rejection: Rising lipase or amylase and hyperglycemia; biopsy via enteroscopy or percutaneously.
+- Graft ileum is examined through the stoma with ileoscopy and biopsies, frequently in the first months
+- Central venous access is usually limited after years of parenteral nutrition; protect remaining veins
+- CT for leaks, collections and lymphadenopathy; endoscopic biopsies diagnose rejection
+- Acute rejection, often silent at firstEARLY (<30 D)
+- Bacterial translocation and sepsisANY TIME
+- Post-transplant lymphoproliferative disorder (PTLD)LATE (MONTHS–YEARS)
+- Graft-versus-host diseaseANY TIME
+- Rising stoma output, fever or abdominal pain: rejection or infection; contact the transplant centre the same day
+- New lymphadenopathy, fever or weight loss: consider PTLD
+- Stoma output trend, immunosuppression levels, nutrition plan and remaining venous access
+- Proximal anastomosis (recipient jejunum to graft)
+- Distal anastomosis (graft ileum to colon)
+- Graft adaptation: Absorption recovers over weeks to months as PN is weaned; lymphatic drainage is interrupted, so fat absorption recovers last.
+- Acute rejection: Watch for rising stoma output, fever and bleeding; biopsy through the stoma.
+- Infection and PTLD: CMV enteritis and EBV-driven lymphoproliferative disease cause ulcers and bleeding.
+- Leak, stricture, GVHD: Anastomotic leak or stricture; graft-versus-host disease is more common than after solid organ transplant.
 - Pouchoscopy with a flexible endoscope through the anus; no colon or rectum remains except the anal transition zone or short cuff
 - Avoid rectal thermometers and enemas without discussing with the team early after surgery
 - Pelvic MRI for fistula, abscess or sinus; contrast pouchogram for leaks before ileostomy closure
@@ -483,6 +833,17 @@ Added in the port:
 - Pouchitis that does not respond to antibiotics: pouchoscopy with biopsy, and look for Crohn's, CMV or C. difficile
 - Indication (UC or FAP), date of ileostomy closure
 - Avoid NSAIDs where possible (pouchitis and ulceration)
+- Ileal pouch–anal anastomosis
+- No colon: No colonic water and salt absorption: 4–8 soft stools a day, dehydration risk; extra salt and fluid.
+- Pouch reservoir: The pouch stores stool; stasis encourages bacterial overgrowth.
+- Distal ileum used: Lower B12 and bile acid absorption; iron-deficiency anemia is common.
+- Pouchitis: Most common: antibiotic-responsive, dependent or refractory.
+- Cuffitis and dysplasia: Cuffitis; dysplasia or cancer in the retained cuff or ATZ (surveillance).
+- Tip-of-J leak: Leak or sinus at the tip of the J or the anastomosis; pelvic sepsis.
+- Crohn's of the pouch: Crohn's disease, pre-pouch ileitis, fistulas.
+- Inlet or anastomotic stricture: Afferent limb syndrome.
+- Small-bowel obstruction: Adhesions.
+- Pelvic dissection: Reduced female fecundity; sexual dysfunction.
 - Colonoscopy reaches the ileocolic anastomosis and neo-terminal ileum
 - Ileocolonoscopy about 6–12 months after surgery to grade recurrence (Rutgeerts score) and guide therapy
 - MR or CT enterography: wall thickening at the neo-terminal ileum suggests recurrence; staple line at the anastomosis
@@ -493,6 +854,44 @@ Added in the port:
 - Fever and right lower quadrant pain in the first weeks: abscess or leak; CT
 - New obstructive symptoms: recurrent stricture at the anastomosis
 - Length of ileum resected; plan for postoperative Crohn's prophylaxis
+- Ileocolic anastomosis
+- Terminal ileum lost: Bile acid diarrhea (cholestyramine); B12 deficiency if >~60 cm lost; fat malabsorption if >~100 cm.
+- No ileocecal valve: Faster transit and bacterial overgrowth risk.
+- Crohn's recurrence: Starts just above the anastomosis (Rutgeerts).
+- Leak or abscess: Early anastomotic leak.
+- Stones: Gallstones and calcium-oxalate kidney stones after ileal loss.
+- Obstruction: Adhesions or recurrent stricture.
+- Colonoscopy passes the anastomosis; mark its distance and position in the report so later scopes and imaging can find it
+- There is no cecum, ileocecal valve or appendiceal orifice: the ileocolic anastomosis is the landmark of a complete colonoscopy
+- CT shows the staple line in the right abdomen; distinguish postoperative change from recurrence by comparing with the first postoperative scan
+- Anastomotic leak or bleedingEARLY (<30 D)
+- Postoperative ileusEARLY (<30 D)
+- Bile acid diarrhea and B12 deficiency if much terminal ileum was removedLATE (MONTHS–YEARS)
+- Watery diarrhea after a right hemicolectomy: consider bile acid diarrhea (trial of a bile acid sequestrant) after excluding infection
+- Length of terminal ileum removed, Crohn's disease status, and cancer surveillance plan
+- After resection for cancer, follow the surveillance plan in the oncology note (colonoscopy, CEA and CT at set intervals)
+- Ileotransverse anastomosis
+- Loss of the ileocecal valve: Faster transit and small bowel bacterial overgrowth are more likely; looser stools are common early.
+- Bile acid diarrhea: Removing more than a short length of terminal ileum can cause bile acid diarrhea (responds to bile acid sequestrants). B12 is rarely affecte
+- Anastomotic leak or bleeding: Leak in roughly 1–4%; staple-line bleeding presents early as maroon stool and usually settles.
+- Missing landmarks: No valve or appendiceal orifice to confirm a complete colonoscopy; photograph the anastomosis instead.
+- CT: the splenic flexure has been mobilised, so the transverse colon runs down the left side to the anastomosis
+- Splenic injury at mobilisationEARLY (<30 D)
+- Incisional herniaLATE (MONTHS–YEARS)
+- Colosigmoid anastomosis
+- Little absorptive change: Water and salt absorption is largely preserved; stool may be looser for some weeks.
+- Leak or anastomotic stricture: Leak risk is higher than for a right-sided join; a narrowed anastomosis can be dilated endoscopically.
+- Splenic injury: Splenic flexure mobilisation can tear the splenic capsule (rare).
+- The anastomosis is in the upper rectum and is reached with flexible sigmoidoscopy
+- Water-soluble contrast enema or CT with rectal contrast for a suspected leak
+- Anastomotic stricture: thin stools, strainingLATE (MONTHS–YEARS)
+- Recurrent diverticulitis in the remaining colonLATE (MONTHS–YEARS)
+- Pneumaturia, fecaluria or recurrent urinary infections after diverticular surgery: colovesical fistula recurrence
+- Whether a covering stoma was made and when reversal is planned
+- Colorectal anastomosis
+- Bowel function: Usually near normal; some patients have more frequent or urgent stools for months.
+- Leak or stricture: Colorectal anastomoses leak more often than colocolic ones; strictures respond to balloon dilation.
+- Recurrent diverticulitis: More likely if distal sigmoid is left behind.
 - Enteroscopy or capsule (with patency capsule first) for strictureplasty sites beyond colonoscope reach
 - MR enterography: strictureplasty sites can look thickened and are not necessarily active disease
 - Bleeding from the suture lineEARLY (<30 D)
@@ -501,6 +900,11 @@ Added in the port:
 - Rare small-bowel adenocarcinoma at a long-standing siteLATE (MONTHS–YEARS)
 - GI bleeding in the first days after strictureplasty: usually from the suture line, often self-limited; surgical team aware
 - Number and type of strictureplasties and remaining small-bowel length
+- Length preserved: Bowel length is saved, protecting against short bowel syndrome.
+- Recurrence at the site: Crohn's often recurs at strictureplasty sites.
+- Leak or abscess: Leak, fistula or abscess.
+- Bleeding: Early bleeding from the suture line.
+- Late cancer: Rare small-bowel adenocarcinoma at old strictureplasty sites.
 - Endoscopy through the stoma is possible (ileoscopy or colonoscopy via stoma); never force a scope or catheter
 - Loop ileostomy: the distal (non-functioning) limb leads to the rest of the bowel and can be studied with a contrast enema
 - Enteric-coated and extended-release tablets may pass unabsorbed through an ileostomy; prefer immediate-release or liquid forms
@@ -514,6 +918,12 @@ Added in the port:
 - Dusky or black stoma, or no output with pain and distension: urgent surgical review
 - Stoma output above about 1.5–2 L/day, or signs of dehydration: oral rehydration solution rather than water or hypotonic drinks, check creatinine, Na⁺, K⁺ and Mg
 - Stoma type (end vs loop, ileostomy vs colostomy) and daily output; involve the stoma nurse early
+- No colonic absorption: End ileostomy output ~0.5–1 L/day: sodium and water loss, kidney stones.
+- Continent reservoir: The Kock pouch stores effluent; bacterial overgrowth possible.
+- High output: Output >1.5 L/day → dehydration, AKI, low magnesium.
+- Stoma complications: Parastomal hernia, prolapse, retraction, stenosis, skin injury.
+- Loop ileostomy: High output; obstruction after closure.
+- Nipple valve slippage: Leakage or difficult catheterization; pouchitis.
 - Colonoscopy through the colostomy for the proximal colon; flexible sigmoidoscopy through the anus for the rectal stump
 - The rectal stump is a blind pouch on CT; fluid around it early may be a stump leak
 - Rectal stump leak and pelvic abscessEARLY (<30 D)
@@ -522,6 +932,9 @@ Added in the port:
 - Parastomal herniaLATE (MONTHS–YEARS)
 - Fever and pelvic pain after Hartmann's: stump leak or abscess; CT
 - Mucus discharge from the anus is expected; plan for reversal (needs endoscopic assessment of the stump first)
+- Stoma problems: Parastomal hernia, prolapse, retraction, skin irritation.
+- Rectal stump leak: Stump blowout or pelvic abscess.
+- Diversion proctitis: Mucus and bleeding from the defunctioned stump.
 - Flexible proctoscopy or sigmoidoscopy reaches the rectum and anastomosis
 - No colon on CT; ileum joined to the upper rectum
 - Frequent loose stoolsLATE (MONTHS–YEARS)
@@ -529,17 +942,74 @@ Added in the port:
 - Rectal cancer risk in the retained rectum (UC or polyposis)LATE (MONTHS–YEARS)
 - Rectal bleeding or a change in stool pattern: endoscopy of the rectum
 - Regular endoscopic surveillance of the retained rectum is required
+- Ileorectal anastomosis
+- Colon removed: 4–6 loose stools a day; the rectum partly compensates.
+- Rectal cancer risk: Surveillance of the retained rectum (UC, FAP, Lynch).
+- Proctitis or recurrence: UC proctitis or Crohn's recurrence.
+- Anastomotic leak: At the ileorectal anastomosis.
+- Obstruction: Adhesions.
 - Flexible sigmoidoscopy reaches the low anastomosis; contrast enema checks it before ileostomy closure
 - Presacral fluid or gas after the first week suggests anastomotic leak
 - Anastomotic leak, usually in the first 1–2 weeks and sometimes after dischargeEARLY (<30 D)
 - Low anterior resection syndrome: frequency, urgency, clustering, incontinenceLATE (MONTHS–YEARS)
 - Urinary and sexual dysfunction (pelvic nerve injury)LATE (MONTHS–YEARS)
 - Date of planned ileostomy closure and oncologic follow-up plan
+- Coloanal anastomosis
+- Colon as neorectum: Less reservoir capacity and rectal sensation.
+- LARS: Low anterior resection syndrome: urgency, frequency, clustering, incontinence.
+- Anastomotic leak: Pelvic sepsis.
+- Stricture: Anastomotic stricture.
+- High-output ileostomy: Dehydration, AKI, low magnesium.
+- Nerve injury: Urinary and sexual dysfunction (pelvic autonomic nerves).
+- No anus or rectum: never give rectal medicines, enemas or rectal temperatures
+- Endoscopy and contrast studies go through the colostomy
+- CT for perineal or pelvic collections; recurrence surveillance by CT and stoma colonoscopy
+- Perineal wound infection or breakdownEARLY (<30 D)
+- Parastomal hernia or stoma prolapseLATE (MONTHS–YEARS)
+- Urinary retention and sexual dysfunction from pelvic nerve injuryANY TIME
+- Perineal herniaLATE (MONTHS–YEARS)
+- Dark or black stoma: ischemia; urgent surgical review
+- Persistent perineal discharge or a non-healing sinus months later
+- Prior pelvic radiation, urinary function and stoma nurse involvement
+- Permanent colostomy: Formed stool; some patients irrigate the colostomy to control output.
+- Perineal wound: Slow healing, infection, sinus or perineal hernia, especially after radiation.
+- Stoma problems: Parastomal hernia (common), prolapse, retraction, stenosis.
+- Urinary and sexual dysfunction: Pelvic nerve injury can cause bladder and erectile or ejaculatory dysfunction.
+- No colon or rectum: endoscopy through the ileostomy only
+- Give medicines that are absorbed in the small bowel; avoid enteric-coated or slow-release forms that may pass unabsorbed
+- CT for obstruction usually shows the transition point near the stoma or at adhesions
+- High stoma output with dehydration and low sodium and magnesiumANY TIME
+- Kidney stones (uric acid, oxalate) and gallstonesLATE (MONTHS–YEARS)
+- Small-bowel obstruction, often at the stomaANY TIME
+- Stoma retraction, prolapse or parastomal herniaLATE (MONTHS–YEARS)
+- Output well above the usual for the patient, or symptoms of dehydration: oral rehydration solution, loperamide before meals and check electrolytes and creatinin
+- No output with cramping and vomiting: obstruction
+- Usual daily output, fluid and electrolyte plan, and whether a pouch may still be considered
+- High-volume liquid output: Normal output 0.5–1.2 L/day; above 1.5–2 L/day causes dehydration, low sodium and magnesium, and acute kidney injury.
+- Kidney stones and gallstones: Chronic low urine volume and salt loss raise uric acid and calcium oxalate stone risk.
+- Stoma problems: Peristomal skin injury, retraction, prolapse, parastomal hernia, blockage by food.
+- Perineal wound: Delayed healing or persistent sinus, particularly in Crohn's disease.
+- Flexible sigmoidoscopy reaches the scar; avoid rectal tubes and enemas in the first weeks unless the surgeon agrees
+- Rectal MRI and endorectal ultrasound at intervals to look for local recurrence, which is more likely than after radical resection
+- Bleeding from the excision siteEARLY (<30 D)
+- Entry into the peritoneal cavity with high anterior lesionsEARLY (<30 D)
+- Rectal strictureLATE (MONTHS–YEARS)
+- Local recurrenceLATE (MONTHS–YEARS)
+- Heavy rectal bleeding in the first 2 weeks: secondary bleeding from the excision bed; urgent review
+- New tenesmus, bleeding or a palpable mass at follow-up: recurrence until proven otherwise
+- Final histology (depth, margins, lymphovascular invasion) decides whether radical surgery is still needed
+- Bowel function preserved: Temporary urgency or soiling from the port stretch is usually short-lived.
+- Local recurrence: Survey the scar closely; recurrence after excised cancer may be salvaged by radical surgery.
+- Bleeding, stricture, or entry into the peritoneum: Upper anterior rectal lesions lie above the peritoneal reflection; a full-thickness defect there needs secure
 - Colonoscopy reaches the wide anastomosis (ileocolic Kono-S)
 - A wide side-to-side anastomosis; normal postoperative wall thickening early
 - Endoscopic recurrence (lower rates reported, but still possible)LATE (MONTHS–YEARS)
 - Fever and abdominal pain in the first weeks: leak or abscess; CT
 - Same postoperative Crohn's monitoring as any ileocolic resection
+- Antimesenteric anastomosis
+- Wide lumen: Wide, mesentery-free anastomosis resists stricture.
+- Recurrence still possible: Recurrence is less common but still occurs.
+- Leak: Anastomotic leak.
 - Most patients have a central venous catheter for parenteral nutrition: treat fever as a line infection until proven otherwise
 - Dilated remaining bowel is common (adaptation, or lengthening procedures); kidney and gallbladder stones are frequent findings
 - Dehydration and electrolyte loss (Na⁺, K⁺, Mg²⁺)ANY TIME
@@ -550,6 +1020,14 @@ Added in the port:
 - Fever or rigors in a patient on home PN: blood cultures from the line and peripherally, and empiric antibiotics
 - Confusion with a high anion gap and normal lactate: consider D-lactic acidosis
 - Remaining small-bowel length, whether the colon and ileocecal valve are present, PN prescription and intestinal rehabilitation team
+- Jejunocolic anastomosis
+- End-to-end joining of the two halves
+- Malabsorption: Fluid, electrolytes, macronutrients, fat-soluble vitamins, and B12 (if ileum lost); parenteral support or GLP-2 analog (teduglutide).
+- Colon in continuity: Salvages fluid and calories but raises oxalate stone and D-lactic acidosis risk.
+- PN complications: Intestinal failure–associated liver disease, catheter infection and thrombosis.
+- Stones: Gallstones and oxalate kidney stones.
+- STEP risks: Staple-line leak, bleeding, re-dilation, bacterial overgrowth.
+- Bianchi risks: Anastomotic leak; ischemia of the hemi-loops.
 - Paracentesis, EGD and ERCP are unaffected
 - Doppler ultrasound is the first test for shunt function
 - Stent from a hepatic vein to a portal branch on X-ray or CT
@@ -562,6 +1040,11 @@ Added in the port:
 - Recurrent ascites or variceal bleeding after TIPS: Doppler, then IR for venography and revision
 - New confusion: treat precipitants and encephalopathy; refractory cases may need shunt reduction
 - Date and indication, and the post-TIPS portosystemic gradient if known
+- Liver bypassed: Portal blood bypasses the liver: less first-pass clearance of ammonia and drugs.
+- Hepatic encephalopathy: New or worse HE; lactulose and rifaximin, shunt reduction if refractory.
+- Shunt dysfunction: Stenosis or thrombosis: Doppler surveillance, IR revision.
+- Liver or heart failure: Accelerated liver failure; volume load can unmask heart failure.
+- Infection or hemolysis: Endotipsitis; hemolysis.
 - Paracentesis, EGD and ERCP are unaffected; the splenorenal anastomosis is reached only by IR via the left renal vein
 - Splenic vein joined to the left renal vein on CT or Doppler; the portal vein should still carry mesenteric flow to the liver
 - Shunt thrombosis with rebleedingEARLY (<30 D)
@@ -569,6 +1052,11 @@ Added in the port:
 - Loss of selectivity over time, with encephalopathyLATE (MONTHS–YEARS)
 - Variceal rebleeding after DSRS: Doppler or CT for shunt thrombosis
 - Surgical shunts are uncommon now; ask the HPB or transplant team for the operative details
+- Splenorenal anastomosis
+- Selective shunt: Mesenteric blood still perfuses the liver.
+- Shunt thrombosis: Thrombosis of the splenorenal anastomosis.
+- Loss of selectivity: Collaterals develop over time → encephalopathy.
+- Chylous ascites: Lymphatics divided during dissection.
 - Paracentesis, EGD and ERCP are unaffected; the graft can be reached by IR from the IVC
 - Short prosthetic graft between SMV and IVC on CT; reduced portal flow to the liver
 - Graft thrombosis with rebleedingANY TIME
@@ -577,6 +1065,12 @@ Added in the port:
 - Rebleeding or new ascites: imaging for graft thrombosis
 - Confusion: treat as hepatic encephalopathy
 - Liver transplant candidacy (a total shunt affects later transplant surgery)
+- Graft to SMV
+- Graft to IVC
+- Total shunt: Portal flow is diverted from the liver.
+- Encephalopathy: Higher than with selective shunts.
+- Graft thrombosis: Thrombosis of the H-graft.
+- Liver failure: Reduced portal perfusion can worsen liver function.
 - EGD is unaffected and is used to watch esophageal varices after the procedure
 - Embolic material (plug, coils or sclerosant cast) in the gastrorenal shunt on CT
 - Worsening esophageal varices, ascites or hydrothorax as portal pressure risesLATE (MONTHS–YEARS)
@@ -585,6 +1079,11 @@ Added in the port:
 - Shunt recanalization with recurrent gastric varicesLATE (MONTHS–YEARS)
 - New or worsening ascites, or bleeding esophageal varices weeks to months after BRTO: portal pressure has risen; EGD and hepatology review
 - Plan for surveillance EGD after BRTO
+- More portal flow to the liver: Closing the shunt raises hepatic portal flow.
+- Portal pressure rises: Esophageal varices and ascites can worsen.
+- Sclerosant effects: Hemoglobinuria, AKI, sclerosant embolism.
+- Shunt recanalization: Balloon rupture or shunt recanalization.
+- Portal vein thrombosis: Can occur after obliteration.
 - Standard EGD and ERCP; ERCP is the usual treatment for a postoperative bile leak
 - Small fluid collections at the cut surface are common early; a growing collection is a biloma or abscess
 - Regeneration enlarges the remnant over weeks
@@ -594,6 +1093,25 @@ Added in the port:
 - Rising bilirubin and INR after day 3–5, or new ascites and confusion: liver failure; HPB team now
 - Bilious drain output or fever with a collection: CT and ERCP or drainage
 - Extent of resection and pre-existing liver disease
+- Regenerating remnant: The left lobe regenerates over weeks; bilirubin and INR rise transiently.
+- Bile leak: From the cut surface or duct stump.
+- Liver failure: Post-hepatectomy liver failure if the remnant is small.
+- Biloma or abscess: Collection around the drain.
+- Remnant duct stricture: Twisting or ischemia of the remnant bile duct.
+- Portal vein thrombosis: Or hemorrhage.
+- TACE and Y-90 are given by IR through the femoral or radial artery; HAI uses an implanted pump with a catheter in the hepatic artery
+- Ablation is percutaneous under ultrasound or CT guidance
+- Response is judged on multiphase CT or MRI (LI-RADS treatment response); lipiodol after TACE is dense on CT and can hide residual tumour
+- Post-embolization syndrome: fever, pain, nausea, raised transaminases for a few daysEARLY (<30 D)
+- Liver decompensation, abscess or biliary injuryANY TIME
+- Non-target embolization: gastroduodenal ulcer, cholecystitis, radiation pneumonitis after Y-90ANY TIME
+- Fever beyond the first days or rising bilirubin after TACE: liver abscess or decompensation; CT and blood cultures
+- New epigastric pain or GI bleeding after Y-90: radiation ulcer; EGD
+- Child–Pugh class, bilirubin, portal vein patency, and prior biliary procedures (a bilioenteric anastomosis raises abscess risk)
+- Dual blood supply: Tumour is fed by the hepatic artery while normal liver relies mostly on the portal vein, so arterial therapy spares the liver.
+- Post-embolization syndrome: Pain, fever and nausea for several days after TACE; transaminases rise transiently.
+- Non-target embolization: Particles or drug reaching the stomach, duodenum, gallbladder or pancreas cause ulcers, cholecystitis or pancreatitis.
+- Liver decompensation and biliary injury: Ascites, jaundice or encephalopathy in borderline liver function; bilomas or biliary strictures after ablation or HAI.
 - Repeat necrosectomy goes through the LAMS; the stent is planned for removal once the cavity resolves (protocols vary, often within about 4–6 weeks), so make sur
 - CT shows the LAMS dumbbell between stomach and collection; gas in the collection after stenting is expected and not by itself infection
 - Bleeding, often within the first week (procedural) and sometimes from pseudoaneurysm erosionEARLY (<30 D)
@@ -603,6 +1121,9 @@ Added in the port:
 - Hematemesis, melena or a sudden hemoglobin drop with a LAMS in place: CT angiography for pseudoaneurysm and IR embolization
 - Recurrent fever with a shrinking collection on imaging: stent occlusion
 - Date the LAMS was placed and the plan for removal
+- LAMS problems: Bleeding (pseudoaneurysm), migration, buried stent.
+- Residual necrosis: Infection or residual necrosis needing repeat necrosectomy.
+- Disconnected duct: Recurrent collections; long-term plastic stents may be left.
 - EGD can pass into the jejunum through the LAMS; the papilla remains accessible behind the obstruction only if the duodenum allows
 - LAMS between the stomach and a jejunal loop on CT; contrast flowing from the stomach into the jejunum confirms patency
 - Misdeployment with peritoneal leakEARLY (<30 D)
@@ -610,6 +1131,10 @@ Added in the port:
 - Tumor progression elsewhereLATE (MONTHS–YEARS)
 - Severe abdominal pain or peritonitis within days of EUS-GE: misdeployment or dislodgement; urgent CT and endoscopy/surgery
 - Diet usually advanced from liquids; recurrent vomiting means occlusion or obstruction downstream
+- Duodenum bypassed: Food skips the obstructed duodenum: iron and calcium absorption fall (minor in palliative care).
+- LAMS misdeployment: Leak or peritonitis; bleeding.
+- Stent occlusion: Food impaction or migration.
+- Tumor progression: Biliary obstruction; the papilla may become unreachable.
 - The stent usually covers the papilla, so later ERCP is difficult; EUS-guided biliary drainage or PTC are alternatives
 - Low-residue diet; chew well
 - Mesh stent visible on X-ray and CT; a change in position between films suggests migration
@@ -619,12 +1144,45 @@ Added in the port:
 - Biliary obstruction and cholangitisLATE (MONTHS–YEARS)
 - New jaundice or fever with a duodenal stent: biliary obstruction; ERCP may not be possible, involve advanced endoscopy or IR early
 - Whether a biliary stent is already in place and its type
+- Stent occlusion: Tumor ingrowth or food impaction → recurrent obstruction.
+- Migration or perforation: Duodenal stent migration or perforation.
+- Biliary obstruction: Biliary stent occlusion → cholangitis; the papilla is now inaccessible.
+- Avoid blind nasogastric tubes; they can dislodge or pass through the stent mesh
+- Endoscopy can pass through the stent with care; tell the endoscopist about any planned imaging or radiotherapy
+- Chest X-ray shows the stent position; compare with the post-procedure film for migration
+- Chest pain, bleeding or perforationEARLY (<30 D)
+- Migration, especially fully covered stents across the GE junctionANY TIME
+- Food bolus obstruction or tumour ingrowthLATE (MONTHS–YEARS)
+- Reflux and aspiration when the stent crosses the GE junctionANY TIME
+- Return of dysphagia: food bolus, migration or tumour growth; arrange endoscopy
+- Cough with drinking: new tracheoesophageal fistula
+- Diet advice given (soft food, sitting up, fizzy drinks after meals is common local advice), PPI use, and goals of care
+- Reflux across the GE junction: A stent across the cardia keeps it open: reflux and aspiration risk.
+- Migration: Most common with fully covered stents, often into the stomach.
+- Recurrent dysphagia: Tumour ingrowth or overgrowth, or food bolus impaction; treat endoscopically.
+- Pain, bleeding, fistula: Chest pain is common early; late erosion can cause bleeding or fistula.
+- Colonoscopy beyond the stent is usually avoided until resection; the scope should not be forced through a fresh stent
+- Abdominal X-ray shows stent position and expansion and whether the proximal colon has decompressed
+- Perforation, often earlyEARLY (<30 D)
+- MigrationANY TIME
+- Re-obstruction from tumour or stoolLATE (MONTHS–YEARS)
+- Tenesmus and pain with low stentsANY TIME
+- Abdominal pain, peritonism or free air after colonic stenting: perforation; urgent surgical review
+- Constipation and distension returning: re-obstruction; X-ray and stool softeners
+- Whether the stent is a bridge to surgery or palliative, and any plan for bevacizumab (raises perforation risk)
+- Proximal decompression: The dilated colon empties within 24–48 h; then bowel prep becomes possible.
+- Perforation: The most feared complication; higher with bevacizumab and steroid therapy.
+- Migration or re-obstruction: Tumour ingrowth or overgrowth, or stool impaction; manage with stent-in-stent or surgery.
+- Tenesmus and pain: Stents near the rectum cause pain and urgency; avoid placing in the low rectum.
 - Standard EGD and ERCP; anatomy is unchanged
 - No visible change on imaging
 - Abdominal pain, nausea or mild bleedingEARLY (<30 D)
 - Hypoglycemia if insulin or sulfonylureas are not reducedEARLY (<30 D)
 - Hypoglycemia after the procedure: review diabetes medications (DMR is investigational and usually done in trials)
 - Trial protocol and diabetes medication plan
+- Remodeled mucosa: Aims to improve insulin sensitivity.
+- Mild adverse events: Abdominal pain; rare duodenal stenosis.
+- Hypoglycemia: With concurrent diabetes medications.
 - Confirm the tip below the diaphragm in the stomach on X-ray before the first feed or medication; pH testing and auscultation alone are not reliable
 - Do not place blindly after recent upper-GI surgery, with a known Zenker diverticulum, or with severe facial or skull-base trauma
 - CXR: the tube should follow the esophagus in the midline, bisect the carina, cross the diaphragm and end in the stomach; a tube that follows a bronchus is in th
@@ -636,6 +1194,13 @@ Added in the port:
 - Coughing, desaturation or a tube tip in the lung on X-ray: remove immediately
 - Never feed through a tube whose position has not been confirmed
 - Expected duration; beyond about 4–6 weeks a gastrostomy is usually considered
+- Normal gastric physiology: The stomach still stores, mixes and doses food into the duodenum: bolus, intermittent or continuous feeds all work.
+- All absorption sites used: Food passes the duodenum and whole small bowel: no change in iron, calcium or B12 absorption.
+- Misplacement: Tube enters the trachea or lung (pneumothorax); rarely intracranial with skull-base fracture. Confirm before use: X-ray, not listening for air.
+- Reflux and aspiration: The tube props the LES open; aspiration risk remains. Head of bed 30-45°.
+- Nose and sinus: Nasal pressure ulcer, epistaxis, sinusitis, otitis; discomfort.
+- Dislodgement: Often pulled out by agitated patients: a nasal bridle reduces this.
+- Clogging: Thin tubes block with medications and thick feeds; flush with water.
 - Placed endoscopically or under fluoroscopy; repositioning usually needs the same
 - Feeds must run continuously by pump; there is no gastric reservoir
 - Abdominal X-ray: the tip should pass the pylorus, follow the duodenal C-loop and end to the left of the spine beyond the ligament of Treitz
@@ -645,6 +1210,13 @@ Added in the port:
 - Diarrhea or intolerance with bolus or rapid feedsANY TIME
 - Vomiting tube feed: the tip has likely migrated into the stomach; stop feeds and check position
 - Why post-pyloric feeding was chosen (gastroparesis, aspiration, pancreatitis)
+- Stomach bypassed: No gastric reservoir: continuous pump feeds only; bolus feeds cause cramping and diarrhea (dumping-like).
+- Duodenum partly bypassed: Feeds enter beyond the duodenum: iron and calcium absorption may fall with long use.
+- Less reflux: Feeding beyond the pylorus lowers (but does not remove) aspiration risk.
+- Misplacement: Airway placement and coiling in the stomach; confirm by X-ray.
+- Migration back: Tip flips back into the stomach, especially with vomiting.
+- Clogging: Long, narrow tubes clog easily; flush often, avoid crushed tablets.
+- Nose and sinus: Nasal ulcer, sinusitis, discomfort, dislodgement.
 - Tube out before the tract has matured (roughly the first 4 weeks; longer with poor healing or steroids): do not reinsert blindly; keep NPO, cover the site, and 
 - A mature tract closes within hours: if a mature tube falls out, place a replacement or a Foley catheter of similar size into the tract to keep it open, then con
 - External bumper should allow about 1 cm of movement; a tight bumper causes ulceration and buried bumper
@@ -659,6 +1231,12 @@ Added in the port:
 - Pain with feeding, leakage around the tube or fever in the first days: stop feeds, check position with contrast, and look for peritonitis
 - Tube cannot be rotated or pushed in: buried bumper; endoscopy
 - Date of placement and tube type and size
+- Gastric feeding: Normal storage and emptying: bolus, intermittent or continuous feeds; all absorption sites used.
+- Buried bumper: Internal bumper too tight → grows into the gastric wall: pain, leak, cannot push tube in. Keep 1-2 cm play; push and rotate once healed.
+- Site problems: Peristomal infection (cefazolin before placement), leakage, granulation tissue.
+- Early dislodgement: Before the tract matures (~4 weeks): peritonitis risk; needs imaging, not blind replacement.
+- Aspiration: Gastric feeds still reflux; aspiration pneumonia risk persists.
+- Bleeding and injury: Bleeding (high-risk procedure for antithrombotics); colon or liver punctured on the way in (rare); pneumoperitoneum is common and usually h
 - T-fasteners hold the stomach to the abdominal wall early; the visible sutures are cut or fall off after a few weeks as instructed by IR
 - Balloon tubes: check balloon water volume weekly as instructed; a deflated balloon lets the tube slip out
 - Contrast injection under fluoroscopy confirms the balloon in the stomach
@@ -667,12 +1245,23 @@ Added in the port:
 - Balloon deflation or ruptureANY TIME
 - Tube out in the first weeks: do not reinsert; contact IR
 - Tube type (balloon vs other) and balloon volume
+- Gastric feeding: Same physiology as a PEG: bolus or continuous feeds; all absorption sites used.
+- Balloon problems: Balloon deflates or bursts → tube falls out; check balloon water weekly; tube exchange every few months.
+- Leak and infection: Peristomal leak and infection; T-fasteners can cause local pain or abscess; they are cut or fall out after 2-4 weeks.
+- Early dislodgement: Before the tract matures: peritonitis risk; gastropexy lowers but does not remove it.
+- Clogging: Smaller tubes (often 12-18 Fr) clog more than PEG tubes.
+- Radiation and access: IR placement uses X-rays and needs a nasogastric tube to inflate the stomach; colon or liver can be in the way (CT first if unclear).
 - Contrast through the tube confirms position; postoperative free air is expected early
 - Operative risks of the accompanying surgeryEARLY (<30 D)
 - Leak around the tube, wound infectionEARLY (<30 D)
 - DislodgementANY TIME
 - Peritonitis or feed leaking into the abdomen: stop feeds, CT with contrast via the tube, surgical review
 - Operation it was placed with and the type of catheter (balloon, Malecot)
+- Gastric feeding: Normal gastric storage and emptying; bolus or continuous feeds.
+- Operative risks: General anesthesia, wound infection, ileus, incisional hernia; higher morbidity than PEG or IR.
+- Leak and site problems: Leak around the tube, skin breakdown, granulation tissue.
+- Dislodgement: Early displacement risks peritonitis, although the gastropexy protects the tract.
+- Aspiration: Gastric reflux and aspiration still possible.
 - The jejunal arm cannot be replaced at the bedside; repositioning needs endoscopy or fluoroscopy
 - Feed through the J port by continuous pump; use the G port to vent or drain
 - Abdominal X-ray: the J-arm should follow the duodenal C-loop beyond the ligament of Treitz; a J-arm coiled in the stomach has migrated
@@ -683,12 +1272,25 @@ Added in the port:
 - Rare: intussusception around the J-armANY TIME
 - Vomiting feed or tube feed coming out of the G port: J-arm migration; stop jejunal feeds and confirm position
 - Which port is which (labels wear off) and the size of the J-arm
+- Jejunal feeds: Stomach bypassed: continuous pump feeds only; watch iron and calcium with long use.
+- Gastric venting: The gastric port drains air and secretions, relieving vomiting and bloating.
+- Buried bumper: Same gastrostomy risks: buried bumper, site infection, leak.
+- J-arm migration: The extension flips back into the stomach or kinks in the duodenum; needs replacement under endoscopy or fluoroscopy.
+- Clogging: Narrow jejunal lumen clogs easily; flush often, use liquid medications.
+- Aspiration: Lower than gastric feeding but not zero.
+- Rare: intussusception: The jejunal tip can lead to intussusception or bowel perforation.
 - Direct jejunal tube: replacement and troubleshooting need endoscopy; do not reinsert blindly
 - Continuous pump feeds only
 - Tube enters a loop of proximal jejunum in the left upper quadrant; contrast study confirms position
 - Jejunal volvulus or obstruction around the fixation pointANY TIME
 - Colicky pain, vomiting and distension: small-bowel volvulus or obstruction at the tube site; CT
 - Placed with enteroscopy; the endoscopy team manages problems
+- Jejunal feeds: No reservoir: continuous pump feeds; bolus feeding causes cramps and diarrhea.
+- Stomach and duodenum bypassed: Feeds skip the stomach and duodenum: lower aspiration risk; iron and calcium absorption may fall.
+- Leak and infection: Site infection, leak; jejunal leak can cause peritonitis.
+- Volvulus or obstruction: The jejunum is fixed to the wall at one point: rare volvulus or obstruction around the tube.
+- Dislodgement: Jejunal tracts close quickly; early loss can cause peritonitis.
+- Technically difficult: Lower success than PEG; bleeding and bowel perforation during placement.
 - Needle-catheter jejunostomies are narrow and clog easily; never use them for crushed tablets
 - Continuous pump feeds only; do not replace blindly
 - Catheter enters a jejunal loop near the left upper quadrant; contrast through the catheter shows position and leaks
@@ -697,6 +1299,12 @@ Added in the port:
 - Pneumatosis and small-bowel necrosis with feeding in shockEARLY (<30 D)
 - Distension, rising lactate or hemodynamic instability during jejunal feeds: stop feeds and evaluate for bowel ischemia
 - Operation it was placed with (esophagectomy, Whipple) and when feeds can be weaned
+- Jejunal feeds: Continuous pump feeding; can start within 24 h of surgery.
+- Upper anastomoses protected: Feeds enter below an esophageal, gastric or pancreatic anastomosis, so nutrition continues if it leaks.
+- Leak and peritonitis: Leak at the entry site or a pulled catheter can cause peritonitis.
+- Obstruction or volvulus: The fixed loop can kink or twist; small bowel obstruction or internal hernia.
+- Clogging and dislodgement: Fine catheters clog and fall out; they often cannot be replaced once removed.
+- Pneumatosis and necrosis: Rare but serious: bowel ischemia from feeding a poorly perfused gut (shock); stop feeds if distension or pain.
 - Gastrostomy into the excluded stomach can also be used for decompression or as a route for ERCP; a dislodged tube needs IR or the surgical team
 - Contrast through the tube fills the excluded stomach and duodenum, not the pouch
 - Leak and peritonitisEARLY (<30 D)
@@ -704,3 +1312,8 @@ Added in the port:
 - Injury to an overlying Roux limb or bowel loopEARLY (<30 D)
 - Abdominal pain and fever after placement: leak; CT with contrast via the tube
 - Bypass anatomy and whether the tube is for feeding, decompression or endoscopic access
+- Duodenum used again: Feeds go stomach → duodenum → BP limb: better iron, calcium, vitamin D and protein absorption.
+- Normal digestive mixing: Feeds meet bile and pancreatic enzymes early, unlike food eaten by mouth after bypass.
+- Hard to reach: Cannot be placed by standard PEG; needs IR, laparoscopy or EUS.
+- Leak and site problems: Leak, infection; the excluded stomach may be away from the wall.
+- Roux limb in the way: Risk of puncturing the Roux limb or colon; CT planning helps.
