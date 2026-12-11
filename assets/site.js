@@ -551,6 +551,75 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     t.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('text');if(!x||x.closest('.hot')||t.__moved)return;x.classList.toggle('lbl-hid');syncGlobal();});
     return {hideAll:()=>tx().forEach(x=>x.classList.add('lbl-hid')),showAll:()=>tx().forEach(x=>x.classList.remove('lbl-hid')),count:()=>tx().filter(x=>x.classList.contains('lbl-hid')).length};
   }
+  // ---------- full screen layout: diagram plus a resizable, scrollable text panel (captions, steps, key) ----------
+  // The text that normally sits under a diagram moves into a side panel (or a lower panel on narrow/portrait screens),
+  // so nothing needs page scrolling. Divider size, text size and panel visibility are remembered per browser.
+  const LSG=k=>{try{return localStorage.getItem(k);}catch(e){return null;}},LSS=(k,v)=>{try{localStorage.setItem(k,String(v));}catch(e){}};
+  const STACK=window.matchMedia?matchMedia('(max-width: 899px), (max-aspect-ratio: 1/1)'):{matches:false,addEventListener(){}};
+  const clampN=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const VZD={side:36,split:55,text:1};
+  const VZ={side:clampN(parseFloat(LSG('atlas-vz-side'))||VZD.side,20,65),split:clampN(parseFloat(LSG('atlas-vz-split'))||VZD.split,25,85),
+    text:clampN(parseFloat(LSG('atlas-vz-text'))||VZD.text,0.8,2),hide:LSG('atlas-vz-noside')==='1'};
+  const SIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M14 4v16M17 9h1M17 12h1M17 15h1"/></svg>';
+  const sideBtns=[],textPcts=[],splits=[];
+  function drawSideBtn(b){b.innerHTML=SIC+'<span>'+(VZ.hide?'Show text':'Hide text')+'</span>';b.setAttribute('aria-pressed',String(!VZ.hide));
+    b.title=VZ.hide?'Show the caption and notes beside the diagram':'Hide the text panel so the diagram fills the screen';b.setAttribute('aria-label',VZ.hide?'Show text panel':'Hide text panel');}
+  function vzApply(){root.style.setProperty('--vz-a',(100-VZ.side)+'fr');root.style.setProperty('--vz-b',VZ.side+'fr');
+    root.style.setProperty('--vz-ra',VZ.split+'fr');root.style.setProperty('--vz-rb',(100-VZ.split)+'fr');root.style.setProperty('--vz-text',VZ.text);
+    root.classList.toggle('vz-noside',VZ.hide);sideBtns.forEach(drawSideBtn);textPcts.forEach(x=>x.textContent=Math.round(VZ.text*100)+'%');
+    splits.forEach(sp=>{const st=STACK.matches;sp.setAttribute('aria-orientation',st?'horizontal':'vertical');
+      const now=Math.round(st?VZ.split:100-VZ.side);sp.setAttribute('aria-valuenow',String(now));sp.setAttribute('aria-valuetext','Diagram '+now+'% of the space');});
+    refit();}
+  function setText(v){VZ.text=clampN(Math.round(v*10)/10,0.8,2);LSS('atlas-vz-text',VZ.text);vzApply();}
+  function setHide(h){VZ.hide=h;LSS('atlas-vz-noside',h?'1':'0');vzApply();}
+  vzApply();STACK.addEventListener&&STACK.addEventListener('change',vzApply);
+  function buildFull(fig,t){
+    if(fig.__vzBody)return;
+    let core=t;while(core.parentElement&&core.parentElement!==fig)core=core.parentElement;
+    if(core.parentElement!==fig)return;
+    const after=[];for(let n=core.nextElementSibling;n;n=n.nextElementSibling)after.push(n);
+    const top=after.filter(n=>n.classList.contains('vp-morph'));
+    const items=after.filter(n=>n.tagName!=='SCRIPT'&&n.tagName!=='TEMPLATE'&&!top.includes(n)&&!n.classList.contains('anat-scrollhint'));
+    const keyFirst=items.filter(n=>!n.classList.contains('anat-fslegend')),keyLast=items.filter(n=>n.classList.contains('anat-fslegend'));
+    if(!items.length)return;
+    const E2=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html)e.innerHTML=html;return e;};
+    const body=E2('div','vz-body'),split=E2('div','vz-split'),side=E2('div','vz-side'),inner=E2('div','vz-side-in');
+    split.setAttribute('role','separator');split.tabIndex=0;split.setAttribute('aria-label','Resize diagram and text panel');
+    split.setAttribute('aria-valuemin','0');split.setAttribute('aria-valuemax','100');split.title='Drag to resize. Arrow keys resize; Home resets.';
+    side.setAttribute('role','region');side.setAttribute('aria-label','Text panel');side.tabIndex=-1;
+    const sb=E2('div','vz-sidebar');sb.setAttribute('role','toolbar');sb.setAttribute('aria-label','Text size');
+    sb.appendChild(E2('span','vz-side-t','Text size'));
+    const mkb=(html,label,fn,cls)=>{const b=E2('button',cls,html);b.type='button';b.setAttribute('aria-label',label);b.title=label;b.addEventListener('click',fn);sb.appendChild(b);return b;};
+    mkb('A<span aria-hidden="true">−</span>','Smaller text',()=>setText(VZ.text-0.1),'vz-tdown');
+    const pc=E2('span','vz-tpct');pc.setAttribute('aria-live','polite');sb.appendChild(pc);textPcts.push(pc);
+    mkb('A<span aria-hidden="true">+</span>','Larger text',()=>setText(VZ.text+0.1),'vz-tup');
+    mkb('Reset','Reset text size',()=>setText(1),'vz-treset');
+    side.append(sb,inner);
+    top.forEach(n=>fig.insertBefore(n,core));
+    fig.insertBefore(body,core);inner.append(...keyFirst,...keyLast);body.append(core,split,side);core.classList.add('vz-core');
+    fig.classList.add('vz-has-side');splits.push(split);
+    fig.__vzBody=body;fig.__vzSplit=split;fig.__vzUndo=()=>{const i=splits.indexOf(split);if(i>=0)splits.splice(i,1);const j=textPcts.indexOf(pc);if(j>=0)textPcts.splice(j,1);
+      body.replaceWith(core);core.classList.remove('vz-core');let ref=core;
+      after.forEach(n=>{if(top.includes(n)||items.includes(n))ref.after(n);ref=n;});
+      fig.classList.remove('vz-has-side');fig.__vzBody=fig.__vzSplit=fig.__vzUndo=null;};
+    // divider: drag (mouse, pen, touch) and keyboard
+    let drag=null,raf=0;
+    const share=e=>{const r=body.getBoundingClientRect();if(STACK.matches){VZ.split=clampN((e.clientY-r.top)/r.height*100,25,85);}else{VZ.side=clampN((r.right-e.clientX)/r.width*100,20,65);}
+      if(!raf)raf=requestAnimationFrame(()=>{raf=0;vzApply();});};
+    split.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag=e.pointerId;try{split.setPointerCapture(e.pointerId);}catch(_){}split.classList.add('vz-dragging');e.preventDefault();});
+    split.addEventListener('pointermove',e=>{if(drag===e.pointerId)share(e);});
+    const end=e=>{if(drag!==e.pointerId)return;drag=null;split.classList.remove('vz-dragging');LSS('atlas-vz-side',Math.round(VZ.side));LSS('atlas-vz-split',Math.round(VZ.split));};
+    split.addEventListener('pointerup',end);split.addEventListener('pointercancel',end);
+    split.addEventListener('dblclick',()=>{VZ.side=VZD.side;VZ.split=VZD.split;LSS('atlas-vz-side',VZ.side);LSS('atlas-vz-split',VZ.split);vzApply();});
+    split.addEventListener('keydown',e=>{const st=STACK.matches,k=e.key;let d=0;
+      if(k==='Home'){VZ.side=VZD.side;VZ.split=VZD.split;}
+      else if(st&&(k==='ArrowUp'||k==='ArrowDown'))d=k==='ArrowUp'?-5:5;
+      else if(!st&&(k==='ArrowLeft'||k==='ArrowRight'))d=k==='ArrowLeft'?5:-5;
+      else return;
+      e.preventDefault();if(st)VZ.split=clampN(VZ.split+d,25,85);else VZ.side=clampN(VZ.side+d,20,65);
+      LSS('atlas-vz-side',Math.round(VZ.side));LSS('atlas-vz-split',Math.round(VZ.split));vzApply();});
+    vzApply();
+  }
   function setup(t){
     if(t.dataset.vz||!t.querySelector(':scope>svg'))return;t.dataset.vz='1';
     const fig=t.closest('.pfig, .anat-figure, .xr-case')||t.parentElement;
@@ -565,6 +634,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     const L=labelAPI(t);let lb=null;
     if(L){lb=mk('','Hide labels',()=>{L.count()?L.showAll():L.hideAll();drawLab();syncGlobal();},'lab-btn');}
     if(L){const bb=mk('','Show blanks',()=>setBlanks(!root.classList.contains('lbl-blanks')),'blank-btn');blankBtns.push(bb);drawBlank(bb);}
+    const bsd=mk('','Hide text panel',()=>setHide(!VZ.hide),'vz-side-btn');sideBtns.push(bsd);drawSideBtn(bsd);
     const bx=mk(IC.full+'<span>Full screen</span>','Full screen',()=>openFig===fig?close():open(),'vz-full-btn');
     function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.title=h?'Show every label':'Hide all labels (or click any single label to hide it)';lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
     t.parentNode.insertBefore(bar,t);
@@ -574,7 +644,9 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       if(openFig!==fig){['height','min-height'].forEach(k=>t.style.removeProperty(k));['width','height','min-width','max-width','max-height','margin'].forEach(k=>svg.style.removeProperty(k));return;}
       t.style.setProperty('height','0px',IMP);
       const fr=fig.getBoundingClientRect(),tr=t.getBoundingClientRect(),pb=parseFloat(getComputedStyle(fig).paddingBottom)||10;
-      const H=Math.max(260,Math.floor(fig.clientHeight-(tr.top-fr.top+fig.scrollTop)-pb-2));
+      let H;const body=fig.__vzBody;
+      if(body){const sp=fig.__vzSplit,st=STACK.matches&&!VZ.hide;const bottom=st&&sp?sp.getBoundingClientRect().top:body.getBoundingClientRect().bottom;H=Math.max(120,Math.floor(bottom-tr.top-4));}
+      else H=Math.max(260,Math.floor(fig.clientHeight-(tr.top-fr.top+fig.scrollTop)-pb-2));
       t.style.setProperty('height',H+'px',IMP);t.style.setProperty('min-height',H+'px',IMP);
       const vb=svg.viewBox&&svg.viewBox.baseVal;const ar=vb&&vb.width&&vb.height?vb.width/vb.height:1.5;
       const cs=getComputedStyle(t),W=t.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-1,Hc=t.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-1;let fw=Math.min(W,Hc*ar),fh=fw/ar;
@@ -587,11 +659,11 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       const r=t.getBoundingClientRect();if(cx==null){cx=r.left+t.clientWidth/2;cy=r.top+t.clientHeight/2;}
       const ox=cx-r.left,oy=cy-r.top,px=t.scrollLeft+ox,py=t.scrollTop+oy,k=ns/sc;
       sc=ns;render();t.scrollLeft=px*k-ox;t.scrollTop=py*k-oy;}
-    function open(){if(openFig)openFig.__vzClose();openFig=fig;fig.classList.add('vz-full');root.classList.add('vz-lock');
+    function open(){if(openFig)openFig.__vzClose();openFig=fig;fig.classList.add('vz-full');root.classList.add('vz-lock');buildFull(fig,t);
       bx.innerHTML=IC.exit+'<span>Exit full screen</span>';bx.setAttribute('aria-label','Exit full screen');bx.title='Exit full screen (Esc)';bx.setAttribute('aria-pressed','true');
       try{if(fig.requestFullscreen&&document.fullscreenEnabled)fig.requestFullscreen().then(()=>{if(openFig!==fig&&document.fullscreenElement===fig)document.exitFullscreen().catch(()=>{});refit();}).catch(()=>{});}catch(e){}
       sc=1;render();refit();fig.scrollTop=0;bx.focus();}
-    function close(){fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;sc=1;fitters.forEach(f=>{if(f.fig===fig)f.fit();});
+    function close(){if(fig.__vzUndo)fig.__vzUndo();fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;sc=1;fitters.forEach(f=>{if(f.fig===fig)f.fit();});
       bx.innerHTML=IC.full+'<span>Full screen</span>';bx.setAttribute('aria-label','Full screen');bx.title='Full screen';bx.setAttribute('aria-pressed','false');
       try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});}catch(e){}
       render();fig.scrollIntoView({block:'nearest'});}

@@ -11,6 +11,13 @@ export const REF = {
   palmer: R('10.2215/CJN.08580813', 'Palmer BF. Regulation of potassium homeostasis. Clin J Am Soc Nephrol 2015;10:1050'), // 24721891
   spasovski: R('10.1530/EJE-13-1020', 'Spasovski G, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1'), // 24569125
   dapa: R('10.1056/NEJMoa2024816', 'Heerspink HJL, et al. Dapagliflozin in patients with chronic kidney disease (DAPA-CKD). N Engl J Med 2020;383:1436'), // 32970396
+  kdigoAki: R('10.1186/cc11455', 'Lameire N, Kellum JA; KDIGO AKI Guideline Work Group. Contrast-induced acute kidney injury and renal support for acute kidney injury: a KDIGO summary (Part 2). Crit Care 2013;17:205'), // 23394215
+  tandukar: R('10.1016/j.chest.2018.09.004', 'Tandukar S, Palevsky PM. Continuous renal replacement therapy: who, when, why, and how. Chest 2019;155:626'), // 30266628
+  atn: R('10.1056/NEJMoa0802639', 'VA/NIH Acute Renal Failure Trial Network (Palevsky PM, et al). Intensity of renal support in critically ill patients with acute kidney injury. N Engl J Med 2008;359:7'), // 18492867
+  renalTrial: R('10.1056/NEJMoa0902413', 'RENAL Replacement Therapy Study Investigators (Bellomo R, et al). Intensity of continuous renal-replacement therapy in critically ill patients. N Engl J Med 2009;361:1627'), // 19846848
+  rich: R('10.1001/jama.2020.18618', 'Zarbock A, et al. Effect of regional citrate anticoagulation vs systemic heparin anticoagulation during continuous kidney replacement therapy (RICH). JAMA 2020;324:1629'), // 33095849
+  convince: R('10.1056/NEJMoa2304820', 'Blankestijn PJ, et al. Effect of hemodiafiltration or hemodialysis on mortality in kidney failure (CONVINCE). N Engl J Med 2023;389:700'), // 37326323
+  ispd: R('10.1177/08968608221080586', 'Li PKT, et al. ISPD peritonitis guideline recommendations: 2022 update on prevention and treatment. Perit Dial Int 2022;42:110'), // 35264029
   credence: R('10.1056/NEJMoa1811744', 'Perkovic V, et al. Canagliflozin and renal outcomes in type 2 diabetes and nephropathy (CREDENCE). N Engl J Med 2019;380:2295') // 30990260
 };
 export const TEXTS = {

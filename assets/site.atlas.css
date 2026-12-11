@@ -227,6 +227,44 @@ html.lbl-blanks .anat-svg .anat-label.lbl-hid .anat-leader{stroke:var(--line)!im
 .vz-full .anat-scrollhint{display:none!important}
 .xr-case.vz-full .xr{max-width:none}
 html.vz-lock,html.vz-lock body{overflow:hidden!important}
+/* full screen: diagram + resizable text panel; the page itself never scrolls, each pane scrolls on its own */
+.vz-side-btn{display:none!important}
+.vz-full.vz-has-side .vz-bar .vz-side-btn{display:inline-flex!important}
+.vz-full .vz-body{flex:1 1 auto;min-height:min(340px,72vh);display:grid;grid-template-columns:minmax(0,var(--vz-a,64fr)) 14px minmax(0,var(--vz-b,36fr));grid-template-rows:minmax(0,1fr)}
+.vz-full .vz-core{min-width:0;min-height:0;overflow:hidden}
+.vz-full .vz-body>.vz-core.vz-t{overflow:auto!important}
+.vz-full .vz-split{position:relative;cursor:col-resize;touch-action:none;display:flex;align-items:center;justify-content:center;border-radius:6px;outline-offset:-2px}
+.vz-full .vz-split::before{content:"";width:4px;height:48px;max-height:40%;border-radius:4px;background:var(--line);transition:background .15s}
+.vz-full .vz-split:hover::before,.vz-full .vz-split:focus-visible::before,.vz-full .vz-split.vz-dragging::before{background:var(--blue)}
+.vz-full .vz-side{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.vz-full .vz-sidebar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 10px;background:var(--paper);border-bottom:1px solid var(--line);font-size:13px}
+.vz-full .vz-side-t{color:var(--muted);font-weight:600;margin-right:auto}
+.vz-full .vz-sidebar button{min-width:36px;height:32px;padding:0 9px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.vz-full .vz-sidebar button:hover{border-color:var(--blue)}
+.vz-full .vz-sidebar .vz-treset{font-weight:500}
+.vz-full .vz-tpct{min-width:3.2em;text-align:center;font-variant-numeric:tabular-nums}
+.vz-full .vz-side-in{zoom:var(--vz-text,1);padding:10px 14px 16px;overflow-wrap:anywhere}
+.vz-full .vz-side-in>*{max-width:none}
+.vz-full .vz-side-in>figcaption{margin:0}
+.vz-full .vz-side-in .anat-fslegend:not([hidden]){margin:0 0 10px}
+.vz-full .vz-side-in .anat-fslegend ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+html.vz-noside .vz-full .vz-body{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+html.vz-noside .vz-full .vz-split,html.vz-noside .vz-full .vz-side{display:none!important}
+@media (max-width:899px),(max-aspect-ratio:1/1){
+  .vz-full .vz-body{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,var(--vz-ra,55fr)) 18px minmax(0,var(--vz-rb,45fr))}
+  .vz-full .vz-split{cursor:row-resize}
+  .vz-full .vz-split::before{width:56px;height:4px;max-height:none;max-width:40%}
+}
+@media (prefers-reduced-motion:reduce){.vz-full .vz-split::before{transition:none}}
+.vz-full.vz-has-side .vz-core .vz-hint{display:none}
+@media (max-width:599px){
+  .vz-full .vz-hint{display:none}
+  .vz-full .vz-bar,.vz-full .povl,.vz-full .vp-seg.modes,.vz-full .pfig-ctrl{flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;justify-content:flex-start}
+  .vz-full .vz-bar,.vz-full .povl,.vz-full .pfig-ctrl,.vz-full .pfig-head{flex-shrink:0!important;min-height:max-content}
+  .vz-full .vz-bar>*,.vz-full .povl>*,.vz-full .vp-seg.modes>*,.vz-full .pfig-ctrl>*{flex:none}
+  .vz-full .vz-bar button:not(.anat-fsw):not(.anat-fskey)>span{display:none}
+  .vz-full .vz-bar button{padding:0 8px}
+}
 .vz-bar .lab-btn[aria-pressed="true"],.lab-global[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:var(--paper)}
 .lab-global{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:700;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);border-radius:999px;padding:6px 12px;cursor:pointer}
 .lab-global svg{width:15px;height:15px;flex:none}

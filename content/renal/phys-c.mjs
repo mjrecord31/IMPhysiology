@@ -2,7 +2,7 @@
 import { section, pfig, card, ul, table, def } from '../../build/author/html.mjs';
 import { text, g, box } from '../../build/author/svg.mjs';
 import { REF, TEXTS } from './refs.mjs';
-import { arr, xm, sumBox, stepBox } from './phys-a.mjs';
+import { arr, xm, sumBox, stepBox, tube } from './phys-a.mjs';
 
 // ======================= 7. Calcium, phosphate, PTH, FGF23, vitamin D =======================
 function caFig() {
@@ -143,14 +143,94 @@ function dialFig() {
   });
 }
 
+
+// ======================= 8b. Modalities: one circuit, different fluid ports and speeds =======================
+function modFig() {
+  const P = 'fmod', OVK = 'ihd sled scuf cvvh cvvhd cvvhdf hdf';
+  const pre = 'M220 112 L220 150', post = 'M515 112 L515 150', dial = 'M535 262 L535 212 L460 212', eff = 'M260 214 L230 214 L230 262';
+  const blood = 'M110 150 L260 150', ret = 'M460 150 L560 150 L560 40 L65 40 L65 110';
+  const port = d => tube(d, 3, 'var(--c-tisln)', ' stroke-dasharray="5 4" fill="none"');
+  const on = (d, c) => tube(d, 8, c, ' fill="none" stroke-opacity=".9"');
+  const OFF = { pre: [220, 131], post: [515, 131], dial: [535, 236] };
+  const offs = (...k) => k.map(x => xm(OFF[x][0], OFF[x][1], 7)).join('');
+  const ufArrows = (w = 2.4) => [300, 350, 400].map(x => `<line x1="${x}" y1="158" x2="${x}" y2="198" class="ln acid" stroke-width="${w}" marker-end="url(#${P}-acid)"/>`).join('');
+  const diffArrows = () => [290, 340, 390, 430].map(x => `<line x1="${x}" y1="160" x2="${x}" y2="196" class="ln base" stroke-dasharray="3 3" marker-end="url(#${P}-base)"/>`).join('');
+  let s = '';
+  // patient and blood circuit (every extracorporeal modality)
+  s += box(20, 110, 90, 120, ['Patient', 'catheter or', 'fistula'], 'box', 'sl');
+  s += tube(blood, 8, 'var(--c-art)', ' fill="none"') + tube(ret, 8, 'var(--c-vein)', ' fill="none"');
+  s += text(300, 30, 'Return (venous) line → back to the patient', 'ss');
+  s += `<circle cx="160" cy="150" r="14" class="box"/>` + text(160, 154, 'P', 'sl') + text(160, 182, 'blood pump', 'ss');
+  s += `<rect x="260" y="115" width="200" height="120" rx="12" class="box"/>`;
+  s += `<rect x="263" y="118" width="194" height="54" rx="9" class="art" fill-opacity=".12" style="stroke:none"/>` + `<rect x="263" y="178" width="194" height="54" rx="9" class="lum"/>`;
+  s += `<line x1="262" y1="175" x2="458" y2="175" class="wall" stroke-dasharray="8 5"/>`;
+  s += text(360, 132, 'Filter: blood side', 'ss') + text(360, 228, 'fluid side', 'ss') + text(470, 178, 'membrane', 'ss', 'start');
+  s += arr(276, 146, 446, 146, P, 'art');
+  // optional ports (dashed when idle)
+  s += port(pre) + port(post) + port(dial) + tube(eff, 8, 'var(--c-acid)', ' fill="none" stroke-opacity=".75"');
+  s += box(170, 78, 100, 34, ['Replacement', '(pre-filter)'], 'box', 'ss') + box(465, 78, 100, 34, ['Replacement', '(post-filter)'], 'box', 'ss');
+  s += box(480, 262, 110, 34, 'Dialysate in', 'box', 'ss') + box(170, 262, 120, 34, 'Effluent (waste)', 'box', 'ss');
+  // steps
+  s += g({ 'data-s': '2' }, ufArrows());
+  s += g({ 'data-s': '3', 'data-ovhide': OVK }, on(dial, 'var(--c-base)') + diffArrows() + arr(446, 206, 276, 206, P, 'base'));
+  s += g({ 'data-s': '4', 'data-ovhide': OVK }, on(pre, 'var(--c-horm)') + on(post, 'var(--c-horm)'));
+  s += stepBox('1', OVK, 330, 'Every machine modality uses this circuit', 'blood out → pump → filter → back; the fluid side decides what kind of therapy it is');
+  s += stepBox('2', OVK, 330, 'Ultrafiltration (UF): pressure pulls plasma water across', 'UF = fluid removal; on its own it clears very little solute');
+  s += stepBox('3', OVK, 330, 'Add dialysate on the fluid side → DIFFUSION ("D")', 'small solutes (urea, K⁺) move down their gradient into countercurrent dialysate');
+  s += stepBox('4', OVK, 330, 'Add replacement fluid and filter extra water → CONVECTION ("F")', 'solvent drag clears small and middle molecules; clean fluid replaces what was filtered');
+  s += stepBox('5', OVK, 330, 'Then the clock: intermittent (3–4 h) · prolonged (6–12 h) · continuous (24 h)', 'same physics; slower flows over longer time = gentler on BP and on brain water shifts');
+  // overlays: one per modality
+  const M = (k, lines, l1, l2) => g({ 'data-ov': k }, lines) + sumBox(k, 330, l1, l2);
+  s += M('ihd', on(dial, 'var(--c-base)') + diffArrows() + arr(446, 206, 276, 206, P, 'base') + offs('pre', 'post') + text(360, 104, 'FAST: 3–4 h', 'sl acid'),
+    'Intermittent hemodialysis (IHD): diffusion, fast', 'high blood and dialysate flows · 3–4 h · ESKD typically 3×/week · fastest K⁺ and toxin removal');
+  s += M('sled', on(dial, 'var(--c-base)') + diffArrows() + arr(446, 206, 276, 206, P, 'base') + offs('pre', 'post') + text(360, 104, 'SLOWER: 6–12 h', 'sl acid'),
+    'SLED / PIRRT: the same dialysis, slower and longer', 'lower blood and dialysate flows · 6–12 h, often daily or overnight · on an ordinary HD machine');
+  s += M('scuf', ufArrows(4) + offs('pre', 'post', 'dial') + text(360, 104, 'FLUID ONLY', 'sl acid'),
+    'SCUF / isolated ultrafiltration: water removal only', 'no dialysate, no replacement · removes fluid · negligible solute clearance');
+  s += M('cvvh', on(pre, 'var(--c-horm)') + on(post, 'var(--c-horm)') + ufArrows(4) + offs('dial') + text(360, 104, 'CONTINUOUS: 24 h', 'sl acid'),
+    'CVVH (hemoFILTRATION): convection', 'large UF replaced by clean fluid before and/or after the filter · no dialysate · 24 h');
+  s += M('cvvhd', on(dial, 'var(--c-base)') + diffArrows() + arr(446, 206, 276, 206, P, 'base') + offs('pre', 'post') + text(360, 104, 'CONTINUOUS: 24 h', 'sl acid'),
+    'CVVHD (hemoDIALYSIS, continuous): diffusion', 'slow dialysate on the fluid side · no replacement fluid · 24 h');
+  s += M('cvvhdf', on(dial, 'var(--c-base)') + on(pre, 'var(--c-horm)') + on(post, 'var(--c-horm)') + diffArrows() + ufArrows(4) + text(360, 104, 'CONTINUOUS: 24 h', 'sl acid'),
+    'CVVHDF (hemoDIAFILTRATION, continuous): both', 'dialysate (diffusion) + replacement fluid (convection) · 24 h');
+  s += M('hdf', on(dial, 'var(--c-base)') + on(post, 'var(--c-horm)') + diffArrows() + ufArrows(4) + offs('pre') + text(360, 104, 'INTERMITTENT: ~4 h', 'sl acid'),
+    'Online hemodiafiltration (HDF): chronic outpatient', 'high-flux dialysis plus a large convection volume each session · ESKD, 3×/week');
+  return pfig({
+    id: 'pf-modality', prefix: P, title: 'Dialysis modalities compared: one circuit, different fluid ports and speeds', tag: 'Stepwise · modality overlays', w: 640, h: 390,
+    label: 'Extracorporeal kidney replacement circuit with optional dialysate and replacement-fluid ports',
+    desc: 'Blood flows from the patient through a pump into a filter and back. The fluid side of the filter can receive dialysate (countercurrent, for diffusion), and replacement fluid can be added before or after the filter (for convection); effluent leaves to waste. Overlays light up which ports each modality uses: intermittent hemodialysis, SLED, SCUF, CVVH, CVVHD, CVVHDF and online hemodiafiltration, with crosses on unused ports and their typical duration.',
+    svg: s,
+    steps: [
+      ['The shared circuit', 'Blood leaves through a dual-lumen dialysis catheter (or a fistula or graft in ESKD), a pump drives it through the filter, and it returns. IHD, SLED and every CRRT mode share this circuit; peritoneal dialysis is the exception (the peritoneum is the filter).'],
+      ['Ultrafiltration', 'Transmembrane pressure pushes plasma water into the effluent. This is how every modality removes fluid. UF alone (SCUF) clears almost no solute.'],
+      ['Diffusion: add dialysate', 'Running dialysate countercurrent on the fluid side lets small solutes diffuse out. Any name with "D" (hemodialysis, CVVHD) uses dialysate.'],
+      ['Convection: add replacement fluid', 'Filtering much more water than you want to remove drags solutes with it, including middle molecules; the excess is replaced with clean fluid. Pre-filter replacement dilutes the blood (less clotting, less efficient); post-filter is more efficient but concentrates blood in the filter. Any name with "F" (hemofiltration, CVVH) uses replacement fluid; "DF" uses both.'],
+      ['Then the clock', 'IHD packs treatment into 3–4 hours with high flows. SLED (also called PIRRT) runs the same dialysis more slowly for 6–12 hours. CRRT runs continuously with low flows. Slower removal means less hypotension and smaller osmotic shifts, at the cost of a filter that needs anticoagulation and continuous nursing.']
+    ],
+    overlays: [
+      ['ihd', 'IHD', 'Intermittent hemodialysis: diffusion with high blood and dialysate flows for 3–4 hours. Highest clearance per hour, so it is the choice for life-threatening hyperkalemia and dialyzable poisons, and the standard for ESKD. Large fluid and solute shifts in a short time can cause hypotension and, in very uremic or brain-injured patients, disequilibrium.'],
+      ['sled', 'SLED / PIRRT', 'Sustained low-efficiency dialysis (prolonged intermittent KRT): an ordinary hemodialysis machine run at lower flows for 6–12 hours. A middle ground: gentler than IHD, no 24-hour CRRT machine or nursing, and the patient is free for scans and mobilisation between sessions.'],
+      ['scuf', 'SCUF', 'Slow continuous ultrafiltration (isolated UF): water only, no dialysate and no replacement fluid. For diuretic-resistant volume overload when solute clearance is not the problem (for example cardiorenal congestion).'],
+      ['cvvh', 'CVVH', 'Continuous venovenous hemofiltration: convection only. Large volumes are filtered and replaced with clean fluid before and/or after the filter. Clears small and middle-sized molecules.'],
+      ['cvvhd', 'CVVHD', 'Continuous venovenous hemodialysis: diffusion only, with slow dialysate flow on the fluid side and no replacement fluid. Same idea as IHD, but run continuously at a fraction of the speed.'],
+      ['cvvhdf', 'CVVHDF', 'Continuous venovenous hemodiafiltration: dialysate plus replacement fluid. Combines diffusion and convection; the delivered dose is expressed as total effluent rate (mL/kg/h).'],
+      ['hdf', 'HDF (chronic)', 'Online hemodiafiltration for ESKD: high-flux dialysis plus a large convection volume each session, with replacement fluid made online from ultrapure dialysate. In CONVINCE (2023), high-dose HDF lowered all-cause mortality compared with high-flux hemodialysis.']
+    ],
+    cap: '<b>Overview.</b> The names sound alike because they are built from the same parts. Step through the circuit, then pick a modality to see which ports it uses and how long it runs.'
+  });
+}
+
 export const dial = () => section({
-  id: 'renal-dialysis', label: 'Section 8', title: 'Dialysis physiology: hemodialysis, CRRT and peritoneal dialysis',
+  id: 'renal-dialysis', label: 'Section 8', title: 'Dialysis and CRRT: how each modality works and how they differ',
   t30: [
     'Diffusion clears small solutes (urea, K⁺) down a gradient; countercurrent flow keeps the gradient.',
     'Convection (solvent drag) clears middle molecules; hemofiltration and CRRT rely on it.',
     'Fluid removal is set by the UF rate; hypotension when UF outpaces plasma refill.',
     'PD: the peritoneum is the membrane; glucose (osmotic) or icodextrin (colloid) drives UF.',
-    'Residual kidney function adds clearance and matters for outcomes: protect it.'
+    'Residual kidney function adds clearance and matters for outcomes: protect it.',
+    'Modality = mechanism × clock. "D" = dialysate (diffusion), "F" = replacement fluid (convection), "C" = continuous, "VV" = venovenous.',
+    'IHD is fastest (3–4 h); SLED/PIRRT is the same dialysis run slowly (6–12 h); CRRT runs 24 h at low flows; PD uses the peritoneum, not a machine filter.',
+    'Unstable on vasopressors or raised ICP → CRRT; life-threatening K⁺ or a dialyzable poison → IHD; volume only → SCUF.'
   ],
   body: '<div class="grid2">' + card('What dialysis does and does not replace', ul([
     'Replaces: solute clearance, K⁺ and acid removal, fluid removal.',
@@ -162,14 +242,59 @@ export const dial = () => section({
     'Highly protein-bound or large-volume drugs (digoxin, tricyclics, amiodarone) are poorly removed.',
     'Give dialyzable doses after the session; CRRT needs continuous rather than intermittent dosing logic.',
     def('Kt/V', 'Urea clearance (K) × session time (t) divided by urea distribution volume (V): a dimensionless measure of delivered dialysis dose.') + ' summarizes the delivered dose but not fluid control or middle-molecule removal.'
+  ])) + '</div>' +
+  '<h3>Decode the name</h3>' + table(['Letters', 'Meaning', 'What it tells you'], [
+    ['<b>C</b>', 'Continuous', 'Runs 24 hours a day at low flows (CRRT). Downtime for filter clotting, scans or procedures lowers the delivered dose.'],
+    ['<b>VV</b>', 'Venovenous', 'Blood leaves and returns through one dual-lumen venous catheter, driven by a pump. (Older arteriovenous circuits relied on the patient\'s BP.)'],
+    ['<b>H</b>', 'Hemo-', 'Blood passes through an extracorporeal filter (contrast: peritoneal dialysis).'],
+    ['<b>D</b>', 'Dialysis', 'Dialysate on the other side of the membrane → <b>diffusion</b>: best for small solutes (urea, K⁺).'],
+    ['<b>F</b>', 'Filtration', 'Extra water filtered and replaced with clean fluid → <b>convection</b>: small and middle molecules.'],
+    ['<b>DF</b>', 'Diafiltration', 'Both dialysate and replacement fluid.'],
+    ['<b>UF</b>', 'Ultrafiltration', 'Net fluid removal. Every modality can do it; SCUF does only this.'],
+    ['<b>SLED / PIRRT</b>', 'Sustained low-efficiency dialysis / prolonged intermittent KRT', 'Same machine and mechanism as IHD (± convection), run slowly for 6–12 h.'],
+    ['<b>CAPD / APD</b>', 'Continuous ambulatory / automated peritoneal dialysis', 'PD by hand exchanges through the day, or by a cycler overnight (CCPD is a type of APD).']
+  ], 'compact') +
+  // VERIFY rows 129–130 in docs/VERIFY.md
+  '<h3>Modalities side by side</h3>' + table(['Modality', 'Clears solute by', 'Fluid side', 'Typical schedule', 'Blood pressure tolerance', 'Best for', 'Watch for'], [
+    ['<b>IHD</b> (intermittent HD)', 'Diffusion', 'Dialysate, high flow', '3–4 h; ESKD 3×/week; AKI daily or alternate days', 'Least (large UF in short time)', 'Hyperkalemia, dialyzable poisons, stable AKI, ESKD', 'Intradialytic hypotension, disequilibrium, post-dialysis K⁺ drop'],
+    ['<b>SLED / PIRRT</b>', 'Diffusion (± convection)', 'Dialysate, low flow', '6–12 h, daily or overnight', 'Good', 'ICU patients too unstable for IHD where 24-h CRRT is not available; frees time for scans and mobilisation', 'Drug dosing between IHD and CRRT logic; antibiotics may need supplemental doses'],
+    ['<b>CVVH</b>', 'Convection', 'Replacement fluid (pre and/or post filter)', 'Continuous', 'Best', 'Shock; middle-molecule clearance', 'Post-dilution filter clotting; hypophosphatemia; hypothermia'],
+    ['<b>CVVHD</b>', 'Diffusion', 'Dialysate, slow', 'Continuous', 'Best', 'Shock; small-solute control with less filter stress', 'Same CRRT issues; citrate or heparin anticoagulation'],
+    ['<b>CVVHDF</b>', 'Diffusion + convection', 'Dialysate + replacement fluid', 'Continuous', 'Best', 'Shock with high solute load (sepsis, rhabdomyolysis, tumour lysis)', 'Dose prescribed as effluent mL/kg/h; downtime cuts the delivered dose'],
+    ['<b>SCUF</b> / isolated UF', 'Negligible', 'None', 'Continuous or sessions', 'Good if slow', 'Diuretic-resistant volume overload without major uremia or K⁺ problem', 'Will not fix K⁺, acidosis or urea'],
+    ['<b>HDF</b> (online, chronic)', 'Diffusion + high-volume convection', 'Dialysate + online replacement fluid', '~4 h, 3×/week', 'As IHD', 'ESKD where available (mortality benefit in CONVINCE)', 'Needs a high blood flow access and ultrapure water'],
+    ['<b>Home / nocturnal HD</b>', 'Diffusion', 'Dialysate', 'Short daily or long overnight sessions', 'Better than 3×/week (gentler UF)', 'Motivated ESKD patients; phosphate and BP control', 'Access care at home; training'],
+    ['<b>PD</b> (CAPD, APD)', 'Diffusion + osmotic UF across the peritoneum', 'Dialysate in the abdomen (glucose or icodextrin)', 'Continuous, every day', 'Very good', 'ESKD at home; preserves residual function; urgent-start PD in some centres', 'Peritonitis, hyperglycemia, hernias, UF failure; not suited to severe hypercatabolic AKI']
+  ], 'compact') +
+  '<h3>Which one when</h3>' + table(['Situation', 'Usual choice', 'Why'], [
+    ['Shock on vasopressors', 'CRRT (or SLED)', 'Slow continuous UF lets plasma refill keep up. KDIGO suggests CRRT for hemodynamically unstable patients.'],
+    ['Acute brain injury, raised ICP, fulminant liver failure', 'CRRT', 'Avoids the rapid urea and osmolar shifts that swell the brain (KDIGO suggests CRRT here).'],
+    ['K⁺ above about 6.5 with ECG change, or lithium, toxic alcohol, salicylate, metformin toxicity', 'IHD', 'Highest clearance per hour; watch for rebound and consider CRRT afterwards.'],
+    ['Stable patient with AKI', 'IHD', 'Trials show no survival difference between IHD and CRRT; KDIGO treats them as complementary.'],
+    ['Diuretic-resistant volume overload, solutes acceptable', 'SCUF / isolated UF', 'Removes water without needing dialysate or replacement fluid.'],
+    ['ICU without 24-hour CRRT nursing, or patient needs to travel or mobilise', 'SLED / PIRRT', 'Most of the hemodynamic benefit of CRRT in a daytime or overnight session.'],
+    ['ESKD, long term', 'In-centre IHD, home HD, PD, or HDF where available', 'Patient choice, residual function, home support and access.']
+  ], 'compact') +
+  '<div class="grid2">' + card('What changes for the internist', ul([
+    '<b>Drug dosing:</b> after IHD, give dialyzable drugs after the session; on CRRT, clearance is continuous and roughly tracks the effluent rate, so many antibiotics need higher, regular doses. Ask pharmacy which modality and flows are running.',
+    '<b>Dose:</b> CRRT dose is the effluent rate. ATN (2008) and RENAL (2009) found no benefit from higher intensity; KDIGO suggests delivering 20–25 mL/kg/h, which usually means prescribing more to cover downtime.',
+    '<b>Anticoagulation:</b> regional citrate (chelates Ca²⁺ in the filter, replaced afterwards) or heparin. In RICH (2020) citrate gave longer filter life and fewer bleeds than heparin.',
+    '<b>Electrolytes and heat:</b> CRRT removes phosphate, magnesium and amino acids and cools the blood: replace phosphate and check temperature (fever can be masked).'
+  ])) + card('Citrate and PD essentials', ul([
+    '<b>Citrate accumulation</b> (liver failure, shock with poor perfusion): rising total-to-ionized calcium ratio, falling ionized Ca²⁺, worsening anion-gap acidosis. Citrate excess with good metabolism gives metabolic alkalosis instead.',
+    '<b>PD in hospital:</b> keep the patient\'s own regimen if possible; cloudy effluent means send a cell count and culture before antibiotics.',
+    '<b>Switching modalities</b> is common: CRRT while unstable → SLED or IHD as pressors come off → outpatient IHD or recovery.'
   ])) + '</div>',
-  figs: [dialFig()],
+  figs: [dialFig(), modFig()],
   wrong: [
     ['Slow, continuous native clearance', 'Dialysis disequilibrium', 'Rapid urea fall → cerebral edema', 'Headache, nausea, confusion, seizures in early sessions', 'Start gently in very uremic patients'],
     ['Plasma refill keeps pace', 'Intradialytic hypotension', 'UF rate exceeds refill', 'Cramps, hypotension, myocardial stunning', 'Linked with loss of residual function'],
     ['Balanced peritoneal transport', 'PD UF failure', 'Fast transport or lost membrane function', 'Fluid overload despite PD', 'PET to classify; icodextrin for long dwells'],
     ['Adequate access flow', 'Access stenosis / recirculation', 'Outflow narrowing', 'Prolonged bleeding, high venous pressure, low clearance', 'Refer for fistulogram'],
-    ['Sterile peritoneum', 'PD peritonitis', 'Touch contamination or exit-site/tunnel infection', 'Cloudy effluent, WBC > 100/µL with > 50% neutrophils', 'Intraperitoneal antibiotics']
+    ['Sterile peritoneum', 'PD peritonitis', 'Touch contamination or exit-site/tunnel infection', 'Cloudy effluent, WBC > 100/µL with > 50% neutrophils', 'Intraperitoneal antibiotics'],
+    ['Citrate metabolised by liver and muscle', 'Citrate accumulation on CRRT', 'Shock liver or poor perfusion cannot clear citrate', 'Falling ionized Ca²⁺, rising total-to-ionized Ca ratio, anion-gap acidosis', 'Reduce citrate or switch anticoagulation'],
+    ['Continuous drug clearance matched to dose', 'Under-dosed antibiotics on CRRT', 'Dosing for "dialysis" or for anuric kidneys ignores continuous effluent clearance', 'Persistent sepsis despite "appropriate" antibiotics', 'Dose for the modality and effluent rate; use levels'],
+    ['Delivered dose equals prescribed', 'CRRT downtime', 'Filter clotting, scans, procedures', 'Urea and K⁺ creep up despite a "normal" prescription', 'Prescribe above the target; fix access and anticoagulation']
   ],
   boxes: {
     pearl: ['Cloudy PD effluent is peritonitis until proven otherwise; abdominal pain may be mild.', 'A high-flux dialyzer removes more vancomycin than older membranes: check levels.'],
@@ -182,10 +307,11 @@ export const dial = () => section({
   ] },
   quiz: { title: 'Dialysis physiology quiz', qs: [
     { stem: 'Which process mainly removes urea in standard hemodialysis?', opts: ['Convection', 'Diffusion', 'Adsorption', 'Osmosis'], ans: 'b', exp: 'Urea is small and diffuses efficiently down its gradient.' },
-    { stem: 'Why is dialysate run countercurrent to blood?', opts: ['To prevent clotting', 'To maintain a concentration gradient along the membrane', 'To increase ultrafiltration', 'To warm the blood'], ans: 'b', exp: 'Countercurrent flow keeps fresh dialysate meeting blood that still has solute.' },
-    { stem: 'In PD, icodextrin is useful for long dwells because it:', opts: ['Is absorbed quickly', 'Provides sustained colloid-driven UF', 'Contains bicarbonate', 'Reduces peritonitis'], ans: 'b', exp: 'Its large polymer molecules are absorbed slowly via lymphatics, so UF continues through long dwells.' },
-    { stem: 'Which drug is best removed by hemodialysis?', opts: ['Digoxin', 'Lithium', 'Amiodarone', 'Amitriptyline'], ans: 'b', exp: 'Lithium is small, water-soluble and not protein-bound.' },
+    { stem: 'Which modality uses replacement fluid but no dialysate?', opts: ['CVVHD', 'CVVH', 'SLED', 'SCUF'], ans: 'b', exp: 'Hemofiltration (CVVH) clears solute by convection; the filtered water is replaced with clean fluid. "D" modes use dialysate; SCUF uses neither.' },
+    { stem: 'A patient on norepinephrine 0.3 µg/kg/min needs kidney replacement for oliguric AKI. The most appropriate modality is:', opts: ['IHD over 3 hours', 'CRRT', 'Peritoneal dialysis via a new catheter', 'No therapy until off pressors'], ans: 'b', exp: 'Slow continuous UF is better tolerated in shock; SLED is an alternative where CRRT is not available.' },
+    { stem: 'Lithium level 6.2 mmol/L with confusion; BP is normal. Best first modality?', opts: ['CVVHD', 'SCUF', 'IHD', 'CAPD'], ans: 'c', exp: 'IHD gives the highest clearance per hour; continuous therapy afterwards can limit rebound.' },
+    { stem: 'SLED differs from IHD mainly in:', opts: ['Using replacement fluid instead of dialysate', 'Lower flows over a longer session', 'Using the peritoneum', 'Not needing vascular access'], ans: 'b', exp: 'Same machine and mechanism, run slowly for 6–12 hours.' },
     { stem: 'Cloudy PD effluent with 400 WBC/µL, 80% neutrophils, suggests:', opts: ['Chylous ascites', 'Peritonitis', 'Eosinophilic peritonitis', 'Normal effluent'], ans: 'b', exp: 'More than 100 WBC/µL with more than 50% neutrophils after a dwell of at least 2 hours.' }
   ] },
-  sources: [REF.crabtree, REF.lok, TEXTS.brenner]
+  sources: [REF.kdigoAki, REF.tandukar, REF.atn, REF.renalTrial, REF.rich, REF.convince, REF.ispd, REF.crabtree, REF.lok, TEXTS.brenner]
 });
