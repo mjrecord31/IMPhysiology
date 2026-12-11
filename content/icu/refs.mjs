@@ -6,6 +6,12 @@ import { REF as ID } from '../id/refs.mjs';
 import { REF as PHARM } from '../pharm/refs.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  saeed: CARDIO.saeed, eolia: PULM.eolia,
+  iabp2: R('10.1056/NEJMoa1208410', 'Thiele H, et al. Intraaortic balloon support for myocardial infarction with cardiogenic shock (IABP-SHOCK II). N Engl J Med 2012;367:1287'), // 22920912
+  danger: R('10.1056/NEJMoa2312572', 'Møller JE, et al. Microaxial flow pump or standard care in infarct-related cardiogenic shock (DanGer Shock). N Engl J Med 2024;390:1382'), // 38587239
+  eclsShock: R('10.1056/NEJMoa2307227', 'Thiele H, et al. Extracorporeal life support in infarct-related cardiogenic shock (ECLS-SHOCK). N Engl J Med 2023;389:1286'), // 37634145
+  cesar: R('10.1016/S0140-6736(09)61069-2', 'Peek GJ, et al. Efficacy and economic assessment of conventional ventilatory support versus ECMO for severe adult respiratory failure (CESAR). Lancet 2009;374:1351'), // 19762075
+  momentum: R('10.1056/NEJMoa1900486', 'Mehra MR, et al. A fully magnetically levitated left ventricular assist device: final report (MOMENTUM 3). N Engl J Med 2019;380:1618'), // 30883052
   vincent: CARDIO.vincent, monnet: CARDIO.monnet, naidu: CARDIO.naidu,
   ardsnet: PULM.ardsnet, amato: PULM.amato, singer: ID.singer, evans: PHARM.evans,
   soap2: R('10.1056/NEJMoa0907118', 'De Backer D, et al. Comparison of dopamine and norepinephrine in the treatment of shock (SOAP II). N Engl J Med 2010;362:779'), // 20200382
