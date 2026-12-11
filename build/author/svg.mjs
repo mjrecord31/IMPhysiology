@@ -41,3 +41,5 @@ export function axes({ x0, x1, y0, y1, xt = [], yt = [], xl, yl, fx = v => v, fy
   if (yl) s += text(x0 - 34, (y0 + y1) / 2, yl, 'ss', 'middle', ` transform="rotate(-90 ${r1(x0 - 34)} ${r1((y0 + y1) / 2)})"`);
   return s;
 }
+/** Animated dot that travels along a path (SMIL; paused when motion is off). */
+export const tracer = (d, dur = 3, cls = '') => `<circle r="6" class="ptrace${cls ? ' ' + cls : ''}" aria-hidden="true"><animateMotion dur="${dur}s" repeatCount="indefinite" path="${d}"/></circle>`;

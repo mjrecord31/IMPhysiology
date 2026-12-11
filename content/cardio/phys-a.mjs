@@ -1,7 +1,7 @@
 // Cardiology physiology, part A: cardiac cycle (Wiggers), pressure–volume loops, Frank–Starling/venous return.
 import { section, pfig, card, ul, table, def } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
-import { scale, smooth, poly, text, line, path, g, axes, r1 } from '../../build/author/svg.mjs';
+import { scale, smooth, poly, text, line, path, g, axes, r1, tracer } from '../../build/author/svg.mjs';
 
 // ======================= 1. Cardiac cycle (Wiggers) =======================
 function wiggers() {
@@ -92,13 +92,14 @@ function pvLoops() {
   s += g({ 'data-s': '5' }, path(espvr(2.75), 'ln', ' style="stroke:var(--c-mut)" stroke-dasharray="6 4"') + text(fV(62), fP(165), 'ESPVR (contractility)', 'ss', 'end') +
     path(edpvr(0.6, 0.0266), 'ln', ' style="stroke:var(--c-mut)" stroke-dasharray="6 4"') + text(fV(232), fP(60), 'EDPVR (compliance)', 'ss', 'end'));
   s += path(N.full, 'ln', ' style="stroke:var(--c-ink)" stroke-width="1.4" opacity=".55"');
+  s += g({ 'data-ovhide': OVK }, tracer(N.full + ' Z', 3));
   s += g({ 'data-s': '1', 'data-ovhide': OVK }, path(N.fill, 'ln base', ' stroke-width="4"') + text(fV(92), fP(4) - 8, 'Filling', 'sl base'));
   s += g({ 'data-s': '2', 'data-ovhide': OVK }, path(N.ivc, 'ln horm', ' stroke-width="4"') + text(fV(126), fP(45), 'Isovolumic contraction', 'sl horm', 'start'));
   s += g({ 'data-s': '3', 'data-ovhide': OVK }, path(N.ej, 'ln art', ' stroke-width="4"') + text(fV(85), fP(122) - 10, 'Ejection', 'sl art'));
   s += g({ 'data-s': '4', 'data-ovhide': OVK }, path(N.ivr, 'ln nerve', ' stroke-width="4"') + text(fV(44), fP(55), 'Isovolumic relaxation', 'sl nerve', 'end'));
   [[N.A, 'A · mitral closes', 8, -4], [N.B, 'B · aortic opens', 8, -4], [N.C, 'C · aortic closes', -8, -6], [N.D, 'D · mitral opens', -8, -6]].forEach(([p, l, dx, dy]) => { s += `<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="4" style="fill:var(--c-ink)"/>` + text(p[0] + dx, p[1] + dy, l, 'ss', dx > 0 ? 'start' : 'end'); });
   s += g({ 'data-s': '6', 'data-ovhide': OVK }, `<path d="${N.full} Z" style="fill:var(--blue)" fill-opacity=".14"/>` + line(fV(50), fP(150), fV(120), fP(150), ' style="stroke:var(--c-ink)"') + line(fV(50), fP(146), fV(50), fP(154), ' style="stroke:var(--c-ink)"') + line(fV(120), fP(146), fV(120), fP(154), ' style="stroke:var(--c-ink)"') + text(fV(85), fP(150) - 8, 'Stroke volume 70 mL · EF ≈ 58%', 'sl') + text(fV(85), fP(60), 'Area = stroke work', 'ss'));
-  const ov = (k, o, extra = '') => g({ 'data-ov': k }, path(loop(o).full + ' Z', 'ln art', ' stroke-width="3" style="fill:var(--c-acid)" fill-opacity=".08"') + extra);
+  const ov = (k, o, extra = '') => g({ 'data-ov': k }, path(loop(o).full + ' Z', 'ln art', ' stroke-width="3" style="fill:var(--c-acid)" fill-opacity=".08"') + tracer(loop(o).full + ' Z', 3, 'art') + extra);
   s += ov('pre', { edv: 150, edp: 13, esv: 55, esp: 106, ao: 80, peak: 128 }, text(fV(150) + 8, fP(13) - 4, 'EDV ↑ → SV ↑', 'sl art', 'start'));
   s += ov('after', { edv: 125, edp: 9, esv: 70, esp: 160, ao: 115, peak: 168 }, text(fV(70) - 8, fP(160) - 6, 'ESV ↑ along the ESPVR → SV ↓', 'sl art', 'end'));
   s += ov('contr', { edv: 120, edp: 8, esv: 35, esp: 100, ao: 80, peak: 126 }, path(espvr(4), 'ln art', ' stroke-dasharray="6 4"') + text(fV(45) - 6, fP(150), 'Steeper ESPVR', 'sl art', 'end'));

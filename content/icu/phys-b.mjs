@@ -3,6 +3,7 @@ import { section, pfig, card, ul, table, def } from '../../build/author/html.mjs
 import { scale, text, g, line, path, poly, axes } from '../../build/author/svg.mjs';
 import { REF, TEXTS } from './refs.mjs';
 import { sumBox, stepBox } from '../renal/phys-a.mjs';
+import { cmpFig, cmpDecoder, cmpTables, cmpWrong, cmpQuiz } from './vent-cmp.mjs';
 
 // ======================= 3. Ventilator modes and waveforms =======================
 function modesFig() {
@@ -68,34 +69,31 @@ function modesFig() {
 }
 
 export const vent = () => section({
-  id: 'icu-vent', label: 'Section 3', title: 'Ventilator modes, waveforms and asynchrony',
+  id: 'icu-vent', label: 'Section 3', title: 'Ventilator modes compared: waveforms, asynchrony, NIV and high-flow',
   t30: [
     'Mode = what triggers the breath, what limits it during inspiration, and what ends it (trigger, target, cycle).',
     'Volume control: set VT, pressure varies. Pressure control: set pressure, VT varies. Pressure support: patient-triggered and flow-cycled.',
     'Lung-protective start: VT 6 mL/kg predicted body weight in ARDS (4–8), plateau ≤30 cmH₂O, lowest driving pressure.',
     'High peak with normal plateau = resistance; both high = compliance (see pulmonary waveforms).',
-    'Look at the waveforms for asynchrony before reaching for more sedation.'
+    'Look at the waveforms for asynchrony before reaching for more sedation.',
+    'AC, SIMV and bilevel S/T have a backup rate; PSV, CPAP and high-flow do not.',
+    'NIV first for alert patients with hypercapnic COPD; HFNC for hypoxemic, non-hypercapnic failure; intubate if they fail.'
   ],
-  body: '<div class="grid2">' + card('Common modes', table(['Mode', 'You set', 'Varies', 'Use'], [
-    ['AC/VC', 'VT, rate, flow, PEEP, FiO₂', 'Pressure', 'Default for most intubations; ARDS'],
-    ['AC/PC', 'Pinsp, Ti, rate, PEEP', 'VT', 'Pressure limit; leaks; comfort'],
-    ['PRVC (adaptive)', 'Target VT', 'Pressure adjusted each breath', 'VT guaranteed with decelerating flow'],
-    ['PSV / CPAP', 'Support, PEEP', 'Rate, VT, timing', 'Spontaneous breathing trials, weaning'],
-    ['SIMV', 'Mandatory rate + support', 'Extra breaths', 'Older weaning mode; not superior']
-  ])) + card('First settings after intubation', ul([
+  body: '<div class="grid2">' + cmpDecoder() + card('First settings after intubation', ul([
     'Predicted body weight: men 50 + 0.91 × (height cm − 152.4); women 45.5 + 0.91 × (height cm − 152.4).',
     'VT 6–8 mL/kg PBW (6 in ARDS, ARDSNet 2000); rate 14–20 to match the pre-intubation minute ventilation in acidosis.',
     'PEEP 5 to start, higher with an FiO₂–PEEP table in ARDS; FiO₂ to SpO₂ about 92–96%.',
     'Check plateau pressure (target ≤30) and driving pressure (lower is better; Amato 2015).',
     'Severe metabolic acidosis: do not under-ventilate; matching the patient’s own compensation prevents a crash.'
-  ])) + '</div><p class="note">High-pressure alarm checklist: ' + def('DOPE', 'Displacement of the tube, Obstruction (secretions, kinking, biting), Pneumothorax, Equipment failure; plus stacked breaths (auto-PEEP). Disconnect and bag if the patient is crashing.') + '. A sudden drop in exhaled volume or a low-pressure alarm suggests a leak or extubation.</p>',
-  figs: [modesFig()],
+  ])) + '</div><p class="note">High-pressure alarm checklist: ' + def('DOPE', 'Displacement of the tube, Obstruction (secretions, kinking, biting), Pneumothorax, Equipment failure; plus stacked breaths (auto-PEEP). Disconnect and bag if the patient is crashing.') + '. A sudden drop in exhaled volume or a low-pressure alarm suggests a leak or extubation.</p>' + cmpTables(),
+  figs: [modesFig(), cmpFig()],
   wrong: [
     ['Synchrony', 'Double triggering', 'Neural inspiration longer than set Ti or VT too small for drive', 'Stacked breaths, high exhaled VT', 'Treat drive; adjust VT or Ti'],
     ['Passive exhalation', 'Auto-PEEP', 'Expiratory time too short for airway obstruction', 'Hypotension, missed triggers', 'Lower rate and VT; bronchodilate'],
     ['Compliant lung', 'ARDS', 'Small functional "baby lung"', 'High plateau, hypoxemia', 'Low VT, PEEP, prone positioning'],
     ['Patent airway', 'Mucus plug / kinked tube', 'Resistance ↑', 'Peak ↑, plateau normal', 'Suction, check tube'],
-    ['Adequate drive', 'Over-sedation in PSV', 'Weak effort', 'Apnea alarms, low VT', 'Lighten sedation; backup rate']
+    ['Adequate drive', 'Over-sedation in PSV', 'Weak effort', 'Apnea alarms, low VT', 'Lighten sedation; backup rate'],
+    ...cmpWrong
   ],
   boxes: {
     pearl: ['In pressure modes a falling exhaled VT is the alarm that the lung or airway has worsened.', 'Assist-control gives a full breath for every trigger: tachypnea can cause auto-PEEP and respiratory alkalosis.'],
@@ -111,10 +109,11 @@ export const vent = () => section({
     { stem: 'Pressure support breaths end when:', opts: ['A set time passes', 'Flow falls to a fraction of peak', 'A set volume is delivered', 'Pressure reaches 30'], ans: 'b', exp: 'Flow-cycled.' },
     { stem: 'Concave pressure curve during inspiration in volume control:', opts: ['Auto-PEEP', 'Flow starvation', 'Pneumothorax', 'Leak'], ans: 'b', exp: 'Patient demand > set flow.' },
     { stem: 'ARDS tidal volume is based on:', opts: ['Actual weight', 'Predicted body weight', 'Ideal BMI', 'BSA'], ans: 'b', exp: 'From height and sex.' },
-    { stem: 'Two breaths delivered back to back without exhalation:', opts: ['Ineffective trigger', 'Double trigger', 'Auto-trigger', 'Leak'], ans: 'b', exp: 'Volume roughly doubles.' }
+    { stem: 'Two breaths delivered back to back without exhalation:', opts: ['Ineffective trigger', 'Double trigger', 'Auto-trigger', 'Leak'], ans: 'b', exp: 'Volume roughly doubles.' },
+    cmpQuiz
   ] },
   links: '<a href="../pulm/physiology.html#pf-vent">pulmonary: peak, plateau, driving pressure, auto-PEEP</a> · <a href="../devices/anatomy.html">devices: endotracheal tube, tracheostomy, ECMO</a>',
-  sources: [REF.ardsnet, REF.amato, REF.thille, TEXTS.tobin]
+  sources: [REF.ardsnet, REF.amato, REF.thille, REF.esteban, REF.brochard, REF.rochwerg, REF.florali, TEXTS.tobin]
 });
 
 // ======================= 4. Sepsis: first six hours =======================

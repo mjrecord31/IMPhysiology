@@ -4,7 +4,7 @@ import { text, g, path, box } from '../../build/author/svg.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
 export const arr = (x1, y1, x2, y2, p, cls = 'k', extra = '') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="ln${cls === 'k' ? '' : ' ' + cls}" style="${cls === 'k' ? 'stroke:var(--arrow)' : ''}" marker-end="url(#${p}-${cls})"${extra}/>`;
-export const tube = (d, w = 12, color = 'var(--c-tisln)', extra = '') => `<path d="${d}" fill="none" style="stroke:${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${extra}/>`;
+export const tube = (d, w = 12, color = 'var(--c-tisln)', extra = '') => `<path d="${d}" fill="none" style="stroke:${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" data-flow="1"${extra}/>`;
 export const xm = (x, y, r = 10) => `<line x1="${x - r}" y1="${y - r}" x2="${x + r}" y2="${y + r}" class="xmark"/><line x1="${x - r}" y1="${y + r}" x2="${x + r}" y2="${y - r}" class="xmark"/>`;
 /** Bottom summary box for an overlay (two lines). */
 export const sumBox = (k, y, l1, l2, w = 640) => g({ 'data-ov': k }, `<rect x="30" y="${y}" width="${w - 60}" height="46" rx="8" class="ovfill"/>` + text(w / 2, y + 19, l1, 'sl acid') + text(w / 2, y + 36, l2, 'ss'));

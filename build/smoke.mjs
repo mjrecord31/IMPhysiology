@@ -93,6 +93,16 @@ export async function run({ browser, url, quick = false }) {
       if (!dark) errors.push(at + ': theme toggle did not apply/persist');
       await pg.click('[data-theme-set="auto"]');
     }
+    // motion switch (physiology pages): turns animations off site-wide and back on, and persists
+    if (await pg.$('.ux-motion')) {
+      const st = () => pg.evaluate(() => [document.documentElement.classList.contains('pm-off'), localStorage.getItem('atlas-motion')]);
+      const [off0] = await st();
+      await pg.click('.ux-motion'); const [off1, k1] = await st();
+      await pg.click('.ux-motion'); const [off2, k2] = await st();
+      if (off1 === off0 || k1 !== (off1 ? 'off' : 'on') || off2 !== off0 || k2 !== (off2 ? 'off' : 'on')) errors.push(at + ': motion switch did not toggle/persist');
+      const bad = await pg.$$eval('.pfig', fs => fs.filter(f => f.querySelector('.pfx,.psweep,.ptrace,.pfl-dash') && !f.querySelector('.pm-btn')).map(f => f.id));
+      if (bad.length) errors.push(at + ': animated figures without a pause button: ' + bad.join(', '));
+    }
     // steppers, overlays, hotspots, hormone buttons
     const figs = await pg.$$eval('.pfig[id]', fs => fs.map(f => f.id));
     let nSteps = 0, nOv = 0;

@@ -728,3 +728,94 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   const go=()=>{scan(document.body);new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1)scan(n);}))).observe(document.body,{childList:true,subtree:true});};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+
+// ---- motion: flow beads on arrows and circuits, sweeping time cursors, tracers, entrance and draw-on effects ----
+// Toggles: a site-wide Motion switch (next to the theme switch) and a per-figure pause button. Default is ON unless the
+// visitor's system asks for reduced motion; the choice is remembered (atlas-motion). Figures off screen are paused.
+(function(){
+  function initMotion(){
+  const figs=[...document.querySelectorAll('.pfig')];if(!figs.length)return;
+  const root=document.documentElement,NS='http://www.w3.org/2000/svg',KEY='atlas-motion';
+  const RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let pref=null;try{pref=localStorage.getItem(KEY)}catch(e){}
+  let on=pref?pref==='on':!RM;
+  // time-axis figures get a sweeping cursor: [x0, x1, y0, y1, seconds per sweep]
+  const SWEEP={'pf-wiggers':[100,610,24,432,4],'pf-ap':[80,320,50,300,3],'pf-vent':[70,620,36,334,9],'pf-hli':[70,620,30,334,8],
+    'pf-modes':[80,620,44,334,9],'pf-ventcmp':[110,620,58,330,10],'pf-sepbundle':[170,616,50,304,12],'pf-tlsclock':[80,600,40,290,10],
+    'pf-apap':[80,600,40,290,10],'pf-press':[90,600,40,330,10],'pf-ecg':[[330,612,85,222,2],[320,616,362,430,3.2]],
+    'pf-murmur':[100,555,60,290,2.5],'pf-paper':[40,595,45,268,4],'pf-hrm':[70,598,40,335,8]};
+  // a dot that rides along a curve: longest stroked path (optionally right of minX); from/to = x positions (back and forth) or the whole path
+  const TRACE={'pf-o2hb':{cls:'art',from:287,to:598,dur:4},'pf-mech':{minX:380,dur:3.5}};
+  const IC={on:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>',off:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg>'};
+  const dashed=el=>{const a=el.getAttribute('stroke-dasharray'),s=el.getAttribute('style')||'';return (a&&a!=='none')||/dasharray/.test(s)||el.classList.contains('inh')||el.classList.contains('flow');};
+  const sw=el=>parseFloat(el.getAttribute('stroke-width'))||parseFloat(getComputedStyle(el).strokeWidth)||2;
+  function geom(el){
+    const t=el.tagName.toLowerCase();
+    if(t==='line'){const [a,b,c,d]=['x1','y1','x2','y2'].map(k=>+el.getAttribute(k)||0);return {d:'M'+a+' '+b+' L'+c+' '+d,len:Math.hypot(c-a,d-b)};}
+    if(t==='polyline'){const p=(el.getAttribute('points')||'').trim();if(!p)return null;const d='M'+p.replace(/\s+/g,' ');let len=0;try{len=el.getTotalLength()}catch(e){}return {d,len};}
+    if(t==='path'){const d=el.getAttribute('d');let len=0;try{len=el.getTotalLength()}catch(e){}return d?{d,len}:null;}
+    return null;}
+  function bead(el,tube){
+    const g=geom(el);if(!g||g.len<26)return;
+    const b=document.createElementNS(NS,'path');b.setAttribute('d',g.d);
+    const cls=(el.getAttribute('class')||'').split(/\s+/).filter(c=>c&&c!=='ln'&&c!=='flow');cls.push('pfx');if(tube)cls.push('tb');b.setAttribute('class',cls.join(' '));
+    const st=(el.getAttribute('style')||'').replace(/stroke-width:[^;]+;?/g,'');if(st)b.setAttribute('style',st);
+    if(el.getAttribute('stroke'))b.setAttribute('stroke',el.getAttribute('stroke'));
+    if(tube)b.style.strokeWidth=Math.max(3,sw(el)*.45)+'px';
+    [...el.attributes].forEach(a=>{if(/^data-(s|only|ov|ovhide|h)$/.test(a.name)||a.name==='transform')b.setAttribute(a.name,a.value);});
+    b.setAttribute('aria-hidden','true');el.after(b);}
+  function prep(fig){
+    const svg=fig.querySelector('svg[role="img"]')||fig.querySelector('.pfig-svgwrap svg');if(!svg||svg.__pm)return;svg.__pm=1;
+    svg.querySelectorAll('line[marker-end], path[marker-end], polyline[marker-end]').forEach(el=>{
+      if(el.closest('defs,marker')||el.hasAttribute('marker-start')||dashed(el))return;bead(el,false);});
+    svg.querySelectorAll('[data-flow]').forEach(el=>{
+      if(dashed(el)){if(sw(el)>=5){const a=(el.getAttribute('stroke-dasharray')||'').split(/[\s,]+/).map(Number).filter(n=>n>0);const per=a.reduce((x,y)=>x+y,0)*(a.length%2?2:1);
+        if(per){el.classList.add('pfl-dash');el.style.setProperty('--per2',String(-2*per));}}}
+      else if(sw(el)>=6)bead(el,true);});
+    // curves inside steps and overlays draw themselves in when they appear
+    svg.querySelectorAll('[data-ov] path.ln, [data-ov] polyline.ln, [data-s] path.ln, [data-s] polyline.ln, path.ln[data-ov], path.ln[data-s]').forEach(el=>{
+      if(dashed(el)||el.classList.contains('pfx'))return;el.setAttribute('pathLength','1');el.classList.add('pdraw');});
+    let SS=SWEEP[fig.id];if(SS&&!Array.isArray(SS[0]))SS=[SS];
+    (SS||[]).forEach(S=>{const [x0,x1,y0,y1,dur]=S,gg=document.createElementNS(NS,'g');gg.setAttribute('class','psweep');gg.setAttribute('aria-hidden','true');
+      gg.innerHTML='<rect x="'+(x0-14)+'" y="'+y0+'" width="14" height="'+(y1-y0)+'"/><line x1="'+x0+'" y1="'+y0+'" x2="'+x0+'" y2="'+y1+'"/>'+
+        '<animateTransform attributeName="transform" type="translate" from="0 0" to="'+(x1-x0)+' 0" dur="'+dur+'s" repeatCount="indefinite"/>';
+      svg.appendChild(gg);});
+    const T=TRACE[fig.id];
+    if(T){let best=null,bl=0;svg.querySelectorAll('path').forEach(p=>{if(p.closest('[data-ov],[data-only],defs')||p.classList.contains('pfx')||dashed(p))return;
+        if(T.cls&&!p.classList.contains(T.cls))return;let bb,l;try{bb=p.getBBox();l=p.getTotalLength()}catch(e){return}if(T.minX&&bb.x<T.minX)return;if(l>bl){bl=l;best=p;}});
+      if(best){if(!best.id)best.id=fig.id+'-trk';let kp='',kt='';
+        if(T.from!=null){const at=x=>{let lo=0,hi=bl;for(let i=0;i<30;i++){const m=(lo+hi)/2;if(best.getPointAtLength(m).x<x)lo=m;else hi=m;}return Math.min(1,Math.max(0,lo/bl)).toFixed(3);};
+          const a=at(T.from),b=at(T.to);kp=' keyPoints="'+a+';'+b+';'+a+'" keyTimes="0;0.5;1" calcMode="linear"';}
+        const c=document.createElementNS(NS,'circle');c.setAttribute('r','6.5');c.setAttribute('class','ptrace');c.setAttribute('aria-hidden','true');
+        c.innerHTML='<animateMotion dur="'+T.dur+'s" repeatCount="indefinite"'+kp+'><mpath href="#'+best.id+'"/></animateMotion>';svg.appendChild(c);}}
+    // per-figure pause/play
+    const bar=fig.querySelector('.vz-bar'),head=fig.querySelector('.pfig-head');
+    if((bar||head)&&(svg.querySelector('.pfx,.psweep,.ptrace,.pfl-dash,.flow,animate,animateMotion,animateTransform'))){
+      const b=document.createElement('button');b.type='button';b.className='pm-btn';
+      if(bar){const fb=bar.querySelector('.vz-full-btn');fb?bar.insertBefore(b,fb):bar.appendChild(b);}else{b.classList.add('pm-head');head.appendChild(b);}fig.__pmBtn=b;
+      b.addEventListener('click',()=>{fig.classList.toggle(on?'pm-paused':'pm-force');apply();});}
+  }
+  function smil(fig,run){fig.querySelectorAll('svg').forEach(s=>{try{run?s.unpauseAnimations():s.pauseAnimations()}catch(e){}});}
+  const vis=new Map();
+  function apply(){
+    root.classList.toggle('pm-off',!on);
+    const isP=f=>on?f.classList.contains('pm-paused'):!f.classList.contains('pm-force');
+    figs.forEach(f=>{const paused=isP(f);smil(f,!paused&&vis.get(f)!==false);
+      const b=f.__pmBtn;if(b){b.innerHTML=(paused?IC.on+'<span>Animate</span>':IC.off+'<span>Pause</span>');b.setAttribute('aria-pressed',String(!paused));b.setAttribute('aria-label',paused?'Play this figure\u2019s animation':'Pause this figure\u2019s animation');
+        b.title=on?(paused?'Start this figure’s animation':'Pause this figure’s animation'):'Animations are off site-wide (Motion switch at the top)';}});
+    document.querySelectorAll('.ux-motion').forEach(b=>{b.setAttribute('aria-pressed',String(on));b.innerHTML=(on?IC.off:IC.on)+'<span>'+(on?'Motion on':'Motion off')+'</span>';
+      b.title=on?'Animations are on: click to turn them off everywhere':'Animations are off: click to turn them on';b.setAttribute('aria-label',on?'Turn animations off':'Turn animations on');});
+  }
+  function setOn(v){on=v;try{localStorage.setItem(KEY,v?'on':'off')}catch(e){}figs.forEach(f=>f.classList.remove('pm-paused','pm-force'));apply();}
+  figs.forEach(prep);
+  // site-wide switch beside the theme buttons
+  const th=document.querySelector('.ux-theme');
+  if(th){const b=document.createElement('button');b.type='button';b.className='ux-motion';th.before(b);b.addEventListener('click',()=>setOn(!on));}
+  // pause figures that are off screen
+  if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{vis.set(e.target,e.isIntersecting);e.target.classList.toggle('pm-idle',!e.isIntersecting);
+      const f=e.target,paused=on?f.classList.contains('pm-paused'):!f.classList.contains('pm-force');smil(e.target,!paused&&e.isIntersecting);}),{rootMargin:'120px'});figs.forEach(f=>io.observe(f));}
+  apply();
+  window.AtlasMotion={get on(){return on},set:setOn};
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(initMotion,0));else setTimeout(initMotion,0);
+})();
