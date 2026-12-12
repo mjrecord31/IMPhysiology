@@ -4,7 +4,7 @@
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -23,6 +23,10 @@ const MODS = {
   inhalers: { kicker: 'Pulmonary', title: 'Inhaled and oral airway drugs', lede: 'β2 agonists relax airway smooth muscle, muscarinic antagonists block vagal constriction and inhaled corticosteroids switch off eosinophilic inflammation; montelukast and roflumilast are oral add-ons.' },
   biologics: { kicker: 'Pulmonary', title: 'Biologics for asthma and COPD', lede: 'Anti-IgE, anti-IL-5, anti-IL-4Rα and anti-TSLP antibodies cut exacerbations in severe type 2 asthma; eosinophils, FeNO and IgE guide the choice.' },
   pah: { kicker: 'Pulmonary', title: 'Pulmonary arterial hypertension and IPF', lede: 'Endothelin receptor antagonists, PDE5 inhibitors, riociguat, prostacyclin agents and sotatercept target the PAH pathways; nintedanib and pirfenidone slow fibrosis.' },
+  diabetes: { kicker: 'Endocrine', title: 'Type 2 diabetes', lede: 'SGLT2 inhibitors and GLP-1 receptor agonists protect the heart and kidney; metformin suppresses hepatic glucose output; sulfonylureas, DPP-4 inhibitors, pioglitazone and insulin act on the β-cell, the incretin system, PPARγ and the insulin receptor.' },
+  thyroid: { kicker: 'Endocrine', title: 'Thyroid drugs', lede: 'Thionamides block thyroid peroxidase, radioiodine is trapped by the sodium–iodide symporter, β-blockers treat symptoms and levothyroxine replaces T4.' },
+  adrenal: { kicker: 'Endocrine', title: 'Adrenal and glucocorticoid drugs', lede: 'Glucocorticoids and fludrocortisone act on the glucocorticoid and mineralocorticoid receptors; in Cushing syndrome, steroidogenesis inhibitors block cortisol synthesis and mifepristone blocks its receptor.' },
+  osteo: { kicker: 'Endocrine', title: 'Osteoporosis', lede: 'Bisphosphonates and denosumab slow osteoclasts; teriparatide, abaloparatide and romosozumab build bone through the osteoblast.' },
   antiplatelet: { kicker: 'Hematology', title: 'Antiplatelet drugs', lede: 'Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.' },
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
@@ -32,8 +36,9 @@ const PAGES = {
   heme: { name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
   renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
   pulm: { name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
+  endo: { name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
 };
-const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv'],
+const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';

@@ -82,6 +82,21 @@ export const REF = {
   stellar: R('10.1056/NEJMoa2213558', 'Hoeper MM, et al. Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension. N Engl J Med 2023;388:1478'), // 36877098
   inpulsis: R('10.1056/NEJMoa1402584', 'Richeldi L, et al. Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis. N Engl J Med 2014;370:2071'), // 24836310
   ascend: R('10.1056/NEJMoa1402582', 'King TE, et al. A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis. N Engl J Med 2014;370:2083'), // 24836312
+  leader: R('10.1056/NEJMoa1603827', 'Marso SP, et al. Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes. N Engl J Med 2016;375:311'), // 27295427
+  select: R('10.1056/NEJMoa2307563', 'Lincoff AM, et al. Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes. N Engl J Med 2023;389:2221'), // 37952131
+  surmount: R('10.1056/NEJMoa2206038', 'Jastreboff AM, et al. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med 2022;387:205'), // 35658024
+  empareg: R('10.1056/NEJMoa1504720', 'Zinman B, et al. Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes. N Engl J Med 2015;373:2117'), // 26378978
+  flow: R('10.1056/NEJMoa2403347', 'Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med 2024;391:109'), // 38785209
+  ata16: R('10.1089/thy.2016.0229', 'Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343'), // 27521067
+  ata14: R('10.1089/thy.2014.0028', 'Jonklaas J, et al. Guidelines for the treatment of hypothyroidism: prepared by the american thyroid association task force on thyroid hormone replacement. Thyroid 2014;24:1670'), // 25266247
+  bornstein: R('10.1210/jc.2015-1710', 'Bornstein SR, et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2016;101:364'), // 26760044
+  fleseriu: R('10.1016/S2213-8587(21)00235-7', 'Fleseriu M, et al. Consensus on diagnosis and management of Cushing\'s disease: a guideline update. Lancet Diabetes Endocrinol 2021;9:847'), // 34687601
+  eastell: R('10.1210/jc.2019-00221', 'Eastell R, et al. Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society* Clinical Practice Guideline. J Clin Endocrinol Metab 2019;104:1595'), // 30907953
+  freedom: R('10.1056/NEJMoa0809493', 'Cummings SR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis. N Engl J Med 2009;361:756'), // 19671655
+  arch: R('10.1056/NEJMoa1708322', 'Saag KG, et al. Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis. N Engl J Med 2017;377:1417'), // 28892457
+  neer: R('10.1056/NEJM200105103441904', 'Neer RM, et al. Effect of parathyroid hormone (1-34) on fractures and bone mineral density in postmenopausal women with osteoporosis. N Engl J Med 2001;344:1434'), // 11346808
+  horizon: R('10.1056/NEJMoa067312', 'Black DM, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis. N Engl J Med 2007;356:1809'), // 17476007
+  ada25: R('10.2337/dc25-S009', 'American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2025. Diabetes Care 2025;48:S181'), // 39651989
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978
