@@ -48,11 +48,16 @@ const byId = Object.fromEntries(cfg.specs.map(s => [s.id, s]));
 const groups = (cfg.groups || []).map(g => ({ name: g.name, specs: g.specs.map(id => byId[id]).filter(Boolean) }));
 const rest = cfg.specs.filter(s => !groups.some(g => g.specs.includes(s)));
 if (rest.length) groups.push({ name: 'More', specs: rest });
-const grid = groups.map(g => '<h3 class="spec-group">' + esc(g.name) + '</h3><div class="spec-grid">' + g.specs.map(card).join('') + '</div>').join('');
+// each body system is a panel; systems with one or two specialties pair up side by side, bigger ones take a full row
+const slug = n => 'sys-' + n.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+const grid = '<div class="spec-systems">' + groups.map(g => '<section class="spec-sys' + (g.specs.length > 2 ? ' wide' : '') + '" id="' + slug(g.name) + '" aria-labelledby="' + slug(g.name) + '-h">' +
+  '<h3 class="spec-group" id="' + slug(g.name) + '-h">' + esc(g.name) + '<span class="spec-n">' + g.specs.length + ' specialt' + (g.specs.length > 1 ? 'ies' : 'y') + '</span></h3>' +
+  '<div class="spec-grid">' + g.specs.map(card).join('') + '</div></section>').join('') + '</div>';
+const jump = '<ul>' + groups.map(g => '<li><a href="#' + slug(g.name) + '"><span class="nm">' + esc(g.name) + '</span><small>' + g.specs.map(x => esc(x.name)).join(' · ') + '</small></a></li>').join('') + '</ul>';
 
 for (const p of pages()) {
   let h = rd(p.rel);
-  if (p.key === 'hub') h = h.replace('<!-- SPEC-GRID -->', grid);
+  if (p.key === 'hub') h = h.replace('<!-- SPEC-GRID -->', grid).replace('<!-- SYS-JUMP -->', jump).replace('<!-- SPEC-COUNT -->', String(cfg.specs.filter(s => s.status === 'live').length));
   wr(p.rel, h);
 }
 console.log('build: dist/ written (' + pages().length + ' pages)');

@@ -83,7 +83,9 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
   function tabsHTML(){
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');
-    if(cur)cur.pages.forEach(p=>{t+=a(cur.id+'/'+p,cur.short+' '+pageName(cur.id,p));});
+    // site-wide surgical anatomy and pharmacology are always one click away
+    t+=a('surg/anatomy','Surgical anatomy')+a('pharm/atlas','Pharmacology');
+    if(cur)cur.pages.forEach(p=>{const k=cur.id+'/'+p;if(k==='surg/anatomy'||k==='pharm/atlas')return;t+=a(k,k==='pharm/anatomy'?'Pharmacology body maps':cur.short+' '+pageName(cur.id,p));});
     return t+a('patient','Patient education diagrams');
   }
   function navHTML(){
