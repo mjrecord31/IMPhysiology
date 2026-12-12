@@ -119,15 +119,18 @@
   function renderChips() {
     const n = name => all.filter(d => d.category === name).length;
     $('pd-cats').innerHTML = chip('All <span>' + all.length + '</span>', state.cat === 'All', 'data-cat="All"') +
-      cats.map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
+      cats.filter(c => !(c.groups && c.groups.length)).map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
       chip('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Favorites <span>' + favs.size + '</span>', state.cat === 'Favorites', 'data-cat="Favorites"', ' pd-chip-fav');
-    // second row: body-system groups inside a large category (surgery), shown only while that category is picked
-    const sub = $('pd-subcats'), groups = (catOf(state.cat).groups || []).filter(g => all.some(d => d.category === state.cat && d.group === g.name));
+    // grouped categories (surgery): always shown as their own labelled row of body-system chips, never as one large chip
+    const sub = $('pd-subcats'), gcat = cats.find(c => c.groups && c.groups.length);
     if (sub) {
+      const groups = gcat ? gcat.groups.filter(g => all.some(d => d.category === gcat.name && d.group === g.name)) : [];
       sub.hidden = !groups.length;
-      sub.setAttribute('aria-label', 'Filter ' + state.cat + ' by body system');
-      sub.innerHTML = groups.length ? '<span class="pd-sublab">Body system</span>' + chip('All <span>' + n(state.cat) + '</span>', !state.group, 'data-group=""') +
-        groups.map(g => chip(esc(g.name) + ' <span>' + all.filter(d => d.category === state.cat && d.group === g.name).length + '</span>', state.group === g.name, 'data-group="' + esc(g.name) + '"')).join('') : '';
+      if (groups.length) {
+        sub.setAttribute('aria-label', gcat.name + ' by body system');
+        sub.innerHTML = '<span class="pd-sublab">' + esc(gcat.name) + ' by body system</span>' +
+          groups.map(g => chip(esc(g.name) + ' <span>' + all.filter(d => d.category === gcat.name && d.group === g.name).length + '</span>', state.cat === gcat.name && state.group === g.name, 'data-cat="' + esc(gcat.name) + '" data-group="' + esc(g.name) + '"')).join('');
+      }
     }
     $('pd-topics').innerHTML = topics.map(t => chip(esc(t.name), state.topic === t.id, 'data-topic="' + esc(t.id) + '"')).join('');
     $('pd-colls').innerHTML = colls.map(c => '<button type="button" class="pd-coll" aria-pressed="' + (state.coll === c.id) + '" data-coll="' + esc(c.id) + '"><b>' + esc(c.name) + '</b><span>' + esc(c.description || '') + '</span><small>' + c.diagrams.length + ' diagrams</small></button>').join('');
@@ -181,8 +184,7 @@
 
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.cat) { state.cat = t.dataset.cat; state.group = ''; update(); return; }
-    if (t.dataset.group !== undefined) { state.group = t.dataset.group; update(); return; }
+    if (t.dataset.cat) { state.cat = t.dataset.cat; state.group = t.dataset.group || ''; update(); return; }
     if (t.dataset.topic) { state.topic = state.topic === t.dataset.topic ? '' : t.dataset.topic; update(); return; }
     if (t.dataset.coll) { state.coll = state.coll === t.dataset.coll ? '' : t.dataset.coll; update(); if (state.coll) grid.scrollIntoView({ block: 'nearest' }); return; }
     if (t.dataset.fav) {
