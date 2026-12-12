@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">30 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">39 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
 <p>Drug classes drawn where they act, from anatomy to target to mechanism to physiologic effect to clinical use. Each specialty also has its own pharmacology page with just its modules.</p>
-<div class="chips"><span class="chip">27 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<div class="chips"><span class="chip">36 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin"></div>
 </section>
 <section class="section searchable" id="ipa-m-htn">
 <div class="clinical-label">Cardiovascular · mechanism atlas</div>
@@ -173,6 +173,60 @@
 <p>Benzodiazepines restore GABA tone in withdrawal; naltrexone, acamprosate and disulfiram act on the μ receptor, glutamate signalling and aldehyde dehydrogenase.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="alcohol"></div>
 </section>
+<section class="section searchable" id="ipa-m-ici">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Immune checkpoint inhibitors</h2>
+<p>Anti-CTLA-4 acts during T-cell priming, anti-PD-1 and anti-PD-L1 in the tumour; immune-related adverse events are graded and treated with holding the drug and glucocorticoids.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="ici"></div>
+</section>
+<section class="section searchable" id="ipa-m-emesis">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Antiemetics</h2>
+<p>5-HT3 and NK1 antagonists, dopamine blockers, olanzapine and dexamethasone each block an input to the vomiting centre.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="emesis"></div>
+</section>
+<section class="section searchable" id="ipa-m-marrow">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Haematopoietic growth factors</h2>
+<p>G-CSF, erythropoiesis-stimulating agents and thrombopoietin receptor agonists drive the neutrophil, red cell and platelet lineages.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="marrow"></div>
+</section>
+<section class="section searchable" id="ipa-m-tls">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Tumour lysis syndrome</h2>
+<p>Allopurinol stops new uric acid; rasburicase destroys what is already there.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="tls"></div>
+</section>
+<section class="section searchable" id="ipa-m-hcm">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Hypercalcemia of malignancy</h2>
+<p>After IV saline, calcitonin works in hours and bisphosphonates or denosumab over days.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="hcm"></div>
+</section>
+<section class="section searchable" id="ipa-m-pressors">
+<div class="clinical-label">Critical care · mechanism atlas</div>
+<h2>Vasopressors and inotropes</h2>
+<p>Norepinephrine, vasopressin, angiotensin II and phenylephrine squeeze arterioles; epinephrine, dobutamine and milrinone push the heart.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="pressors"></div>
+</section>
+<section class="section searchable" id="ipa-m-sedation">
+<div class="clinical-label">Critical care · mechanism atlas</div>
+<h2>ICU sedation and analgesia</h2>
+<p>Analgesia first, then light sedation: propofol and dexmedetomidine are preferred to benzodiazepines; ketamine adds analgesia.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="sedation"></div>
+</section>
+<section class="section searchable" id="ipa-m-anaph">
+<div class="clinical-label">Allergy · mechanism atlas</div>
+<h2>Anaphylaxis</h2>
+<p>IM epinephrine treats every arm of anaphylaxis; antihistamines, glucocorticoids and glucagon are adjuncts.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="anaph"></div>
+</section>
+<section class="section searchable" id="ipa-m-hae">
+<div class="clinical-label">Allergy · mechanism atlas</div>
+<h2>Hereditary angioedema</h2>
+<p>C1-INH, kallikrein inhibitors and icatibant act on the bradykinin pathway, which epinephrine and antihistamines do not reach.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="hae"></div>
+</section>
 <section class="section searchable" id="ipa-m-antiplatelet">
 <div class="clinical-label">Hematology · mechanism atlas</div>
 <h2>Antiplatelet drugs</h2>
@@ -298,6 +352,24 @@
 <li><a href="https://doi.org/10.1097/ADM.0000000000000668" rel="noopener" target="_blank">The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management. J Addict Med 2020;14:1</a></li>
 <li><a href="https://doi.org/10.1176/appi.ajp.2017.1750101" rel="noopener" target="_blank">Reus VI, et al. The American Psychiatric Association Practice Guideline for the Pharmacological Treatment of Patients With Alcohol Use Disorder. Am J Psychiatry 2018;175:86</a></li>
 <li><a href="https://doi.org/10.1001/jama.2014.3628" rel="noopener" target="_blank">Jonas DE, et al. Pharmacotherapy for adults with alcohol use disorders in outpatient settings: a systematic review and meta-analysis. JAMA 2014;311:1889</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1606774" rel="noopener" target="_blank">Reck M, et al. Pembrolizumab versus Chemotherapy for PD-L1-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2016;375:1823</a></li>
+<li><a href="https://doi.org/10.1200/JCO.21.01440" rel="noopener" target="_blank">Schneider BJ, et al. Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update. J Clin Oncol 2021;39:4073</a></li>
+<li><a href="https://doi.org/10.1200/JCO.20.01296" rel="noopener" target="_blank">Hesketh PJ, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38:2782</a></li>
+<li><a href="https://doi.org/10.1200/JCO.2015.62.3488" rel="noopener" target="_blank">Smith TJ, et al. Recommendations for the Use of WBC Growth Factors: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 2015;33:3199</a></li>
+<li><a href="https://doi.org/10.1200/JCO.2007.15.0177" rel="noopener" target="_blank">Coiffier B, et al. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol 2008;26:2767</a></li>
+<li><a href="https://doi.org/10.1210/clinem/dgac621" rel="noopener" target="_blank">El-Hajj Fuleihan G, et al. Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2023;108:507</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000005337" rel="noopener" target="_blank">Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0907118" rel="noopener" target="_blank">De Backer D, et al. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med 2010;362:779</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa067373" rel="noopener" target="_blank">Russell JA, et al. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med 2008;358:877</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1704154" rel="noopener" target="_blank">Khanna A, et al. Angiotensin II for the Treatment of Vasodilatory Shock. N Engl J Med 2017;377:419</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000003299" rel="noopener" target="_blank">Devlin JW, et al. Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU. Crit Care Med 2018;46:e825</a></li>
+<li><a href="https://doi.org/10.1001/jama.2009.56" rel="noopener" target="_blank">Riker RR, et al. Dexmedetomidine vs midazolam for sedation of critically ill patients: a randomized trial. JAMA 2009;301:489</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2024922" rel="noopener" target="_blank">Hughes CG, et al. Dexmedetomidine or Propofol for Sedation in Mechanically Ventilated Adults with Sepsis. N Engl J Med 2021;384:1424</a></li>
+<li><a href="https://doi.org/10.1016/j.waojou.2020.100472" rel="noopener" target="_blank">Cardona V, et al. World allergy organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13:100472</a></li>
+<li><a href="https://doi.org/10.1016/j.anai.2023.09.015" rel="noopener" target="_blank">Golden DBK, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol 2024;132:124</a></li>
+<li><a href="https://doi.org/10.1111/all.15214" rel="noopener" target="_blank">Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema-The 2021 revision and update. Allergy 2022;77:1961</a></li>
+<li><a href="https://doi.org/10.1016/j.anai.2011.08.015" rel="noopener" target="_blank">Lumry WR, et al. Randomized placebo-controlled trial of the bradykinin B₂ receptor antagonist icatibant for the treatment of acute attacks of hereditary angioedema: the FAST-3 trial. Ann Allergy Asthma Immunol 2011;107:529</a></li>
+<li><a href="https://doi.org/10.1001/jama.2018.16773" rel="noopener" target="_blank">Banerji A, et al. Effect of Lanadelumab Compared With Placebo on Prevention of Hereditary Angioedema Attacks: A Randomized Clinical Trial. JAMA 2018;320:2108</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol></div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
 <p class="note ipa-foot"><b>Educational summary. Verify doses and labeling locally.</b></p></section>
@@ -316,6 +388,9 @@
 <script src="../assets/im-pharm/data-id.js"></script>
 <script src="../assets/im-pharm/data-rheum.js"></script>
 <script src="../assets/im-pharm/data-neuro.js"></script>
+<script src="../assets/im-pharm/data-onc.js"></script>
+<script src="../assets/im-pharm/data-icu.js"></script>
+<script src="../assets/im-pharm/data-allergy.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
 <script src="../assets/im-pharm/art-heme.js"></script>
@@ -325,5 +400,8 @@
 <script src="../assets/im-pharm/art-id.js"></script>
 <script src="../assets/im-pharm/art-rheum.js"></script>
 <script src="../assets/im-pharm/art-neuro.js"></script>
+<script src="../assets/im-pharm/art-onc.js"></script>
+<script src="../assets/im-pharm/art-icu.js"></script>
+<script src="../assets/im-pharm/art-allergy.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>
 </body></html>

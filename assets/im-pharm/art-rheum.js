@@ -13,7 +13,7 @@
     o += s('tcell', box(240, 56, 200, 200, 'o-ner') + t(340, 78, 'T cell', 'pa-lbl', 'middle') +
       rec(240, 116, '', 'gpcr') + t(256, 120, 'TCR', 'pa-ts') + p('cd80', rec(240, 196, '', 'gpcr') + t(256, 200, 'CD28', 'pa-ts')) +
       p('nuc', pill(352, 168, 150, 'nucleotide synthesis', 'mol')) + t(352, 196, 'clonal expansion', 'pa-ts', 'middle'), 'T cell');
-    o += s('bcell', box(480, 56, 256, 150, 'o-horm') + t(608, 78, 'B cell → plasma cell', 'pa-lbl', 'middle') +
+    o += s('bcellr', box(480, 56, 256, 150, 'o-horm') + t(608, 78, 'B cell → plasma cell', 'pa-lbl', 'middle') +
       p('cd20', rec(530, 140, 'CD20', 'gpcr', true)) + pill(654, 140, 120, 'autoantibodies', 'out') + t(654, 172, 'RF, anti-CCP', 'pa-ts', 'middle'), 'B cell');
     o += s('macro', box(24, 300, 186, 180, 'o-gutbox') + t(117, 322, 'Macrophage', 'pa-lbl', 'middle') +
       p('il23', pill(150, 352, 70, 'IL-23', 'mol')) + p('tnf', pill(150, 392, 70, 'TNF', 'mol')) + p('il6', pill(150, 432, 70, 'IL-6', 'mol')) +

@@ -73,7 +73,7 @@
     o += s('md', p('tgf md', '<circle class="o-md" cx="130" cy="250" r="12"/>' + t(146, 280, 'macula densa', 'pa-ts') + '<path class="pa-arr dash" d="M130,236 L130,204" marker-end="url(#ipa-mk-arr)"/>' + t(150, 226, 'more Na⁺ sensed:\nafferent constricts', 'pa-ts')), 'Macula densa');
     o += p('tgf', '<path class="pa-arr dash" d="M200,340 C160,336 136,300 132,266" marker-end="url(#ipa-mk-arr)"/>');
     /* MR-driven inflammation and fibrosis */
-    o += s('fibro', box(470, 290, 270, 110, 'o-cell') + t(605, 312, 'Podocytes, mesangial cells, fibroblasts', 'pa-ts', 'middle') +
+    o += s('kfibro', box(470, 290, 270, 110, 'o-cell') + t(605, 312, 'Podocytes, mesangial cells, fibroblasts', 'pa-ts', 'middle') +
       p('mr', rec(570, 350, '', 'nuc') + t(588, 346, 'MR overactivation:', 'pa-ts') + t(588, 362, 'inflammation, fibrosis', 'pa-ts')), 'Kidney cells: inflammation and fibrosis');
     return { vb: '0 0 760 420', title: 'Glomerulus: targets of the kidney-protective drugs',
       desc: 'The afferent arteriole brings blood into the glomerulus and the efferent arteriole leaves it; their balance sets glomerular pressure, which drives albuminuria and nephron loss. Angiotensin II constricts the efferent arteriole through AT1 receptors. In the proximal tubule SGLT2 reabsorbs sodium with glucose; when it is blocked, more sodium reaches the macula densa, which constricts the afferent arteriole (tubuloglomerular feedback). Overactive mineralocorticoid receptors in kidney cells drive inflammation and fibrosis.',

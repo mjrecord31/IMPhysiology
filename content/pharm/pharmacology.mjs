@@ -4,7 +4,7 @@
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -34,6 +34,15 @@ const MODS = {
   gout: { kicker: 'Rheumatology', title: 'Gout', lede: 'Colchicine, NSAIDs, steroids or IL-1 blockade settle the flare; xanthine oxidase inhibitors, uricosurics and uricase lower urate.' },
   opioids: { kicker: 'Neurology and addiction', title: 'Opioids and opioid use disorder', lede: 'Full agonists, the partial agonist buprenorphine and the antagonist naloxone all act at the μ receptor; α2 agonists treat the adrenergic symptoms of withdrawal.' },
   alcohol: { kicker: 'Neurology and addiction', title: 'Alcohol withdrawal and alcohol use disorder', lede: 'Benzodiazepines restore GABA tone in withdrawal; naltrexone, acamprosate and disulfiram act on the μ receptor, glutamate signalling and aldehyde dehydrogenase.' },
+  ici: { kicker: 'Oncology', title: 'Immune checkpoint inhibitors', lede: 'Anti-CTLA-4 acts during T-cell priming, anti-PD-1 and anti-PD-L1 in the tumour; immune-related adverse events are graded and treated with holding the drug and glucocorticoids.' },
+  emesis: { kicker: 'Oncology', title: 'Antiemetics', lede: '5-HT3 and NK1 antagonists, dopamine blockers, olanzapine and dexamethasone each block an input to the vomiting centre.' },
+  marrow: { kicker: 'Oncology', title: 'Haematopoietic growth factors', lede: 'G-CSF, erythropoiesis-stimulating agents and thrombopoietin receptor agonists drive the neutrophil, red cell and platelet lineages.' },
+  tls: { kicker: 'Oncology', title: 'Tumour lysis syndrome', lede: 'Allopurinol stops new uric acid; rasburicase destroys what is already there.' },
+  hcm: { kicker: 'Oncology', title: 'Hypercalcemia of malignancy', lede: 'After IV saline, calcitonin works in hours and bisphosphonates or denosumab over days.' },
+  pressors: { kicker: 'Critical care', title: 'Vasopressors and inotropes', lede: 'Norepinephrine, vasopressin, angiotensin II and phenylephrine squeeze arterioles; epinephrine, dobutamine and milrinone push the heart.' },
+  sedation: { kicker: 'Critical care', title: 'ICU sedation and analgesia', lede: 'Analgesia first, then light sedation: propofol and dexmedetomidine are preferred to benzodiazepines; ketamine adds analgesia.' },
+  anaph: { kicker: 'Allergy', title: 'Anaphylaxis', lede: 'IM epinephrine treats every arm of anaphylaxis; antihistamines, glucocorticoids and glucagon are adjuncts.' },
+  hae: { kicker: 'Allergy', title: 'Hereditary angioedema', lede: 'C1-INH, kallikrein inhibitors and icatibant act on the bradykinin pathway, which epinephrine and antihistamines do not reach.' },
   antiplatelet: { kicker: 'Hematology', title: 'Antiplatelet drugs', lede: 'Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.' },
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
@@ -47,8 +56,11 @@ const PAGES = {
   id: { name: 'Infectious disease', mods: ['antibac', 'antifungal', 'antiviral'], views: ['bug', 'fungus', 'virus', 'body'], refs: ['idsamrsa', 'merino', 'pappas', 'patterson', 'gandhi', 'uyeki'], texts: ['label'] },
   rheum: { name: 'Rheumatology', mods: ['dmards', 'gout'], views: ['immune', 'urate', 'body'], refs: ['acrra', 'eularra', 'oralsurv', 'acrgout', 'cares'], texts: ['label'] },
   neuro: { name: 'Neurology', mods: ['opioids', 'alcohol'], views: ['synapse', 'body'], refs: ['cdcopioid', 'asamaws', 'reus', 'jonas'], texts: ['label'] },
+  onc: { name: 'Oncology', mods: ['ici', 'emesis', 'marrow', 'tls', 'hcm'], views: ['ici', 'emesis', 'marrow', 'urate', 'bone', 'body'], refs: ['kn024', 'irae', 'antiemesis', 'gcsf', 'tls', 'hcm'], texts: ['label'] },
+  icu: { name: 'Critical care', mods: ['pressors', 'sedation'], views: ['pressor', 'synapse', 'body'], refs: ['ssc21', 'soap2', 'vasst', 'athos3', 'padis', 'sedcom', 'mends2'], texts: ['label'] },
+  allergy: { name: 'Allergy', mods: ['anaph', 'hae'], views: ['mast', 'kinin', 'body'], refs: ['wao20', 'anaph23', 'haeg', 'fast3', 'help'], texts: ['label'] },
 };
-const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse'],
+const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';

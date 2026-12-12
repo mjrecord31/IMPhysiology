@@ -114,6 +114,22 @@ export const REF = {
   acrra: R('10.1002/acr.24596', 'Fraenkel L, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken) 2021;73:924'), // 34101387
   asamaws: R('10.1097/ADM.0000000000000668', 'The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management. J Addict Med 2020;14:1'), // 32511109
   acrgout: R('10.1002/acr.24180', 'FitzGerald JD, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res (Hoboken) 2020;72:744'), // 32391934
+  irae: R('10.1200/JCO.21.01440', 'Schneider BJ, et al. Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update. J Clin Oncol 2021;39:4073'), // 34724392
+  antiemesis: R('10.1200/JCO.20.01296', 'Hesketh PJ, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38:2782'), // 32658626
+  gcsf: R('10.1200/JCO.2015.62.3488', 'Smith TJ, et al. Recommendations for the Use of WBC Growth Factors: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 2015;33:3199'), // 26169616
+  tls: R('10.1200/JCO.2007.15.0177', 'Coiffier B, et al. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol 2008;26:2767'), // 18509186
+  hcm: R('10.1210/clinem/dgac621', 'El-Hajj Fuleihan G, et al. Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2023;108:507'), // 36545746
+  kn024: R('10.1056/NEJMoa1606774', 'Reck M, et al. Pembrolizumab versus Chemotherapy for PD-L1-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2016;375:1823'), // 27718847
+  ssc21: R('10.1097/CCM.0000000000005337', 'Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063'), // 34605781
+  soap2: R('10.1056/NEJMoa0907118', 'De Backer D, et al. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med 2010;362:779'), // 20200382
+  vasst: R('10.1056/NEJMoa067373', 'Russell JA, et al. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med 2008;358:877'), // 18305265
+  athos3: R('10.1056/NEJMoa1704154', 'Khanna A, et al. Angiotensin II for the Treatment of Vasodilatory Shock. N Engl J Med 2017;377:419'), // 28528561
+  sedcom: R('10.1001/jama.2009.56', 'Riker RR, et al. Dexmedetomidine vs midazolam for sedation of critically ill patients: a randomized trial. JAMA 2009;301:489'), // 19188334
+  wao20: R('10.1016/j.waojou.2020.100472', 'Cardona V, et al. World allergy organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13:100472'), // 33204386
+  anaph23: R('10.1016/j.anai.2023.09.015', 'Golden DBK, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol 2024;132:124'), // 38108678
+  haeg: R('10.1111/all.15214', 'Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema-The 2021 revision and update. Allergy 2022;77:1961'), // 35006617
+  fast3: R('10.1016/j.anai.2011.08.015', 'Lumry WR, et al. Randomized placebo-controlled trial of the bradykinin B₂ receptor antagonist icatibant for the treatment of acute attacks of hereditary angioedema: the FAST-3 trial. Ann Allergy Asthma Immunol 2011;107:529'), // 22123383
+  help: R('10.1001/jama.2018.16773', 'Banerji A, et al. Effect of Lanadelumab Compared With Placebo on Prevention of Hereditary Angioedema Attacks: A Randomized Clinical Trial. JAMA 2018;320:2108'), // 30480729
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978

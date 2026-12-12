@@ -181,6 +181,10 @@
     synapse: { label: 'Synapse', scene: 'synapse' },
     urate: { label: 'Urate and the gouty joint', scene: 'urate' },
     pressor: { label: 'Vasopressor receptors', scene: 'pressor' },
+    ici: { label: 'Immune checkpoints', scene: 'ici' },
+    emesis: { label: 'Nausea pathways', scene: 'emesis' },
+    marrow: { label: 'Bone marrow', scene: 'marrow' },
+    kinin: { label: 'Bradykinin pathway', scene: 'kinin' },
     mast: { label: 'Mast cell', scene: 'mast' }
   };
   var ex = null;
