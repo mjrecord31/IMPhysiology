@@ -1,0 +1,133 @@
+/* IM Pharmacology Atlas. Every colour is a theme token: the site tokens (--ink, --line, --paper …) and the figure tokens (--c-art, --c-vein …)
+   from site.css, plus the atlas tokens below. Light values first, dark values in the two dark-theme blocks. */
+body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181,.22);--ipa-hl:#e0911f;--ipa-cell:#f3ece4;--ipa-cellln:#b79f88;
+  --ipa-r1:#eef2ec;--ipa-r2:#e9f0f8;--ipa-r3:#f3eef7;--ipa-r4:#fbf3e3;--ipa-r5:#ecf5ef;--ipa-rline:#c9d3cb}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body{--ipa-badge:#6aa7e8;--ipa-badge-fg:#0e1a26;--ipa-badge-halo:rgba(106,167,232,.28);--ipa-hl:#f2b257;--ipa-cell:#2f2a25;--ipa-cellln:#8c7a66;
+  --ipa-r1:#1f2823;--ipa-r2:#1b2532;--ipa-r3:#251f2b;--ipa-r4:#2b2619;--ipa-r5:#18271f;--ipa-rline:#34463c}}
+:root[data-theme="dark"] body{--ipa-badge:#6aa7e8;--ipa-badge-fg:#0e1a26;--ipa-badge-halo:rgba(106,167,232,.28);--ipa-hl:#f2b257;--ipa-cell:#2f2a25;--ipa-cellln:#8c7a66;
+  --ipa-r1:#1f2823;--ipa-r2:#1b2532;--ipa-r3:#251f2b;--ipa-r4:#2b2619;--ipa-r5:#18271f;--ipa-rline:#34463c}
+
+.ipa-defs{position:absolute;width:0;height:0;overflow:hidden}
+.ipa-mk{fill:var(--arrow)}.ipa-mk-bar{stroke:var(--c-acid);stroke-width:2.4}
+
+/* ---------- scene artwork ---------- */
+.ipa-svg{font-family:"Segoe UI",Arial,sans-serif}
+.ipa-svg text{fill:var(--c-ink)}
+.ipa-svg .pa-h{font-size:15px;font-weight:700;fill:var(--h3)}
+.ipa-svg .pa-lbl{font-size:13px;font-weight:700;fill:var(--h3)}
+.ipa-svg .pa-ts{font-size:11.5px;fill:var(--c-mut)}
+.ipa-svg .pa-ts.warn{fill:var(--c-acid)}.ipa-svg .pa-ts.good{fill:var(--c-horm)}
+.ipa-svg .pa-rec-t,.ipa-svg .pa-node-t,.ipa-svg .pa-pill-t,.ipa-svg .pa-ion-t{font-size:11.5px;font-weight:650;fill:var(--c-ink)}
+.ipa-svg .pa-body{fill:var(--c-lum);stroke:var(--c-tisln);stroke-width:1.5}
+.o-brain{fill:var(--c-nerve);fill-opacity:.25;stroke:var(--c-nerve);stroke-width:1.5}.o-brain-ln{fill:none;stroke:var(--c-nerve);stroke-width:1.2}
+.o-lung{fill:var(--c-base);fill-opacity:.18;stroke:var(--c-base);stroke-width:1.4}
+.o-heart{fill:var(--c-art);fill-opacity:.28;stroke:var(--c-art);stroke-width:2}.o-heart.big{fill-opacity:.2}
+.o-lv{fill:var(--c-art);fill-opacity:.12;stroke:var(--c-art);stroke-dasharray:4 3}
+.o-liv{fill:var(--c-acid);fill-opacity:.16;stroke:var(--c-acid);stroke-width:1.5}
+.o-adr{fill:var(--c-fat);fill-opacity:.25;stroke:var(--c-fat);stroke-width:1.5}
+.o-kid{fill:var(--c-panc);fill-opacity:.3;stroke:var(--c-panc);stroke-width:1.5}
+.o-art{fill:none;stroke:var(--c-art);stroke-width:5;stroke-linecap:round}.o-vein{fill:none;stroke:var(--c-vein);stroke-width:4;stroke-linecap:round}
+.o-blood circle,.o-rbc ellipse{fill:var(--c-art);fill-opacity:.55}
+.o-node{fill:var(--c-nerve);stroke:var(--paper);stroke-width:2}
+.o-vwall{fill:var(--c-tis);stroke:var(--c-tisln)}.o-lumen{fill:var(--c-lum)}
+.o-cell{fill:var(--ipa-cell);stroke:var(--ipa-cellln);stroke-width:1.4}
+.o-tub{fill:var(--c-panc);fill-opacity:.12;stroke:var(--c-panc);stroke-width:1.4}
+.o-ner{fill:var(--c-nerve);fill-opacity:.14;stroke:var(--c-nerve);stroke-width:1.4}
+.o-horm{fill:var(--c-horm);fill-opacity:.14;stroke:var(--c-horm);stroke-width:1.4}
+.o-fluid{stroke:var(--c-base);stroke-width:3;stroke-dasharray:6 4}
+.o-injury{fill:none;stroke:var(--c-acid);stroke-width:2.5}
+.o-fibrin{fill:none;stroke:var(--c-fat);stroke-width:3;stroke-linecap:round}
+.o-plt{fill:var(--c-nerve);fill-opacity:.25;stroke:var(--c-nerve);stroke-width:1.4}
+.o-glom{fill:var(--c-art);fill-opacity:.18;stroke:var(--c-art);stroke-width:2}
+.o-tube{fill:none;stroke:var(--c-panc);stroke-width:16;stroke-linecap:round;stroke-opacity:.55}
+.o-tube.thin{stroke-width:9}.o-tube.tal{stroke:var(--c-base)}.o-tube.dct{stroke:var(--c-horm)}.o-tube.cd{stroke:var(--c-nerve)}
+.o-md{fill:var(--c-acid)}
+.o-target{fill:var(--paper);stroke:var(--c-acid);stroke-width:2}
+.pa-rec rect{fill:var(--paper);stroke:var(--c-horm);stroke-width:2}
+.pa-rec.ch rect{stroke:var(--c-base)}.pa-rec.gpcr rect{stroke:var(--c-nerve)}.pa-rec.tr rect{stroke:var(--c-panc)}.pa-rec.nuc rect,.pa-rec.enz rect{stroke:var(--c-acid)}
+.pa-node circle{fill:var(--paper);stroke:var(--c-horm);stroke-width:2}
+.pa-node.enz circle{stroke:var(--c-panc)}.pa-node.anti circle{stroke:var(--c-base);stroke-width:2.6}.pa-node.big circle{stroke-width:3}
+.pa-pill rect{fill:var(--soft);stroke:var(--line)}
+.pa-pill.warn rect{fill:var(--danger);stroke:var(--dangerline)}.pa-pill.out rect{fill:var(--warn);stroke:var(--warnline)}.pa-pill.fac rect{fill:var(--purple);stroke:var(--purpleline)}
+.pa-arr{fill:none;stroke:var(--arrow);stroke-width:1.8}.pa-arr.dash{stroke-dasharray:5 4}.pa-arr.inh{stroke:var(--c-acid);stroke-dasharray:6 3}
+
+/* explorer: structures are buttons */
+.ipa-explore .pa-s{cursor:pointer}
+.ipa-explore .pa-s:hover>*:not(text){filter:brightness(1.08)}
+.ipa-explore .pa-s:focus{outline:none}
+.ipa-explore .pa-s:focus-visible>*:first-child,.ipa-explore .pa-s.sel>*:first-child{stroke:var(--ipa-hl);stroke-width:4}
+.ipa-explore .pa-s.sel text{font-weight:700}
+
+/* highlight: parts named in the selected class's hl light up, the rest dims (amount set by --c-dim) */
+.ipa-svg [data-p]{transition:opacity .25s}
+.ipa-svg.pa-focus [data-p]:not(.on){opacity:calc(var(--c-dim) + .27)}
+.ipa-svg [data-p].on rect,.ipa-svg [data-p].on circle,.ipa-svg [data-p].on path:not(.pa-arr):not(.o-tube):not(.o-fluid){stroke:var(--ipa-hl);stroke-width:3.2}
+.ipa-svg [data-p].on .o-tube{stroke:var(--ipa-hl);stroke-opacity:.85}
+.ipa-svg [data-p].on text{font-weight:800}
+
+/* badges */
+.pa-badge{cursor:pointer}
+.pa-badge .bl{stroke:var(--ipa-badge);stroke-width:1.8}
+.pa-badge .bt{stroke:var(--ipa-badge);stroke-width:3;stroke-linecap:round}
+.pa-badge .bg{fill:var(--ipa-badge)}
+.pa-badge .halo{fill:var(--ipa-badge-halo);opacity:0}
+.pa-badge text{fill:var(--ipa-badge-fg)!important;font-size:12px;font-weight:750}
+.pa-badge.sel .halo,.pa-badge:focus-visible .halo{opacity:1}
+.pa-badge.sel .bg{stroke:var(--ink);stroke-width:1.5}
+.pa-badge.dim{opacity:.5}
+.pa-badge:focus{outline:none}
+.pa-badge:hover{opacity:1}
+
+/* ---------- controls ---------- */
+.ipa-chips,.ipa-tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0}
+.ipa-chips .lab{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
+.ipa-chip,.ipa-tabs [role=tab],.ipa-dchip{font:inherit;font-size:13px;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);border-radius:999px;padding:5px 12px;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
+.ipa-chip:hover,.ipa-tabs [role=tab]:hover,.ipa-dchip:hover{background:var(--hover)}
+.ipa-chip[aria-pressed="true"],.ipa-tabs [aria-selected="true"],.ipa-dchip[aria-pressed="true"]{background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg);box-shadow:inset 0 -2px 0 var(--ipa-badge)}
+.ipa-chip[aria-pressed="true"]::before,.ipa-tabs [aria-selected="true"]::before{content:"✓ "}
+.ipa-dchips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+
+/* ---------- detail ---------- */
+.ipa-detail{padding:12px 14px 14px;border-top:1px solid var(--line);background:var(--wash)}
+.ipa-card h3{margin:0;font-size:18px;color:var(--h3)}
+.ipa-card h4{margin:12px 0 4px;font-size:14px;color:var(--h3)}
+.ipa-card ul{margin:2px 0 6px;padding-left:20px}
+.ipa-card-h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:10px 0 6px}
+.ipa-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:6px 0}
+.ipa-dl dt{font-weight:750;color:var(--sub)}.ipa-dl dd{margin:0}
+.ipa-drugnote{margin:4px 0 8px;padding:8px 10px;border-left:4px solid var(--ipa-badge);background:var(--paper);border-radius:6px}
+.ipa-dose{color:var(--note)}
+.ipa-hint{color:var(--note);margin:2px 0}
+.ipa-q{margin-top:8px}
+.ipa-detail .pgrid{margin:10px 0 4px}
+.ipa-detail .pbox p{margin:4px 0 0}
+
+/* 5-step ribbon: numbered steps (colour is a second cue, never the only one) */
+.ipa-ribbon{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.ipa-ribbon li{position:relative;padding:7px 10px 8px 12px;border:1px solid var(--ipa-rline);border-radius:8px;font-size:13px;line-height:1.35}
+.ipa-ribbon li:not(:last-child)::after{content:"";position:absolute;right:-7px;top:50%;width:10px;height:10px;border-top:1px solid var(--ipa-rline);border-right:1px solid var(--ipa-rline);background:inherit;transform:translateY(-50%) rotate(45deg);z-index:1}
+.ipa-ribbon .r1{background:var(--ipa-r1)}.ipa-ribbon .r2{background:var(--ipa-r2)}.ipa-ribbon .r3{background:var(--ipa-r3)}.ipa-ribbon .r4{background:var(--ipa-r4)}.ipa-ribbon .r5{background:var(--ipa-r5)}
+.ipa-ribbon .rk{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sub);margin-bottom:2px}
+.ipa-ribbon .rn{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--ipa-badge);color:var(--ipa-badge-fg);font-size:10.5px;margin-right:5px;vertical-align:1px}
+@media (max-width:900px){.ipa-ribbon{grid-template-columns:1fr}.ipa-ribbon li:not(:last-child)::after{right:auto;left:22px;top:auto;bottom:-7px;transform:rotate(135deg)}}
+
+/* ---------- finder ---------- */
+.ipa-finder label{display:block;font-weight:750;color:var(--h3);margin-bottom:6px}
+.ipa-finder input{width:100%;max-width:520px;box-sizing:border-box;font:inherit;padding:9px 12px;border:1px solid var(--inputline);border-radius:8px;background:var(--input);color:var(--ink)}
+.ipa-fcount{min-height:1.2em;margin:6px 0;color:var(--note);font-size:13px}
+.ipa-fgroup{margin:6px 0 10px}.ipa-fgroup>b{display:block;color:var(--sub);margin-bottom:4px}
+.ipa-fhits{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.ipa-fhits button{width:100%;text-align:left;font:inherit;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);cursor:pointer}
+.ipa-fhits button:hover{background:var(--hover)}
+.ipa-fk{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--ipa-badge)}
+.ipa-fsub{color:var(--note);font-size:13px}
+.ipa-foot{margin-top:14px}
+
+/* ---------- full screen: description panel beside or below; contrast mode ---------- */
+.vz-full .ipa-detail{border-top:0;background:none;padding:0}
+.vz-full .ipa-ribbon{grid-template-columns:1fr}
+.vz-full .ipa-ribbon li:not(:last-child)::after{right:auto;left:22px;top:auto;bottom:-7px;transform:rotate(135deg)}
+@media (max-width:430px){.ipa-dl{grid-template-columns:1fr}.ipa-dl dd{margin-bottom:4px}}
+@media (prefers-reduced-motion:reduce){.ipa-svg [data-p]{transition:none}}
+/* tall scenes (whole body) stay a sensible size outside full screen */
+.ipa-fig:not(.vz-full) .ipa-svg[data-scene="body"]{max-width:400px;min-width:0;margin:0 auto}

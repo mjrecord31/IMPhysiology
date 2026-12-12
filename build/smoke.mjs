@@ -93,6 +93,31 @@ export async function run({ browser, url, quick = false }) {
       if (!dark) errors.push(at + ': theme toggle did not apply/persist');
       await pg.click('[data-theme-set="auto"]');
     }
+    // no native hover tooltips anywhere (title attributes)
+    const nt = await pg.$$eval('[title]', es => es.map(e => e.tagName.toLowerCase() + (e.className && e.className.baseVal === undefined ? '.' + String(e.className).split(' ')[0] : '')).slice(0, 5));
+    if (nt.length) errors.push(at + ': title attributes (native tooltips): ' + nt.join(', '));
+    // pharmacology atlas: starts with nothing running; every class chip, badge, explorer view and structure renders its card
+    if (await pg.$('.ipa-mount')) {
+      const r = await pg.evaluate(() => {
+        const fails = [], ok = s => s && s.trim();
+        const running = document.getAnimations().filter(a => a.playState === 'running').length +
+          [...document.querySelectorAll('svg')].filter(s => s.querySelector('animate,animateMotion,animateTransform') && !s.animationsPaused()).length;
+        for (const m of document.querySelectorAll('.ipa-mount[data-ipa=module]')) {
+          const chips = m.querySelectorAll('.ipa-chip'), badges = m.querySelectorAll('.pa-badge');
+          if (!chips.length || badges.length !== chips.length) fails.push(m.dataset.mod + ': ' + badges.length + ' badges for ' + chips.length + ' classes');
+          for (const c of chips) { c.click(); if (!ok((m.querySelector('.ipa-card h3') || {}).textContent) || m.querySelectorAll('.ipa-ribbon li').length !== 5) fails.push('card ' + c.dataset.cls); }
+          for (const b of badges) { b.dispatchEvent(new MouseEvent('click', { bubbles: true })); if (b.getAttribute('aria-pressed') !== 'true' || !m.querySelector('[data-p].on')) fails.push('badge ' + b.dataset.cls); }
+        }
+        for (const ex of document.querySelectorAll('.ipa-mount[data-ipa=explorer]')) for (const t of ex.querySelectorAll('[role=tab]')) {
+          t.click(); if (t.getAttribute('aria-selected') !== 'true') fails.push('tab ' + t.dataset.view);
+          for (const st of ex.querySelectorAll('.pa-s')) { st.dispatchEvent(new MouseEvent('click', { bubbles: true })); if (!ok((ex.querySelector('.ipa-card h3') || {}).textContent)) fails.push('structure ' + st.dataset.s); }
+        }
+        return { fails, running };
+      });
+      if (r.running) errors.push(at + ': pharmacology atlas started with ' + r.running + ' running animations');
+      if (r.fails.length) errors.push(at + ': pharmacology atlas: ' + r.fails.slice(0, 6).join('; '));
+      if (await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errors.push(at + ': horizontal overflow after using the pharmacology atlas');
+    }
     // motion switch (physiology pages): turns animations off site-wide and back on, and persists
     if (await pg.$('.ux-motion')) {
       const st = () => pg.evaluate(() => [document.documentElement.classList.contains('pm-off'), localStorage.getItem('atlas-motion')]);
@@ -104,7 +129,7 @@ export async function run({ browser, url, quick = false }) {
       if (bad.length) errors.push(at + ': animated figures without a pause button: ' + bad.join(', '));
     }
     // steppers, overlays, hotspots, hormone buttons
-    const figs = await pg.$$eval('.pfig[id]', fs => fs.map(f => f.id));
+    const figs = await pg.$$eval('.pfig[id]:not(.ipa-fig)', fs => fs.map(f => f.id));
     let nSteps = 0, nOv = 0;
     for (const id of figs) {
       const f = '#' + id + ' ';

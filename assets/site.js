@@ -13,7 +13,8 @@ const PKIND=BODY.dataset.page||'hub';             // physiology | anatomy | hub
 const ROOT=BODY.dataset.root||'';
 const PAGE=SPEC?SPEC+'/'+PKIND:(PKIND==='patient'?'patient':'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
-const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators'};
+const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators',pharmacology:'pharmacology',atlas:'pharmacology atlas'};
+const pageName=(s,p)=>s==='pharm'?({anatomy:'body maps',atlas:'atlas'}[p]||p):(PAGE_NAMES[p]||p);
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
   if(key==='patient')return M.inline?'patient-diagrams.html':ROOT+'patient-diagrams.html';
@@ -41,7 +42,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));});
   }
   const TI={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>'};
-  const THEME='<div class="ux-theme" role="group" aria-label="Color theme">'+[['auto','Auto'],['light','Light'],['dark','Dark']].map(([m,l])=>'<button type="button" data-theme-set="'+m+'" title="'+l+' theme">'+TI[m]+'<span>'+l+'</span></button>').join('')+'</div>';
+  const THEME='<div class="ux-theme" role="group" aria-label="Color theme">'+[['auto','Auto'],['light','Light'],['dark','Dark']].map(([m,l])=>'<button type="button" data-theme-set="'+m+'" >'+TI[m]+'<span>'+l+'</span></button>').join('')+'</div>';
   const top=document.querySelector('[data-shell="topbar"]');
   if(top){
     top.outerHTML='<!-- GS:START --><div class="gs-wrap"><nav class="pagetabs" aria-label="Site pages">'+tabsHTML()+THEME+'</nav><div class="gs" role="search">'+
@@ -55,7 +56,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
   function tabsHTML(){
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');
-    if(cur)cur.pages.forEach(p=>{t+=a(cur.id+'/'+p,cur.short+' '+PAGE_NAMES[p]);});
+    if(cur)cur.pages.forEach(p=>{t+=a(cur.id+'/'+p,cur.short+' '+pageName(cur.id,p));});
     return t+a('patient','Patient education diagrams');
   }
   function navHTML(){
@@ -174,12 +175,13 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
           add({kind:'heading',title:h.textContent.trim(),crumb:tn+' › '+title,body:body.slice(0,4000),id:h.id,w:1.4});
         });
         sec.querySelectorAll('.scorecard[id]').forEach(sc=>{const h=sc.querySelector('h3');if(h)add({kind:'calc',title:h.textContent.trim(),crumb:tn+' › '+title,body:textOf(sc),id:sc.id,w:2.2});});
-        sec.querySelectorAll('.pfig[id]').forEach(f=>{let st='';const j=f.querySelector('script.psteps');if(j)try{st=JSON.parse(j.textContent).map(x=>x.t+' '+x.d).join(' ')}catch(e){}
+        sec.querySelectorAll('.pfig[id]:not(.ipa-fig)').forEach(f=>{let st='';const j=f.querySelector('script.psteps');if(j)try{st=JSON.parse(j.textContent).map(x=>x.t+' '+x.d).join(' ')}catch(e){}
           const ov=[...f.querySelectorAll('.povl button[data-ov]:not([data-ov=""]),.phorm button')].map(b=>b.textContent+' '+(b.dataset.cap||b.dataset.info||'')).join(' ');
           add({kind:'fig',title:f.querySelector('.pfig-title').textContent.trim(),crumb:tn+' › '+title,body:st+' '+ov+' '+textOf(f.querySelector('.pcap')),id:f.id,w:2});});
       });
     });
     if(!topics.length)document.querySelectorAll('section.searchable[id]').forEach(sec=>{const h2=sec.querySelector('h2');if(h2)add({kind:'section',title:h2.textContent.trim(),crumb:'Atlas',body:textOf(sec),id:sec.id,w:2});});
+    if(window.IMPharmAtlas)try{const tn=topicName(document.querySelector('.topic'));window.IMPharmAtlas.searchDocs().forEach(d=>add(Object.assign(d,{crumb:tn+' › '+d.crumb.replace(/^Pharmacology › /,'')})));}catch(e){}
     const D=(window.ATLAS_ANATOMY||{})[SPEC];
     if(D&&PKIND==='anatomy')try{const cats=Object.fromEntries(D.categories.map(c=>[c.id,c.name]));const sp=specById[SPEC]||{short:SPEC};
       D.views.forEach(v=>{const im=v.implications||{};add({kind:'anat',title:v.name,crumb:sp.short+' surgical anatomy › '+(cats[v.category]||''),body:[v.title,v.desc,v.indication,v.caption,(v.effects||[]).map(e=>e.title+' '+e.text).join(' '),(v.notes||[]).map(n=>n.rows.map(r=>r.join(' ')).join(' ')).join(' '),[].concat(im.access||[],im.imaging||[],(im.complications||[]).map(c=>c.text),im.redFlags||[]).join(' ')].join(' '),id:'anat-'+v.id,w:2});});}catch(e){}
@@ -247,8 +249,8 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(pos<0)return esc(b.slice(0,150))+(b.length>150?'…':'');
     const st=Math.max(0,pos-60),en=Math.min(b.length,pos+120);
     return (st>0?'…':'')+hi(b.slice(st,en),ts)+(en<b.length?'…':'');}
-  const LBL={topic:'Topic',section:'Section',heading:'Section',calc:'Calculator',fig:'Figure',anat:'Anatomy'};
-  const pageLabel=d=>{if(d.page==='hub')return 'Atlas home · ';const [s,p]=d.page.split('/');const sp=specById[s];return '<span class="sdot '+s+'" aria-hidden="true"></span>'+esc(sp?sp.short:s)+' '+PAGE_NAMES[p]+' · ';};
+  const LBL={topic:'Topic',section:'Section',heading:'Section',calc:'Calculator',fig:'Figure',anat:'Anatomy',drug:'Drug'};
+  const pageLabel=d=>{if(d.page==='hub')return 'Atlas home · ';const [s,p]=d.page.split('/');const sp=specById[s];return '<span class="sdot '+s+'" aria-hidden="true"></span>'+esc(sp?sp.short:s)+' '+pageName(s,p)+' · ';};
   let results=[],shownRes=[],sel=-1,limit=12,specFilter='all';
   function open(v){box.hidden=!v;inp.setAttribute('aria-expanded',String(v));}
   function render(){
@@ -285,6 +287,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(d.page&&d.page!==PAGE){try{sessionStorage.setItem('gs-pending',JSON.stringify({id:d.id,q:inp.value,kind:d.kind}))}catch(_){}location.href=pageHref(d.page)+'#'+d.id;return;}
     const ts=terms(inp.value);const el=document.getElementById(d.id);
     if(d.kind==='anat'){const b=document.getElementById(d.id);if(b){reveal(d.id,false);b.click();const ex=document.getElementById('anat-explorer');if(ex){setTimeout(()=>ex.scrollIntoView({behavior:'auto',block:'start'}),60);ex.classList.remove('gs-flash');void ex.offsetWidth;ex.classList.add('gs-flash');}}try{history.replaceState(null,'','#'+d.id)}catch(_){}return;}
+    if(d.kind==='drug'&&window.IMPharmAtlas&&window.IMPharmAtlas.reveal(d.id)){try{history.replaceState(null,'','#'+d.id)}catch(_){}return;}
     reveal(d.id,false);
     if(el){el.querySelectorAll('details').forEach(dt=>{if(markIn(dt,ts)){dt.open=true;}});clearMarks();
       const first=(d.kind==='topic')?null:markIn(el,ts);
@@ -353,7 +356,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>'};
   const E=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;};
   function seg(cls,label,items,lead){const g=E('div','vp-seg '+cls);g.setAttribute('role','group');g.setAttribute('aria-label',label);if(lead)g.appendChild(E('span','vp-seg-l',lead));
-    items.forEach(([k,t,tip])=>{const b=E('button','',t);b.type='button';b.dataset.k=k;if(tip)b.title=tip;b.setAttribute('aria-pressed','false');g.appendChild(b);});return g;}
+    items.forEach(([k,t,tip])=>{const b=E('button','',t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed','false');g.appendChild(b);});return g;}
   const press=(g,k)=>g&&g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));
   function upgrade(fig,svg,steps,P,S){
     fig.classList.add('vp-lite');
@@ -369,7 +372,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       labs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
         fig.querySelectorAll('.pfig-svgwrap svg text').forEach(x=>{if(!x.closest('.hot'))x.classList.toggle('lbl-hid',b.dataset.k==='off');});
         document.dispatchEvent(new CustomEvent('atlas-labels'));syncLabs();});
-      const fs=E('button','vp-tg vp-fsbtn',PI.full+'<span>Full screen</span>');fs.type='button';fs.title='Full screen (Esc to exit)';
+      const fs=E('button','vp-tg vp-fsbtn',PI.full+'<span>Full screen</span>');fs.type='button';
       fs.addEventListener('click',()=>{const b=fig.querySelector('.vz-full-btn');if(b)b.click();});tg.appendChild(fs);
       head.appendChild(tg);
       function syncLabs(){const tx=[...fig.querySelectorAll('.pfig-svgwrap svg text')].filter(x=>!x.closest('.hot'));const n=tx.filter(x=>x.classList.contains('lbl-hid')).length;
@@ -540,15 +543,15 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   const BIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="2" stroke-dasharray="3 3"/></svg>';
   try{if(localStorage.getItem(BK)==='1')root.classList.add('lbl-blanks');}catch(e){}
   function drawBlank(b){const on=root.classList.contains('lbl-blanks');b.innerHTML=BIC+'<span>'+(on?'Hide blanks':'Show blanks')+'</span>';b.setAttribute('aria-pressed',String(on));
-    b.title=on?'Hidden labels show as grey bars; click to make them fully invisible':'Hidden labels are invisible; click to mark where they are with grey bars';b.setAttribute('aria-label',on?'Hide blanks':'Show blanks');}
+    b.setAttribute('aria-label',on?'Hide blanks':'Show blanks');}
   function setBlanks(on){root.classList.toggle('lbl-blanks',on);try{on?localStorage.setItem(BK,'1'):localStorage.removeItem(BK);}catch(e){}blankBtns.forEach(drawBlank);}
   const syncGlobal=()=>document.querySelectorAll('.lab-global').forEach(b=>b.__draw&&b.__draw());
   // label back-ends: anatomy uses the engine (per-view memory, keyboard); figures toggle .lbl-hid on <text>
   function labelAPI(t){
     if(t.closest('#anat-stage'))return {hideAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.hideAll(),showAll:()=>window.AtlasAnatomy&&AtlasAnatomy.labels.showAll(),count:()=>window.AtlasAnatomy&&AtlasAnatomy.labels?AtlasAnatomy.labels.count():0};
     if(!t.classList.contains('pfig-svgwrap'))return null;
-    const tx=()=>[...t.querySelectorAll('svg text')].filter(x=>!x.closest('.hot'));
-    t.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('text');if(!x||x.closest('.hot')||t.__moved)return;x.classList.toggle('lbl-hid');syncGlobal();});
+    const tx=()=>[...t.querySelectorAll('svg text')].filter(x=>!x.closest('.hot,.pa-badge'));
+    t.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('text');if(!x||x.closest('.hot,.pa-s,.pa-badge')||t.__moved)return;x.classList.toggle('lbl-hid');syncGlobal();});
     return {hideAll:()=>tx().forEach(x=>x.classList.add('lbl-hid')),showAll:()=>tx().forEach(x=>x.classList.remove('lbl-hid')),count:()=>tx().filter(x=>x.classList.contains('lbl-hid')).length};
   }
   // ---------- full screen layout: diagram plus a resizable, scrollable text panel (captions, steps, key) ----------
@@ -561,9 +564,13 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   const VZ={side:clampN(parseFloat(LSG('atlas-vz-side'))||VZD.side,20,65),split:clampN(parseFloat(LSG('atlas-vz-split'))||VZD.split,25,85),
     text:clampN(parseFloat(LSG('atlas-vz-text'))||VZD.text,0.8,2),hide:LSG('atlas-vz-noside')==='1'};
   const SIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M14 4v16M17 9h1M17 12h1M17 15h1"/></svg>';
-  const sideBtns=[],textPcts=[],splits=[];
+  const sideBtns=[],textPcts=[],splits=[],hcBtns=[];
+  // high-contrast mode for full screen (diagram strokes and text darker, dimmed parts less faint); remembered per browser
+  if(LSG('atlas-vz-hc')==='1')root.classList.add('vz-hc');
+  function drawHC(b){const on=root.classList.contains('vz-hc');b.setAttribute('aria-pressed',String(on));}
+  function setHC(on){root.classList.toggle('vz-hc',on);LSS('atlas-vz-hc',on?'1':'0');hcBtns.forEach(drawHC);}
   function drawSideBtn(b){b.innerHTML=SIC+'<span>'+(VZ.hide?'Show text':'Hide text')+'</span>';b.setAttribute('aria-pressed',String(!VZ.hide));
-    b.title=VZ.hide?'Show the caption and notes beside the diagram':'Hide the text panel so the diagram fills the screen';b.setAttribute('aria-label',VZ.hide?'Show text panel':'Hide text panel');}
+    b.setAttribute('aria-label',VZ.hide?'Show text panel':'Hide text panel');}
   function vzApply(){root.style.setProperty('--vz-a',(100-VZ.side)+'fr');root.style.setProperty('--vz-b',VZ.side+'fr');
     root.style.setProperty('--vz-ra',VZ.split+'fr');root.style.setProperty('--vz-rb',(100-VZ.split)+'fr');root.style.setProperty('--vz-text',VZ.text);
     root.classList.toggle('vz-noside',VZ.hide);sideBtns.forEach(drawSideBtn);textPcts.forEach(x=>x.textContent=Math.round(VZ.text*100)+'%');
@@ -585,15 +592,16 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     const E2=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html)e.innerHTML=html;return e;};
     const body=E2('div','vz-body'),split=E2('div','vz-split'),side=E2('div','vz-side'),inner=E2('div','vz-side-in');
     split.setAttribute('role','separator');split.tabIndex=0;split.setAttribute('aria-label','Resize diagram and text panel');
-    split.setAttribute('aria-valuemin','0');split.setAttribute('aria-valuemax','100');split.title='Drag to resize. Arrow keys resize; Home resets.';
+    split.setAttribute('aria-valuemin','0');split.setAttribute('aria-valuemax','100');
     side.setAttribute('role','region');side.setAttribute('aria-label','Text panel');side.tabIndex=-1;
     const sb=E2('div','vz-sidebar');sb.setAttribute('role','toolbar');sb.setAttribute('aria-label','Text size');
     sb.appendChild(E2('span','vz-side-t','Text size'));
-    const mkb=(html,label,fn,cls)=>{const b=E2('button',cls,html);b.type='button';b.setAttribute('aria-label',label);b.title=label;b.addEventListener('click',fn);sb.appendChild(b);return b;};
+    const mkb=(html,label,fn,cls)=>{const b=E2('button',cls,html);b.type='button';b.setAttribute('aria-label',label);b.addEventListener('click',fn);sb.appendChild(b);return b;};
     mkb('A<span aria-hidden="true">−</span>','Smaller text',()=>setText(VZ.text-0.1),'vz-tdown');
     const pc=E2('span','vz-tpct');pc.setAttribute('aria-live','polite');sb.appendChild(pc);textPcts.push(pc);
     mkb('A<span aria-hidden="true">+</span>','Larger text',()=>setText(VZ.text+0.1),'vz-tup');
     mkb('Reset','Reset text size',()=>setText(1),'vz-treset');
+    const hcb=mkb('Contrast','High contrast',()=>setHC(!root.classList.contains('vz-hc')),'vz-hc-btn');hcBtns.push(hcb);drawHC(hcb);
     side.append(sb,inner);
     top.forEach(n=>fig.insertBefore(n,core));
     fig.insertBefore(body,core);inner.append(...keyFirst,...keyLast);body.append(core,split,side);core.classList.add('vz-core');
@@ -626,7 +634,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     t.classList.add('vz-t');let sc=1;
     const bar=document.createElement('div');bar.className='vz-bar';bar.setAttribute('role','toolbar');bar.setAttribute('aria-label','Diagram zoom');
     const hint=document.createElement('span');hint.className='vz-hint';hint.textContent=coarse?'Pinch or tap ± to zoom':'Ctrl/⌘ + scroll, pinch or double-click to zoom';bar.appendChild(hint);
-    const mk=(html,label,fn,cls)=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.setAttribute('aria-label',label);b.title=label;if(cls)b.className=cls;b.addEventListener('click',fn);bar.appendChild(b);return b;};
+    const mk=(html,label,fn,cls)=>{const b=document.createElement('button');b.type='button';b.innerHTML=html;b.setAttribute('aria-label',label);if(cls)b.className=cls;b.addEventListener('click',fn);bar.appendChild(b);return b;};
     const bo=mk(IC.out,'Zoom out',()=>zoomAt(sc/1.25),'vz-out');
     const pct=document.createElement('span');pct.className='vz-pct';pct.setAttribute('aria-live','polite');bar.appendChild(pct);
     const bi=mk(IC.in,'Zoom in',()=>zoomAt(sc*1.25),'vz-in');
@@ -636,7 +644,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(L){const bb=mk('','Show blanks',()=>setBlanks(!root.classList.contains('lbl-blanks')),'blank-btn');blankBtns.push(bb);drawBlank(bb);}
     const bsd=mk('','Hide text panel',()=>setHide(!VZ.hide),'vz-side-btn');sideBtns.push(bsd);drawSideBtn(bsd);
     const bx=mk(IC.full+'<span>Full screen</span>','Full screen',()=>openFig===fig?close():open(),'vz-full-btn');
-    function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.title=h?'Show every label':'Hide all labels (or click any single label to hide it)';lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
+    function drawLab(){if(!lb)return;const h=L.count()>0;lb.innerHTML=IC.tag+'<span>'+(h?'Show labels':'Hide labels')+'</span>';lb.setAttribute('aria-pressed',String(h));lb.setAttribute('aria-label',h?'Show labels':'Hide labels');}
     t.parentNode.insertBefore(bar,t);
     // full screen: the diagram box fills the rest of the screen; 100% = whole drawing fitted, zoom scales from there
     const IMP='important';
@@ -660,11 +668,11 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
       const ox=cx-r.left,oy=cy-r.top,px=t.scrollLeft+ox,py=t.scrollTop+oy,k=ns/sc;
       sc=ns;render();t.scrollLeft=px*k-ox;t.scrollTop=py*k-oy;}
     function open(){if(openFig)openFig.__vzClose();openFig=fig;fig.classList.add('vz-full');root.classList.add('vz-lock');buildFull(fig,t);
-      bx.innerHTML=IC.exit+'<span>Exit full screen</span>';bx.setAttribute('aria-label','Exit full screen');bx.title='Exit full screen (Esc)';bx.setAttribute('aria-pressed','true');
+      bx.innerHTML=IC.exit+'<span>Exit full screen</span>';bx.setAttribute('aria-label','Exit full screen');bx.setAttribute('aria-pressed','true');
       try{if(fig.requestFullscreen&&document.fullscreenEnabled)fig.requestFullscreen().then(()=>{if(openFig!==fig&&document.fullscreenElement===fig)document.exitFullscreen().catch(()=>{});refit();}).catch(()=>{});}catch(e){}
       sc=1;render();refit();fig.scrollTop=0;bx.focus();}
     function close(){if(fig.__vzUndo)fig.__vzUndo();fig.classList.remove('vz-full');root.classList.remove('vz-lock');openFig=null;sc=1;fitters.forEach(f=>{if(f.fig===fig)f.fit();});
-      bx.innerHTML=IC.full+'<span>Full screen</span>';bx.setAttribute('aria-label','Full screen');bx.title='Full screen';bx.setAttribute('aria-pressed','false');
+      bx.innerHTML=IC.full+'<span>Full screen</span>';bx.setAttribute('aria-label','Full screen');bx.setAttribute('aria-pressed','false');
       try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});}catch(e){}
       render();fig.scrollIntoView({block:'nearest'});}
     fig.__vzClose=close;
@@ -704,7 +712,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     if(nav.querySelector('.lab-global')||!document.querySelector('.vz-t, main table'))return;
     const b=document.createElement('button');b.type='button';b.className='lab-global';
     const draw=()=>{const h=pageHidden();b.innerHTML=IC.tag+'<span class="lab-txt">'+(h?'Show all labels':'Hide labels')+'</span>';b.setAttribute('aria-pressed',String(h));
-      b.title=h?'Show every label and table cell again':'Hide all diagram labels and table answers on this page. Click any label or cell to hide or show just that one.';figs.forEach(f=>f.draw());};
+      figs.forEach(f=>f.draw());};
     b.addEventListener('click',()=>{const h=!pageHidden();figs.forEach(f=>f.setAll(h));cells().forEach(c=>c.classList.toggle('lab-h',h));syncGlobal();});
     b.__draw=draw;draw();const th=nav.querySelector('.ux-theme');nav.insertBefore(b,th||null);});}
   document.addEventListener('atlas-labels',syncGlobal);
@@ -802,9 +810,9 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     const isP=f=>on?f.classList.contains('pm-paused'):!f.classList.contains('pm-force');
     figs.forEach(f=>{const paused=isP(f);smil(f,!paused&&vis.get(f)!==false);
       const b=f.__pmBtn;if(b){b.innerHTML=(paused?IC.on+'<span>Play</span>':IC.off+'<span>Pause</span>');b.setAttribute('aria-pressed',String(!paused));b.setAttribute('aria-label',paused?'Play this figure\u2019s animation':'Pause this figure\u2019s animation');
-        b.title=on?(paused?'Start this figure’s animation':'Pause this figure’s animation'):'Animations are off site-wide (Motion switch at the top)';}});
-    document.querySelectorAll('.ux-motion').forEach(b=>{b.setAttribute('aria-pressed',String(on));b.innerHTML=(on?IC.off:IC.on)+'<span>'+(on?'Pause animations':'Play animations')+'</span>';
-      b.title=on?'Pause the animations in every figure':'Play the animations in every figure';b.setAttribute('aria-label',on?'Pause all animations':'Play all animations');});
+        }});
+    document.querySelectorAll('.ux-motion').forEach(b=>{b.setAttribute('aria-pressed',String(on));b.innerHTML=(on?IC.off:IC.on)+'<span>'+(on?'Pause all':'Play all')+'</span>';
+      b.setAttribute('aria-label',on?'Pause all animations':'Play all animations');});
   }
   function setOn(v){on=v;try{localStorage.setItem(KEY,v?'on':'off')}catch(e){}figs.forEach(f=>f.classList.remove('pm-paused','pm-force'));apply();}
   figs.forEach(prep);

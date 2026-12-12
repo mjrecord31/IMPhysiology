@@ -466,3 +466,11 @@ html.pm-off .pfig:not(.pm-force) :is(.pfx,.psweep,.ptrace),html:not(.pm-off) .pf
 .ux-motion+.ux-theme{margin-left:6px}
 @media(max-width:520px){.ux-motion span{display:none}.ux-motion{padding:6px 10px}}
 @media print{.pm-btn,.ux-motion,.pfig .pfx,.pfig .psweep,.pfig .ptrace{display:none}}
+
+/* full screen high-contrast mode (Contrast button in the text panel toolbar) */
+.vz-hc .vz-full .pfig-svgwrap svg{filter:contrast(1.3) saturate(1.15)}
+.vz-hc .vz-full{--c-dim:.42;--c-mut:var(--ink);--muted:var(--ink);--note:var(--ink)}
+.vz-hc .vz-full .vz-side{color:var(--ink)}
+.vz-hc .vz-full .vz-side-in{font-weight:550}
+.vz-sidebar .vz-hc-btn[aria-pressed="true"]{background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg)}
+.sourcebox li{overflow-wrap:anywhere}

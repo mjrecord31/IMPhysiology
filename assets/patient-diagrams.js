@@ -119,7 +119,7 @@
   function renderChips() {
     const n = name => all.filter(d => d.category === name).length;
     $('pd-cats').innerHTML = chip('All <span>' + all.length + '</span>', state.cat === 'All', 'data-cat="All"') +
-      cats.map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '" title="' + esc(c.description || '') + '"')).join('') +
+      cats.map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
       chip('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Favorites <span>' + favs.size + '</span>', state.cat === 'Favorites', 'data-cat="Favorites"', ' pd-chip-fav');
     $('pd-topics').innerHTML = topics.map(t => chip(esc(t.name), state.topic === t.id, 'data-topic="' + esc(t.id) + '"')).join('');
     $('pd-colls').innerHTML = colls.map(c => '<button type="button" class="pd-coll" aria-pressed="' + (state.coll === c.id) + '" data-coll="' + esc(c.id) + '"><b>' + esc(c.name) + '</b><span>' + esc(c.description || '') + '</span><small>' + c.diagrams.length + ' diagrams</small></button>').join('');

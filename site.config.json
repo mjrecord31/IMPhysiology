@@ -8,15 +8,15 @@
   "specs": [
     {"id": "gi", "name": "Gastroenterology & hepatology", "short": "GI", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Esophagus to motility: acid secretion, absorption, portal flow, bilirubin, bile acids. 69 post-surgical and endoscopic anatomies."},
-    {"id": "cardio", "name": "Cardiology", "short": "Cardio", "status": "live", "pages": ["physiology", "anatomy"],
+    {"id": "cardio", "name": "Cardiology", "short": "Cardio", "status": "live", "pages": ["physiology", "anatomy", "pharmacology"],
      "blurb": "Wiggers diagram, pressure–volume loops, action potentials, ECG, coronary flow, PA catheter and shock. CABG, valves, aorta, devices, MCS, LVAD, transplant and congenital repairs."},
     {"id": "pulm", "name": "Pulmonary & critical care", "short": "Pulm", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Hypoxemia and the A–a gradient, O₂–Hb curve, mechanics and loops, PFTs, ventilator waveforms, heart–lung, pleura. Resections, node stations, transplant, tracheostomy, pleural procedures, VV-ECMO."},
-    {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "live", "pages": ["physiology", "anatomy"],
+    {"id": "renal", "name": "Nephrology", "short": "Renal", "status": "live", "pages": ["physiology", "anatomy", "pharmacology"],
      "blurb": "Nephron transport and diuretics, GFR, countercurrent, K⁺ and acid–base. Transplant, dialysis access, urinary diversions."},
     {"id": "endo", "name": "Endocrinology", "short": "Endo", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Pituitary axes, thyroid, steroidogenesis, insulin, DKA vs HHS, calcium. Thyroid, parathyroid, adrenal and pituitary surgery."},
-    {"id": "heme", "name": "Hematology & oncology", "short": "Heme", "status": "live", "pages": ["physiology", "anatomy"],
+    {"id": "heme", "name": "Hematology & oncology", "short": "Heme", "status": "live", "pages": ["physiology", "anatomy", "pharmacology"],
      "blurb": "Coagulation, platelets, iron and hepcidin, hemolysis, complement, tumor lysis. Splenectomy, IVC filters, marrow biopsy, node regions."},
     {"id": "id", "name": "Infectious disease & immunology", "short": "ID", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Immunity, complement, hypersensitivity, antimicrobial targets, sepsis, HIV. Spaces of spread, device infection sites."},
@@ -46,7 +46,7 @@
      "blurb": "Breast (lumpectomy to DIEP), vascular (open AAA, bypass, stent, amputation, vein ablation), head and neck (tracheostomy, laryngectomy, thyroid and parathyroid, neck dissection, cric) and spine (discectomy, fusion, kyphoplasty, cauda equina, cord compression)."},
     {"id": "ob", "name": "Obstetrics", "short": "OB", "status": "live", "pages": ["anatomy"],
      "blurb": "Term pregnancy and aortocaval compression, cesarean, labour epidural, placenta previa and accreta, arrest in pregnancy, ectopic, postpartum hemorrhage, uterine embolization, hysterectomy."},
-    {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["anatomy"],
-     "blurb": "Hover-to-learn drug maps on the body: heart failure, hypertension, AF, pressors, ACS, anticoagulants, lipids, diuretics, nephrotoxins, hyperkalemia, diabetes, steroids, inhalers, GI drugs, analgesics, anticholinergic burden, QT, antibiotic toxicity."}
+    {"id": "pharm", "name": "Clinical pharmacology", "short": "Pharm", "status": "live", "pages": ["atlas", "anatomy"],
+     "blurb": "Visual pharmacology atlas (drug finder, anatomy explorer, mechanism maps from anatomy to clinical use) and hover-to-learn drug maps on the body: heart failure, hypertension, AF, pressors, ACS, anticoagulants, lipids, diuretics, nephrotoxins, hyperkalemia, diabetes, steroids, inhalers, GI drugs, analgesics, anticholinergic burden, QT, antibiotic toxicity."}
   ]
 }

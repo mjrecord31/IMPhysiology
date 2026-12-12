@@ -21,6 +21,7 @@ wr('assets/site.css', rd('assets/site.base.css') + '\n' + rd('assets/site.atlas.
 wr('assets/site.js', rd('assets/site.js'));
 wr('assets/anatomy-engine.js', rd('assets/anatomy-engine.js'));
 wr('assets/patient-diagrams.js', rd('assets/patient-diagrams.js'));
+for (const f of fs.readdirSync(path.join(ROOT, 'assets/im-pharm'))) if (/\.(js|css)$/.test(f)) wr('assets/im-pharm/' + f, rd('assets/im-pharm/' + f));
 // patient education diagrams: PDFs, thumbnails, label-editor sources and data files are copied as files (never inlined)
 const PD = path.join(ROOT, 'assets/patient-diagrams');
 if (fs.existsSync(PD)) fs.cpSync(PD, path.join(DIST, 'assets/patient-diagrams'), { recursive: true, filter: f => !path.basename(f).startsWith('.') });
@@ -38,7 +39,7 @@ wr('assets/manifest.js', 'window.ATLAS_MANIFEST=' + JSON.stringify(manifest) + '
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const grid = '<div class="spec-grid">' + cfg.specs.map(s => {
   const live = s.status === 'live';
-  const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + ({ physiology: 'Physiology', anatomy: 'Surgical anatomy', tools: 'Calculators' }[p] || p) + '</a>').join('') : '';
+  const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + ((s.id === 'pharm' ? { anatomy: 'Body maps', atlas: 'Pharmacology atlas' } : { physiology: 'Physiology', anatomy: 'Surgical anatomy', tools: 'Calculators', pharmacology: 'Pharmacology' })[p] || p) + '</a>').join('') : '';
   return '<div class="spec-card ' + s.id + (live ? '' : ' planned') + '" id="spec-' + s.id + '"><h3><span class="sdot ' + s.id + '" aria-hidden="true"></span>' + esc(s.name) + '</h3>' +
     (live ? '' : '<span class="chip">Planned</span>') + '<p>' + esc(s.blurb) + '</p><div class="links">' + links + '</div></div>';
 }).join('') + '</div>';
@@ -77,7 +78,7 @@ if (args.has('--inline')) {
   for (const p of pages()) {
     let h = dr(p.rel);
     const prefix = p.spec ? '../' : '';
-    h = h.replace(/<link rel="stylesheet" href="[^"]*assets\/site\.css">/, () => '<style>' + dr('assets/site.css') + '</style>');
+    h = h.replace(/<link rel="stylesheet" href="([^"]+\.css)">/g, (m, href) => '<style>' + dr(path.normalize(path.join(path.dirname(p.rel), href))) + '</style>');
     h = h.replace(/<script src="([^"]+)"><\/script>/g, (m, src) => {
       const f = path.normalize(path.join(path.dirname(p.rel), src));
       let js = dr(f);
@@ -85,7 +86,7 @@ if (args.has('--inline')) {
       return '<script>' + scriptSafe(js) + '</script>';
     });
     // rewrite links to sibling single files: ../gi/anatomy.html → gi-anatomy.html, gi/x.html → gi-x.html, ../index.html → index.html
-    h = h.replace(/href="(?:\.\.\/)?(?:([a-z]+)\/(physiology|anatomy)\.html|index\.html)(#[^"]*)?"/g, (m, s, pg, hash) => 'href="' + (s ? s + '-' + pg + '.html' : 'index.html') + (hash || '') + '"');
+    h = h.replace(/href="(?:\.\.\/)?(?:([a-z]+)\/(physiology|anatomy|pharmacology|atlas|tools)\.html|index\.html)(#[^"]*)?"/g, (m, s, pg, hash) => 'href="' + (s ? s + '-' + pg + '.html' : 'index.html') + (hash || '') + '"');
     fs.writeFileSync(path.join(DIST_INLINE, flat(p.rel)), h);
     void prefix;
   }

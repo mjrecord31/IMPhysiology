@@ -361,7 +361,7 @@
     const mini=[];
     bars.forEach(bar=>{if(bar.querySelector('.anat-fsw'))return;
       [['anat-tog-p','sw-p',EL.p.short||'Physiology',EL.p.switch],['anat-tog-c','sw-c',EL.c.short||'Complications',EL.c.switch]].forEach(([id,cls,text,full])=>{
-        const main=$(id),b=document.createElement('button');b.type='button';b.className='anat-switch anat-fsw '+cls;b.setAttribute('role','switch');b.title=full;b.setAttribute('aria-label',full);
+        const main=$(id),b=document.createElement('button');b.type='button';b.className='anat-switch anat-fsw '+cls;b.setAttribute('role','switch');b.setAttribute('aria-label',full);
         b.innerHTML='<span class="sw-track"><span class="sw-knob"></span></span><span></span>';b.lastChild.textContent=text;
         b.addEventListener('click',()=>main.click());b.__main=main;mini.push(b);
         const hint=bar.querySelector('.vz-hint');bar.insertBefore(b,hint?hint.nextSibling:bar.firstChild);});
@@ -369,7 +369,7 @@
     const legend=document.querySelector('.anat-legend:not(.anat-fslegend)');let showKey=true;const keys=[];
     if(legend)bars.forEach(bar=>{const fig=bar.closest('.anat-figure'),t=bar.nextElementSibling;if(!fig||!t||fig.querySelector('.anat-fslegend'))return;
       const box=document.createElement('div');box.className='anat-legend anat-fslegend';box.setAttribute('role','group');box.setAttribute('aria-label','Diagram legend');t.after(box);
-      const k=document.createElement('button');k.type='button';k.className='anat-fskey';k.title='Show or hide the colour key';
+      const k=document.createElement('button');k.type='button';k.className='anat-fskey';k.setAttribute('aria-label','Show or hide the colour key');
       k.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/></svg><span>Key</span>';
       k.addEventListener('click',()=>{showKey=!showKey;drawKeys();});
       const sw=bar.querySelectorAll('.anat-fsw');bar.insertBefore(k,sw.length?sw[sw.length-1].nextSibling:bar.firstChild);keys.push({box,k});});

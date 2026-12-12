@@ -1,0 +1,312 @@
+/*
+  IM Pharmacology Atlas: page engine
+  ==================================
+  Reads window.IMPHARM (data-*.js) and window.IMPHARM_ART (art-*.js) and fills the mounts the page generator writes:
+    <div class="ipa-mount" data-ipa="finder">                       overview finder (search by drug, class, target, receptor)
+    <div class="ipa-mount" data-ipa="explorer" data-views="a,b">    anatomy explorer: view tabs + clickable structures + side panel
+    <div class="ipa-mount" data-ipa="module" data-mod="id">         mechanism atlas: class chips, badges on the scene, 5-step ribbon, detail card
+  Every diagram is a .pfig with a .pfig-svgwrap, so the site's zoom, pan, full screen and text panel work unchanged.
+  Public: window.IMPharmAtlas = { reveal(id), has(id), searchDocs() }.   Ids: ipa-c-<class>, ipa-d-<drug>, ipa-s-<structure>.
+*/
+(function () {
+  'use strict';
+  var D = window.IMPHARM, ART = window.IMPHARM_ART;
+  if (!D || !ART) return;
+  D.link();
+  var C = D.classes, G = D.drugs, S = D.structures, MOD = D.modules;
+  var M = window.ATLAS_MANIFEST || {}, ROOT = document.body.getAttribute('data-root') || '';
+
+  /* ---------------------------------------------------------------- utils */
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function list(a) { return '<ul>' + (a || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
+  function onKey(elm, fn) { elm.addEventListener('click', fn); elm.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(e); } }); }
+  function pageHref(spec) { return M.inline ? spec + '-pharmacology.html' : ROOT + spec + '/pharmacology.html'; }
+  function sysName(k) { return (D.systems[k] || { name: k }).name; }
+  var uid = 0;
+
+  /* shared arrow markers, once per page */
+  document.body.insertAdjacentHTML('afterbegin', '<svg width="0" height="0" class="ipa-defs" aria-hidden="true" focusable="false"><defs>' +
+    '<marker id="ipa-mk-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="ipa-mk"/></marker>' +
+    '<marker id="ipa-mk-bar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0 L5,10" class="ipa-mk-bar"/></marker></defs></svg>');
+
+  /* ---------------------------------------------------------------- scene rendering */
+  function renderScene(wrap, scene, explore) {
+    var a = ART[scene](), id = 'ipa-desc-' + (++uid);
+    var vb = a.vb.split(' ');
+    wrap.innerHTML = '<svg class="ipa-svg' + (explore ? ' ipa-explore' : '') + '" data-scene="' + scene + '" viewBox="' + a.vb + '" role="group" aria-label="' + esc(a.title) +
+      '" aria-describedby="' + id + '"><desc id="' + id + '">' + esc(a.desc) + '</desc>' + a.svg + '<g class="pa-badges"></g></svg>';
+    var svg = wrap.firstChild;
+    svg.style.setProperty('--ipa-ar', (+vb[2] / +vb[3]).toFixed(3));
+    svg.__art = a;
+    $$('.pa-s', svg).forEach(function (g) {
+      if (explore) { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); }
+      else g.removeAttribute('aria-label');
+    });
+    return svg;
+  }
+  function drawBadges(svg, classIds, onPick) {
+    var a = svg.__art, layer = $('.pa-badges', svg), out = '', used = {};
+    classIds.forEach(function (cid) {
+      var c = C[cid], h = a.hooks[c.hook];
+      if (!h) return;
+      var key = h[0] + ',' + h[1], off = used[key] || 0; used[key] = off + 1;
+      var bx = h[0], by = h[1] + off * 28, w = Math.max(44, c.short.length * 7.6 + 22);
+      var ang = Math.atan2(h[3] - by, h[2] - bx), tx = h[2], ty = h[3];
+      var bar = 'M' + (tx - 7 * Math.sin(ang)).toFixed(1) + ',' + (ty + 7 * Math.cos(ang)).toFixed(1) + ' L' + (tx + 7 * Math.sin(ang)).toFixed(1) + ',' + (ty - 7 * Math.cos(ang)).toFixed(1);
+      out += '<g class="pa-badge" data-cls="' + cid + '" tabindex="0" role="button" aria-pressed="false" aria-label="' + esc(c.name) + '">' +
+        '<path class="bl" d="M' + bx + ',' + by + ' L' + tx + ',' + ty + '"/><path class="bt" d="' + bar + '"/>' +
+        '<rect class="halo" x="' + (bx - w / 2 - 5) + '" y="' + (by - 16) + '" width="' + (w + 10) + '" height="32" rx="16"/>' +
+        '<rect class="bg" x="' + (bx - w / 2) + '" y="' + (by - 11) + '" width="' + w + '" height="22" rx="11"/>' +
+        '<text x="' + bx + '" y="' + (by + 4.5) + '" text-anchor="middle">' + esc(c.short) + '</text></g>';
+    });
+    layer.innerHTML = out;
+    $$('.pa-badge', layer).forEach(function (b) { onKey(b, function () { onPick(b.getAttribute('data-cls')); }); });
+  }
+  function highlight(svg, cid) {
+    var hl = cid ? (C[cid].hl || []) : [];
+    svg.classList.toggle('pa-focus', !!(cid && hl.length));
+    $$('[data-p]', svg).forEach(function (g) {
+      var parts = g.getAttribute('data-p').split(' ');
+      g.classList.toggle('on', parts.some(function (x) { return hl.indexOf(x) >= 0; }));
+    });
+    $$('.pa-badge', svg).forEach(function (b) {
+      var me = b.getAttribute('data-cls') === cid;
+      b.classList.toggle('sel', me); b.classList.toggle('dim', !!cid && !me); b.setAttribute('aria-pressed', String(me));
+    });
+  }
+  function figShell(title, tag, extraCls) {
+    var f = document.createElement('div');
+    f.className = 'pfig ipa-fig' + (extraCls ? ' ' + extraCls : '');
+    f.innerHTML = '<div class="pfig-head"><span class="pfig-title">' + esc(title) + '</span><span class="pfig-tag">' + esc(tag) + '</span></div><div class="pfig-svgwrap"></div><div class="ipa-detail" aria-live="polite"></div>';
+    return f;
+  }
+
+  /* ---------------------------------------------------------------- shared card builders */
+  var STEPS = ['Anatomy', 'Target', 'Mechanism', 'Physiologic effect', 'Clinical use'];
+  function ribbon(c) {
+    return '<ol class="ipa-ribbon" aria-label="From anatomy to clinical use">' + STEPS.map(function (s, i) {
+      return '<li class="r' + (i + 1) + '"><span class="rk"><span class="rn" aria-hidden="true">' + (i + 1) + '</span>' + s + '</span><span class="rv">' + esc((c.chain || [])[i] || '') + '</span></li>';
+    }).join('') + '</ol>';
+  }
+  function drugLine(did) {
+    var g = G[did];
+    return '<p class="ipa-drugnote"><b>' + esc(g.name) + '.</b> ' + esc(g.note || '') + (g.dose ? ' <span class="ipa-dose">Typical adult dose: ' + esc(g.dose) + '.</span>' : '') + '</p>';
+  }
+  function classCard(cid, did) {
+    var c = C[cid];
+    var chips = c.drugs.map(function (d) { return '<button type="button" class="ipa-dchip" data-drug="' + d + '" aria-pressed="' + (d === did) + '">' + esc(G[d].name) + '</button>'; }).join('');
+    return '<div class="ipa-card" id="ipa-card-' + cid + '">' + ribbon(c) +
+      '<div class="ipa-card-h"><h3>' + esc(c.name) + '</h3><span class="chip">' + esc(sysName(c.sys)) + '</span></div>' +
+      '<dl class="ipa-dl"><dt>Target</dt><dd>' + esc(c.target) + '</dd><dt>Mechanism</dt><dd>' + esc(c.mech) + '</dd><dt>Physiologic effect</dt><dd>' + esc(c.phys) + '</dd></dl>' +
+      '<h4>Clinical use</h4>' + list(c.uses) +
+      (chips ? '<h4>Drugs in this class</h4><div class="ipa-dchips" role="group" aria-label="Drugs in this class">' + chips + '</div>' : '') +
+      '<div class="ipa-drugslot">' + (did ? drugLine(did) : '') + '</div>' +
+      '<div class="pgrid"><div class="pbox pearl"><b class="pk">Pearl</b><p>' + esc(c.pearl) + '</p></div>' +
+      '<div class="pbox hy"><b class="pk">Board point</b><p>' + esc(c.board) + '</p></div>' +
+      '<div class="pbox pit"><b class="pk">Pitfall</b><p>' + esc(c.pitfall) + '</p></div></div>' +
+      '<h4>Adverse effects</h4>' + list(c.ae) +
+      (c.q ? '<details class="reveal ipa-q"><summary><b>Check yourself:</b> ' + esc(c.q.q) + '</summary><p>' + esc(c.q.a) + '</p></details>' : '') +
+      '</div>';
+  }
+  function wireCard(root, cid, onDrug) {
+    $$('.ipa-dchip', root).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var d = b.getAttribute('data-drug'), on = b.getAttribute('aria-pressed') !== 'true';
+        $$('.ipa-dchip', root).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b && on)); });
+        $('.ipa-drugslot', root).innerHTML = on ? drugLine(d) : '';
+        if (onDrug) onDrug(on ? d : null);
+      });
+    });
+  }
+
+  /* ---------------------------------------------------------------- mechanism atlas: one module */
+  var mods = {};
+  function moduleInit(mount) {
+    var mid = mount.getAttribute('data-mod'), m = MOD[mid];
+    if (!m) { mount.textContent = ''; return; }
+    var st = { mid: mid, cls: null, drug: null };
+    var chips = document.createElement('div');
+    chips.className = 'ipa-chips'; chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', m.title + ': drug classes');
+    chips.innerHTML = '<span class="lab">Drug class</span>' + m.classes.map(function (cid) {
+      return '<button type="button" class="ipa-chip" data-cls="' + cid + '" aria-pressed="false">' + esc(C[cid].short) + '<span class="vh"> (' + esc(C[cid].name) + ')</span></button>';
+    }).join('');
+    var fig = figShell(m.title + ': where the drugs act', 'Mechanism atlas');
+    fig.id = 'ipa-fig-' + mid;
+    mount.appendChild(chips); mount.appendChild(fig);
+    var svg = renderScene($('.pfig-svgwrap', fig), m.scene, false);
+    drawBadges(svg, m.classes, pick);
+    $$('.ipa-chip', chips).forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('data-cls')); }); });
+    function pick(cid, did) {
+      st.cls = cid; st.drug = did || null;
+      highlight(svg, cid);
+      $$('.ipa-chip', chips).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cls') === cid)); });
+      var det = $('.ipa-detail', fig);
+      det.innerHTML = classCard(cid, st.drug);
+      wireCard(det, cid, function (d) { st.drug = d; });
+    }
+    pick(m.classes[0]);
+    mods[mid] = { mount: mount, fig: fig, pick: pick, st: st };
+  }
+
+  /* ---------------------------------------------------------------- anatomy explorer */
+  var EXV = {
+    body: { label: 'Whole body', scene: 'body' },
+    heart: { label: 'Heart and vessels', scene: 'bp' },
+    hf: { label: 'Failing heart', scene: 'hf' },
+    nephron: { label: 'Nephron', scene: 'nephron' },
+    coag: { label: 'Platelet and coagulation', scene: 'coag' }
+  };
+  var ex = null;
+  function homeOf(cid) { /* a module mounted on this page, else the spec page that hosts the class */
+    var ms = (C[cid] && C[cid].modules) || [];
+    for (var i = 0; i < ms.length; i++) if (mods[ms[i]]) return { local: ms[i] };
+    var m = MOD[ms[0]];
+    return m ? { href: pageHref(m.spec) + '#ipa-c-' + cid } : null;
+  }
+  function classLinks(ids) {
+    return ids.filter(function (cid) { return C[cid]; }).map(function (cid) {
+      var h = homeOf(cid); if (!h) return '';
+      return h.local ? '<button type="button" class="ipa-dchip" data-go="ipa-c-' + cid + '">' + esc(C[cid].name) + '</button>'
+        : '<a class="ipa-dchip" href="' + esc(h.href) + '">' + esc(C[cid].name) + '<span class="vh"> (opens the ' + esc(sysName(C[cid].sys)) + ' page)</span></a>';
+    }).join('');
+  }
+  function explorerInit(mount) {
+    var views = (mount.getAttribute('data-views') || 'body').split(',').filter(function (v) { return EXV[v]; });
+    var tabs = document.createElement('div');
+    tabs.className = 'ipa-tabs'; tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Explorer views');
+    var fig = figShell('Anatomy explorer', 'Select a structure', 'ipa-exfig');
+    fig.id = 'ipa-exfig'; fig.setAttribute('role', 'tabpanel');
+    tabs.innerHTML = views.map(function (v, i) {
+      return '<button type="button" role="tab" id="ipa-tab-' + v + '" aria-controls="ipa-exfig" data-view="' + v + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? 0 : -1) + '">' + esc(EXV[v].label) + '</button>';
+    }).join('');
+    mount.appendChild(tabs); mount.appendChild(fig);
+    ex = { views: views, view: null, sel: null, fig: fig, tabs: tabs, svg: null };
+    $$('[role=tab]', tabs).forEach(function (b, i, all) {
+      b.addEventListener('click', function () { explorerView(b.getAttribute('data-view')); });
+      b.addEventListener('keydown', function (e) {
+        var k = e.key, j = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? all.length - 1 : null;
+        if (j == null) return; e.preventDefault(); j = (j + all.length) % all.length; all[j].focus(); explorerView(all[j].getAttribute('data-view'));
+      });
+    });
+    explorerView(views[0]);
+  }
+  function explorerView(v, keepSel) {
+    if (!ex) return;
+    ex.view = v;
+    $$('[role=tab]', ex.tabs).forEach(function (b) { var on = b.getAttribute('data-view') === v; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; });
+    ex.fig.setAttribute('aria-labelledby', 'ipa-tab-' + v);
+    ex.svg = renderScene($('.pfig-svgwrap', ex.fig), EXV[v].scene, true);
+    $('.pfig-title', ex.fig).textContent = 'Anatomy explorer: ' + EXV[v].label;
+    $$('.pa-s', ex.svg).forEach(function (g) { onKey(g, function () { explorerSelect(g.getAttribute('data-s')); }); });
+    if (!keepSel) explorerSelect(null);
+  }
+  function explorerSelect(sid) {
+    ex.sel = sid;
+    $$('.pa-s', ex.svg).forEach(function (g) { var on = g.getAttribute('data-s') === sid; g.classList.toggle('sel', on); g.setAttribute('aria-pressed', String(on)); });
+    var det = $('.ipa-detail', ex.fig), s = sid && S[sid];
+    if (!sid) { det.innerHTML = '<p class="ipa-hint">Select a structure in the diagram (click, tap, or Tab then Enter) to see what it does and which drug classes act there.</p>'; return; }
+    var gs = $('.pa-s[data-s="' + sid + '"]', ex.svg), name = s ? s.name : (gs ? gs.getAttribute('aria-label') : sid);
+    det.innerHTML = '<div class="ipa-card"><div class="ipa-card-h"><h3>' + esc(name) + '</h3>' + (s ? '<span class="chip">' + esc(sysName(s.sys)) + '</span>' : '') + '</div>' +
+      (s ? '<p>' + esc(s.anat) + '</p>' : '') +
+      (s && s.classes && s.classes.length ? '<h4>Drug classes acting here</h4><div class="ipa-dchips">' + classLinks(s.classes) + '</div>' : '') +
+      (s && s.pearl ? '<div class="pbox pearl"><b class="pk">Pearl</b><p>' + esc(s.pearl) + '</p></div>' : '') + '</div>';
+    $$('[data-go]', det).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
+  }
+
+  /* ---------------------------------------------------------------- finder */
+  function finderInit(mount) {
+    var local = Object.keys(mods);
+    var pool = local.length ? local : Object.keys(MOD);
+    var clsIds = [], seen = {};
+    pool.forEach(function (m) { MOD[m].classes.forEach(function (c) { if (!seen[c]) { seen[c] = 1; clsIds.push(c); } }); });
+    var drugIds = Object.keys(G).filter(function (d) { return seen[G[d].cls]; });
+    var fid = 'ipa-find-' + (++uid);
+    mount.innerHTML = '<div class="ipa-finder"><label for="' + fid + '">Find a drug, class, target or receptor</label>' +
+      '<input id="' + fid + '" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. apixaban, NKCC2, β1, neprilysin">' +
+      '<p class="ipa-fcount" aria-live="polite"></p><div class="ipa-fres"></div></div>';
+    var inp = $('input', mount), res = $('.ipa-fres', mount), cnt = $('.ipa-fcount', mount);
+    var norm = function (s) { return String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/β/g, 'beta ').replace(/α/g, 'alpha '); };
+    var idx = clsIds.map(function (c) { var k = C[c]; return { id: 'ipa-c-' + c, t: k.name, sub: k.target, kind: 'Class', s: norm([k.name, k.short, k.target, k.mech, k.tags, (k.chain || []).join(' ')].join(' ')) }; })
+      .concat(drugIds.map(function (d) { var g = G[d], k = C[g.cls]; return { id: 'ipa-d-' + d, t: g.name, sub: k.name, kind: 'Drug', s: norm([g.name, g.note, k.name, k.short, k.target, k.tags].join(' ')) }; }));
+    function draw() {
+      var q = norm(inp.value).trim(), hits;
+      if (!q) {
+        res.innerHTML = pool.map(function (m) {
+          return '<div class="ipa-fgroup"><b>' + esc(MOD[m].title) + '</b><div class="ipa-dchips">' + classLinks(MOD[m].classes) + '</div></div>';
+        }).join('');
+        cnt.textContent = '';
+      } else {
+        var terms = q.split(/\s+/);
+        hits = idx.filter(function (e) { return terms.every(function (w) { return e.s.indexOf(w) >= 0; }); })
+          .sort(function (a, b) { return (norm(b.t).indexOf(terms[0]) === 0) - (norm(a.t).indexOf(terms[0]) === 0) || (a.kind > b.kind ? 1 : -1); }).slice(0, 14);
+        res.innerHTML = hits.length ? '<ul class="ipa-fhits">' + hits.map(function (h) {
+          return '<li><button type="button" data-go="' + h.id + '"><span class="ipa-fk">' + h.kind + '</span><b>' + esc(h.t) + '</b><span class="ipa-fsub">' + esc(h.sub) + '</span></button></li>';
+        }).join('') + '</ul>' : '<p class="ipa-hint">No match on this page. Try the full pharmacology atlas or the site search at the top.</p>';
+        cnt.textContent = hits.length + (hits.length === 1 ? ' match' : ' matches');
+      }
+      $$('[data-go]', res).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
+    }
+    inp.addEventListener('input', draw);
+    draw();
+  }
+
+  /* ---------------------------------------------------------------- reveal (site search, finder, deep links) */
+  function flash(elm) { if (!elm) return; elm.classList.remove('gs-flash'); void elm.offsetWidth; elm.classList.add('gs-flash'); }
+  function openTopic(elm) { var t = elm && elm.closest('.topic'); if (t && !t.classList.contains('open')) { var b = $('.topic-toggle', t); if (b) b.click(); } }
+  function has(id) {
+    var m = /^ipa-([cds])-(.+)$/.exec(id || ''); if (!m) return false;
+    if (m[1] === 'c') return !!(C[m[2]] && homeOf(m[2]));
+    if (m[1] === 'd') return !!(G[m[2]] && homeOf(G[m[2]].cls));
+    return !!(ex && S[m[2]]);
+  }
+  function reveal(id) {
+    var m = /^ipa-([cds])-(.+)$/.exec(id || ''); if (!m) return false;
+    if (m[1] === 's') {
+      if (!ex) return false;
+      for (var i = 0; i < ex.views.length; i++) {
+        var v = ex.views[i];
+        if (ART[EXV[v].scene]().svg.indexOf('data-s="' + m[2] + '"') >= 0) { explorerView(v, true); explorerSelect(m[2]); openTopic(ex.fig); scrollTo(ex.fig); return true; }
+      }
+      return false;
+    }
+    var cid = m[1] === 'c' ? m[2] : (G[m[2]] && G[m[2]].cls), did = m[1] === 'd' ? m[2] : null;
+    if (!cid || !C[cid]) return false;
+    var h = homeOf(cid); if (!h) return false;
+    if (h.href) { location.href = did ? h.href.replace(/#.*$/, '#ipa-d-' + did) : h.href; return true; }
+    var md = mods[h.local];
+    md.pick(cid, did);
+    openTopic(md.fig);
+    scrollTo(md.fig);
+    return true;
+  }
+  function scrollTo(f) { setTimeout(function () { f.scrollIntoView({ block: 'start' }); flash(f); }, 40); }
+  function fromHash() { var h = decodeURIComponent(location.hash.slice(1)); if (/^ipa-[cds]-/.test(h)) reveal(h); }
+
+  /* search entries for the site-wide index (site.js calls this while indexing the page) */
+  function searchDocs() {
+    var out = [], seen = {};
+    Object.keys(mods).forEach(function (mid) {
+      var m = MOD[mid];
+      m.classes.forEach(function (cid) {
+        if (seen[cid]) return; seen[cid] = 1;
+        var c = C[cid];
+        out.push({ kind: 'drug', title: c.name, crumb: 'Pharmacology › ' + m.title, id: 'ipa-c-' + cid, w: 2.2,
+          body: [c.short, c.target, c.mech, c.phys, (c.uses || []).join(' '), c.pearl, c.board, (c.ae || []).join(' '), c.pitfall, c.tags, c.drugs.map(function (d) { return G[d].name; }).join(' ')].join(' ') });
+        c.drugs.forEach(function (d) {
+          out.push({ kind: 'drug', title: G[d].name, crumb: 'Pharmacology › ' + c.name, id: 'ipa-d-' + d, w: 2.4, body: [G[d].note, G[d].dose, c.name, c.target, c.mech].join(' ') });
+        });
+      });
+    });
+    return out;
+  }
+
+  /* ---------------------------------------------------------------- boot (synchronous, so the site's zoom and motion layers see the figures) */
+  $$('.ipa-mount[data-ipa="module"]').forEach(moduleInit);
+  $$('.ipa-mount[data-ipa="explorer"]').forEach(explorerInit);
+  $$('.ipa-mount[data-ipa="finder"]').forEach(finderInit);
+  window.IMPharmAtlas = { reveal: reveal, has: has, searchDocs: searchDocs };
+  addEventListener('hashchange', fromHash);
+  if (location.hash) setTimeout(fromHash, 120);
+})();
