@@ -1,8 +1,8 @@
 /*
   IM Pharmacology Atlas: data core
   ================================
-  window.IMPHARM = { modules, classes, drugs, structures, compare, systems }
-  Each data-<system>.js file calls IMPHARM.add({ modules, classes, drugs, structures, compare }).
+  window.IMPHARM = { modules, classes, drugs, structures, compare, maps, systems }
+  Each data-<system>.js file calls IMPHARM.add({ modules, classes, drugs, structures, compare, maps }).
     module    { spec, title, kicker, scene, intro, classes:[classId] }
     class     { name, short, sys, hook, hl:[part], chain:[anatomy, target, mechanism, effect, use], target, mech, phys,
                 uses:[], pearl, board, ae:[], pitfall, q:{q,a}, drugs:[drugId], tags }
@@ -13,7 +13,7 @@
 */
 (function () {
   'use strict';
-  var D = window.IMPHARM = window.IMPHARM || { modules: {}, classes: {}, drugs: {}, structures: {}, compare: {} };
+  var D = window.IMPHARM = window.IMPHARM || { modules: {}, classes: {}, drugs: {}, structures: {}, compare: {}, maps: {} };
   D.systems = {
     cardio: { name: 'Cardiovascular', spec: 'cardio' }, heme: { name: 'Hematology', spec: 'heme' }, renal: { name: 'Renal', spec: 'renal' },
     pulm: { name: 'Pulmonary', spec: 'pulm' }, endo: { name: 'Endocrine', spec: 'endo' }, id: { name: 'Infectious disease', spec: 'id' },
@@ -21,7 +21,7 @@
     icu: { name: 'Critical care', spec: 'icu' }, allergy: { name: 'Allergy', spec: 'allergy' }, gi: { name: 'GI', spec: 'gi' }
   };
   D.add = function (part) {
-    ['modules', 'classes', 'drugs', 'structures', 'compare'].forEach(function (k) {
+    ['modules', 'classes', 'drugs', 'structures', 'compare', 'maps'].forEach(function (k) {
       var src = part[k] || {};
       Object.keys(src).forEach(function (id) {
         if (D[k][id] && k !== 'structures') throw new Error('IMPHARM duplicate ' + k + ' id: ' + id);

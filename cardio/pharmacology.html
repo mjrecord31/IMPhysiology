@@ -8,7 +8,7 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="cardio" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Cardiology pharmacology</span><span class="topic-count">8 sections</span><span class="topic-sum">Visual mechanism atlas: Hypertension, Heart failure with reduced EF (GDMT), Antiarrhythmics, Antianginals, Lipid-lowering therapy. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="cardio" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Cardiology pharmacology</span><span class="topic-count">10 sections</span><span class="topic-sum">Visual mechanism atlas: Hypertension, Heart failure with reduced EF (GDMT), Antiarrhythmics, Antianginals, Lipid-lowering therapy. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Cardiology Pharmacology Atlas</h1>
@@ -28,6 +28,18 @@
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
 <div class="ipa-mount" data-ipa="explorer" data-views="heart,hf,ap,angina,lipid,body"></div>
+</section>
+<section class="section searchable" id="ipa-map-hf-s">
+<div class="clinical-label">Cardiovascular · signature map</div>
+<h2>Heart failure map: GDMT on RAAS, the sympathetic system and natriuretic peptides</h2>
+<p>Three loops make heart failure worse (RAAS, sympathetic drive, renal sodium retention) and one protects (natriuretic peptides and cGMP). The four pillars block the harmful loops and boost the protective one; choose a view to isolate a loop, or filter to the pillars or the add-ons. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="hf"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-bb">
+<div class="clinical-label">Cardiovascular · comparison dashboard</div>
+<h2>Comparison: β-blockers</h2>
+<p>Receptor selectivity, vasodilation, elimination and which three drugs carry the HFrEF mortality evidence. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="bb"></div>
 </section>
 <section class="section searchable" id="ipa-m-htn">
 <div class="clinical-label">Cardiovascular · mechanism atlas</div>
@@ -62,6 +74,7 @@
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox"><ol>
 <li><a href="https://doi.org/10.1161/CIR.0000000000001356" rel="noopener" target="_blank">Jones DW, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM guideline for the prevention, detection, evaluation and management of high blood pressure in adults. Circulation 2025;152:e114</a></li>
 <li><a href="https://doi.org/10.1161/CIR.0000000000001063" rel="noopener" target="_blank">Heidenreich PA, et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure. Circulation 2022;145:e895</a></li>
+<li><a href="https://doi.org/10.1161/HYP.0000000000000065" rel="noopener" target="_blank">Whelton PK, et al. 2017 ACC/AHA guideline for the prevention, detection, evaluation, and management of high blood pressure in adults. Hypertension 2018;71:e13</a></li>
 <li><a href="https://doi.org/10.1001/jama.288.23.2981" rel="noopener" target="_blank">ALLHAT Officers and Coordinators. Major outcomes in high-risk hypertensive patients randomized to ACE inhibitor or calcium channel blocker vs diuretic (ALLHAT). JAMA 2002;288:2981</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1511939" rel="noopener" target="_blank">SPRINT Research Group. A randomized trial of intensive versus standard blood-pressure control. N Engl J Med 2015;373:2103</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1409077" rel="noopener" target="_blank">McMurray JJV, et al. Angiotensin–neprilysin inhibition versus enalapril in heart failure (PARADIGM-HF). N Engl J Med 2014;371:993</a></li>
@@ -108,6 +121,7 @@
 <script src="../assets/im-pharm/data-onc.js"></script>
 <script src="../assets/im-pharm/data-icu.js"></script>
 <script src="../assets/im-pharm/data-allergy.js"></script>
+<script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
 <script src="../assets/im-pharm/art-heme.js"></script>
@@ -120,5 +134,6 @@
 <script src="../assets/im-pharm/art-onc.js"></script>
 <script src="../assets/im-pharm/art-icu.js"></script>
 <script src="../assets/im-pharm/art-allergy.js"></script>
+<script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>
 </body></html>

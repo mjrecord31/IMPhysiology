@@ -331,8 +331,109 @@
     return out;
   }
 
+  /* ---------------------------------------------------------------- signature pathway map: view tabs dim the scene, filter chips narrow the badges */
+  function tablist(label, items, sel, onPick) {
+    var t = document.createElement('div');
+    t.className = 'ipa-tabs'; t.setAttribute('role', 'tablist'); t.setAttribute('aria-label', label);
+    t.innerHTML = items.map(function (v) { var on = v.id === sel; return '<button type="button" role="tab" data-id="' + v.id + '" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '">' + esc(v.label) + '</button>'; }).join('');
+    var all = $$('[role=tab]', t);
+    all.forEach(function (b, i) {
+      b.addEventListener('click', function () { set(b.getAttribute('data-id')); onPick(b.getAttribute('data-id')); });
+      b.addEventListener('keydown', function (e) {
+        var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? all.length - 1 : null;
+        if (j == null) return;
+        e.preventDefault(); j = (j + all.length) % all.length; all[j].focus(); all[j].click();
+      });
+    });
+    function set(id) { all.forEach(function (b) { var on = b.getAttribute('data-id') === id; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; }); }
+    return t;
+  }
+  function mapInit(mount) {
+    var id = mount.getAttribute('data-map'), mp = (D.maps || {})[id];
+    if (!mp || !ART[mp.scene]) { mount.textContent = ''; return; }
+    var st = { v: mp.views[0].id, f: mp.filters[0].id, cls: null };
+    var fig = figShell(mp.title, 'Signature map', 'ipa-map');
+    fig.id = 'ipa-map-' + id;
+    var tabs = tablist(mp.title + ': views', mp.views, st.v, function (v) { st.v = v; apply(); });
+    var filt = document.createElement('div');
+    filt.className = 'ipa-chips ipa-filter'; filt.setAttribute('role', 'group'); filt.setAttribute('aria-label', mp.title + ': filter');
+    filt.innerHTML = '<span class="lab">Show</span>' + mp.filters.map(function (f) { return '<button type="button" class="ipa-chip" data-f="' + f.id + '" aria-pressed="' + (f.id === st.f) + '">' + esc(f.label) + '</button>'; }).join('');
+    var chips = document.createElement('div');
+    chips.className = 'ipa-chips ipa-mapcls'; chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', mp.title + ': drug classes on the map');
+    mount.appendChild(tabs); mount.appendChild(filt); mount.appendChild(chips); mount.appendChild(fig);
+    var svg = renderScene($('.pfig-svgwrap', fig), mp.scene, false), det = $('.ipa-detail', fig);
+    $$('.ipa-chip', filt).forEach(function (b) { b.addEventListener('click', function () {
+      st.f = b.getAttribute('data-f');
+      $$('.ipa-chip', filt).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      apply();
+    }); });
+    function find(a, k) { return a.filter(function (x) { return x.id === k; })[0]; }
+    function apply() {
+      var v = find(mp.views, st.v), f = find(mp.filters, st.f);
+      var ids = v.classes.filter(function (c) { return C[c] && (!f.classes || f.classes.indexOf(c) >= 0); });
+      $$('[data-v]', svg).forEach(function (g) { g.classList.toggle('pa-dimv', !!v.lit && v.lit.indexOf(g.getAttribute('data-v')) < 0); });
+      drawBadges(svg, ids, pick);
+      chips.innerHTML = '<span class="lab">On the map</span>' + (ids.length ? ids.map(function (c) {
+        return '<button type="button" class="ipa-chip" data-cls="' + c + '" aria-pressed="false">' + esc(C[c].short) + '<span class="vh"> (' + esc(C[c].name) + ')</span></button>';
+      }).join('') : '<span class="ipa-none">No class in this view matches the filter.</span>');
+      $$('.ipa-chip', chips).forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('data-cls')); }); });
+      pick(ids.indexOf(st.cls) >= 0 ? st.cls : ids[0] || null);
+    }
+    function pick(cid) {
+      st.cls = cid;
+      highlight(svg, cid);
+      $$('.ipa-chip', chips).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cls') === cid)); });
+      if (!cid) { det.innerHTML = ''; return; }
+      det.innerHTML = classCard(cid, null) + '<p class="ipa-maplink">Open in its mechanism atlas: ' + classLinks([cid]) + '</p>';
+      wireCard(det, cid);
+      $$('[data-go]', det).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
+    }
+    apply();
+  }
+
+  /* ---------------------------------------------------------------- comparison dashboard: sortable table */
+  function compareInit(mount) {
+    var id = mount.getAttribute('data-cmp'), T = (D.compare || {})[id];
+    if (!T) { mount.textContent = ''; return; }
+    var st = { k: null, dir: 1 };
+    function txt(c) { return Array.isArray(c) ? c[0] : (c == null ? '' : c); }
+    function key(c) { return Array.isArray(c) ? c[1] : String(c == null ? '' : c).toLowerCase(); }
+    var box = document.createElement('div');
+    box.className = 'ipa-cmp';
+    box.innerHTML = '<div class="ipa-chips ipa-sortbar" role="group" aria-label="' + esc(T.title) + ': sort by"><span class="lab">Sort by</span>' +
+      T.cols.map(function (c) { return '<button type="button" class="ipa-chip" data-k="' + c.k + '" aria-pressed="false">' + esc(c.label) + '<span class="ipa-dir" aria-hidden="true"></span></button>'; }).join('') + '</div>' +
+      '<div class="ipa-tblwrap"><table class="ipa-table"><caption>' + esc(T.title) + '<span class="vh">. Sort with the buttons in the column headers.</span></caption><thead><tr>' +
+      T.cols.map(function (c) { return '<th scope="col" data-k="' + c.k + '" aria-sort="none"><button type="button" data-k="' + c.k + '">' + esc(c.label) + '<span class="ipa-dir" aria-hidden="true"></span></button></th>'; }).join('') +
+      '</tr></thead><tbody></tbody></table></div>' +
+      '<p class="note">' + esc(T.note || '') + '</p>' + (T.src ? '<p class="note ipa-src"><b>Sources:</b> ' + esc(T.src) + '</p>' : '') +
+      (T.cls ? '<p class="ipa-maplink">Mechanism cards: ' + classLinks(T.cls) + '</p>' : '');
+    mount.appendChild(box);
+    var tb = $('tbody', box);
+    function draw() {
+      var rows = T.rows.slice();
+      if (st.k) rows.sort(function (a, b) { var x = key(a[st.k]), y = key(b[st.k]); return (x > y ? 1 : x < y ? -1 : 0) * st.dir; });
+      tb.innerHTML = rows.map(function (r) {
+        return '<tr>' + T.cols.map(function (c, i) { var v = esc(txt(r[c.k])); return i === 0 ? '<th scope="row">' + v + '</th>' : '<td data-label="' + esc(c.label) + '">' + v + '</td>'; }).join('') + '</tr>';
+      }).join('');
+      $$('th[data-k]', box).forEach(function (th) {
+        var on = th.getAttribute('data-k') === st.k;
+        th.setAttribute('aria-sort', on ? (st.dir > 0 ? 'ascending' : 'descending') : 'none');
+      });
+      $$('[data-k] .ipa-dir', box).forEach(function (s) { var on = s.parentNode.getAttribute('data-k') === st.k; s.textContent = on ? (st.dir > 0 ? ' ▲' : ' ▼') : ''; });
+      $$('.ipa-sortbar .ipa-chip', box).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-k') === st.k)); });
+    }
+    $$('button[data-k]', box).forEach(function (b) { b.addEventListener('click', function () {
+      var k = b.getAttribute('data-k');
+      st.dir = st.k === k ? -st.dir : 1; st.k = k; draw();
+    }); });
+    $$('[data-go]', box).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
+    draw();
+  }
+
   /* ---------------------------------------------------------------- boot (synchronous, so the site's zoom and motion layers see the figures) */
   $$('.ipa-mount[data-ipa="module"]').forEach(moduleInit);
+  $$('.ipa-mount[data-ipa="map"]').forEach(mapInit);
+  $$('.ipa-mount[data-ipa="compare"]').forEach(compareInit);
   $$('.ipa-mount[data-ipa="explorer"]').forEach(explorerInit);
   $$('.ipa-mount[data-ipa="finder"]').forEach(finderInit);
   window.IMPharmAtlas = { reveal: reveal, has: has, searchDocs: searchDocs };

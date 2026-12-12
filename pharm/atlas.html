@@ -8,7 +8,7 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">39 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">47 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
@@ -28,6 +28,54 @@
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
 <div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin"></div>
+</section>
+<section class="section searchable" id="ipa-map-hf-s">
+<div class="clinical-label">Cardiovascular · signature map</div>
+<h2>Heart failure map: GDMT on RAAS, the sympathetic system and natriuretic peptides</h2>
+<p>Three loops make heart failure worse (RAAS, sympathetic drive, renal sodium retention) and one protects (natriuretic peptides and cGMP). The four pillars block the harmful loops and boost the protective one; choose a view to isolate a loop, or filter to the pillars or the add-ons. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="hf"></div>
+</section>
+<section class="section searchable" id="ipa-map-coag-s">
+<div class="clinical-label">Hematology · signature map</div>
+<h2>Coagulation and platelet map</h2>
+<p>Every anticoagulant, antiplatelet, fibrinolytic and reversal agent placed where it acts. Arterial clots are platelet-rich, venous clots fibrin-rich, and thrombin links the two. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="coag"></div>
+</section>
+<section class="section searchable" id="ipa-map-dm-s">
+<div class="clinical-label">Endocrine · signature map</div>
+<h2>Type 2 diabetes map: the glucose–insulin axis</h2>
+<p>Gut incretins, the islet, the brain, the liver, muscle and fat, and the kidney each offer a target. Filter to the classes with heart or kidney benefit, weight loss or hypoglycemia risk. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="dm"></div>
+</section>
+<section class="section searchable" id="ipa-map-airway-s">
+<div class="clinical-label">Pulmonary · signature map</div>
+<h2>Asthma and COPD airway map</h2>
+<p>Bronchodilators act on airway smooth muscle tone; inhaled steroids, roflumilast and the biologics act on inflammation, the biologics on single steps of the type 2 cascade. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="airway"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-doac">
+<div class="clinical-label">Hematology · comparison dashboard</div>
+<h2>Comparison: DOACs vs warfarin</h2>
+<p>Sort by kidney clearance or half-life to see which drug accumulates in CKD and which wears off fastest. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="doac"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-glucose">
+<div class="clinical-label">Endocrine · comparison dashboard</div>
+<h2>Comparison: SGLT2 inhibitors vs GLP-1 receptor agonists vs DPP-4 inhibitors</h2>
+<p>Glucose-lowering and weight effects, organ protection and the adverse effects to watch for. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="glucose"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-bb">
+<div class="clinical-label">Cardiovascular · comparison dashboard</div>
+<h2>Comparison: β-blockers</h2>
+<p>Receptor selectivity, vasodilation, elimination and which three drugs carry the HFrEF mortality evidence. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="bb"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-bio">
+<div class="clinical-label">Pulmonary · comparison dashboard</div>
+<h2>Comparison: biologics for severe asthma</h2>
+<p>Target, dosing interval, the phenotype each fits and its other indications. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="bio"></div>
 </section>
 <section class="section searchable" id="ipa-m-htn">
 <div class="clinical-label">Cardiovascular · mechanism atlas</div>
@@ -248,6 +296,7 @@
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox"><ol>
 <li><a href="https://doi.org/10.1161/CIR.0000000000001356" rel="noopener" target="_blank">Jones DW, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM guideline for the prevention, detection, evaluation and management of high blood pressure in adults. Circulation 2025;152:e114</a></li>
 <li><a href="https://doi.org/10.1161/CIR.0000000000001063" rel="noopener" target="_blank">Heidenreich PA, et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure. Circulation 2022;145:e895</a></li>
+<li><a href="https://doi.org/10.1161/HYP.0000000000000065" rel="noopener" target="_blank">Whelton PK, et al. 2017 ACC/AHA guideline for the prevention, detection, evaluation, and management of high blood pressure in adults. Hypertension 2018;71:e13</a></li>
 <li><a href="https://doi.org/10.1001/jama.288.23.2981" rel="noopener" target="_blank">ALLHAT Officers and Coordinators. Major outcomes in high-risk hypertensive patients randomized to ACE inhibitor or calcium channel blocker vs diuretic (ALLHAT). JAMA 2002;288:2981</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1511939" rel="noopener" target="_blank">SPRINT Research Group. A randomized trial of intensive versus standard blood-pressure control. N Engl J Med 2015;373:2103</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1409077" rel="noopener" target="_blank">McMurray JJV, et al. Angiotensin–neprilysin inhibition versus enalapril in heart failure (PARADIGM-HF). N Engl J Med 2014;371:993</a></li>
@@ -391,6 +440,7 @@
 <script src="../assets/im-pharm/data-onc.js"></script>
 <script src="../assets/im-pharm/data-icu.js"></script>
 <script src="../assets/im-pharm/data-allergy.js"></script>
+<script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
 <script src="../assets/im-pharm/art-heme.js"></script>
@@ -403,5 +453,6 @@
 <script src="../assets/im-pharm/art-onc.js"></script>
 <script src="../assets/im-pharm/art-icu.js"></script>
 <script src="../assets/im-pharm/art-allergy.js"></script>
+<script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>
 </body></html>

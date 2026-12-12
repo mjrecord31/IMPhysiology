@@ -4,7 +4,7 @@
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'data-maps', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'art-maps', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -47,12 +47,25 @@ const MODS = {
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
 };
+// stage 3: signature maps and comparison dashboards (the data lives in data-maps.js)
+const MAPS = {
+  hf: { kicker: 'Cardiovascular', title: 'Heart failure map: GDMT on RAAS, the sympathetic system and natriuretic peptides', lede: 'Three loops make heart failure worse (RAAS, sympathetic drive, renal sodium retention) and one protects (natriuretic peptides and cGMP). The four pillars block the harmful loops and boost the protective one; choose a view to isolate a loop, or filter to the pillars or the add-ons.' },
+  coag: { kicker: 'Hematology', title: 'Coagulation and platelet map', lede: 'Every anticoagulant, antiplatelet, fibrinolytic and reversal agent placed where it acts. Arterial clots are platelet-rich, venous clots fibrin-rich, and thrombin links the two.' },
+  dm: { kicker: 'Endocrine', title: 'Type 2 diabetes map: the glucose–insulin axis', lede: 'Gut incretins, the islet, the brain, the liver, muscle and fat, and the kidney each offer a target. Filter to the classes with heart or kidney benefit, weight loss or hypoglycemia risk.' },
+  airway: { kicker: 'Pulmonary', title: 'Asthma and COPD airway map', lede: 'Bronchodilators act on airway smooth muscle tone; inhaled steroids, roflumilast and the biologics act on inflammation, the biologics on single steps of the type 2 cascade.' }
+};
+const CMP = {
+  doac: { kicker: 'Hematology', title: 'Comparison: DOACs vs warfarin', lede: 'Sort by kidney clearance or half-life to see which drug accumulates in CKD and which wears off fastest.' },
+  glucose: { kicker: 'Endocrine', title: 'Comparison: SGLT2 inhibitors vs GLP-1 receptor agonists vs DPP-4 inhibitors', lede: 'Glucose-lowering and weight effects, organ protection and the adverse effects to watch for.' },
+  bb: { kicker: 'Cardiovascular', title: 'Comparison: β-blockers', lede: 'Receptor selectivity, vasodilation, elimination and which three drugs carry the HFrEF mortality evidence.' },
+  bio: { kicker: 'Pulmonary', title: 'Comparison: biologics for severe asthma', lede: 'Target, dosing interval, the phenotype each fits and its other indications.' }
+};
 const PAGES = {
-  cardio: { name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
-  heme: { name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
+  cardio: { maps: ['hf'], cmps: ['bb'], name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'whelton', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
+  heme: { maps: ['coag'], cmps: ['doac'], name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
   renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
-  pulm: { name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
-  endo: { name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
+  pulm: { maps: ['airway'], cmps: ['bio'], name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
+  endo: { maps: ['dm'], cmps: ['glucose'], name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
   id: { name: 'Infectious disease', mods: ['antibac', 'antifungal', 'antiviral'], views: ['bug', 'fungus', 'virus', 'body'], refs: ['idsamrsa', 'merino', 'pappas', 'patterson', 'gandhi', 'uyeki'], texts: ['label'] },
   rheum: { name: 'Rheumatology', mods: ['dmards', 'gout'], views: ['immune', 'urate', 'body'], refs: ['acrra', 'eularra', 'oralsurv', 'acrgout', 'cares'], texts: ['label'] },
   neuro: { name: 'Neurology', mods: ['opioids', 'alcohol'], views: ['synapse', 'body'], refs: ['cdcopioid', 'asamaws', 'reus', 'jonas'], texts: ['label'] },
@@ -60,7 +73,7 @@ const PAGES = {
   icu: { name: 'Critical care', mods: ['pressors', 'sedation'], views: ['pressor', 'synapse', 'body'], refs: ['ssc21', 'soap2', 'vasst', 'athos3', 'padis', 'sedcom', 'mends2'], texts: ['label'] },
   allergy: { name: 'Allergy', mods: ['anaph', 'hae'], views: ['mast', 'kinin', 'body'], refs: ['wao20', 'anaph23', 'haeg', 'fast3', 'help'], texts: ['label'] },
 };
-const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin'],
+const ALL = { maps: Object.keys(MAPS), cmps: Object.keys(CMP), name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';
@@ -82,6 +95,24 @@ ${RIBBON}
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
 <div class="ipa-mount" data-ipa="explorer" data-views="${P.views.join(',')}"></div>
 </section>`);
+  for (const id of P.maps || []) {
+    const m = MAPS[id];
+    out.push(`<section class="section searchable" id="ipa-map-${id}-s">
+<div class="clinical-label">${m.kicker} · signature map</div>
+<h2>${m.title}</h2>
+<p>${m.lede} Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="${id}"></div>
+</section>`);
+  }
+  for (const id of P.cmps || []) {
+    const m = CMP[id];
+    out.push(`<section class="section searchable" id="ipa-cmp-${id}">
+<div class="clinical-label">${m.kicker} · comparison dashboard</div>
+<h2>${m.title}</h2>
+<p>${m.lede} Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="${id}"></div>
+</section>`);
+  }
   for (const id of P.mods) {
     const m = MODS[id];
     out.push(`<section class="section searchable" id="ipa-m-${id}">

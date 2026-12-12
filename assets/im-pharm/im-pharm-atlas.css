@@ -151,3 +151,31 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 .ipa-svg .o-nuc{fill:var(--c-horm);fill-opacity:.08;stroke:var(--c-horm);stroke-width:1.4;stroke-dasharray:5 3}
 .ipa-svg .o-ves circle{fill:var(--paper);stroke:var(--c-nerve);stroke-width:1.4}
 .ipa-svg .o-xtal{stroke:var(--c-fat);stroke-width:2.4;stroke-linecap:round}
+/* stage 3: signature maps and comparison dashboards */
+.ipa-svg [data-v].pa-dimv{opacity:.22}
+.ipa-filter,.ipa-mapcls{margin-top:6px}
+.ipa-none{font-size:13px;color:var(--sub)}
+.ipa-maplink{margin:10px 0 0;font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ipa-cmp{margin-top:10px}
+.ipa-tblwrap{margin-top:10px;border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+.ipa-table{min-width:760px}
+.ipa-table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+.ipa-table caption{text-align:left;font-weight:800;padding:10px 12px;background:var(--wash);color:var(--ink)}
+.ipa-table th,.ipa-table td{padding:8px 10px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.ipa-table thead th{padding:0;background:var(--soft)}
+.ipa-table thead button{font:inherit;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--sub);background:none;border:0;padding:9px 10px;width:100%;text-align:left;cursor:pointer}
+.ipa-table thead button:hover{background:var(--hover)}
+.ipa-table thead th[aria-sort="ascending"] button,.ipa-table thead th[aria-sort="descending"] button{color:var(--ink);box-shadow:inset 0 -3px 0 var(--ipa-badge)}
+.ipa-table tbody th{font-weight:800;color:var(--ink)}
+.ipa-table tbody tr:nth-child(even){background:var(--wash)}
+.ipa-sortbar{display:none}
+.ipa-src{margin-top:2px}
+@media (max-width:760px){
+  .ipa-sortbar{display:flex}
+  .ipa-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .ipa-table,.ipa-table caption,.ipa-table tbody,.ipa-table tr,.ipa-table th,.ipa-table td{display:block;width:auto;min-width:0}
+  .ipa-table tbody tr{border-top:1px solid var(--line);padding:6px 0}
+  .ipa-table tbody th{border:0;padding:6px 12px 2px;font-size:15px}
+  .ipa-table td{border:0;padding:3px 12px;display:grid;grid-template-columns:minmax(92px,38%) 1fr;gap:8px}
+  .ipa-table td::before{content:attr(data-label);font-weight:700;color:var(--sub);font-size:12.5px}
+}
