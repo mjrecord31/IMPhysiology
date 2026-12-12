@@ -92,7 +92,7 @@ fs.writeFileSync(hashFile, JSON.stringify(hashes, null, 1) + '\n');
 
 // ---------- data files ----------
 const meta = diagrams.map(d => ({
-  id: d.id, title: d.title, category: d.category, system: d.system, description: d.description,
+  id: d.id, title: d.title, category: d.category, ...(d.group ? { group: d.group } : {}), system: d.system, description: d.description,
   keywords: d.keywords || [], topics: d.topics || [], starter: !!d.starter, labels: arts[d.id].items.length,
   thumbnail: 'assets/patient-diagrams/thumbnails/' + d.id + '.png',
   pdf: 'assets/patient-diagrams/pdf/' + d.id + '.pdf',

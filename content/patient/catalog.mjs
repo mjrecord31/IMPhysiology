@@ -5,7 +5,7 @@ import * as G from './d-gien.mjs';
 import * as N from './d-nrm.mjs';
 import * as L from './d-ltd.mjs';
 import * as GI from './d-gi.mjs';
-import { surgery, surgeryCollections } from './d-surg.mjs';
+import { surgery, surgeryCollections, surgeryGroups } from './d-surg.mjs';
 
 export const SITE = 'IM Physiology & Anatomy Atlas';
 
@@ -23,13 +23,13 @@ export const categories = [
   { name: 'Dermatology', system: 'Skin', description: 'Skin layers, pressure injuries and melanoma warning signs.' },
   { name: 'General Internal Medicine', system: 'Whole body', description: 'Whole-body anatomy, organ systems and body outlines.' },
   { name: 'Lines, Tubes & Drains', system: 'Lines, tubes, drains and devices', description: 'Where IV lines, feeding and breathing tubes, drains, catheters, shunts and implanted devices sit in the body.' },
-  { name: 'Surgery & Procedures', system: 'Operations and procedures', description: 'Every operation and procedure in the surgical anatomy atlas, traced in the same line-art style: what is removed, rerouted, joined or implanted.' }
+  { name: 'Surgery & Procedures', system: 'Operations and procedures', description: 'Every operation and procedure in the surgical anatomy atlas, traced in the same line-art style: what is removed, rerouted, joined or implanted. Pick a body system to narrow the list.', groups: surgeryGroups.map(g => ({ name: g.name, description: g.description })) }
 ];
 const SYS = Object.fromEntries(categories.map(c => [c.name, c.system]));
 
 const list = [];
 /** D(id, title, category, art, description, keywords, {type, topics, starter, prompt}) */
-const D = (id, title, category, art, description, keywords = [], o = {}) => list.push({ id, title, category, system: SYS[category], art, description, keywords, type: o.type || 'diagram', topics: o.topics || [], starter: !!o.starter, prompt: o.prompt });
+const D = (id, title, category, art, description, keywords = [], o = {}) => list.push({ id, title, category, system: SYS[category], art, description, keywords, type: o.type || 'diagram', topics: o.topics || [], starter: !!o.starter, prompt: o.prompt, group: o.group });
 
 // ---- Cardiovascular (10)
 D('heart-anatomy', 'Heart Anatomy', 'Cardiovascular', X.heartAnatomy, 'Four-chamber heart with valves and great vessels.', ['heart', 'valves', 'atrium', 'ventricle', 'aorta'], { starter: true, topics: ['heart-failure', 'cad', 'atrial-fibrillation'] });
@@ -133,7 +133,7 @@ D('vp-shunt', 'VP Shunt', LTD, L.vpShunt, 'Shunt from the brain’s fluid spaces
 D('evd', 'External Ventricular Drain (EVD)', LTD, L.evd, 'Drain from the brain’s fluid spaces to a collection system levelled at the ear.', ['EVD', 'ventriculostomy', 'brain drain', 'hydrocephalus'], { topics: ['icu', 'stroke'] });
 
 // ---- Surgery & Procedures: every operation and procedure view in the surgical anatomy atlas (d-surg.mjs)
-for (const d of surgery) D(d.id, d.title, 'Surgery & Procedures', d.art, d.description, d.keywords, {});
+for (const d of surgery) D(d.id, d.title, 'Surgery & Procedures', d.art, d.description, d.keywords, { group: d.group });
 
 export const diagrams = list;
 

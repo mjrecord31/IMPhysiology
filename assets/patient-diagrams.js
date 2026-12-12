@@ -30,7 +30,7 @@
   const topics = (typeof patientEducationTopics !== 'undefined' ? patientEducationTopics : []).map(t => ({ ...t, diagrams: t.diagrams.filter(id => byId.has(id)) })).filter(t => t.diagrams.length);
   const catOf = name => cats.find(c => c.name === name) || { name, system: name };
   all.forEach(d => {
-    d._search = norm([d.title, d.category, d.system || catOf(d.category).system, d.description, (d.keywords || []).join(' '),
+    d._search = norm([d.title, d.category, d.group || '', d.system || catOf(d.category).system, d.description, (d.keywords || []).join(' '),
       (d.topics || []).map(t => (topics.find(x => x.id === t) || {}).name || t).join(' ')].join(' '));
   });
 
@@ -38,11 +38,11 @@
   let favs = new Set(store.get(FAV, []).filter(id => byId.has(id)));
   let recent = store.get(REC, []).filter(id => byId.has(id));
   let labelsOn = store.get(LBL, {});      // per-card PDF choice: id → false when the user picked "no labels"
-  const state = { q: '', cat: 'All', topic: '', coll: '' };
-  const hashState = () => { try { const p = new URLSearchParams(location.hash.slice(1)); return { cat: p.get('cat'), topic: p.get('topic'), coll: p.get('collection'), view: p.get('view'), q: p.get('q') }; } catch (e) { return {}; } };
+  const state = { q: '', cat: 'All', group: '', topic: '', coll: '' };
+  const hashState = () => { try { const p = new URLSearchParams(location.hash.slice(1)); return { cat: p.get('cat'), group: p.get('group'), topic: p.get('topic'), coll: p.get('collection'), view: p.get('view'), q: p.get('q') }; } catch (e) { return {}; } };
   function writeHash() {
     const p = new URLSearchParams();
-    if (state.cat !== 'All') p.set('cat', state.cat); if (state.topic) p.set('topic', state.topic); if (state.coll) p.set('collection', state.coll); if (state.q) p.set('q', state.q);
+    if (state.cat !== 'All') p.set('cat', state.cat); if (state.group) p.set('group', state.group); if (state.topic) p.set('topic', state.topic); if (state.coll) p.set('collection', state.coll); if (state.q) p.set('q', state.q);
     if (viewer.id) p.set('view', viewer.id);
     const h = p.toString(); try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch (e) { /* file:// in some browsers */ }
   }
@@ -121,12 +121,21 @@
     $('pd-cats').innerHTML = chip('All <span>' + all.length + '</span>', state.cat === 'All', 'data-cat="All"') +
       cats.map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
       chip('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Favorites <span>' + favs.size + '</span>', state.cat === 'Favorites', 'data-cat="Favorites"', ' pd-chip-fav');
+    // second row: body-system groups inside a large category (surgery), shown only while that category is picked
+    const sub = $('pd-subcats'), groups = (catOf(state.cat).groups || []).filter(g => all.some(d => d.category === state.cat && d.group === g.name));
+    if (sub) {
+      sub.hidden = !groups.length;
+      sub.setAttribute('aria-label', 'Filter ' + state.cat + ' by body system');
+      sub.innerHTML = groups.length ? '<span class="pd-sublab">Body system</span>' + chip('All <span>' + n(state.cat) + '</span>', !state.group, 'data-group=""') +
+        groups.map(g => chip(esc(g.name) + ' <span>' + all.filter(d => d.category === state.cat && d.group === g.name).length + '</span>', state.group === g.name, 'data-group="' + esc(g.name) + '"')).join('') : '';
+    }
     $('pd-topics').innerHTML = topics.map(t => chip(esc(t.name), state.topic === t.id, 'data-topic="' + esc(t.id) + '"')).join('');
     $('pd-colls').innerHTML = colls.map(c => '<button type="button" class="pd-coll" aria-pressed="' + (state.coll === c.id) + '" data-coll="' + esc(c.id) + '"><b>' + esc(c.name) + '</b><span>' + esc(c.description || '') + '</span><small>' + c.diagrams.length + ' diagrams</small></button>').join('');
     if (state.topic) $('pd-topics-wrap').open = true; if (state.coll) $('pd-colls-wrap').open = true;
   }
   function matches(d) {
     if (state.cat === 'Favorites' ? !favs.has(d.id) : state.cat !== 'All' && d.category !== state.cat) return false;
+    if (state.group && d.group !== state.group) return false;
     if (state.topic && !(topics.find(t => t.id === state.topic) || { diagrams: [] }).diagrams.includes(d.id)) return false;
     if (state.coll && !(colls.find(c => c.id === state.coll) || { diagrams: [] }).diagrams.includes(d.id)) return false;
     const ts = norm(state.q).split(' ').filter(Boolean);
@@ -142,7 +151,7 @@
     const btns = actions.filter(a => a.isAvailable(d)).map(a => '<button type="button" class="btn' + (a.id === 'edit' ? ' primary' : '') + '" data-act="' + esc(a.id) + '" data-id="' + esc(d.id) + '">' + esc(a.label) + '<span class="vh"> ' + esc(d.title) + '</span></button>').join('');
     return '<article class="pd-card" role="listitem" data-id="' + esc(d.id) + '">' +
       '<button type="button" class="pd-thumb" data-act="' + (d.source ? 'edit' : 'open') + '" data-id="' + esc(d.id) + '" aria-label="' + (d.source ? 'Open ' : 'Open PDF of ') + esc(d.title) + '"><img src="' + esc(d.thumbnail) + '" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'noimg\')"></button>' +
-      '<div class="pd-cbody"><div class="pd-ctop"><span class="pd-cat">' + esc(d.category) + '</span>' +
+      '<div class="pd-cbody"><div class="pd-ctop"><span class="pd-cat">' + esc(d.category) + (d.group ? ' · ' + esc(d.group) : '') + '</span>' +
       '<button type="button" class="pd-fav" data-fav="' + esc(d.id) + '" aria-pressed="' + favs.has(d.id) + '" aria-label="' + (favs.has(d.id) ? 'Remove ' : 'Add ') + esc(d.title) + (favs.has(d.id) ? ' from favorites' : ' to favorites') + '">' + heart(favs.has(d.id)) + '</button></div>' +
       '<h3>' + esc(d.title) + '</h3><p>' + esc(d.description) + '</p><p class="pd-sys">' + esc(d.system || cat.system) + (d.labels ? ' · ' + d.labels + ' labels' : '') + '</p>' +
       (hasB ? '<div class="pd-lbl" role="group" aria-label="PDF version for ' + esc(d.title) + '"><span>PDF</span><button type="button" data-lbl="' + esc(d.id) + '" data-v="1" aria-pressed="' + on + '">Labels on</button><button type="button" data-lbl="' + esc(d.id) + '" data-v="0" aria-pressed="' + !on + '">Labels off</button></div>' : '') +
@@ -154,7 +163,7 @@
     grid.innerHTML = list.map(card).join('');
     $('pd-empty').hidden = list.length > 0;
     const parts = [];
-    if (state.cat !== 'All') parts.push(state.cat);
+    if (state.cat !== 'All') parts.push(state.cat); if (state.group) parts.push(state.group);
     if (state.topic) parts.push((topics.find(t => t.id === state.topic) || {}).name);
     if (state.coll) parts.push((colls.find(c => c.id === state.coll) || {}).name);
     if (state.q) parts.push('“' + state.q + '”');
@@ -172,7 +181,8 @@
 
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.cat) { state.cat = t.dataset.cat; update(); return; }
+    if (t.dataset.cat) { state.cat = t.dataset.cat; state.group = ''; update(); return; }
+    if (t.dataset.group !== undefined) { state.group = t.dataset.group; update(); return; }
     if (t.dataset.topic) { state.topic = state.topic === t.dataset.topic ? '' : t.dataset.topic; update(); return; }
     if (t.dataset.coll) { state.coll = state.coll === t.dataset.coll ? '' : t.dataset.coll; update(); if (state.coll) grid.scrollIntoView({ block: 'nearest' }); return; }
     if (t.dataset.fav) {
@@ -187,7 +197,7 @@
       return;
     }
     if (t.id === 'pd-rc-clear') { recent = []; store.set(REC, recent); renderRecent(); q.focus(); return; }
-    if (t.id === 'pd-reset') { Object.assign(state, { q: '', cat: 'All', topic: '', coll: '' }); q.value = ''; update(); q.focus(); return; }
+    if (t.id === 'pd-reset') { Object.assign(state, { q: '', cat: 'All', group: '', topic: '', coll: '' }); q.value = ''; update(); q.focus(); return; }
     if (t.dataset.act && t.dataset.id) {
       const d = byId.get(t.dataset.id), a = actions.find(x => x.id === t.dataset.act);
       if (d && a) { lastFocus = t; a.run(d, { labels: labelsOn[d.id] !== false, trigger: t }); }
@@ -246,6 +256,7 @@
   // ---------- start ----------
   const h = hashState();
   if (h.cat && (h.cat === 'Favorites' || cats.some(c => c.name === h.cat))) state.cat = h.cat;
+  if (h.group && (catOf(state.cat).groups || []).some(g => g.name === h.group)) state.group = h.group;
   if (h.topic && topics.some(t => t.id === h.topic)) state.topic = h.topic;
   if (h.coll && colls.some(c => c.id === h.coll)) state.coll = h.coll;
   if (h.q && q) { state.q = h.q; q.value = h.q; }
