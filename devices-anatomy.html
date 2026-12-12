@@ -856,6 +856,9 @@ body[data-page="hub"],body[data-page="patient"]{
 .pd-search input:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
 .pd-filters{margin:12px 0 4px;display:flex;flex-direction:column;gap:8px}
 .pd-chiprow{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.pd-subrow{align-items:center;margin:2px 0 6px;padding:8px 0 4px 12px;border-left:3px solid var(--line)}.pd-subrow[hidden]{display:none}
+.pd-sublab{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
+@media (max-width:600px){.pd-subrow{gap:5px;padding-left:9px}.pd-subrow .pd-chip{min-height:30px;padding:4px 9px;font-size:12px}.pd-sublab{flex-basis:100%}}
 .pd-chip{min-height:36px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--btnline);border-radius:999px;background:var(--pill);color:var(--btnfg);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .pd-chip span{font-size:11px;color:var(--muted);font-weight:600}
 .pd-chip svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}

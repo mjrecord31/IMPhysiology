@@ -1832,6 +1832,7 @@ const patientDiagrams = [
   "id": "proc-cardio-lima-lad",
   "title": "CABG: LIMA to LAD",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The left internal mammary artery stays attached to the left subclavian and is sewn to the LAD beyond the stenosis.",
   "keywords": [
@@ -1840,6 +1841,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "cabg",
    "lima"
   ],
@@ -1855,6 +1857,7 @@ const patientDiagrams = [
   "id": "proc-cardio-svg",
   "title": "CABG: saphenous vein grafts",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Reversed segments of great saphenous vein run from the ascending aorta to coronary targets beyond stenoses.",
   "keywords": [
@@ -1863,6 +1866,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "cabg",
    "saphenous",
    "vein",
@@ -1880,6 +1884,7 @@ const patientDiagrams = [
   "id": "proc-cardio-radial-graft",
   "title": "CABG: radial artery graft",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The radial artery from the forearm is harvested and used as a second arterial conduit, usually to a circumflex branch.",
   "keywords": [
@@ -1888,6 +1893,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "cabg",
    "radial",
    "artery",
@@ -1905,6 +1911,7 @@ const patientDiagrams = [
   "id": "proc-cardio-seq-graft",
   "title": "CABG: sequential and Y-grafts",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "One conduit supplies two targets: side-to-side then end-to-side (sequential), or a second arterial graft joined to the first (Y or T graft).",
   "keywords": [
@@ -1913,6 +1920,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "cabg",
    "sequential",
    "y-grafts"
@@ -1929,6 +1937,7 @@ const patientDiagrams = [
   "id": "proc-cardio-pci-access",
   "title": "PCI access: radial vs femoral",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Coronary angiography and PCI enter through the radial artery or the common femoral artery.",
   "keywords": [
@@ -1937,6 +1946,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "access",
    "radial",
    "femoral"
@@ -1953,6 +1963,7 @@ const patientDiagrams = [
   "id": "proc-cardio-pci-stent",
   "title": "PCI with drug-eluting stent (LAD)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A guide catheter sits in the left main ostium; a wire crosses a tight proximal LAD stenosis and a drug-eluting stent is expanded across it.",
   "keywords": [
@@ -1961,6 +1972,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "coronary & cabg",
    "with",
    "drug-eluting",
    "stent"
@@ -1977,6 +1989,7 @@ const patientDiagrams = [
   "id": "proc-cardio-savr",
   "title": "Surgical aortic valve replacement (SAVR)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Through a sternotomy, the diseased aortic valve is excised and a mechanical or bioprosthetic valve is sewn into the annulus.",
   "keywords": [
@@ -1985,6 +1998,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aortic valve",
    "surgical",
    "aortic",
    "valve",
@@ -2003,6 +2017,7 @@ const patientDiagrams = [
   "id": "proc-cardio-tavr",
   "title": "TAVR (transcatheter aortic valve)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A stent-mounted tissue valve is expanded inside the native aortic valve, pushing the calcified leaflets aside.",
   "keywords": [
@@ -2011,6 +2026,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aortic valve",
    "tavr",
    "transcatheter",
    "aortic",
@@ -2028,6 +2044,7 @@ const patientDiagrams = [
   "id": "proc-cardio-tavr-access",
   "title": "TAVR access routes",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Transfemoral is the default route; alternatives include transcarotid, subclavian/axillary and transcaval.",
   "keywords": [
@@ -2036,6 +2053,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aortic valve",
    "tavr",
    "access",
    "routes"
@@ -2052,6 +2070,7 @@ const patientDiagrams = [
   "id": "proc-cardio-viv",
   "title": "Valve-in-valve TAVR",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A transcatheter valve is expanded inside a degenerated surgical bioprosthesis.",
   "keywords": [
@@ -2060,6 +2079,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aortic valve",
    "valve-in-valve",
    "tavr"
   ],
@@ -2075,6 +2095,7 @@ const patientDiagrams = [
   "id": "proc-cardio-ross",
   "title": "Ross procedure",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The patient’s own pulmonary valve (autograft) replaces the aortic valve, and a homograft replaces the pulmonary valve.",
   "keywords": [
@@ -2083,6 +2104,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aortic valve",
    "ross"
   ],
   "topics": [],
@@ -2097,6 +2119,7 @@ const patientDiagrams = [
   "id": "proc-cardio-mv-repair",
   "title": "Mitral valve repair",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Leaflet resection or artificial chords plus an annuloplasty ring restore coaptation of a regurgitant mitral valve.",
   "keywords": [
@@ -2121,6 +2144,7 @@ const patientDiagrams = [
   "id": "proc-cardio-mvr",
   "title": "Mitral valve replacement",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The mitral valve is replaced with a mechanical or bioprosthetic valve, ideally preserving chordae.",
   "keywords": [
@@ -2145,6 +2169,7 @@ const patientDiagrams = [
   "id": "proc-cardio-teer",
   "title": "Transcatheter edge-to-edge repair (TEER)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A clip delivered across the atrial septum grasps the anterior and posterior mitral leaflets, creating a double orifice.",
   "keywords": [
@@ -2153,6 +2178,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "mitral",
    "transcatheter",
    "edge-to-edge",
    "repair",
@@ -2170,6 +2196,7 @@ const patientDiagrams = [
   "id": "proc-cardio-tmvr",
   "title": "Transcatheter mitral valve replacement (TMVR)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A transcatheter valve is placed in the mitral position, usually transseptally inside a prior ring or bioprosthesis, or in a calcified annulus.",
   "keywords": [
@@ -2178,8 +2205,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "transcatheter",
    "mitral",
+   "transcatheter",
    "valve",
    "replacement",
    "tmvr"
@@ -2196,6 +2223,7 @@ const patientDiagrams = [
   "id": "proc-cardio-bentall",
   "title": "Bentall (composite valve–graft root replacement)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "The aortic valve, root and ascending aorta are replaced with a tube graft containing a prosthetic valve, and the coronary buttons are reimplanted.",
   "keywords": [
@@ -2204,6 +2232,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "bentall",
    "composite",
    "valve",
@@ -2223,6 +2252,7 @@ const patientDiagrams = [
   "id": "proc-cardio-vsrr",
   "title": "Valve-sparing root replacement (David)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "The root and ascending aorta are replaced with a graft, and the patient’s own aortic valve is reimplanted inside it.",
   "keywords": [
@@ -2231,6 +2261,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "valve-sparing",
    "root",
    "replacement",
@@ -2248,6 +2279,7 @@ const patientDiagrams = [
   "id": "proc-cardio-arch",
   "title": "Hemiarch and total arch replacement",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "The ascending aorta and part (hemiarch) or all (total arch) of the arch are replaced; total arch reimplants the head vessels.",
   "keywords": [
@@ -2256,6 +2288,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "hemiarch",
    "total",
    "arch",
@@ -2273,6 +2306,7 @@ const patientDiagrams = [
   "id": "proc-cardio-fet",
   "title": "Elephant trunk and frozen elephant trunk",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "An arch graft is extended into the descending aorta, either as a free graft (elephant trunk) or with an attached stent graft (frozen elephant trunk).",
   "keywords": [
@@ -2281,6 +2315,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "elephant",
    "trunk",
    "frozen"
@@ -2297,6 +2332,7 @@ const patientDiagrams = [
   "id": "proc-cardio-tevar",
   "title": "TEVAR (thoracic endovascular repair)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A covered stent graft delivered from a femoral artery lines the descending thoracic aorta, often covering the left subclavian origin.",
   "keywords": [
@@ -2305,6 +2341,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "tevar",
    "thoracic",
    "endovascular",
@@ -2322,6 +2359,7 @@ const patientDiagrams = [
   "id": "proc-cardio-evar",
   "title": "EVAR (endovascular abdominal aortic repair)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A bifurcated stent graft delivered through the femoral arteries excludes an infrarenal abdominal aortic aneurysm.",
   "keywords": [
@@ -2330,6 +2368,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "aorta",
    "evar",
    "endovascular",
    "abdominal",
@@ -2348,6 +2387,7 @@ const patientDiagrams = [
   "id": "proc-cardio-pm",
   "title": "Dual-chamber pacemaker",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A generator in a left infraclavicular pocket with one lead in the right atrial appendage and one in the right ventricle.",
   "keywords": [
@@ -2356,6 +2396,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "dual-chamber",
    "pacemaker"
   ],
@@ -2371,6 +2412,7 @@ const patientDiagrams = [
   "id": "proc-cardio-icd",
   "title": "Transvenous ICD",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "An RV lead with shocking coils (in the RV and sometimes the SVC) and a larger generator that paces and defibrillates.",
   "keywords": [
@@ -2379,6 +2421,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "transvenous"
   ],
   "topics": [],
@@ -2393,6 +2436,7 @@ const patientDiagrams = [
   "id": "proc-cardio-crt",
   "title": "Cardiac resynchronization therapy (CRT)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A third lead through the coronary sinus paces the lateral LV wall alongside the RV lead, resynchronizing a dyssynchronous LV.",
   "keywords": [
@@ -2401,6 +2445,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "cardiac",
    "resynchronization",
    "therapy"
@@ -2417,6 +2462,7 @@ const patientDiagrams = [
   "id": "proc-cardio-leadless",
   "title": "Leadless pacemaker",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A capsule-sized pacemaker delivered through the femoral vein and fixed to the RV septum, with no pocket or transvenous lead.",
   "keywords": [
@@ -2425,6 +2471,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "leadless",
    "pacemaker"
   ],
@@ -2440,6 +2487,7 @@ const patientDiagrams = [
   "id": "proc-cardio-sicd",
   "title": "Subcutaneous ICD (S-ICD)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A generator in the left lateral chest wall and a subcutaneous lead along the left sternal border, with nothing inside the heart or veins.",
   "keywords": [
@@ -2448,6 +2496,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "subcutaneous",
    "s-icd"
   ],
@@ -2463,6 +2512,7 @@ const patientDiagrams = [
   "id": "proc-cardio-csp",
   "title": "Conduction-system pacing (His and LBBAP)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The ventricular lead is placed at the His bundle or deep in the septum at the left bundle branch area, giving more physiological activation.",
   "keywords": [
@@ -2471,6 +2521,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "conduction-system",
    "pacing",
    "lbbap"
@@ -2487,6 +2538,7 @@ const patientDiagrams = [
   "id": "proc-cardio-af-ablation",
   "title": "AF catheter ablation (pulmonary vein isolation)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A catheter from the femoral vein crosses the atrial septum into the left atrium and places a ring of lesions around the pulmonary vein openings, electrically isolating them.",
   "keywords": [
@@ -2495,6 +2547,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "catheter",
    "ablation",
    "pulmonary",
@@ -2513,6 +2566,7 @@ const patientDiagrams = [
   "id": "proc-cardio-lead-extraction",
   "title": "Transvenous lead extraction (device infection)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "An infected pacemaker pocket and a vegetation on the RV lead; a powered sheath is advanced over the lead to free it from scar tissue so the whole system can be removed.",
   "keywords": [
@@ -2521,6 +2575,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "rhythm devices and ablation",
    "transvenous",
    "lead",
    "extraction",
@@ -2539,6 +2594,7 @@ const patientDiagrams = [
   "id": "proc-cardio-laao",
   "title": "Left atrial appendage occlusion (LAAO)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A self-expanding plug delivered transseptally seals the left atrial appendage, the main site of thrombus formation in non-valvular AF.",
   "keywords": [
@@ -2547,6 +2603,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "structural",
    "left",
    "atrial",
    "appendage",
@@ -2565,6 +2622,7 @@ const patientDiagrams = [
   "id": "proc-cardio-pfo-asd",
   "title": "PFO / ASD device closure",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A double-disc occluder delivered from the femoral vein closes a patent foramen ovale or secundum atrial septal defect.",
   "keywords": [
@@ -2573,6 +2631,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "structural",
    "device",
    "closure"
   ],
@@ -2588,6 +2647,7 @@ const patientDiagrams = [
   "id": "proc-cardio-septal-reduction",
   "title": "Septal myectomy vs alcohol septal ablation",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "In obstructive HCM, the basal septum is thinned surgically or infarcted with alcohol injected into a septal perforator.",
   "keywords": [
@@ -2596,6 +2656,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "structural",
    "septal",
    "myectomy",
    "alcohol",
@@ -2613,6 +2674,7 @@ const patientDiagrams = [
   "id": "proc-cardio-pericardiocentesis",
   "title": "Pericardiocentesis",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A large pericardial effusion surrounds the heart; a needle from the apical window enters the pericardial space near the cardiac apex and a pigtail drain is left in place.",
   "keywords": [
@@ -2621,6 +2683,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pericardium",
    "pericardiocentesis"
   ],
   "topics": [],
@@ -2635,6 +2698,7 @@ const patientDiagrams = [
   "id": "proc-cardio-oht-biatrial",
   "title": "Heart transplant: biatrial technique",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The donor heart is joined to cuffs of recipient left and right atria, plus aortic and pulmonary anastomoses.",
   "keywords": [
@@ -2643,6 +2707,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "lvad & transplant",
    "heart",
    "transplant",
    "biatrial",
@@ -2660,6 +2725,7 @@ const patientDiagrams = [
   "id": "proc-cardio-oht-bicaval",
   "title": "Heart transplant: bicaval technique",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The donor right atrium is kept intact; the SVC and IVC are joined separately, with a left atrial cuff, aortic and pulmonary anastomoses.",
   "keywords": [
@@ -2668,6 +2734,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "lvad & transplant",
    "heart",
    "transplant",
    "bicaval",
@@ -2685,6 +2752,7 @@ const patientDiagrams = [
   "id": "proc-cardio-tof",
   "title": "Tetralogy of Fallot repair",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The VSD is closed with a patch and the RV outflow is enlarged, often with a transannular patch across the pulmonary valve.",
   "keywords": [
@@ -2693,6 +2761,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "tetralogy",
    "fallot",
    "repair"
@@ -2709,6 +2778,7 @@ const patientDiagrams = [
   "id": "proc-cardio-switch",
   "title": "Arterial switch (for transposition)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "In transposition of the great arteries, the aorta and pulmonary artery are divided and switched to the correct ventricles, with coronary reimplantation.",
   "keywords": [
@@ -2717,6 +2787,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "arterial",
    "switch",
    "transposition"
@@ -2733,6 +2804,7 @@ const patientDiagrams = [
   "id": "proc-cardio-atrial-switch",
   "title": "Atrial switch (Mustard / Senning)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "For transposition, atrial baffles redirect systemic venous blood to the LV (→ PA) and pulmonary venous blood to the RV (→ aorta).",
   "keywords": [
@@ -2741,6 +2813,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "atrial",
    "switch",
    "mustard",
@@ -2758,6 +2831,7 @@ const patientDiagrams = [
   "id": "proc-cardio-glenn",
   "title": "Bidirectional Glenn",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "The SVC is disconnected from the heart and sewn to the pulmonary artery, so upper-body venous blood flows passively to the lungs.",
   "keywords": [
@@ -2766,6 +2840,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "bidirectional",
    "glenn"
   ],
@@ -2781,6 +2856,7 @@ const patientDiagrams = [
   "id": "proc-cardio-fontan",
   "title": "Fontan circulation",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Both SVC (Glenn) and IVC (conduit or lateral tunnel) drain passively to the pulmonary arteries; the single ventricle pumps only to the body.",
   "keywords": [
@@ -2789,6 +2865,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "fontan",
    "circulation"
   ],
@@ -2804,6 +2881,7 @@ const patientDiagrams = [
   "id": "proc-cardio-rastelli",
   "title": "Rastelli operation",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "For TGA (or related lesions) with VSD and pulmonary stenosis, LV blood is tunneled through the VSD to the aorta and an RV-to-PA conduit is placed.",
   "keywords": [
@@ -2812,6 +2890,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "rastelli"
   ],
   "topics": [],
@@ -2826,6 +2905,7 @@ const patientDiagrams = [
   "id": "proc-cardio-coarct",
   "title": "Coarctation repair",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A narrowing of the descending aorta just beyond the left subclavian is relieved by resection, patch, or balloon and stent.",
   "keywords": [
@@ -2834,6 +2914,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adult congenital",
    "coarctation",
    "repair"
   ],
@@ -2849,6 +2930,7 @@ const patientDiagrams = [
   "id": "proc-mcs-iabp",
   "title": "Intra-aortic balloon pump (IABP)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A balloon in the descending thoracic aorta, inserted through a femoral artery, inflates in diastole and deflates just before systole.",
   "keywords": [
@@ -2857,6 +2939,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "temporary mcs",
    "intra-aortic",
    "balloon",
    "pump",
@@ -2874,6 +2957,7 @@ const patientDiagrams = [
   "id": "proc-mcs-impella",
   "title": "Impella (transvalvular axial pump)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A catheter-mounted axial pump inserted through a femoral (or axillary) artery, crossing the aortic valve, pulls blood from the LV and ejects it into the ascending aorta.",
   "keywords": [
@@ -2882,6 +2966,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "temporary mcs",
    "impella",
    "transvalvular",
    "axial",
@@ -2899,6 +2984,7 @@ const patientDiagrams = [
   "id": "proc-mcs-vaecmo",
   "title": "VA-ECMO (femoral) and differential hypoxia",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "Venous blood drained from the IVC/RA is pumped through an oxygenator and returned retrograde up the femoral artery into the aorta.",
   "keywords": [
@@ -2907,6 +2993,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "temporary mcs",
    "va-ecmo",
    "femoral",
    "differential",
@@ -2924,6 +3011,7 @@ const patientDiagrams = [
   "id": "proc-mcs-vaecmo-central",
   "title": "VA-ECMO (central)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "After cardiac surgery, cannulas placed directly in the right atrium and ascending aorta through the open chest.",
   "keywords": [
@@ -2932,6 +3020,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "temporary mcs",
    "va-ecmo",
    "central"
   ],
@@ -2947,6 +3036,7 @@ const patientDiagrams = [
   "id": "proc-mcs-tandem",
   "title": "TandemHeart (left atrial–femoral bypass)",
   "category": "Surgery & Procedures",
+  "group": "Heart",
   "system": "Operations and procedures",
   "description": "A drainage cannula from the femoral vein crosses the atrial septum into the left atrium; an extracorporeal centrifugal pump returns blood to the femoral artery.",
   "keywords": [
@@ -2955,6 +3045,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "temporary mcs",
    "tandemheart",
    "left",
    "atrial",
@@ -2973,12 +3064,14 @@ const patientDiagrams = [
   "id": "proc-surg-lumpectomy",
   "title": "Breast-conserving surgery (lumpectomy) and radiation",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "The tumour in the upper outer left breast has been excised with a rim of normal tissue, leaving a cavity marked with surgical clips; whole-breast radiation covers the breast.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "breast-conserving",
    "lumpectomy",
    "radiation"
@@ -2995,12 +3088,14 @@ const patientDiagrams = [
   "id": "proc-surg-slnb",
   "title": "Sentinel lymph node biopsy",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "Tracer injected around the areola travels along lymphatics to the first axillary node (the sentinel node), which is removed through a small axillary incision.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "sentinel",
    "lymph",
    "node",
@@ -3018,12 +3113,14 @@ const patientDiagrams = [
   "id": "proc-surg-mastectomy",
   "title": "Mastectomy",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "The left breast has been removed, leaving a transverse scar over pectoralis major with a suction drain exiting below the axilla.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "mastectomy"
   ],
   "topics": [],
@@ -3038,12 +3135,14 @@ const patientDiagrams = [
   "id": "proc-surg-alnd",
   "title": "Axillary lymph node dissection",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "Level I and II axillary nodes below and behind pectoralis minor have been removed; the arm is swollen from lymphedema.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "axillary",
    "lymph",
    "node",
@@ -3061,12 +3160,14 @@ const patientDiagrams = [
   "id": "proc-surg-expander",
   "title": "Implant reconstruction (tissue expander)",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "After left mastectomy a tissue expander sits under pectoralis major with an integrated filling port; it is later exchanged for a permanent implant.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "implant",
    "reconstruction",
    "tissue",
@@ -3084,12 +3185,14 @@ const patientDiagrams = [
   "id": "proc-surg-diep",
   "title": "Autologous reconstruction (DIEP flap)",
   "category": "Surgery & Procedures",
+  "group": "Breast",
   "system": "Operations and procedures",
   "description": "Lower abdominal skin and fat supplied by deep inferior epigastric perforators has been transferred to the left chest and joined to the internal mammary vessels; a transverse scar marks the abdominal donor site.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "breast surgery",
    "autologous",
    "reconstruction",
    "diep",
@@ -3107,12 +3210,14 @@ const patientDiagrams = [
   "id": "proc-surg-aaa-open",
   "title": "Open AAA repair (tube graft)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "The infrarenal aneurysm sac has been opened and a prosthetic tube graft sewn in from below the renal arteries to the aortic bifurcation, with the sac closed over it through a midline laparotomy.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "aorto-iliac",
    "open",
    "repair",
    "tube",
@@ -3130,12 +3235,14 @@ const patientDiagrams = [
   "id": "proc-surg-abf",
   "title": "Aortobifemoral bypass",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A bifurcated prosthetic graft runs from the infrarenal aorta to both common femoral arteries, bypassing occluded iliac arteries.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "aorto-iliac",
    "aortobifemoral",
    "bypass"
   ],
@@ -3151,12 +3258,14 @@ const patientDiagrams = [
   "id": "proc-surg-fem-pop",
   "title": "Femoral–popliteal bypass (vein graft)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "On the right, the occluded superficial femoral artery is bypassed with reversed great saphenous vein from the common femoral artery to the below-knee popliteal artery.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "lower limb arterial",
    "femoral",
    "popliteal",
    "bypass",
@@ -3175,12 +3284,14 @@ const patientDiagrams = [
   "id": "proc-surg-sfa-stent",
   "title": "SFA angioplasty and stent",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A stenosis of the left superficial femoral artery has been treated with balloon angioplasty and a self-expanding nitinol stent.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "lower limb arterial",
    "angioplasty",
    "stent"
   ],
@@ -3196,12 +3307,14 @@ const patientDiagrams = [
   "id": "proc-surg-amputation",
   "title": "Major lower limb amputation levels",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "On the right, a below-knee amputation stump. On the left, the usual levels are marked: above-knee (mid thigh), below-knee and transmetatarsal.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "lower limb arterial",
    "major",
    "lower",
    "limb",
@@ -3220,12 +3333,14 @@ const patientDiagrams = [
   "id": "proc-surg-evlt",
   "title": "Great saphenous vein ablation (endovenous)",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A catheter inserted near the right knee runs up the great saphenous vein; thermal energy closes the vein from just below the saphenofemoral junction downwards.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "venous and access-site",
    "great",
    "saphenous",
    "vein",
@@ -3244,12 +3359,14 @@ const patientDiagrams = [
   "id": "proc-surg-pseudoaneurysm",
   "title": "Femoral pseudoaneurysm after catheterisation",
   "category": "Surgery & Procedures",
+  "group": "Aorta and blood vessels",
   "system": "Operations and procedures",
   "description": "A contained collection of flowing blood beside the right common femoral artery, connected by a narrow neck to the puncture site; a needle under ultrasound injects thrombin into the sac.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "venous and access-site",
    "femoral",
    "pseudoaneurysm",
    "after",
@@ -3267,12 +3384,14 @@ const patientDiagrams = [
   "id": "proc-surg-tracheostomy",
   "title": "Tracheostomy",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "A cuffed tracheostomy tube enters the trachea below the thyroid isthmus, held by a flange and neck ties; the cuff seals the trachea below.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "tracheostomy"
   ],
   "topics": [],
@@ -3287,12 +3406,14 @@ const patientDiagrams = [
   "id": "proc-surg-thyroidectomy",
   "title": "Total thyroidectomy",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "Both thyroid lobes and the isthmus have been removed through a low transverse collar incision; the recurrent laryngeal nerves and parathyroid glands are preserved. A neck hematoma beneath the strap muscles is shown as the key early danger.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "total",
    "thyroidectomy"
   ],
@@ -3308,12 +3429,14 @@ const patientDiagrams = [
   "id": "proc-surg-parathyroidectomy",
   "title": "Parathyroidectomy (single adenoma)",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "An enlarged inferior parathyroid gland behind the right thyroid lobe is removed through a small low neck incision; the other glands stay.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "parathyroidectomy",
    "single",
    "adenoma"
@@ -3330,12 +3453,14 @@ const patientDiagrams = [
   "id": "proc-surg-laryngectomy",
   "title": "Total laryngectomy (neck breather)",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "The larynx and hyoid have been removed; the trachea is brought out as a permanent end stoma at the sternal notch, and the pharynx is joined to the esophagus with no connection to the airway. A voice prosthesis sits in the back wall of the stoma.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "total",
    "laryngectomy",
    "neck",
@@ -3353,12 +3478,14 @@ const patientDiagrams = [
   "id": "proc-surg-neck-dissection",
   "title": "Neck dissection",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "Lymph nodes on the right side of the neck have been removed through a long incision, with a suction drain; in a modified radical dissection the accessory nerve, internal jugular vein and sternocleidomastoid are kept.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "neck",
    "dissection"
   ],
@@ -3374,12 +3501,14 @@ const patientDiagrams = [
   "id": "proc-surg-cricothyroidotomy",
   "title": "Emergency cricothyroidotomy",
   "category": "Surgery & Procedures",
+  "group": "Head and neck",
   "system": "Operations and procedures",
   "description": "A horizontal incision through the cricothyroid membrane with a cuffed tube passed into the trachea below the vocal cords.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "head and neck",
    "emergency",
    "cricothyroidotomy"
   ],
@@ -3395,12 +3524,14 @@ const patientDiagrams = [
   "id": "proc-surg-microdiscectomy",
   "title": "Lumbar microdiscectomy",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "An L4–5 disc herniation compressing the L5 root is removed through a small posterior incision and a window in the L4 lamina.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "lumbar",
    "microdiscectomy"
   ],
@@ -3416,12 +3547,14 @@ const patientDiagrams = [
   "id": "proc-surg-cauda-equina",
   "title": "Cauda equina syndrome: emergency decompression",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A large central L5–S1 disc herniation fills the canal and compresses the cauda equina roots; the bladder is distended from retention.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "cauda",
    "equina",
    "syndrome",
@@ -3440,12 +3573,14 @@ const patientDiagrams = [
   "id": "proc-surg-spinal-fusion",
   "title": "Lumbar fusion (pedicle screws and cage)",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "L4 and L5 are joined by pedicle screws and a rod from behind, with an interbody cage in the L4–5 disc space.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "lumbar",
    "fusion",
    "pedicle",
@@ -3464,12 +3599,14 @@ const patientDiagrams = [
   "id": "proc-surg-kyphoplasty",
   "title": "Vertebral augmentation (kyphoplasty)",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "An osteoporotic wedge compression fracture of L1 is filled with bone cement through a needle passed from behind through the pedicle.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "vertebral",
    "augmentation",
    "kyphoplasty"
@@ -3486,12 +3623,14 @@ const patientDiagrams = [
   "id": "proc-surg-epidural-steroid",
   "title": "Epidural steroid injection",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A needle from the back passes between the L4 and L5 laminae into the epidural space behind the dural sac, where steroid and local anesthetic are injected.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "epidural",
    "steroid",
    "injection"
@@ -3508,12 +3647,14 @@ const patientDiagrams = [
   "id": "proc-surg-mscc",
   "title": "Metastatic spinal cord compression: decompression and fixation",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A metastasis has destroyed the T12 body and extends back into the canal, compressing the spinal cord; posterior screws and rods span T11 to L1 after decompression, followed by radiotherapy.",
   "keywords": [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "metastatic",
    "spinal",
    "cord",
@@ -3533,6 +3674,7 @@ const patientDiagrams = [
   "id": "proc-gi-rouxhj",
   "title": "Roux-en-Y hepaticojejunostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The common hepatic duct is joined to a Roux limb of jejunum; the distal bile duct is ligated. Stomach and duodenum are intact and the biliopancreatic limb joins the Roux limb at a jejunojejunostomy.",
   "keywords": [
@@ -3541,6 +3683,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "roux-en-y",
    "hepaticojejunostomy"
   ],
@@ -3556,6 +3699,7 @@ const patientDiagrams = [
   "id": "proc-gi-whipple",
   "title": "Classic pancreaticoduodenectomy (Whipple)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Antrum, duodenum, pancreatic head and distal bile duct are resected. A single jejunal loop carries, in order, the pancreaticojejunostomy, hepaticojejunostomy and gastrojejunostomy.",
   "keywords": [
@@ -3564,6 +3708,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "classic",
    "whipple",
    "pancreaticoduodenectomy"
@@ -3580,6 +3725,7 @@ const patientDiagrams = [
   "id": "proc-gi-pppd",
   "title": "Pylorus-preserving pancreaticoduodenectomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The whole stomach and pylorus are kept with a short duodenal cuff joined to the jejunum (duodenojejunostomy). The pancreaticojejunostomy and hepaticojejunostomy sit upstream on the same loop.",
   "keywords": [
@@ -3588,6 +3734,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "pylorus-preserving",
    "whipple",
    "pancreaticoduodenectomy"
@@ -3604,6 +3751,7 @@ const patientDiagrams = [
   "id": "proc-gi-rygb",
   "title": "Roux-en-Y gastric bypass",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A small gastric pouch drains into a Roux (alimentary) limb. The excluded stomach and duodenum form the biliopancreatic limb, which joins at the jejunojejunostomy to form the common channel.",
   "keywords": [
@@ -3612,6 +3760,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "roux-en-y",
    "gastric",
    "bypass"
@@ -3628,6 +3777,7 @@ const patientDiagrams = [
   "id": "proc-gi-b1",
   "title": "Distal gastrectomy with Billroth I reconstruction",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The antrum and pylorus are resected and the gastric remnant is joined end-to-end to the duodenum (gastroduodenostomy).",
   "keywords": [
@@ -3636,6 +3786,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "billroth",
    "distal",
    "gastrectomy",
@@ -3654,6 +3805,7 @@ const patientDiagrams = [
   "id": "proc-gi-b2",
   "title": "Distal gastrectomy with Billroth II reconstruction",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The antrum is resected and the duodenum closed as a stump. A jejunal loop is joined to the gastric remnant, creating an afferent limb (duodenum and proximal jejunum) and an efferent limb.",
   "keywords": [
@@ -3662,6 +3814,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "billroth",
    "distal",
    "gastrectomy",
@@ -3680,6 +3833,7 @@ const patientDiagrams = [
   "id": "proc-gi-vagpyl",
   "title": "Truncal vagotomy and pyloroplasty",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Both vagal trunks are divided at the lower esophagus to cut acid secretion, and the pylorus is opened lengthwise and closed crosswise (Heineke–Mikulicz) so the denervated stomach can empty.",
   "keywords": [
@@ -3688,6 +3842,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "truncal",
    "vagotomy",
    "pyloroplasty"
@@ -3704,6 +3859,7 @@ const patientDiagrams = [
   "id": "proc-gi-gparesis",
   "title": "Gastroparesis procedures: G-POEM, pyloroplasty and gastric electrical stimulator",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "G-POEM cuts the pyloric muscle from inside a submucosal tunnel entered in the antrum; surgical pyloroplasty or pyloromyotomy opens the pylorus from outside; a gastric electrical stimulator has two leads in the antral muscle and a pulse generator under the skin.",
   "keywords": [
@@ -3712,12 +3868,12 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "gastroparesis",
    "g-poem",
    "pyloroplasty",
    "stimulator",
    "procedures",
-   "gastric",
    "electrical"
   ],
   "topics": [],
@@ -3732,6 +3888,7 @@ const patientDiagrams = [
   "id": "proc-gi-tg",
   "title": "Total gastrectomy with Roux-en-Y esophagojejunostomy",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The entire stomach is removed. A Roux limb is joined to the esophagus (esophagojejunostomy); the closed duodenum and proximal jejunum form the biliopancreatic limb that joins at the jejunojejunostomy.",
   "keywords": [
@@ -3740,6 +3897,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "total",
    "gastrectomy",
    "roux-en-y",
@@ -3758,6 +3916,7 @@ const patientDiagrams = [
   "id": "proc-gi-sleeve",
   "title": "Sleeve gastrectomy",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The greater curvature of the stomach is resected, leaving a narrow tubular stomach along the lesser curvature. The pylorus, duodenum and papilla are unchanged.",
   "keywords": [
@@ -3766,6 +3925,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "sleeve",
    "gastrectomy"
   ],
@@ -3781,6 +3941,7 @@ const patientDiagrams = [
   "id": "proc-gi-ds",
   "title": "Biliopancreatic diversion with duodenal switch (SADI-S variant in caption)",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A sleeve gastrectomy with the duodenum divided just past the pylorus. The duodenal cuff is joined to ileum (duodeno-ileostomy); the closed distal duodenum and jejunum form a long biliopancreatic limb that joins the ileum near the ileocecal valve.",
   "keywords": [
@@ -3789,6 +3950,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "duodenal",
    "switch",
    "sadi-s",
@@ -3810,6 +3972,7 @@ const patientDiagrams = [
   "id": "proc-gi-esoph",
   "title": "Esophagectomy with gastric conduit",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Most of the esophagus is resected and the stomach is tubularized and pulled up into the chest or neck, joined to the remaining esophagus. The pylorus, duodenum and papilla stay in place.",
   "keywords": [
@@ -3818,6 +3981,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "esophagectomy",
    "gastric",
    "conduit",
@@ -3835,6 +3999,7 @@ const patientDiagrams = [
   "id": "proc-gi-ltd2d",
   "title": "Liver transplant with duct-to-duct biliary anastomosis",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The donor bile duct is sewn end-to-end to the recipient common bile duct, which still drains at the native papilla.",
   "keywords": [
@@ -3843,8 +4008,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "liver",
    "transplant",
+   "liver",
    "duct-to-duct",
    "with",
    "biliary",
@@ -3862,6 +4027,7 @@ const patientDiagrams = [
   "id": "proc-gi-ltroux",
   "title": "Liver transplant with Roux-en-Y hepaticojejunostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The donor bile duct is sewn to a Roux limb of jejunum; the recipient bile duct is excised or tied off. Stomach and duodenum are intact.",
   "keywords": [
@@ -3870,8 +4036,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "liver",
    "transplant",
+   "liver",
    "roux-en-y",
    "with",
    "hepaticojejunostomy"
@@ -3888,6 +4054,7 @@ const patientDiagrams = [
   "id": "proc-gi-oagb",
   "title": "One-anastomosis (mini) gastric bypass",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A long, narrow lesser-curve gastric pouch joined to a jejunal loop 150–200 cm beyond the ligament of Treitz with a single gastrojejunostomy. The excluded stomach, duodenum and long afferent loop form the biliopancreatic limb.",
   "keywords": [
@@ -3896,6 +4063,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "one-anastomosis",
    "gastric",
    "bypass",
@@ -3913,6 +4081,7 @@ const patientDiagrams = [
   "id": "proc-gi-revision",
   "title": "Revisional bariatric surgery: sleeve gastrectomy converted to Roux-en-Y gastric bypass",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The top of a prior sleeve becomes the gastric pouch, the rest of the sleeve is excluded, and a Roux limb and jejunojejunostomy are added. The greater curvature was already removed at the original sleeve.",
   "keywords": [
@@ -3921,11 +4090,11 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "revision",
    "sleeve",
    "rygb",
    "revisional",
-   "bariatric",
    "gastrectomy",
    "converted",
    "roux-en-y",
@@ -3943,6 +4112,7 @@ const patientDiagrams = [
   "id": "proc-gi-lagb",
   "title": "Laparoscopic adjustable gastric band",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A silicone band around the upper stomach creates a small pouch; tubing connects it to a subcutaneous access port. The rest of the anatomy is normal.",
   "keywords": [
@@ -3951,6 +4121,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "adjustable",
    "gastric",
    "band",
@@ -3968,6 +4139,7 @@ const patientDiagrams = [
   "id": "proc-gi-vbg",
   "title": "Vertical banded gastroplasty (historical)",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A vertical staple line parallel to the lesser curvature creates a small pouch whose outlet is wrapped by a mesh or silicone band. Nothing is removed.",
   "keywords": [
@@ -3976,6 +4148,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "vertical",
    "banded",
    "gastroplasty",
@@ -3993,6 +4166,7 @@ const patientDiagrams = [
   "id": "proc-gi-esg",
   "title": "Endoscopic sleeve gastroplasty",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Full-thickness endoscopic plication sutures along the greater curvature shrink and tubularize the gastric lumen. Nothing is removed or bypassed.",
   "keywords": [
@@ -4001,6 +4175,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "bariatric",
    "endoscopic",
    "sleeve",
    "gastroplasty"
@@ -4017,6 +4192,7 @@ const patientDiagrams = [
   "id": "proc-gi-dgry",
   "title": "Distal (subtotal) gastrectomy with Roux-en-Y reconstruction",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The antrum and pylorus are removed and the duodenum is closed. The gastric remnant drains into a Roux limb; the duodenum and biliopancreatic limb join at a jejunojejunostomy.",
   "keywords": [
@@ -4025,6 +4201,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "distal",
    "gastrectomy",
    "roux-en-y",
@@ -4044,6 +4221,7 @@ const patientDiagrams = [
   "id": "proc-gi-proxg",
   "title": "Proximal gastrectomy with double-tract reconstruction",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The upper stomach and gastroesophageal junction are removed. The esophagus joins a Roux limb, and the preserved distal stomach is joined side-to-side to that limb downstream.",
   "keywords": [
@@ -4052,6 +4230,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "gastric",
    "proximal",
    "gastrectomy",
    "double",
@@ -4072,6 +4251,7 @@ const patientDiagrams = [
   "id": "proc-gi-pgwhipple",
   "title": "Pancreaticoduodenectomy with pancreaticogastrostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Whipple resection in which the pancreatic remnant drains into the posterior wall of the stomach. The hepaticojejunostomy and duodenojejunostomy sit on a jejunal loop.",
   "keywords": [
@@ -4080,6 +4260,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "whipple",
    "with",
    "pancreaticogastrostomy",
@@ -4097,6 +4278,7 @@ const patientDiagrams = [
   "id": "proc-gi-tpiat",
   "title": "Total pancreatectomy with islet autotransplantation",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The whole pancreas, duodenum and spleen are removed; isolated islets are infused into the portal vein and lodge in the liver. A hepaticojejunostomy and duodenojejunostomy restore continuity.",
   "keywords": [
@@ -4105,6 +4287,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "total",
    "pancreatectomy",
    "islet",
@@ -4124,6 +4307,7 @@ const patientDiagrams = [
   "id": "proc-gi-distpanc",
   "title": "Distal pancreatectomy with splenectomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The pancreatic body and tail (and usually the spleen) are removed and the cut pancreas is closed. A leak from the stump can form a collection.",
   "keywords": [
@@ -4132,6 +4316,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "distal",
    "pancreatectomy",
    "splenectomy",
@@ -4149,6 +4334,7 @@ const patientDiagrams = [
   "id": "proc-gi-cpdrain",
   "title": "Lateral pancreaticojejunostomy (Puestow) for chronic pancreatitis",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The dilated main pancreatic duct is opened along its length and drained side-to-side into a Roux limb. Stomach, duodenum and papilla are unchanged.",
   "keywords": [
@@ -4157,6 +4343,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "chronic",
    "pancreatitis",
    "drainage",
@@ -4178,6 +4365,7 @@ const patientDiagrams = [
   "id": "proc-gi-central",
   "title": "Central pancreatectomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Only the pancreatic neck is removed: the head-side stump is closed and the body-tail remnant drains into a Roux limb.",
   "keywords": [
@@ -4186,6 +4374,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "central",
    "pancreatectomy"
   ],
@@ -4201,6 +4390,7 @@ const patientDiagrams = [
   "id": "proc-gi-cystgastro",
   "title": "Surgical cystgastrostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A pseudocyst or walled-off necrosis behind the stomach is opened surgically into the posterior gastric wall.",
   "keywords": [
@@ -4209,6 +4399,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pancreatic",
    "surgical",
    "cystgastrostomy"
   ],
@@ -4224,6 +4415,7 @@ const patientDiagrams = [
   "id": "proc-gi-cdd",
   "title": "Choledochoduodenostomy (surgical or EUS-guided)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The common bile duct is joined side-to-side to the duodenum above the papilla, leaving a blind distal segment of duct (the sump).",
   "keywords": [
@@ -4232,6 +4424,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "choledochoduodenostomy",
    "surgical",
    "eus-guided"
@@ -4248,6 +4441,7 @@ const patientDiagrams = [
   "id": "proc-gi-ccyst",
   "title": "Choledochal cyst excision with Roux-en-Y hepaticojejunostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The cystic extrahepatic bile duct is excised and the hepatic duct is joined to a Roux limb. The papilla remains and drains the pancreatic duct.",
   "keywords": [
@@ -4256,6 +4450,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "choledochal",
    "cyst",
    "excision",
@@ -4275,6 +4470,7 @@ const patientDiagrams = [
   "id": "proc-gi-hd",
   "title": "Hepaticoduodenostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "After excision of the extrahepatic bile duct, the hepatic duct is joined directly to the duodenum instead of a Roux limb.",
   "keywords": [
@@ -4283,6 +4479,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "hepaticoduodenostomy"
   ],
   "topics": [],
@@ -4297,6 +4494,7 @@ const patientDiagrams = [
   "id": "proc-gi-hilar",
   "title": "Hilar bile duct resection with multiple hepaticojejunostomies",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The bile duct confluence and extrahepatic duct are resected, leaving several segmental ducts that are each joined to a single Roux limb.",
   "keywords": [
@@ -4305,6 +4503,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "hilar",
    "resection",
    "multiple",
@@ -4325,6 +4524,7 @@ const patientDiagrams = [
   "id": "proc-gi-kasai",
   "title": "Kasai portoenterostomy for biliary atresia",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The atretic extrahepatic ducts and gallbladder are removed and a Roux limb is sewn to the porta hepatis.",
   "keywords": [
@@ -4333,9 +4533,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "kasai",
    "portoenterostomy",
-   "biliary",
    "atresia"
   ],
   "topics": [],
@@ -4350,6 +4550,7 @@ const patientDiagrams = [
   "id": "proc-gi-chole",
   "title": "Subtotal cholecystectomy and bile duct injury classification",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Gallbladder removed with a small closed remnant (reconstituting subtotal cholecystectomy) and a clipped cystic duct. Tables give the Strasberg and Bismuth classifications.",
   "keywords": [
@@ -4358,6 +4559,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "cholecystectomy",
    "variants",
    "injuries",
@@ -4379,6 +4581,7 @@ const patientDiagrams = [
   "id": "proc-gi-ampullectomy",
   "title": "Endoscopic papillectomy (ampullectomy)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "An ampullary adenoma is removed with a snare at ERCP, usually en bloc, and a pancreatic stent is placed to prevent pancreatitis; a biliary stent may be added. Surgical transduodenal ampullectomy or sphincteroplasty opens the duodenum and excises or widens the papilla.",
   "keywords": [
@@ -4387,6 +4590,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "ampullectomy",
    "endoscopic",
    "papillectomy"
@@ -4403,6 +4607,7 @@ const patientDiagrams = [
   "id": "proc-gi-eusbd",
   "title": "EUS-guided biliary and gallbladder drainage (EUS-CDS, EUS-HGS, EUS-GBD)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Three EUS-created drainage routes shown together: a lumen-apposing stent from duodenal bulb to bile duct, a transgastric stent into a left intrahepatic duct, and a lumen-apposing stent from gallbladder to duodenum.",
   "keywords": [
@@ -4411,8 +4616,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "eus-guided",
    "biliary",
+   "eus-guided",
    "drainage",
    "gallbladder",
    "eus-cds",
@@ -4431,6 +4636,7 @@ const patientDiagrams = [
   "id": "proc-gi-pcchole",
   "title": "Percutaneous cholecystostomy",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Under ultrasound or CT guidance a pigtail drain is placed through the skin into the gallbladder, usually crossing a short segment of liver (transhepatic) to lower the risk of bile leak.",
   "keywords": [
@@ -4439,6 +4645,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "percutaneous",
    "cholecystostomy"
   ],
@@ -4454,6 +4661,7 @@ const patientDiagrams = [
   "id": "proc-gi-ptbd",
   "title": "Percutaneous transhepatic biliary drainage (PTBD)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A drain is placed through the skin and liver into a bile duct above an obstruction. An internal–external drain crosses the obstruction and papilla into the duodenum, with side holes above and below the stricture; an external drain ends above it.",
   "keywords": [
@@ -4462,9 +4670,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biliary",
    "percutaneous",
    "transhepatic",
-   "biliary",
    "drain",
    "ptbd",
    "drainage"
@@ -4481,6 +4689,7 @@ const patientDiagrams = [
   "id": "proc-gi-ldlt",
   "title": "Living-donor right-lobe liver transplant with two bile duct anastomoses",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A partial (right-lobe) graft with two separate bile ducts, each joined to a Roux limb. The recipient bile duct is tied off.",
   "keywords": [
@@ -4489,10 +4698,10 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "transplant",
    "living-donor",
    "split",
    "liver",
-   "transplant",
    "right-lobe",
    "with",
    "bile",
@@ -4511,6 +4720,7 @@ const patientDiagrams = [
   "id": "proc-gi-panctx",
   "title": "Pancreas transplant with enteric exocrine drainage",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A donor pancreas with a short segment of donor duodenum is placed, usually in the right iliac fossa; the donor duodenum is joined to the recipient small bowel to drain pancreatic juice. The native pancreas stays in place.",
   "keywords": [
@@ -4519,8 +4729,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "pancreas",
    "transplant",
+   "pancreas",
    "enteric",
    "drainage",
    "with",
@@ -4538,6 +4748,7 @@ const patientDiagrams = [
   "id": "proc-gi-itx",
   "title": "Intestinal and multivisceral transplant",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A donor small bowel is joined proximally to the recipient jejunum (or duodenum) and distally to the recipient colon; a temporary loop (\"chimney\") ileostomy allows repeated endoscopy and biopsy. Multivisceral grafts also include stomach, duodenum, pancreas and sometimes liver.",
   "keywords": [
@@ -4546,9 +4757,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "transplant",
    "intestinal",
-   "multivisceral",
-   "transplant"
+   "multivisceral"
   ],
   "topics": [],
   "starter": false,
@@ -4562,6 +4773,7 @@ const patientDiagrams = [
   "id": "proc-gi-interpos",
   "title": "Esophageal replacement with colon interposition",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "A pedicled segment of colon replaces the esophagus, joined to the cervical esophagus above and the stomach below.",
   "keywords": [
@@ -4570,6 +4782,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "colon",
    "jejunal",
    "interposition",
@@ -4589,6 +4802,7 @@ const patientDiagrams = [
   "id": "proc-gi-tgpouch",
   "title": "Total gastrectomy with Roux-en-Y jejunal J-pouch",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "After total gastrectomy, the end of the Roux limb is folded into a jejunal J-pouch before it is joined to the esophagus.",
   "keywords": [
@@ -4597,6 +4811,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "total",
    "gastrectomy",
    "jejunal",
@@ -4616,6 +4831,7 @@ const patientDiagrams = [
   "id": "proc-gi-necro",
   "title": "EUS-guided transgastric drainage of walled-off necrosis with a LAMS",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A lumen-apposing metal stent connects the stomach to walled-off necrosis behind it, allowing drainage and endoscopic necrosectomy.",
   "keywords": [
@@ -4646,6 +4862,7 @@ const patientDiagrams = [
   "id": "proc-gi-eusge",
   "title": "EUS-guided gastroenterostomy (EUS-GE)",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A lumen-apposing metal stent joins the distal stomach to a jejunal loop, bypassing a duodenal obstruction.",
   "keywords": [
@@ -4654,6 +4871,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "endoscopic",
    "eus-guided",
    "gastroenterostomy",
    "eus-ge"
@@ -4670,6 +4888,7 @@ const patientDiagrams = [
   "id": "proc-gi-duostent",
   "title": "Duodenal self-expanding metal stent with biliary metal stent",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A metal stent spans a malignant duodenal stricture, with a biliary metal stent placed through the papilla first.",
   "keywords": [
@@ -4678,6 +4897,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "endoscopic",
    "duodenal",
    "stent",
    "surgical",
@@ -4698,6 +4918,7 @@ const patientDiagrams = [
   "id": "proc-gi-esostent",
   "title": "Esophageal self-expanding metal stent",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A covered or partially covered self-expanding metal stent is placed across an esophageal stricture, fistula or leak under endoscopic and fluoroscopic guidance.",
   "keywords": [
@@ -4706,6 +4927,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "endoscopic",
    "esophageal",
    "stent",
    "self-expanding",
@@ -4723,6 +4945,7 @@ const patientDiagrams = [
   "id": "proc-gi-colstent",
   "title": "Colonic self-expanding metal stent",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "An uncovered self-expanding metal stent is placed across an obstructing colonic tumour, usually in the left colon, under endoscopic and fluoroscopic guidance.",
   "keywords": [
@@ -4731,6 +4954,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "endoscopic",
    "colonic",
    "stent",
    "sems",
@@ -4749,6 +4973,7 @@ const patientDiagrams = [
   "id": "proc-gi-dmr",
   "title": "Duodenal mucosal resurfacing (investigational)",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A segment of duodenal mucosa distal to the papilla is ablated hydrothermally. Anatomy is otherwise normal.",
   "keywords": [
@@ -4757,6 +4982,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "endoscopic",
    "duodenal",
    "mucosal",
    "resurfacing",
@@ -4774,6 +5000,7 @@ const patientDiagrams = [
   "id": "proc-gi-fundo",
   "title": "Antireflux procedures shown in cross-section at the gastroesophageal junction",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Four cross-sections of the distal esophagus: a 360° Nissen wrap, a 270° posterior Toupet wrap, a 180° anterior Dor wrap, and a LINX magnetic bead ring. Anterior is at the top of each panel.",
   "keywords": [
@@ -4782,6 +5009,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "antireflux",
    "nissen",
    "toupet",
@@ -4789,8 +5017,7 @@ const patientDiagrams = [
    "procedures",
    "shown",
    "cross-section",
-   "gastroesophageal",
-   "junction"
+   "gastroesophageal"
   ],
   "topics": [],
   "starter": false,
@@ -4804,6 +5031,7 @@ const patientDiagrams = [
   "id": "proc-gi-pehr",
   "title": "Paraesophageal hernia repair with fundoplication and gastropexy",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The stomach is reduced from the chest, the hernia sac is excised, the widened hiatus is closed with sutures (sometimes reinforced with mesh), usually with a fundoplication; a gastropexy or gastrostomy may anchor the stomach to the abdominal wall.",
   "keywords": [
@@ -4812,6 +5040,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "paraesophageal",
    "hernia",
    "repair",
@@ -4831,6 +5060,7 @@ const patientDiagrams = [
   "id": "proc-gi-achalasia",
   "title": "Achalasia: laparoscopic Heller myotomy with Dor fundoplication versus POEM",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Left: anterior myotomy across the GE junction covered by an anterior Dor patch. Right: POEM with a submucosal tunnel entered above, a myotomy across the GE junction, and clips closing the mucosal entry.",
   "keywords": [
@@ -4839,6 +5069,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "achalasia",
    "heller",
    "poem",
@@ -4860,6 +5091,7 @@ const patientDiagrams = [
   "id": "proc-gi-zenker",
   "title": "Zenker's diverticulum: anatomy, septotomy (flexible or Z-POEM) and open resection",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "Three panels of the pharyngoesophageal junction: the posterior pouch above the cricopharyngeus, division of the septum, and open diverticulectomy with cricopharyngeal myotomy.",
   "keywords": [
@@ -4868,6 +5100,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "zenker's",
    "diverticulum",
    "management",
@@ -4875,8 +5108,7 @@ const patientDiagrams = [
    "septotomy",
    "flexible",
    "z-poem",
-   "open",
-   "resection"
+   "open"
   ],
   "topics": [],
   "starter": false,
@@ -4890,6 +5122,7 @@ const patientDiagrams = [
   "id": "proc-gi-tif",
   "title": "Transoral incisionless fundoplication (TIF)",
   "category": "Surgery & Procedures",
+  "group": "Esophagus and stomach",
   "system": "Operations and procedures",
   "description": "The gastric fundus is folded up against the distal esophagus and fixed with transmural fasteners, creating a valve at the GE junction.",
   "keywords": [
@@ -4898,6 +5131,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "esophageal & foregut",
    "transoral",
    "incisionless",
    "fundoplication"
@@ -4914,6 +5148,7 @@ const patientDiagrams = [
   "id": "proc-gi-ipaa",
   "title": "Restorative proctocolectomy with ileal J-pouch–anal anastomosis",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "Colon and rectum removed; the terminal ileum is folded into a J-shaped pouch joined to the anal canal. Pouch regions: afferent limb, inlet, tip of the J, pouch body, anastomosis and rectal cuff.",
   "keywords": [
@@ -4922,6 +5157,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "ileal",
    "pouch-anal",
    "anastomosis",
@@ -4943,6 +5179,7 @@ const patientDiagrams = [
   "id": "proc-gi-icr",
   "title": "Ileocolic resection with ileocolic anastomosis",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The terminal ileum and cecum are removed and the neo-terminal ileum is joined to the ascending colon.",
   "keywords": [
@@ -4951,6 +5188,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "ileocolic",
    "resection",
    "rutgeerts",
@@ -4970,6 +5208,7 @@ const patientDiagrams = [
   "id": "proc-gi-rhemi",
   "title": "Right hemicolectomy",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The terminal ileum, cecum, ascending colon and proximal transverse colon are removed and the ileum is joined to the transverse colon (ileocolic or ileotransverse anastomosis).",
   "keywords": [
@@ -4978,6 +5217,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "right",
    "hemicolectomy"
   ],
@@ -4993,6 +5233,7 @@ const patientDiagrams = [
   "id": "proc-gi-lhemi",
   "title": "Left hemicolectomy",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The distal transverse colon, splenic flexure and descending colon are removed; the transverse colon is brought down and joined to the sigmoid colon.",
   "keywords": [
@@ -5001,6 +5242,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "left",
    "hemicolectomy"
   ],
@@ -5016,6 +5258,7 @@ const patientDiagrams = [
   "id": "proc-gi-sigcol",
   "title": "Sigmoid colectomy (high anterior resection)",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The sigmoid colon is removed and the descending colon is joined to the upper rectum (colorectal anastomosis), usually with a circular stapler passed through the anus.",
   "keywords": [
@@ -5024,6 +5267,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "sigmoid",
    "colectomy",
    "high",
@@ -5042,6 +5286,7 @@ const patientDiagrams = [
   "id": "proc-gi-strictureplasty",
   "title": "Strictureplasty techniques: Heineke-Mikulicz, Finney and Michelassi",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "Three panels: a short stricture opened lengthwise and closed transversely; a medium stricture folded into a U and joined side-to-side; a long stricture divided and overlapped side-to-side.",
   "keywords": [
@@ -5050,6 +5295,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "strictureplasty",
    "techniques",
    "heineke-mikulicz",
@@ -5068,6 +5314,7 @@ const patientDiagrams = [
   "id": "proc-gi-hartmann",
   "title": "Hartmann's procedure",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The sigmoid colon is resected, the rectum is closed as a blind stump, and the descending colon is brought out as an end colostomy.",
   "keywords": [
@@ -5076,6 +5323,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "hartmann's"
   ],
   "topics": [],
@@ -5090,6 +5338,7 @@ const patientDiagrams = [
   "id": "proc-gi-tacira",
   "title": "Total abdominal colectomy with ileorectal anastomosis",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The whole colon is removed and the terminal ileum is joined to the upper rectum.",
   "keywords": [
@@ -5098,6 +5347,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "colectomy",
    "with",
    "ileorectal",
@@ -5117,6 +5367,7 @@ const patientDiagrams = [
   "id": "proc-gi-lar",
   "title": "Low anterior resection with coloanal anastomosis and diverting loop ileostomy",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The sigmoid and rectum are removed; the descending colon is pulled down to the anal canal, with a temporary loop ileostomy.",
   "keywords": [
@@ -5125,6 +5376,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "anterior",
    "resection",
    "coloanal",
@@ -5146,6 +5398,7 @@ const patientDiagrams = [
   "id": "proc-gi-apr",
   "title": "Abdominoperineal resection (APR)",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The sigmoid colon, rectum and anus are removed through the abdomen and perineum; the perineum is closed and the descending colon is brought out as a permanent end colostomy.",
   "keywords": [
@@ -5154,6 +5407,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "abdominoperineal",
    "resection"
   ],
@@ -5169,6 +5423,7 @@ const patientDiagrams = [
   "id": "proc-gi-tpc",
   "title": "Total proctocolectomy with end ileostomy",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "The whole colon, rectum and anus are removed and the terminal ileum is brought out as a permanent end (Brooke) ileostomy in the right lower abdomen.",
   "keywords": [
@@ -5177,6 +5432,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "total",
    "proctocolectomy",
    "ileostomy",
@@ -5194,6 +5450,7 @@ const patientDiagrams = [
   "id": "proc-gi-tamis",
   "title": "Transanal local excision (TAMIS / TEM)",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "A rectal tumour is removed full-thickness through the anus using a port (TAMIS) or rigid operating proctoscope (TEM); the wall defect is closed or left open. No bowel is removed.",
   "keywords": [
@@ -5202,6 +5459,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "transanal",
    "local",
    "excision",
@@ -5219,6 +5477,7 @@ const patientDiagrams = [
   "id": "proc-gi-konos",
   "title": "Kono-S antimesenteric functional end-to-end anastomosis",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "Two stapled bowel ends sewn together on the mesenteric side as a supporting column, with a wide antimesenteric hand-sewn anastomosis above it.",
   "keywords": [
@@ -5227,6 +5486,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "kono-s",
    "anastomosis",
    "antimesenteric",
@@ -5245,6 +5505,7 @@ const patientDiagrams = [
   "id": "proc-gi-sbs",
   "title": "Short bowel anatomy and bowel-lengthening operations",
   "category": "Surgery & Procedures",
+  "group": "Intestine and colon",
   "system": "Operations and procedures",
   "description": "Three panels: a short jejunal remnant joined to colon; STEP with alternating transverse staple lines; Bianchi longitudinal division of a dilated segment into two halves joined end-to-end.",
   "keywords": [
@@ -5253,6 +5514,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "small bowel & colorectal",
    "short",
    "bowel",
    "step",
@@ -5273,6 +5535,7 @@ const patientDiagrams = [
   "id": "proc-gi-tips",
   "title": "Transjugular intrahepatic portosystemic shunt (TIPS)",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A covered stent through the liver connects the right hepatic vein to the right portal vein, shunting portal blood into the IVC.",
   "keywords": [
@@ -5281,6 +5544,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "tips",
    "transjugular",
    "intrahepatic",
@@ -5299,6 +5563,7 @@ const patientDiagrams = [
   "id": "proc-gi-dsrs",
   "title": "Distal splenorenal (Warren) shunt",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The splenic vein is divided from the portal confluence and its distal end is joined to the left renal vein; mesenteric blood still flows to the liver.",
   "keywords": [
@@ -5307,6 +5572,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "distal",
    "splenorenal",
    "shunt",
@@ -5324,6 +5590,7 @@ const patientDiagrams = [
   "id": "proc-gi-mesocaval",
   "title": "Mesocaval H-graft shunt",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A short prosthetic graft connects the superior mesenteric vein to the IVC, diverting portal flow from the liver.",
   "keywords": [
@@ -5332,6 +5599,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "mesocaval",
    "shunt",
    "h-graft"
@@ -5348,6 +5616,7 @@ const patientDiagrams = [
   "id": "proc-gi-brto",
   "title": "Retrograde transvenous obliteration of gastric varices",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "A catheter from the IVC passes through the left renal vein into a gastrorenal shunt draining gastric fundal varices; a balloon, plug or coils occlude the shunt.",
   "keywords": [
@@ -5356,6 +5625,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "brto",
    "parto",
    "carto",
@@ -5377,6 +5647,7 @@ const patientDiagrams = [
   "id": "proc-gi-hepatectomy",
   "title": "Right hepatectomy with posthepatectomy bile leak",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "The right hemi-liver is removed along the main portal fissure; a bile leak from the cut surface or duct stump collects next to the remnant and is drained.",
   "keywords": [
@@ -5385,6 +5656,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "major",
    "hepatectomy",
    "bile",
@@ -5405,6 +5677,7 @@ const patientDiagrams = [
   "id": "proc-gi-ldt",
   "title": "Liver-directed therapy: TACE, radioembolization, ablation and hepatic artery infusion",
   "category": "Surgery & Procedures",
+  "group": "Liver, gallbladder and pancreas",
   "system": "Operations and procedures",
   "description": "Liver tumours draw blood mainly from the hepatic artery. TACE and radioembolization (Y-90) deliver chemotherapy-loaded or radioactive particles through a catheter in the hepatic artery; thermal ablation destroys small tumours with a needle probe; a hepatic artery infusion (HAI) pump delivers chemotherapy into the hepatic artery.",
   "keywords": [
@@ -5413,6 +5686,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hepatic & portal",
    "liver-directed",
    "therapy",
    "tace",
@@ -5420,8 +5694,7 @@ const patientDiagrams = [
    "ablation",
    "radioembolization",
    "hepatic",
-   "artery",
-   "infusion"
+   "artery"
   ],
   "topics": [],
   "starter": false,
@@ -5435,6 +5708,7 @@ const patientDiagrams = [
   "id": "proc-gi-ng",
   "title": "Nasogastric feeding tube",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A thin tube passes through the nose, pharynx and esophagus, across the lower esophageal sphincter, with its tip in the stomach body.",
   "keywords": [
@@ -5443,6 +5717,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "nasogastric",
    "tube",
    "feeding"
@@ -5459,6 +5734,7 @@ const patientDiagrams = [
   "id": "proc-gi-nj",
   "title": "Nasojejunal (post-pyloric) feeding tube",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A nasal tube runs through the stomach, pylorus and duodenal C-loop, with its tip beyond the ligament of Treitz in the proximal jejunum.",
   "keywords": [
@@ -5467,6 +5743,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "nasojejunal",
    "post-pyloric",
    "tube",
@@ -5484,6 +5761,7 @@ const patientDiagrams = [
   "id": "proc-gi-irg",
   "title": "Push-introducer or radiologic gastrostomy with T-fastener gastropexy",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "T-fasteners anchor the anterior stomach wall to the abdominal wall, and a balloon-retained tube is inserted directly through the skin into the stomach.",
   "keywords": [
@@ -5492,6 +5770,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "push",
    "radiologic",
    "gastrostomy",
@@ -5512,6 +5791,7 @@ const patientDiagrams = [
   "id": "proc-gi-surgg",
   "title": "Open or laparoscopic surgical gastrostomy (Stamm)",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "The tube enters the anterior stomach through concentric purse-string sutures, and the stomach is sutured to the inside of the abdominal wall around the exit site.",
   "keywords": [
@@ -5520,6 +5800,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "surgical",
    "gastrostomy",
    "stamm",
@@ -5538,6 +5819,7 @@ const patientDiagrams = [
   "id": "proc-gi-dpej",
   "title": "Direct percutaneous endoscopic jejunostomy",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "A tube passes through the abdominal wall directly into a proximal jejunal loop beyond the ligament of Treitz, held by internal and external bumpers.",
   "keywords": [
@@ -5546,6 +5828,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "direct",
    "percutaneous",
    "endoscopic",
@@ -5564,6 +5847,7 @@ const patientDiagrams = [
   "id": "proc-gi-rygbg",
   "title": "Remnant (excluded) stomach gastrostomy after Roux-en-Y gastric bypass",
   "category": "Surgery & Procedures",
+  "group": "Endoscopy and feeding tubes",
   "system": "Operations and procedures",
   "description": "After gastric bypass, a gastrostomy tube is placed into the excluded stomach, which still connects to the duodenum, while the small pouch and Roux limb are unchanged.",
   "keywords": [
@@ -5572,6 +5856,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "feeding tubes",
    "gastrostomy",
    "into",
    "bypassed",
@@ -5579,8 +5864,7 @@ const patientDiagrams = [
    "after",
    "rygb",
    "remnant",
-   "excluded",
-   "roux-en-y"
+   "excluded"
   ],
   "topics": [],
   "starter": false,
@@ -5594,6 +5878,7 @@ const patientDiagrams = [
   "id": "proc-pulm-wedge",
   "title": "Wedge resection",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A small, non-anatomical wedge of peripheral lung is removed with a stapler.",
   "keywords": [
@@ -5602,8 +5887,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "wedge",
-   "resection"
+   "resection",
+   "wedge"
   ],
   "topics": [],
   "starter": false,
@@ -5617,6 +5902,7 @@ const patientDiagrams = [
   "id": "proc-pulm-segmentectomy",
   "title": "Anatomic segmentectomy",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A bronchopulmonary segment (here the left upper lobe apicoposterior segment) is removed with its segmental bronchus, artery and vein.",
   "keywords": [
@@ -5625,6 +5911,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "resection",
    "anatomic",
    "segmentectomy"
   ],
@@ -5640,6 +5927,7 @@ const patientDiagrams = [
   "id": "proc-pulm-lobectomy",
   "title": "Lobectomy (right upper lobe)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "The right upper lobe is removed with its bronchus, artery and vein divided and stapled; the remaining lobes expand to fill the space.",
   "keywords": [
@@ -5648,6 +5936,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "resection",
    "lobectomy",
    "right",
    "upper",
@@ -5665,6 +5954,7 @@ const patientDiagrams = [
   "id": "proc-pulm-sleeve",
   "title": "Sleeve lobectomy",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "The right upper lobe is removed with a cuff of main bronchus, and the bronchus intermedius is sewn back to the main bronchus.",
   "keywords": [
@@ -5673,6 +5963,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "resection",
    "sleeve",
    "lobectomy"
   ],
@@ -5688,6 +5979,7 @@ const patientDiagrams = [
   "id": "proc-pulm-pneumonectomy",
   "title": "Pneumonectomy (right)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "The whole right lung is removed and the right main bronchus is stapled close to the carina.",
   "keywords": [
@@ -5696,6 +5988,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "resection",
    "pneumonectomy",
    "right"
   ],
@@ -5711,6 +6004,7 @@ const patientDiagrams = [
   "id": "proc-pulm-pnx-space",
   "title": "Post-pneumonectomy space over time",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "After right pneumonectomy, the empty hemithorax fills with fluid and the mediastinum shifts toward the operated side.",
   "keywords": [
@@ -5719,6 +6013,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "resection",
    "post-pneumonectomy",
    "space",
    "over",
@@ -5736,6 +6031,7 @@ const patientDiagrams = [
   "id": "proc-pulm-lvrs",
   "title": "Lung volume reduction surgery (LVRS)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "The most destroyed, hyperinflated emphysematous regions (usually both apices) are stapled off and removed.",
   "keywords": [
@@ -5744,6 +6040,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "volume reduction",
    "lung",
    "volume",
    "reduction",
@@ -5761,6 +6058,7 @@ const patientDiagrams = [
   "id": "proc-pulm-ebv",
   "title": "Endobronchial valves",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "One-way valves placed bronchoscopically into a target lobe let air out but not in, collapsing the hyperinflated lobe.",
   "keywords": [
@@ -5769,6 +6067,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "volume reduction",
    "endobronchial",
    "valves"
   ],
@@ -5784,6 +6083,7 @@ const patientDiagrams = [
   "id": "proc-pulm-tx-bilateral",
   "title": "Bilateral sequential lung transplant",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "Both lungs are replaced; each donor lung is joined at the main bronchus, pulmonary artery and a cuff of left atrium.",
   "keywords": [
@@ -5792,10 +6092,10 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "transplant",
    "bilateral",
    "sequential",
-   "lung",
-   "transplant"
+   "lung"
   ],
   "topics": [],
   "starter": false,
@@ -5809,6 +6109,7 @@ const patientDiagrams = [
   "id": "proc-pulm-tx-single",
   "title": "Single lung transplant (right)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "One lung is replaced; the native diseased lung remains on the other side.",
   "keywords": [
@@ -5817,9 +6118,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "transplant",
    "single",
    "lung",
-   "transplant",
    "right"
   ],
   "topics": [],
@@ -5834,6 +6135,7 @@ const patientDiagrams = [
   "id": "proc-pulm-trach-perc",
   "title": "Percutaneous dilatational tracheostomy",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A bedside tracheostomy made by needle, wire and serial dilation under bronchoscopic guidance, with no flap.",
   "keywords": [
@@ -5842,6 +6144,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "percutaneous",
    "dilatational",
    "tracheostomy"
@@ -5858,6 +6161,7 @@ const patientDiagrams = [
   "id": "proc-pulm-laryngectomy",
   "title": "Total laryngectomy (neck breather)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "The larynx is removed; the trachea is brought out as a permanent end stoma and the pharynx is joined to the esophagus.",
   "keywords": [
@@ -5866,6 +6170,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "total",
    "laryngectomy",
    "neck",
@@ -5883,6 +6188,7 @@ const patientDiagrams = [
   "id": "proc-pulm-airway-stent",
   "title": "Airway stents (Y-stent and tracheal)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A silicone Y-stent spans the carina and both main bronchi; metal or silicone tubular stents splint the trachea.",
   "keywords": [
@@ -5908,6 +6214,7 @@ const patientDiagrams = [
   "id": "proc-pulm-wll",
   "title": "Whole lung lavage",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "Under general anesthesia with a double-lumen tube, one lung is ventilated while the other is repeatedly filled with warm saline and drained.",
   "keywords": [
@@ -5916,6 +6223,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "whole",
    "lung",
    "lavage"
@@ -5932,6 +6240,7 @@ const patientDiagrams = [
   "id": "proc-pulm-ebus",
   "title": "EBUS-TBNA (endobronchial ultrasound needle biopsy)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A bronchoscope with an ultrasound probe at its tip passes down the trachea into the right main bronchus; a needle passes through the airway wall into the subcarinal node (station 7).",
   "keywords": [
@@ -5940,6 +6249,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "ebus-tbna",
    "endobronchial",
    "ultrasound",
@@ -5958,6 +6268,7 @@ const patientDiagrams = [
   "id": "proc-pulm-bal",
   "title": "Bronchoscopy with bronchoalveolar lavage (BAL)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A flexible bronchoscope passes down the trachea and is wedged in the right middle lobe bronchus; saline instilled through it washes the alveoli of that segment and is suctioned back for analysis.",
   "keywords": [
@@ -5966,6 +6277,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "bronchoscopy",
    "with",
    "bronchoalveolar",
@@ -5983,6 +6295,7 @@ const patientDiagrams = [
   "id": "proc-pulm-nav-bronch",
   "title": "Navigational bronchoscopy for a peripheral nodule",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A bronchoscope enters the left main bronchus and an extended working channel is steered through small airways to a nodule in the periphery of the left upper lobe for biopsy.",
   "keywords": [
@@ -5991,6 +6304,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "navigational",
    "bronchoscopy",
    "peripheral",
@@ -6008,6 +6322,7 @@ const patientDiagrams = [
   "id": "proc-pulm-chest-tube",
   "title": "Chest tube and the safe triangle",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A tube is inserted through the safe triangle in the lateral chest wall, just above a rib, and directed apically for air or basally for fluid.",
   "keywords": [
@@ -6016,6 +6331,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pleura",
    "chest",
    "tube",
    "safe",
@@ -6033,6 +6349,7 @@ const patientDiagrams = [
   "id": "proc-pulm-pleurodesis",
   "title": "Pleurodesis",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "An irritant (usually talc) is placed in the pleural space to fuse the visceral and parietal pleura and prevent fluid or air from reaccumulating.",
   "keywords": [
@@ -6041,6 +6358,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pleura",
    "pleurodesis"
   ],
   "topics": [],
@@ -6055,6 +6373,7 @@ const patientDiagrams = [
   "id": "proc-pulm-decortication",
   "title": "Decortication",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "A fibrous peel that traps the lung (chronic empyema or hemothorax) is stripped from the visceral pleura so the lung can re-expand.",
   "keywords": [
@@ -6063,6 +6382,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pleura",
    "decortication"
   ],
   "topics": [],
@@ -6077,6 +6397,7 @@ const patientDiagrams = [
   "id": "proc-pulm-thoracentesis",
   "title": "Thoracentesis (pleural tap)",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "Under ultrasound guidance a needle or small catheter enters a right pleural effusion through the lateral chest wall, just above a rib, and drains fluid to a collection bottle.",
   "keywords": [
@@ -6085,6 +6406,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pleura",
    "thoracentesis",
    "pleural"
   ],
@@ -6100,6 +6422,7 @@ const patientDiagrams = [
   "id": "proc-pulm-vv-dl",
   "title": "VV-ECMO: dual-lumen single cannula",
   "category": "Surgery & Procedures",
+  "group": "Lungs and chest",
   "system": "Operations and procedures",
   "description": "One cannula through the right IJ spans the RA: it drains from the SVC and IVC and returns blood through a port aimed at the tricuspid valve.",
   "keywords": [
@@ -6125,6 +6448,7 @@ const patientDiagrams = [
   "id": "proc-renal-kidney-tx",
   "title": "Kidney transplant",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A donor kidney placed extraperitoneally in the right iliac fossa, with its artery and vein joined to the external iliac vessels and its ureter implanted into the bladder over a temporary stent; the native kidneys stay in place.",
   "keywords": [
@@ -6147,6 +6471,7 @@ const patientDiagrams = [
   "id": "proc-renal-spk",
   "title": "Simultaneous pancreas–kidney (SPK)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A pancreas graft with a segment of donor duodenum in the right iliac fossa, drained into the small bowel, and a kidney graft in the left iliac fossa.",
   "keywords": [
@@ -6155,6 +6480,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "transplant",
    "simultaneous",
    "pancreas"
   ],
@@ -6170,6 +6496,7 @@ const patientDiagrams = [
   "id": "proc-renal-bc-avf",
   "title": "Brachiocephalic fistula (elbow)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "The cephalic vein is joined to the brachial artery at the elbow; the upper-arm cephalic vein becomes the needling segment.",
   "keywords": [
@@ -6178,6 +6505,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hemodialysis access",
    "brachiocephalic",
    "fistula",
    "elbow"
@@ -6194,6 +6522,7 @@ const patientDiagrams = [
   "id": "proc-renal-bb-avf",
   "title": "Transposed brachiobasilic fistula",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "The upper-arm basilic vein is joined to the brachial artery, then mobilized from its deep position and moved to a superficial, lateral tunnel for needling.",
   "keywords": [
@@ -6202,6 +6531,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hemodialysis access",
    "transposed",
    "brachiobasilic",
    "fistula"
@@ -6218,6 +6548,7 @@ const patientDiagrams = [
   "id": "proc-renal-avg-forearm",
   "title": "Forearm loop graft (AVG)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A synthetic (PTFE) tube is tunnelled in a loop under the forearm skin from the brachial artery to an antecubital vein.",
   "keywords": [
@@ -6226,6 +6557,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hemodialysis access",
    "forearm",
    "loop",
    "graft"
@@ -6242,6 +6574,7 @@ const patientDiagrams = [
   "id": "proc-renal-avg-upper",
   "title": "Upper-arm straight graft (AVG)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A PTFE graft runs from the brachial artery at the elbow up the upper arm to the axillary vein.",
   "keywords": [
@@ -6250,6 +6583,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hemodialysis access",
    "upper-arm",
    "straight",
    "graft"
@@ -6266,6 +6600,7 @@ const patientDiagrams = [
   "id": "proc-renal-avf-angioplasty",
   "title": "Fistula angioplasty (fistulogram and balloon)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "Through a sheath in a brachiocephalic fistula, a balloon is inflated across a stenosis in the cephalic arch, where the vein turns to join the axillary vein.",
   "keywords": [
@@ -6274,6 +6609,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hemodialysis access",
    "fistula",
    "angioplasty",
    "fistulogram",
@@ -6291,6 +6627,7 @@ const patientDiagrams = [
   "id": "proc-renal-partial-neph",
   "title": "Partial nephrectomy",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A small tumor is excised from the upper pole of the left kidney with a margin of normal tissue, and the defect is closed (renorrhaphy).",
   "keywords": [
@@ -6299,8 +6636,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "partial",
-   "nephrectomy"
+   "nephrectomy",
+   "partial"
   ],
   "topics": [],
   "starter": false,
@@ -6314,6 +6651,7 @@ const patientDiagrams = [
   "id": "proc-renal-radical-neph",
   "title": "Radical nephrectomy",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "The left kidney is removed with its surrounding fat inside Gerota's fascia; the renal artery, renal vein and ureter are ligated.",
   "keywords": [
@@ -6322,8 +6660,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "radical",
-   "nephrectomy"
+   "nephrectomy",
+   "radical"
   ],
   "topics": [],
   "starter": false,
@@ -6337,6 +6675,7 @@ const patientDiagrams = [
   "id": "proc-renal-ileal-conduit",
   "title": "Ileal conduit",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "After cystectomy, both ureters are joined to an isolated segment of terminal ileum whose other end is brought out as a stoma in the right lower quadrant; bowel continuity is restored.",
   "keywords": [
@@ -6345,6 +6684,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "urinary diversion",
    "ileal",
    "conduit"
   ],
@@ -6360,6 +6700,7 @@ const patientDiagrams = [
   "id": "proc-renal-neobladder",
   "title": "Orthotopic neobladder",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A reservoir made from detubularized ileum sits in the pelvis where the bladder was, joined to both ureters and to the urethra.",
   "keywords": [
@@ -6368,6 +6709,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "urinary diversion",
    "orthotopic",
    "neobladder"
   ],
@@ -6383,6 +6725,7 @@ const patientDiagrams = [
   "id": "proc-renal-indiana",
   "title": "Indiana pouch (continent cutaneous)",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A reservoir made from detubularized right colon receives both ureters; the terminal ileum, tapered and with a reinforced ileocecal valve, forms a catheterizable channel to a small stoma.",
   "keywords": [
@@ -6391,6 +6734,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "urinary diversion",
    "indiana",
    "pouch",
    "continent",
@@ -6408,6 +6752,7 @@ const patientDiagrams = [
   "id": "proc-renal-ureteroscopy",
   "title": "Ureteroscopy and laser lithotripsy",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A thin ureteroscope passes through the urethra and bladder up the left ureter to a stone, which a laser fiber breaks into fragments; a stent is often left afterward.",
   "keywords": [
@@ -6416,6 +6761,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "drains and stents",
    "ureteroscopy",
    "laser",
    "lithotripsy"
@@ -6432,6 +6778,7 @@ const patientDiagrams = [
   "id": "proc-renal-native-biopsy",
   "title": "Native kidney biopsy",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "An ultrasound-guided core needle enters the lower pole of the left kidney through the flank, away from the hilum; a small perinephric hematoma is shown as the main risk.",
   "keywords": [
@@ -6440,6 +6787,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biopsy and vascular",
    "native",
    "biopsy"
   ],
@@ -6455,6 +6803,7 @@ const patientDiagrams = [
   "id": "proc-renal-ras-stent",
   "title": "Renal artery angioplasty and stent",
   "category": "Surgery & Procedures",
+  "group": "Kidney and urinary tract",
   "system": "Operations and procedures",
   "description": "A guidewire from the femoral artery runs up the aorta into the left renal artery, where a stent holds open an ostial atherosclerotic stenosis.",
   "keywords": [
@@ -6463,6 +6812,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "biopsy and vascular",
    "renal",
    "artery",
    "angioplasty",
@@ -6480,6 +6830,7 @@ const patientDiagrams = [
   "id": "proc-endo-total-thyroidectomy",
   "title": "Total thyroidectomy",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "Both thyroid lobes and the isthmus are removed through a low collar incision, preserving the parathyroid glands, recurrent laryngeal nerves and external laryngeal nerves.",
   "keywords": [
@@ -6487,6 +6838,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "thyroid",
    "total",
    "thyroidectomy"
   ],
@@ -6502,6 +6854,7 @@ const patientDiagrams = [
   "id": "proc-endo-hemithyroidectomy",
   "title": "Hemithyroidectomy (lobectomy)",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "The right thyroid lobe and isthmus are removed; the left lobe, both left parathyroids and the left recurrent laryngeal nerve are untouched.",
   "keywords": [
@@ -6509,6 +6862,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "thyroid",
    "hemithyroidectomy",
    "lobectomy"
   ],
@@ -6524,6 +6878,7 @@ const patientDiagrams = [
   "id": "proc-endo-thyroid-fna",
   "title": "Thyroid nodule fine-needle aspiration (FNA)",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "A fine needle guided by ultrasound samples a nodule in the right thyroid lobe. Drawn in the plane of the page; in practice the needle enters from the front of the neck, avoiding the carotid artery and jugular vein.",
   "keywords": [
@@ -6548,6 +6903,7 @@ const patientDiagrams = [
   "id": "proc-endo-thyroid-rfa",
   "title": "Thyroid nodule radiofrequency ablation",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "An electrode enters through the thyroid isthmus and is moved through a benign nodule in the left lobe, heating it in small overlapping zones; the nodule then shrinks over months.",
   "keywords": [
@@ -6572,6 +6928,7 @@ const patientDiagrams = [
   "id": "proc-endo-focused-ptx",
   "title": "Focused parathyroidectomy (single adenoma)",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "A localized left inferior parathyroid adenoma is removed through a small incision; the other three glands are left in place.",
   "keywords": [
@@ -6579,6 +6936,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "parathyroid",
    "focused",
    "parathyroidectomy",
    "single",
@@ -6596,6 +6954,7 @@ const patientDiagrams = [
   "id": "proc-endo-four-gland",
   "title": "Bilateral exploration / subtotal parathyroidectomy",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "All four glands are explored; for hyperplasia, three and a half glands are removed, leaving a small vascularized remnant marked with a clip.",
   "keywords": [
@@ -6603,6 +6962,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "parathyroid",
    "bilateral",
    "exploration",
    "subtotal",
@@ -6620,6 +6980,7 @@ const patientDiagrams = [
   "id": "proc-endo-ectopic-pth",
   "title": "Ectopic parathyroid sites",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "Usual positions of the four glands with common ectopic sites: undescended (high in the neck), intrathyroidal, retroesophageal and thymic or anterior mediastinal.",
   "keywords": [
@@ -6627,8 +6988,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "ectopic",
    "parathyroid",
+   "ectopic",
    "sites"
   ],
   "topics": [],
@@ -6643,6 +7004,7 @@ const patientDiagrams = [
   "id": "proc-endo-right-adx",
   "title": "Right adrenalectomy",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "The right adrenal with a tumor is removed, usually laparoscopically or retroperitoneoscopically; the short right adrenal vein is clipped flush with the IVC.",
   "keywords": [
@@ -6650,6 +7012,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adrenal",
    "right",
    "adrenalectomy"
   ],
@@ -6665,6 +7028,7 @@ const patientDiagrams = [
   "id": "proc-endo-left-adx",
   "title": "Left adrenalectomy",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "The left adrenal with an adenoma is removed; the left adrenal vein is clipped near its junction with the left renal vein.",
   "keywords": [
@@ -6672,6 +7036,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "adrenal",
    "left",
    "adrenalectomy"
   ],
@@ -6687,6 +7052,7 @@ const patientDiagrams = [
   "id": "proc-endo-avs",
   "title": "Adrenal vein sampling (AVS)",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "Catheters introduced from the femoral vein sample blood from the right adrenal vein (directly off the IVC) and the left adrenal vein (via the left renal vein), with a peripheral IVC sample for comparison.",
   "keywords": [
@@ -6710,6 +7076,7 @@ const patientDiagrams = [
   "id": "proc-endo-macroadenoma",
   "title": "Pituitary macroadenoma",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "An adenoma larger than 1 cm expands the sella and grows upward to compress the optic chiasm and stalk.",
   "keywords": [
@@ -6732,6 +7099,7 @@ const patientDiagrams = [
   "id": "proc-endo-transsphenoidal",
   "title": "Endoscopic transsphenoidal surgery",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "An endoscope passes through the nostril and sphenoid sinus, the sella floor is opened and the tumor removed; the defect is repaired, often with a nasoseptal flap.",
   "keywords": [
@@ -6739,6 +7107,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pituitary",
    "endoscopic",
    "transsphenoidal"
   ],
@@ -6754,6 +7123,7 @@ const patientDiagrams = [
   "id": "proc-endo-apoplexy",
   "title": "Pituitary apoplexy",
   "category": "Surgery & Procedures",
+  "group": "Hormone glands",
   "system": "Operations and procedures",
   "description": "A pituitary macroadenoma has bled and swollen suddenly, pressing up on the optic chiasm and out toward the cavernous sinuses.",
   "keywords": [
@@ -6776,6 +7146,7 @@ const patientDiagrams = [
   "id": "proc-neuro-va-shunt",
   "title": "Ventriculoatrial (VA) shunt",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "The ventricular catheter and valve are as for a VP shunt, but the distal catheter enters the internal jugular vein and ends near the superior vena cava–right atrial junction.",
   "keywords": [
@@ -6783,6 +7154,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "csf diversion",
    "ventriculoatrial",
    "shunt"
   ],
@@ -6798,6 +7170,7 @@ const patientDiagrams = [
   "id": "proc-neuro-lp-shunt",
   "title": "Lumboperitoneal (LP) shunt",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A catheter in the lumbar thecal sac tunnels around the flank, through a valve, into the peritoneal cavity; no intracranial catheter.",
   "keywords": [
@@ -6805,6 +7178,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "csf diversion",
    "lumboperitoneal",
    "shunt"
   ],
@@ -6820,6 +7194,7 @@ const patientDiagrams = [
   "id": "proc-neuro-lp",
   "title": "Lumbar puncture",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A spinal needle enters the lumbar thecal sac at the L3–L4 or L4–L5 interspace, below the end of the spinal cord, at about the level of the line joining the iliac crests. Drawn from the side for clarity; in practice the needle enters in the midline from the back.",
   "keywords": [
@@ -6827,6 +7202,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "csf diversion",
    "lumbar",
    "puncture"
   ],
@@ -6842,6 +7218,7 @@ const patientDiagrams = [
   "id": "proc-neuro-cea",
   "title": "Carotid endarterectomy (CEA)",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "The carotid bifurcation is opened along an arteriotomy from the common into the internal carotid artery, the plaque is removed, and the artery is closed with a patch.",
   "keywords": [
@@ -6849,6 +7226,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "carotid and stroke procedures",
    "carotid",
    "endarterectomy"
   ],
@@ -6864,6 +7242,7 @@ const patientDiagrams = [
   "id": "proc-neuro-cas",
   "title": "Carotid artery stenting (CAS)",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A self-expanding stent is placed across the bifurcation from the common into the internal carotid artery over the plaque, with an embolic protection filter in the distal internal carotid artery during the procedure.",
   "keywords": [
@@ -6871,6 +7250,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "carotid and stroke procedures",
    "carotid",
    "artery",
    "stenting"
@@ -6887,6 +7267,7 @@ const patientDiagrams = [
   "id": "proc-neuro-thrombectomy",
   "title": "Mechanical thrombectomy for stroke",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A catheter from the groin or wrist passes up the internal carotid artery to a clot blocking the right middle cerebral artery; a stent retriever or aspiration catheter removes the clot and restores flow to the threatened MCA territory.",
   "keywords": [
@@ -6894,6 +7275,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "carotid and stroke procedures",
    "mechanical",
    "thrombectomy",
    "stroke"
@@ -6910,6 +7292,7 @@ const patientDiagrams = [
   "id": "proc-neuro-coiling",
   "title": "Ruptured aneurysm: endovascular coiling (vs clipping)",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "Subarachnoid blood fills the basal cisterns from a ruptured aneurysm near the right MCA origin; a microcatheter from the groin or wrist packs the aneurysm with soft platinum coils, excluding it from the circulation.",
   "keywords": [
@@ -6917,6 +7300,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "carotid and stroke procedures",
    "ruptured",
    "aneurysm",
    "endovascular",
@@ -6935,6 +7319,7 @@ const patientDiagrams = [
   "id": "proc-neuro-craniectomy",
   "title": "Decompressive craniectomy",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A large bone flap over the right hemisphere has been removed, allowing swollen brain to bulge outward beyond the original skull line; the rest of the skull is intact.",
   "keywords": [
@@ -6942,6 +7327,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "cranial surgery",
    "decompressive",
    "craniectomy"
   ],
@@ -6957,6 +7343,7 @@ const patientDiagrams = [
   "id": "proc-neuro-dbs",
   "title": "Deep brain stimulation (DBS)",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "Two leads enter through burr holes and end in deep targets on each side (such as the subthalamic nucleus); extension wires run under the scalp behind the ear and down the neck to a pulse generator under the right clavicle.",
   "keywords": [
@@ -6964,6 +7351,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "neuromodulation",
    "deep",
    "brain",
    "stimulation"
@@ -6980,6 +7368,7 @@ const patientDiagrams = [
   "id": "proc-neuro-vns",
   "title": "Vagus nerve stimulator (VNS)",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A helical electrode is wrapped around the left vagus nerve in the neck and connected by a tunneled lead to a generator under the left clavicle.",
   "keywords": [
@@ -6987,6 +7376,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "neuromodulation",
    "vagus",
    "nerve",
    "stimulator"
@@ -7003,6 +7393,7 @@ const patientDiagrams = [
   "id": "proc-neuro-itb-pump",
   "title": "Intrathecal baclofen pump",
   "category": "Surgery & Procedures",
+  "group": "Brain and nerves",
   "system": "Operations and procedures",
   "description": "A programmable drug pump sits under the skin of the lower abdomen; its catheter is tunneled around the flank and enters the lumbar thecal sac, with the tip higher in the intrathecal space.",
   "keywords": [
@@ -7010,6 +7401,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "neuromodulation",
    "intrathecal",
    "baclofen",
    "pump"
@@ -7026,6 +7418,7 @@ const patientDiagrams = [
   "id": "proc-rheum-tha",
   "title": "Total hip arthroplasty",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "The acetabulum is lined by a metal cup with a polyethylene liner and the femoral head and neck are replaced by a prosthetic head on a stem in the femoral canal.",
   "keywords": [
@@ -7034,6 +7427,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hip",
    "total",
    "arthroplasty"
   ],
@@ -7049,6 +7443,7 @@ const patientDiagrams = [
   "id": "proc-rheum-hemi",
   "title": "Hip hemiarthroplasty",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "Only the femoral side is replaced: a large prosthetic head on a stem articulates with the native acetabulum.",
   "keywords": [
@@ -7057,6 +7452,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hip",
    "hemiarthroplasty"
   ],
   "topics": [],
@@ -7071,6 +7467,7 @@ const patientDiagrams = [
   "id": "proc-rheum-pji-spacer",
   "title": "Infected hip: two-stage revision with antibiotic spacer",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "The infected hip replacement has been removed (former cup outline shown) and replaced by a temporary spacer of antibiotic-loaded cement shaped as a head and short stem, before a new prosthesis is implanted at a second operation.",
   "keywords": [
@@ -7079,6 +7476,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hip",
    "infected",
    "two-stage",
    "revision",
@@ -7098,6 +7496,7 @@ const patientDiagrams = [
   "id": "proc-rheum-hip-aspiration",
   "title": "Hip aspiration (image-guided)",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A hip effusion distends the joint capsule around the femoral head and neck; a needle guided by ultrasound or fluoroscopy enters from the lateral side to the head–neck junction, away from the femoral vessels on the medial side.",
   "keywords": [
@@ -7106,6 +7505,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hip",
    "aspiration",
    "image-guided"
   ],
@@ -7121,6 +7521,7 @@ const patientDiagrams = [
   "id": "proc-rheum-dhs",
   "title": "Hip fracture fixation: dynamic (sliding) hip screw",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "An intertrochanteric fracture is fixed with a large lag screw passed up the femoral neck into the head, attached to a side plate screwed to the lateral femoral shaft.",
   "keywords": [
@@ -7129,6 +7530,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "hip",
    "fracture",
    "fixation",
    "dynamic",
@@ -7147,6 +7549,7 @@ const patientDiagrams = [
   "id": "proc-rheum-knee-aspiration",
   "title": "Knee aspiration (arthrocentesis)",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "With the knee extended, a needle enters from the superolateral side under the patella into a distended suprapatellar pouch.",
   "keywords": [
@@ -7171,6 +7574,7 @@ const patientDiagrams = [
   "id": "proc-rheum-tka",
   "title": "Total knee arthroplasty",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "Metal femoral and tibial components with a polyethylene insert between them, and often a polyethylene patellar button.",
   "keywords": [
@@ -7179,8 +7583,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "total",
    "knee",
+   "total",
    "arthroplasty"
   ],
   "topics": [],
@@ -7195,6 +7599,7 @@ const patientDiagrams = [
   "id": "proc-rheum-atsa",
   "title": "Anatomic total shoulder arthroplasty",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A metal humeral head on a stem articulates with a polyethylene glenoid component, reproducing normal anatomy; it relies on an intact rotator cuff.",
   "keywords": [
@@ -7203,9 +7608,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "shoulder",
    "anatomic",
    "total",
-   "shoulder",
    "arthroplasty"
   ],
   "topics": [],
@@ -7220,6 +7625,7 @@ const patientDiagrams = [
   "id": "proc-rheum-rtsa",
   "title": "Reverse total shoulder arthroplasty",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "The ball (glenosphere) is fixed on the glenoid and a cup sits on the humeral stem, reversing the normal anatomy so the deltoid can lift the arm without a functioning rotator cuff.",
   "keywords": [
@@ -7228,9 +7634,9 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "shoulder",
    "reverse",
    "total",
-   "shoulder",
    "arthroplasty"
   ],
   "topics": [],
@@ -7245,6 +7651,7 @@ const patientDiagrams = [
   "id": "proc-rheum-shoulder-injection",
   "title": "Subacromial and glenohumeral injection",
   "category": "Surgery & Procedures",
+  "group": "Spine, bones and joints",
   "system": "Operations and procedures",
   "description": "A needle enters from the lateral side under the acromion into the subacromial bursa, above the rotator cuff; the glenohumeral joint itself is usually entered from behind.",
   "keywords": [
@@ -7253,6 +7660,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "shoulder",
    "subacromial",
    "glenohumeral",
    "injection"
@@ -7269,6 +7677,7 @@ const patientDiagrams = [
   "id": "proc-heme-splenomegaly",
   "title": "Splenomegaly and hypersplenism",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "An enlarged spleen extends down and across the abdomen toward the right iliac fossa.",
   "keywords": [
@@ -7276,6 +7685,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spleen",
    "splenomegaly",
    "hypersplenism"
   ],
@@ -7291,6 +7701,7 @@ const patientDiagrams = [
   "id": "proc-heme-splenectomy",
   "title": "Splenectomy",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "The spleen is removed (usually laparoscopically) with the splenic artery and vein divided at the hilum; an accessory spleen is also sought.",
   "keywords": [
@@ -7298,6 +7709,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spleen",
    "splenectomy"
   ],
   "topics": [],
@@ -7312,6 +7724,7 @@ const patientDiagrams = [
   "id": "proc-heme-pse",
   "title": "Partial splenic embolization",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "A catheter from the femoral artery reaches the splenic artery, and particles infarct part of the splenic parenchyma (usually the lower pole) to reduce sequestration.",
   "keywords": [
@@ -7319,6 +7732,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spleen",
    "partial",
    "splenic",
    "embolization"
@@ -7335,6 +7749,7 @@ const patientDiagrams = [
   "id": "proc-heme-ivc-filter",
   "title": "Infrarenal IVC filter",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "A conical retrievable filter sits in the infrarenal IVC with its apex just below the renal veins and its legs anchored in the cava wall.",
   "keywords": [
@@ -7342,6 +7757,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "venous: filters and stents",
    "infrarenal",
    "filter"
   ],
@@ -7357,6 +7773,7 @@ const patientDiagrams = [
   "id": "proc-heme-ivc-filter-comp",
   "title": "IVC filter complications",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "A tilted filter with one strut penetrating the cava wall and thrombus filling the filter cone.",
   "keywords": [
@@ -7364,6 +7781,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "venous: filters and stents",
    "filter",
    "complications"
   ],
@@ -7379,6 +7797,7 @@ const patientDiagrams = [
   "id": "proc-heme-iliac-stent",
   "title": "Iliac vein compression (May–Thurner): thrombus removal and stent",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "The right common iliac artery crosses and compresses the left common iliac vein against the spine; thrombus has formed below the narrowing, and a self-expanding venous stent now holds the vein open after catheter-directed clot removal.",
   "keywords": [
@@ -7386,6 +7805,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "venous: filters and stents",
    "iliac",
    "vein",
    "compression",
@@ -7406,6 +7826,7 @@ const patientDiagrams = [
   "id": "proc-heme-tj-liver-biopsy",
   "title": "Transjugular liver biopsy",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "A catheter from the right internal jugular vein passes down through the right atrium into the IVC and a hepatic vein; a biopsy needle passes from inside the vein into the liver.",
   "keywords": [
@@ -7413,8 +7834,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "transjugular",
    "liver",
+   "transjugular",
    "biopsy"
   ],
   "topics": [],
@@ -7429,6 +7850,7 @@ const patientDiagrams = [
   "id": "proc-heme-bm-biopsy",
   "title": "Bone marrow aspiration and trephine biopsy",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "A biopsy needle enters the right posterior superior iliac spine and is directed toward the anterior superior iliac spine within the iliac bone.",
   "keywords": [
@@ -7436,6 +7858,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "marrow and node biopsy",
    "bone",
    "marrow",
    "aspiration",
@@ -7454,6 +7877,7 @@ const patientDiagrams = [
   "id": "proc-heme-node-biopsy",
   "title": "Lymph node biopsy: excision vs core needle",
   "category": "Surgery & Procedures",
+  "group": "Blood and spleen",
   "system": "Operations and procedures",
   "description": "An enlarged left supraclavicular node is removed whole through a small skin-crease incision; an enlarged left axillary node is sampled with an ultrasound-guided core needle.",
   "keywords": [
@@ -7461,6 +7885,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "marrow and node biopsy",
    "lymph",
    "node",
    "biopsy",
@@ -7480,6 +7905,7 @@ const patientDiagrams = [
   "id": "proc-id-ludwig",
   "title": "Ludwig angina (submandibular space)",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "Bilateral cellulitis of the submandibular and sublingual spaces pushes the tongue upward and backward toward the airway.",
   "keywords": [
@@ -7488,6 +7914,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "deep neck",
    "ludwig",
    "angina",
    "submandibular",
@@ -7505,6 +7932,7 @@ const patientDiagrams = [
   "id": "proc-id-peritonsillar",
   "title": "Peritonsillar abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "A collection between the tonsil capsule and the pharyngeal constrictor, lateral to the tonsil.",
   "keywords": [
@@ -7513,6 +7941,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "deep neck",
    "peritonsillar"
   ],
   "topics": [],
@@ -7527,6 +7956,7 @@ const patientDiagrams = [
   "id": "proc-id-retropharyngeal",
   "title": "Retropharyngeal abscess and danger space spread",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "A retropharyngeal collection behind the pharynx with spread down the danger space into the posterior mediastinum.",
   "keywords": [
@@ -7535,6 +7965,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "deep neck",
    "retropharyngeal",
    "danger",
    "space",
@@ -7552,6 +7983,7 @@ const patientDiagrams = [
   "id": "proc-id-prevert-abscess",
   "title": "Cervical discitis with prevertebral abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "An infected cervical disc between two vertebral bodies has spread forward into a prevertebral abscess that bulges toward the pharynx and airway.",
   "keywords": [
@@ -7560,6 +7992,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "deep neck",
    "cervical",
    "discitis",
    "with",
@@ -7577,6 +8010,7 @@ const patientDiagrams = [
   "id": "proc-id-psoas-abscess",
   "title": "Psoas abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "An abscess within the right psoas, secondary to an infected lumbar disc, with possible spread to the groin and hip.",
   "keywords": [
@@ -7585,6 +8019,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "retroperitoneum",
    "psoas"
   ],
   "topics": [],
@@ -7599,6 +8034,7 @@ const patientDiagrams = [
   "id": "proc-id-perinephric",
   "title": "Perinephric abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "Pus fills the perinephric fat within Gerota's fascia around the right kidney, here behind an obstructing stone.",
   "keywords": [
@@ -7607,6 +8043,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "retroperitoneum",
    "perinephric"
   ],
   "topics": [],
@@ -7621,6 +8058,7 @@ const patientDiagrams = [
   "id": "proc-id-discitis",
   "title": "Vertebral osteomyelitis and discitis",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "Infection destroys the endplates of two adjacent vertebral bodies and the intervening disc, with a small paraspinal (psoas) collection.",
   "keywords": [
@@ -7629,6 +8067,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "vertebral",
    "osteomyelitis",
    "discitis"
@@ -7645,6 +8084,7 @@ const patientDiagrams = [
   "id": "proc-id-epidural-abscess",
   "title": "Spinal epidural abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "A posterior epidural collection spans several levels and compresses the thecal sac and cord.",
   "keywords": [
@@ -7653,6 +8093,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "spinal",
    "epidural"
   ],
@@ -7668,6 +8109,7 @@ const patientDiagrams = [
   "id": "proc-id-spine-biopsy",
   "title": "CT-guided disc and vertebral biopsy",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "Under CT guidance a needle passes from the back, lateral to the spinal canal, into an infected lumbar disc and the adjacent endplates to obtain tissue for culture and histology. The canal is crossed only in this flat sagittal drawing; the real path is posterolateral or through the pedicle.",
   "keywords": [
@@ -7676,6 +8118,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "ct-guided",
    "disc",
    "vertebral",
@@ -7693,6 +8136,7 @@ const patientDiagrams = [
   "id": "proc-id-laminectomy",
   "title": "Decompressive laminectomy for spinal epidural abscess",
   "category": "Surgery & Procedures",
+  "group": "Infection drainage",
   "system": "Operations and procedures",
   "description": "Two laminae over a posterior epidural abscess have been removed, the pus drained and a drain left; the spinal cord is no longer compressed.",
   "keywords": [
@@ -7701,6 +8145,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "spine",
    "decompressive",
    "laminectomy",
    "spinal",
@@ -7718,6 +8163,7 @@ const patientDiagrams = [
   "id": "proc-ob-cesarean",
   "title": "Cesarean delivery (low transverse)",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "A low transverse (Pfannenstiel) skin incision above the pubis and a transverse incision in the lower uterine segment, after the bladder is reflected down.",
   "keywords": [
@@ -7726,6 +8172,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pregnancy and delivery",
    "cesarean",
    "delivery",
    "transverse"
@@ -7742,6 +8189,7 @@ const patientDiagrams = [
   "id": "proc-ob-neuraxial",
   "title": "Labour epidural and spinal anesthesia",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "A catheter passed between lumbar spinous processes lies in the epidural space behind the dura, delivering local anesthetic and opioid for labour analgesia or cesarean anesthesia.",
   "keywords": [
@@ -7750,6 +8198,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pregnancy and delivery",
    "labour",
    "epidural",
    "spinal",
@@ -7767,6 +8216,7 @@ const patientDiagrams = [
   "id": "proc-ob-arrest-pregnancy",
   "title": "Cardiac arrest in pregnancy: uterine displacement and resuscitative delivery",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "The uterus compresses the IVC and aorta when supine; manual left uterine displacement (pushing the uterus up and to the patient's left, shown here as lifting it forward off the vessels) relieves this, and if there is no return of circulation a resuscitative (perimortem) cesarean is performed through a vertical incision.",
   "keywords": [
@@ -7775,6 +8225,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pregnancy and delivery",
    "cardiac",
    "arrest",
    "uterine",
@@ -7794,6 +8245,7 @@ const patientDiagrams = [
   "id": "proc-ob-previa",
   "title": "Placenta previa",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "The placenta is implanted in the lower uterine segment and covers the internal cervical os, so the fetal head cannot descend.",
   "keywords": [
@@ -7802,6 +8254,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "placenta and hemorrhage",
    "placenta",
    "previa"
   ],
@@ -7817,6 +8270,7 @@ const patientDiagrams = [
   "id": "proc-ob-accreta",
   "title": "Placenta accreta spectrum",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "The placenta has implanted over a previous cesarean scar in the lower segment and invades the myometrium, reaching toward the bladder.",
   "keywords": [
@@ -7825,6 +8279,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "placenta and hemorrhage",
    "placenta",
    "accreta",
    "spectrum"
@@ -7841,6 +8296,7 @@ const patientDiagrams = [
   "id": "proc-ob-pph-balloon",
   "title": "Postpartum hemorrhage: uterine balloon tamponade",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "After delivery a balloon in the uterine cavity is filled with fluid to compress the bleeding surface, with its drainage stem through the cervix and vaginal packing to hold it in place.",
   "keywords": [
@@ -7849,6 +8305,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "placenta and hemorrhage",
    "postpartum",
    "hemorrhage",
    "uterine",
@@ -7867,6 +8324,7 @@ const patientDiagrams = [
   "id": "proc-ob-uae",
   "title": "Uterine artery embolization",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "A catheter from the femoral artery is passed into the internal iliac and uterine arteries, which are blocked with particles or coils.",
   "keywords": [
@@ -7875,6 +8333,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "placenta and hemorrhage",
    "uterine",
    "artery",
    "embolization"
@@ -7891,6 +8350,7 @@ const patientDiagrams = [
   "id": "proc-ob-ectopic",
   "title": "Tubal ectopic pregnancy and salpingectomy",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "A pregnancy implanted in the right fallopian tube has ruptured, with blood in the pelvis; the tube is removed laparoscopically.",
   "keywords": [
@@ -7899,6 +8359,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "early pregnancy and gynecology",
    "tubal",
    "ectopic",
    "salpingectomy"
@@ -7915,6 +8376,7 @@ const patientDiagrams = [
   "id": "proc-ob-hysterectomy",
   "title": "Hysterectomy (including peripartum)",
   "category": "Surgery & Procedures",
+  "group": "Pregnancy and gynecology",
   "system": "Operations and procedures",
   "description": "The uterus and cervix have been removed, leaving a closed vaginal cuff; the ovaries may be kept. The ureters close to the uterine arteries are the structures most at risk.",
   "keywords": [
@@ -7923,6 +8385,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "early pregnancy and gynecology",
    "hysterectomy",
    "including",
    "peripartum"
@@ -7939,6 +8402,7 @@ const patientDiagrams = [
   "id": "proc-derm-shave",
   "title": "Shave biopsy",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A blade held almost parallel to the skin removes a raised lesion with the epidermis and the upper dermis, leaving a shallow saucer that heals from the edges and the hair follicles.",
   "keywords": [
@@ -7947,8 +8411,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "shave",
-   "biopsy"
+   "biopsy",
+   "shave"
   ],
   "topics": [],
   "starter": false,
@@ -7962,6 +8426,7 @@ const patientDiagrams = [
   "id": "proc-derm-punch",
   "title": "Punch biopsy",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A circular punch (typically 3–4 mm) is rotated down through the epidermis and dermis into the subcutaneous fat, removing a cylinder of full-thickness skin; the hole is closed with a suture or left to heal.",
   "keywords": [
@@ -7970,8 +8435,8 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
-   "punch",
-   "biopsy"
+   "biopsy",
+   "punch"
   ],
   "topics": [],
   "starter": false,
@@ -7985,6 +8450,7 @@ const patientDiagrams = [
   "id": "proc-derm-bullous-biopsy",
   "title": "Biopsy for blistering disease (H&E plus direct immunofluorescence)",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A tense subepidermal blister; one punch biopsy is taken from the blister edge for routine histology and a second from nearby normal-looking (perilesional) skin for direct immunofluorescence.",
   "keywords": [
@@ -8012,6 +8478,7 @@ const patientDiagrams = [
   "id": "proc-derm-excision",
   "title": "Elliptical excision (planned margin)",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A pigmented tumor extends from the epidermis into the dermis; a dashed line marks the planned elliptical excision with a clinical margin of normal skin on each side, carried down to the subcutaneous fat.",
   "keywords": [
@@ -8020,6 +8487,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "elliptical",
    "excision",
    "planned",
@@ -8037,6 +8505,7 @@ const patientDiagrams = [
   "id": "proc-derm-mohs",
   "title": "Mohs micrographic surgery",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A basal cell carcinoma with irregular roots spreading in the dermis; a shallow beveled saucer marks the first Mohs layer, and a second, smaller dashed layer is taken only where a root extends beyond the first margin.",
   "keywords": [
@@ -8045,6 +8514,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "mohs",
    "micrographic"
   ],
@@ -8060,6 +8530,7 @@ const patientDiagrams = [
   "id": "proc-derm-stsg",
   "title": "Split-thickness skin graft",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "On the left a donor site where a dermatome has shaved off the epidermis and the upper dermis, leaving follicle bases in the remaining dermis; on the right a full-thickness wound down to fat covered by a thin meshed graft.",
   "keywords": [
@@ -8068,6 +8539,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "split-thickness",
    "skin",
    "graft"
@@ -8084,6 +8556,7 @@ const patientDiagrams = [
   "id": "proc-derm-ftsg",
   "title": "Full-thickness skin graft",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A full-thickness defect down to fat is filled by a graft of epidermis and the whole dermis, held down by a tie-over bolster dressing.",
   "keywords": [
@@ -8092,6 +8565,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "full-thickness",
    "skin",
    "graft"
@@ -8108,6 +8582,7 @@ const patientDiagrams = [
   "id": "proc-derm-edc",
   "title": "Curettage and cautery (electrodesiccation and curettage)",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A sharp ring curette scrapes away a superficial skin cancer down to the firm dermis; the base is then cauterized, and the cycle is usually repeated two or three times.",
   "keywords": [
@@ -8116,6 +8591,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "curettage",
    "cautery",
    "electrodesiccation"
@@ -8132,6 +8608,7 @@ const patientDiagrams = [
   "id": "proc-derm-cryo",
   "title": "Cryotherapy (liquid nitrogen)",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "Liquid nitrogen sprayed from a nozzle freezes a superficial lesion and a rim of surrounding skin; the ice ball extends a few millimetres into the dermis.",
   "keywords": [
@@ -8140,6 +8617,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "cryotherapy",
    "liquid",
    "nitrogen"
@@ -8156,6 +8634,7 @@ const patientDiagrams = [
   "id": "proc-derm-cyst-excision",
   "title": "Epidermoid cyst excision",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A keratin-filled cyst in the dermis with a central punctum to the surface; an ellipse of skin including the punctum is excised with the intact cyst wall beneath it.",
   "keywords": [
@@ -8164,6 +8643,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "excision, mohs and grafts",
    "epidermoid",
    "cyst",
    "excision"
@@ -8180,6 +8660,7 @@ const patientDiagrams = [
   "id": "proc-derm-abscess",
   "title": "Abscess: incision and drainage",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A pus-filled cavity in the deep dermis and subcutaneous fat surrounded by a zone of cellulitis; an incision over the point of fluctuance lets pus drain out along the track.",
   "keywords": [
@@ -8188,6 +8669,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "infection",
    "abscess",
    "incision",
    "drainage"
@@ -8204,6 +8686,7 @@ const patientDiagrams = [
   "id": "proc-derm-pi-1",
   "title": "Pressure injury stage 1",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "Intact skin compressed between a support surface and bone, with a zone of non-blanchable redness in the epidermis and dermis.",
   "keywords": [
@@ -8212,6 +8695,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "pressure",
    "injury",
    "stage"
@@ -8228,6 +8712,7 @@ const patientDiagrams = [
   "id": "proc-derm-pi-2",
   "title": "Pressure injury stage 2",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A shallow wound where the epidermis has been lost over a pressure point, exposing pink, moist dermis.",
   "keywords": [
@@ -8236,6 +8721,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "pressure",
    "injury",
    "stage"
@@ -8252,6 +8738,7 @@ const patientDiagrams = [
   "id": "proc-derm-pi-3",
   "title": "Pressure injury stage 3",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A crater through the epidermis and dermis into subcutaneous fat, with slough at the base; fascia, muscle and bone are not exposed.",
   "keywords": [
@@ -8260,6 +8747,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "pressure",
    "injury",
    "stage"
@@ -8276,6 +8764,7 @@ const patientDiagrams = [
   "id": "proc-derm-pi-4",
   "title": "Pressure injury stage 4",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A deep crater through skin, fat, fascia and muscle down to exposed bone over a pressure point.",
   "keywords": [
@@ -8284,6 +8773,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "pressure",
    "injury",
    "stage"
@@ -8300,6 +8790,7 @@ const patientDiagrams = [
   "id": "proc-derm-pi-dti",
   "title": "Deep tissue pressure injury",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "Intact skin with a maroon patch over a pressure point and a cone of damaged muscle and fat widening toward the bone beneath.",
   "keywords": [
@@ -8308,6 +8799,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "deep",
    "tissue",
    "pressure",
@@ -8325,6 +8817,7 @@ const patientDiagrams = [
   "id": "proc-derm-npwt",
   "title": "Negative-pressure wound therapy",
   "category": "Surgery & Procedures",
+  "group": "Skin",
   "system": "Operations and procedures",
   "description": "A deep wound cavity filled with open-cell foam, sealed under an adhesive drape, with tubing from the foam to a suction pump.",
   "keywords": [
@@ -8333,6 +8826,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "pressure injury and wound care",
    "negative-pressure",
    "wound",
    "therapy"
@@ -8349,6 +8843,7 @@ const patientDiagrams = [
   "id": "proc-devices-ett-deep",
   "title": "ETT in the right main bronchus",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The endotracheal tube passes the carina into the right main bronchus; the left lung is not ventilated and collapses.",
   "keywords": [
@@ -8358,6 +8853,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "right",
    "main",
    "bronchus"
@@ -8374,6 +8870,7 @@ const patientDiagrams = [
   "id": "proc-devices-ett-high",
   "title": "ETT too high",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The endotracheal tube tip lies well above the clavicles, with the cuff at or above the vocal cords.",
   "keywords": [
@@ -8383,6 +8880,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "airway",
    "high"
   ],
   "topics": [],
@@ -8397,6 +8895,7 @@ const patientDiagrams = [
   "id": "proc-devices-ng-bronchus",
   "title": "Feeding tube in the right lower lobe bronchus",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A fine-bore tube follows the trachea instead of the esophagus, passes the carina into the right main bronchus and ends in the right lower lobe.",
   "keywords": [
@@ -8406,6 +8905,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "enteric tubes",
    "feeding",
    "right",
    "lower",
@@ -8424,6 +8924,7 @@ const patientDiagrams = [
   "id": "proc-devices-ng-coiled",
   "title": "NG tube coiled in the esophagus",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The nasogastric tube loops back on itself in the esophagus and never reaches the stomach.",
   "keywords": [
@@ -8433,6 +8934,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "enteric tubes",
    "coiled",
    "esophagus"
   ],
@@ -8448,6 +8950,7 @@ const patientDiagrams = [
   "id": "proc-devices-bridle",
   "title": "Nasal bridle",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A tape or tube loop passes around the back of the nasal septum (vomer) and is clipped to the feeding tube to anchor it.",
   "keywords": [
@@ -8457,6 +8960,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "enteric tubes",
    "nasal",
    "bridle"
   ],
@@ -8472,6 +8976,7 @@ const patientDiagrams = [
   "id": "proc-devices-minnesota",
   "title": "Minnesota / Sengstaken–Blakemore tube",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A large balloon tamponade tube: the gastric balloon is inflated in the stomach and pulled up against the cardia; an esophageal balloon can be inflated along the lower esophagus.",
   "keywords": [
@@ -8481,6 +8986,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "enteric tubes",
    "minnesota",
    "sengstaken",
    "blakemore"
@@ -8497,6 +9003,7 @@ const patientDiagrams = [
   "id": "proc-devices-sc-cvc",
   "title": "Right subclavian central line",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The catheter enters the right subclavian vein under the clavicle and joins the SVC; the tip lies in the lower SVC.",
   "keywords": [
@@ -8506,6 +9013,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "vascular lines",
    "right",
    "subclavian",
    "central"
@@ -8522,6 +9030,7 @@ const patientDiagrams = [
   "id": "proc-devices-picc-ij",
   "title": "PICC tip turned up into the neck",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The PICC enters the right subclavian vein but turns cephalad into the internal jugular vein instead of descending into the SVC.",
   "keywords": [
@@ -8531,6 +9040,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "vascular lines",
    "picc",
    "turned",
    "into",
@@ -8548,6 +9058,7 @@ const patientDiagrams = [
   "id": "proc-devices-pa-cath",
   "title": "Pulmonary artery (Swan–Ganz) catheter",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A balloon-tipped catheter from the right internal jugular vein passes through the SVC, right atrium, right ventricle and pulmonary valve, with its tip in the proximal right pulmonary artery.",
   "keywords": [
@@ -8557,6 +9068,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "vascular lines",
    "pulmonary",
    "artery",
    "swan",
@@ -8575,6 +9087,7 @@ const patientDiagrams = [
   "id": "proc-devices-tvp",
   "title": "Temporary transvenous pacing wire",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A pacing wire from the right internal jugular vein passes through the SVC and right atrium, crosses the tricuspid valve and lies with its tip at the right ventricular apex.",
   "keywords": [
@@ -8584,6 +9097,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "vascular lines",
    "temporary",
    "transvenous",
    "pacing",
@@ -8601,6 +9115,7 @@ const patientDiagrams = [
   "id": "proc-devices-lij-cvc",
   "title": "Left internal jugular central line",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "The catheter enters the left internal jugular vein, turns across the mediastinum in the left brachiocephalic vein and runs down the SVC to a tip in the lower SVC; a too-short catheter ending in the brachiocephalic vein is shown faintly.",
   "keywords": [
@@ -8610,6 +9125,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "vascular lines",
    "left",
    "internal",
    "jugular",
@@ -8627,6 +9143,7 @@ const patientDiagrams = [
   "id": "proc-devices-ilr",
   "title": "Implantable loop recorder",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A small device the size of a USB stick lies under the skin to the left of the sternum, over the heart, recording the ECG continuously.",
   "keywords": [
@@ -8636,6 +9153,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "cardiac devices",
    "implantable",
    "loop",
    "recorder"
@@ -8652,6 +9170,7 @@ const patientDiagrams = [
   "id": "proc-devices-crt",
   "title": "CRT (biventricular device)",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A cardiac resynchronization device adds a left ventricular lead passed through the coronary sinus to a lateral cardiac vein.",
   "keywords": [
@@ -8661,6 +9180,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "cardiac devices",
    "biventricular"
   ],
   "topics": [],
@@ -8675,6 +9195,7 @@ const patientDiagrams = [
   "id": "proc-devices-foley",
   "title": "Urethral (Foley) catheter",
   "category": "Surgery & Procedures",
+  "group": "Lines, tubes and devices",
   "system": "Operations and procedures",
   "description": "A urethral catheter enters the bladder with its balloon inflated inside the bladder lumen.",
   "keywords": [
@@ -8684,6 +9205,7 @@ const patientDiagrams = [
    "surgery",
    "procedure",
    "operation",
+   "urinary",
    "urethral",
    "foley",
    "catheter"

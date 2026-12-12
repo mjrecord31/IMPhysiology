@@ -68,7 +68,81 @@ const patientDiagramCategories = [
  {
   "name": "Surgery & Procedures",
   "system": "Operations and procedures",
-  "description": "Every operation and procedure in the surgical anatomy atlas, traced in the same line-art style: what is removed, rerouted, joined or implanted."
+  "description": "Every operation and procedure in the surgical anatomy atlas, traced in the same line-art style: what is removed, rerouted, joined or implanted. Pick a body system to narrow the list.",
+  "groups": [
+   {
+    "name": "Heart",
+    "description": "Bypass, valve, rhythm, congenital and heart-pump operations."
+   },
+   {
+    "name": "Aorta and blood vessels",
+    "description": "Aortic surgery, limb bypass and vein procedures."
+   },
+   {
+    "name": "Lungs and chest",
+    "description": "Lung resection, airway, pleural and chest procedures."
+   },
+   {
+    "name": "Esophagus and stomach",
+    "description": "Esophageal, gastric and weight-loss operations."
+   },
+   {
+    "name": "Liver, gallbladder and pancreas",
+    "description": "Biliary, pancreatic, portal hypertension and transplant operations."
+   },
+   {
+    "name": "Intestine and colon",
+    "description": "Small bowel, colon, rectal and stoma operations."
+   },
+   {
+    "name": "Endoscopy and feeding tubes",
+    "description": "Endoscopic procedures and feeding tube placement."
+   },
+   {
+    "name": "Kidney and urinary tract",
+    "description": "Kidney, ureter, bladder and transplant procedures."
+   },
+   {
+    "name": "Hormone glands",
+    "description": "Thyroid, parathyroid, adrenal and pituitary surgery."
+   },
+   {
+    "name": "Head and neck",
+    "description": "Neck, airway and salivary operations."
+   },
+   {
+    "name": "Breast",
+    "description": "Breast cancer and reconstruction operations."
+   },
+   {
+    "name": "Brain and nerves",
+    "description": "Brain, carotid and nerve procedures."
+   },
+   {
+    "name": "Spine, bones and joints",
+    "description": "Spine operations, joint replacement and orthopedic surgery."
+   },
+   {
+    "name": "Blood and spleen",
+    "description": "Spleen, vein and bone marrow procedures."
+   },
+   {
+    "name": "Infection drainage",
+    "description": "Draining abscesses and infected spaces."
+   },
+   {
+    "name": "Pregnancy and gynecology",
+    "description": "Delivery, pregnancy and gynecologic procedures."
+   },
+   {
+    "name": "Skin",
+    "description": "Skin biopsy, skin surgery and wound care."
+   },
+   {
+    "name": "Lines, tubes and devices",
+    "description": "Where lines, tubes and implanted devices sit."
+   }
+  ]
  }
 ];
 const patientDiagramCollections = [
