@@ -224,3 +224,43 @@ Black-and-white anatomy diagrams for counseling and teaching. Anatomy only (no f
 - **Label editor:** opening a diagram shows the SVG with one checkbox per label (or click the label in the figure). Hidden labels are removed or left as blank write-in lines. "Print this version" prints only that figure, full page, via a print stylesheet.
 - **Extension points for the roadmap:** `PatientDiagrams.registerAction({id,label,order,isAvailable,run})` adds a card button; `PatientDiagrams.on('use', fn)` and the DOM event `patientdiagram:use` report opens, downloads and prints. A future "Draw online" annotation layer can sit on the same `svg/<id>.js` source and export PNG/PDF without changing the gallery; physiology worksheets can return as a separate catalog type with their own filter.
 - **Build:** `pages()` includes the page (smoke, links and weights cover it, plus a gallery smoke test). The data scripts carry `data-external`, so single-file builds keep them, and the asset folder, as files next to the HTML.
+
+## IM Pharmacology Atlas (`<spec>/pharmacology.html`, `pharm/atlas.html`)
+
+One data set and one engine drive eleven specialty pharmacology pages and the combined atlas, which holds every system on one page.
+
+**Files (`assets/im-pharm/`)**
+- `data-core.js`: defines `window.IMPHARM` and `IMPHARM.add()`. The schema is in its header comment.
+- `data-<system>.js`: modules, classes, drugs and structures for one system. Duplicate ids throw an error.
+- `data-maps.js`: the signature maps and the comparison tables.
+- `art-core.js`, `art-<system>.js`, `art-maps.js`: original SVG scenes as `ART.<scene>()`. Each returns `{ svg, hooks }`, where a hook is a badge position plus a leader-line target.
+- `im-pharm-anim.js`: particle animations. `MAP[scene]` lists the streams and each class's effect on them (block, less, more, new or restore); `SCENE[scene]` covers the explorer views. Every animation follows the site motion system: paused at load, controlled by the per-figure Play button and Play all.
+- `im-pharm-atlas.js`: the engine. Boot order: module → map → compare → explorer → finder → study.
+- `im-pharm-atlas.css`: styles. Every colour is a theme variable.
+
+**Page generator:** `content/pharm/pharmacology.mjs`.
+- `PAGES` sets each page's modules, explorer views, maps, comparisons and references.
+- `refs.mjs` builds DOI references with `R(doi, text)`. Every DOI is checked against PubMed; anything unverified goes in `docs/VERIFY.md`.
+- Sections are written as `<div class="ipa-mount" data-ipa="…">`:
+
+| `data-ipa` | Attribute | What renders |
+|---|---|---|
+| `finder` | | Search by drug, class, target or effect |
+| `explorer` | `data-views` | Anatomy views, with structures that open the classes acting there |
+| `map` | `data-map` | Signature map: view tabs, class badges, Without/With drug animation |
+| `compare` | `data-cmp` | Sortable table; stacked cards with a sort bar below 760 px |
+| `module` | `data-mod` | Class chips, the mechanism figure with badges, and class cards (drug chips, chain, pearl, board point, check question) |
+| `study` | `data-mods` | Flashcards (each class's `q`, `pearl` and `board`) and generated multiple-choice questions, filterable by system. "Known" cards are kept in `localStorage` (`ipa-study-known`) |
+
+**Deep links:** `#ipa-c-<class>`, `#ipa-d-<drug>` and `#ipa-s-<structure>` open the right module or explorer view and scroll to it. A link to a class that lives on another page sends you to that class's home page. Global search entries use these ids.
+
+**Adding content:**
+- A drug is one line in its system's `drugs` table.
+- A class needs a hook in its module's scene, plus an animation effect if it appears on a map. `check:pharm` fails if a badge does not open a card.
+- Run `node content/pharm/pharmacology.mjs`, then the build, then `npm run check:pharm`.
+
+**Audit:** `npm run check:pharm` (`build/pharm-audit.mjs`, about 3 minutes) runs every pharmacology page at 390 px dark and 1280 px light. It checks:
+- no JS errors, no horizontal overflow, no `title` attributes
+- 0 running animations at load
+- every badge, chip, tab, explorer structure and sort control works
+- Play/Pause, full screen open and close, and a search deep link
