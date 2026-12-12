@@ -32,17 +32,24 @@ for (const s of liveSpecs()) {
   Object.assign(synonyms, D.synonyms || {});
   wr('data/anatomy/' + s.id + '.js', 'window.ATLAS_ANATOMY=window.ATLAS_ANATOMY||{};window.ATLAS_ANATOMY[' + JSON.stringify(s.id) + ']=' + JSON.stringify(D) + ';\n');
 }
-const manifest = { site: cfg.site, specs: cfg.specs.map(({ id, name, short, status, pages }) => ({ id, name, short, status, pages })), synonyms };
+const manifest = { site: cfg.site, groups: cfg.groups || [], specs: cfg.specs.map(({ id, name, short, status, pages }) => ({ id, name, short, status, pages })), synonyms };
 wr('assets/manifest.js', 'window.ATLAS_MANIFEST=' + JSON.stringify(manifest) + ';\n');
 
 // hub specialty grid (static HTML so it is searchable and works without JS)
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const grid = '<div class="spec-grid">' + cfg.specs.map(s => {
+const card = s => {
   const live = s.status === 'live';
   const links = live ? s.pages.map(p => '<a class="btn' + (p === s.pages[0] ? ' primary' : '') + '" href="' + s.id + '/' + p + '.html">' + ((s.id === 'pharm' ? { anatomy: 'Body maps', atlas: 'Pharmacology atlas' } : { physiology: 'Physiology', anatomy: 'Surgical anatomy', tools: 'Calculators', pharmacology: 'Pharmacology' })[p] || p) + '</a>').join('') : '';
-  return '<div class="spec-card ' + s.id + (live ? '' : ' planned') + '" id="spec-' + s.id + '"><h3><span class="sdot ' + s.id + '" aria-hidden="true"></span>' + esc(s.name) + '</h3>' +
+  return '<div class="spec-card ' + s.id + (live ? '' : ' planned') + '" id="spec-' + s.id + '"><h4><span class="sdot ' + s.id + '" aria-hidden="true"></span>' + esc(s.name) + '</h4>' +
     (live ? '' : '<span class="chip">Planned</span>') + '<p>' + esc(s.blurb) + '</p><div class="links">' + links + '</div></div>';
-}).join('') + '</div>';
+};
+// grouped like the sidebar (site.config.json groups); any spec outside a group goes last
+const byId = Object.fromEntries(cfg.specs.map(s => [s.id, s]));
+const groups = (cfg.groups || []).map(g => ({ name: g.name, specs: g.specs.map(id => byId[id]).filter(Boolean) }));
+const rest = cfg.specs.filter(s => !groups.some(g => g.specs.includes(s)));
+if (rest.length) groups.push({ name: 'More', specs: rest });
+const grid = groups.map(g => '<h3 class="spec-group">' + esc(g.name) + '</h3><div class="spec-grid">' + g.specs.map(card).join('') + '</div>').join('');
+
 for (const p of pages()) {
   let h = rd(p.rel);
   if (p.key === 'hub') h = h.replace('<!-- SPEC-GRID -->', grid);

@@ -14,6 +14,7 @@ const ROOT=BODY.dataset.root||'';
 const PAGE=SPEC?SPEC+'/'+PKIND:(PKIND==='patient'?'patient':'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
 const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators',pharmacology:'pharmacology',atlas:'pharmacology atlas'};
+const PAGE_LABEL=(s,p)=>s==='pharm'?({anatomy:'Body maps',atlas:'Pharmacology atlas'}[p]||p):({physiology:'Physiology',anatomy:'Surgical anatomy',tools:'Calculators',pharmacology:'Pharmacology'}[p]||p);
 const pageName=(s,p)=>s==='pharm'?({anatomy:'body maps',atlas:'atlas'}[p]||p):(PAGE_NAMES[p]||p);
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
@@ -32,11 +33,11 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     h+='<div class="search"><input aria-label="Filter this page" id="q" placeholder="'+escH(BODY.dataset.filterPh||'Filter this page')+'" type="search"></div>';
     h+='<div class="navlabel">On this page</div><nav id="nav" aria-label="Topics">'+navHTML()+'</nav>';
     h+='<button type="button" class="navspecs-toggle" aria-expanded="'+(SPEC?'false':'true')+'" aria-controls="navspecs">Specialties<span class="chev" aria-hidden="true"></span></button>';
-    h+='<nav class="navspecs" id="navspecs" aria-label="Specialties"'+(SPEC?' hidden':'')+'>'+(M.specs||[]).map(s=>{
-      const live=s.status==='live';const href=live?pageHref(s.id+'/'+(s.id===SPEC?PKIND:s.pages[0])):pageHref('hub')+'#spec-'+s.id;
-      return '<a href="'+href+'"'+(s.id===SPEC?' aria-current="true"':'')+(live?'':' class="planned"')+'><span class="sdot '+s.id+'" aria-hidden="true"></span>'+escH(s.name)+(live?'':'<small>planned</small>')+'</a>';}).join('')+'</nav>';
+    h+='<nav class="navspecs" id="navspecs" aria-label="Specialties"'+(SPEC?' hidden':'')+'>'+specGroups().map(g=>
+      '<div class="navsgroup"><div class="navsgroup-h">'+escH(g.name)+'</div>'+g.specs.map(specNav).join('')+'</div>').join('')+'</nav>';
     h+='<div class="navlabel">Status</div><div class="status">'+escH(M.site.status||'Educational reference. Simplified schematics; verify clinical details against current sources.')+'</div>';
     aside.innerHTML=h;
+    aside.querySelectorAll('.navspec-btn').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));$(b.getAttribute('aria-controls')).hidden=!o;}));
     const tg=aside.querySelector('.navspecs-toggle'),ns=$('navspecs');
     if(!SPEC&&window.matchMedia&&matchMedia('(max-width:980px)').matches){ns.hidden=true;tg.setAttribute('aria-expanded','false');} // hub on phones: the grid already lists them
     tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));});
@@ -53,6 +54,21 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
   }
   const ft=document.querySelector('[data-shell="footer"]');
   if(ft)ft.textContent=M.site.footer||M.site.title;
+  // sidebar specialties: grouped like the hub (site.config.json groups); each specialty is a dropdown of its pages
+  function specGroups(){
+    const gs=(M.groups||[]).map(g=>({name:g.name,specs:g.specs.map(id=>specById[id]).filter(Boolean)}));
+    const rest=(M.specs||[]).filter(s=>!gs.some(g=>g.specs.includes(s)));
+    if(rest.length)gs.push({name:gs.length?'More':'Specialties',specs:rest});
+    return gs;
+  }
+  function specNav(s){
+    const live=s.status==='live',dot='<span class="sdot '+s.id+'" aria-hidden="true"></span>',on=s.id===SPEC;
+    if(!live)return '<a class="navspec-link planned" href="'+pageHref('hub')+'#spec-'+s.id+'">'+dot+escH(s.name)+'<small>planned</small></a>';
+    if(s.pages.length===1)return '<a class="navspec-link" href="'+pageHref(s.id+'/'+s.pages[0])+'"'+(on?' aria-current="page"':'')+'>'+dot+escH(s.name)+'</a>';
+    const id='navspec-'+s.id;
+    return '<div class="navspec'+(on?' cur':'')+'"><button type="button" class="navspec-btn" aria-expanded="'+on+'" aria-controls="'+id+'">'+dot+'<span class="nm">'+escH(s.name)+'</span><span class="chev" aria-hidden="true"></span></button>'+
+      '<div class="navspec-pages" id="'+id+'"'+(on?'':' hidden')+'>'+s.pages.map(p=>{const k=s.id+'/'+p;return '<a href="'+pageHref(k)+'"'+(k===PAGE?' aria-current="page"':'')+'>'+escH(PAGE_LABEL(s.id,p))+'</a>';}).join('')+'</div></div>';
+  }
   function tabsHTML(){
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');

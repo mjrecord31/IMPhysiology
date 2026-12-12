@@ -5,6 +5,16 @@
     "footer": "IM Physiology & Surgical Anatomy Atlas · educational reference for internal medicine residents and fellows · simplified schematics, not to scale",
     "status": "Educational reference. Simplified schematics; verify clinical details against current sources."
   },
+  "groups": [
+    {"name": "Heart", "specs": ["cardio", "ecg"]},
+    {"name": "Lungs and critical care", "specs": ["pulm", "icu"]},
+    {"name": "Kidney, fluids and electrolytes", "specs": ["renal", "lytes"]},
+    {"name": "Gut and hormones", "specs": ["gi", "endo"]},
+    {"name": "Blood, cancer and infection", "specs": ["heme", "onc", "id", "allergy"]},
+    {"name": "Brain, joints and skin", "specs": ["neuro", "rheum", "derm"]},
+    {"name": "Medicines and the whole patient", "specs": ["pharm", "tox", "geri"]},
+    {"name": "Surgery and procedures", "specs": ["surg", "ob", "devices"]}
+  ],
   "specs": [
     {"id": "gi", "name": "Gastroenterology & hepatology", "short": "GI", "status": "live", "pages": ["physiology", "anatomy"],
      "blurb": "Esophagus to motility: acid secretion, absorption, portal flow, bilirubin, bile acids. 69 post-surgical and endoscopic anatomies."},

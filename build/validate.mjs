@@ -127,6 +127,11 @@ export function run() {
   if (fs.existsSync(anatDir)) for (const f of walk(anatDir).filter(f => f.endsWith('.json'))) validateAnatomyFile(f);
   const pageFiles = [path.join(ROOT, 'index.html'), ...config().specs.flatMap(s => s.pages.map(p => path.join(ROOT, s.id, p + '.html')))].filter(f => fs.existsSync(f));
   pageFiles.forEach(validatePage);
+  { // sidebar and hub groups: every specialty in exactly one group
+    const ids = config().specs.map(s => s.id), seen = {};
+    for (const g of config().groups || []) for (const id of g.specs) { if (!ids.includes(id)) err('site.config.json', 'group ' + g.name + ' lists unknown spec ' + id); if (seen[id]) err('site.config.json', id + ' is in two groups'); seen[id] = 1; }
+    if (config().groups) for (const id of ids) if (!seen[id]) err('site.config.json', id + ' is in no group');
+  }
   for (const s of config().specs.filter(s => s.status === 'live')) for (const p of s.pages) if (!fs.existsSync(path.join(ROOT, s.id, p + '.html'))) err('site.config.json', s.id + '/' + p + '.html is live but missing');
   return { errors, warnings };
 }
