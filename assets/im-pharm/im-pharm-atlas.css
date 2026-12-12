@@ -179,3 +179,25 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
   .ipa-table td{border:0;padding:3px 12px;display:grid;grid-template-columns:minmax(92px,38%) 1fr;gap:8px}
   .ipa-table td::before{content:attr(data-label);font-weight:700;color:var(--sub);font-size:12.5px}
 }
+/* stage 4: animation bar and particles */
+.ipa-anim-bar{padding:8px 12px 6px;border-bottom:1px solid var(--line);background:var(--wash);font-size:13px}
+.ipa-anim-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.ipa-anim-h{font-weight:800;color:var(--ink);margin-right:auto}
+.ipa-anim-mode{display:inline-flex;flex-wrap:wrap;gap:4px}
+.ipa-anim-mode[hidden]{display:none}
+.ipa-anim-bar button{font:inherit;font-size:12.5px;font-weight:700;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);border-radius:999px;padding:4px 11px;cursor:pointer}
+.ipa-anim-bar button:hover{background:var(--hover)}
+.ipa-anim-bar button[aria-pressed="true"]{background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg)}
+.ipa-anim-play::before{content:"▶ "}.ipa-anim-play[aria-pressed="true"]::before{content:"❚❚ "}
+.ipa-anim-cap{margin:6px 0 2px;color:var(--sub);line-height:1.4}
+.ipa-anim-key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--sub)}
+.pk-key{display:inline-flex;align-items:center;gap:4px}
+.pfig .ipa-anim-key svg{display:inline-block;width:14px;height:14px;min-width:0;flex:none}
+.ipa-has-anim .pfx{display:none}
+.pk{stroke:var(--paper);stroke-width:1}
+.pk-ion{fill:var(--c-fat)}.pk-water{fill:var(--c-vein)}.pk-glucose{fill:var(--c-panc)}.pk-factor{fill:var(--c-art)}.pk-platelet{fill:var(--c-nerve)}
+.pk-catechol{fill:var(--c-horm)}.pk-cytokine{fill:var(--c-acid)}.pk-hormone{fill:var(--c-tisln)}.pk-bacteria{fill:var(--c-bile)}.pk-blood{fill:var(--c-art)}
+.pk-air{fill:none;stroke:var(--c-vein);stroke-width:1.6}.pk-signal{fill:none;stroke:var(--c-panc);stroke-width:2}
+.pk-drug{fill:var(--ipa-badge)}.pk .pk-in{fill:var(--paper);stroke:none}
+.pk-dim{opacity:.25}
+.pk-block circle{fill:var(--paper);stroke:var(--c-acid);stroke-width:2}.pk-block path{stroke:var(--c-acid);stroke-width:2.2;fill:none}

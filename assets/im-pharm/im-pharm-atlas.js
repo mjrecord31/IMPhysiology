@@ -227,6 +227,7 @@
     $$('[role=tab]', ex.tabs).forEach(function (b) { var on = b.getAttribute('data-view') === v; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; });
     ex.fig.setAttribute('aria-labelledby', 'ipa-tab-' + v);
     ex.svg = renderScene($('.pfig-svgwrap', ex.fig), EXV[v].scene, true);
+    if (window.IMPharmAnim) IMPharmAnim.scene(ex.fig, ex.svg, EXV[v].scene);
     $('.pfig-title', ex.fig).textContent = 'Anatomy explorer: ' + EXV[v].label;
     $$('.pa-s', ex.svg).forEach(function (g) { onKey(g, function () { explorerSelect(g.getAttribute('data-s')); }); });
     if (!keepSel) explorerSelect(null);
@@ -362,6 +363,7 @@
     chips.className = 'ipa-chips ipa-mapcls'; chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', mp.title + ': drug classes on the map');
     mount.appendChild(tabs); mount.appendChild(filt); mount.appendChild(chips); mount.appendChild(fig);
     var svg = renderScene($('.pfig-svgwrap', fig), mp.scene, false), det = $('.ipa-detail', fig);
+    if (window.IMPharmAnim) IMPharmAnim.map(fig, svg, mp.scene);
     $$('.ipa-chip', filt).forEach(function (b) { b.addEventListener('click', function () {
       st.f = b.getAttribute('data-f');
       $$('.ipa-chip', filt).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
@@ -383,6 +385,7 @@
       st.cls = cid;
       highlight(svg, cid);
       $$('.ipa-chip', chips).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cls') === cid)); });
+      if (window.IMPharmAnim) IMPharmAnim.select(fig, cid);
       if (!cid) { det.innerHTML = ''; return; }
       det.innerHTML = classCard(cid, null) + '<p class="ipa-maplink">Open in its mechanism atlas: ' + classLinks([cid]) + '</p>';
       wireCard(det, cid);
