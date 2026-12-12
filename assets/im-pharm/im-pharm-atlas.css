@@ -144,3 +144,10 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 @media (prefers-reduced-motion:reduce){.ipa-svg [data-p]{transition:none}}
 /* tall scenes (whole body) stay a sensible size outside full screen */
 .ipa-fig:not(.vz-full) .ipa-svg[data-scene="body"]{max-width:400px;min-width:0;margin:0 auto}
+.ipa-svg .o-om{fill:none;stroke:var(--c-base);stroke-width:1.6;stroke-dasharray:6 4}
+.ipa-svg .o-dna{fill:none;stroke:var(--c-nerve);stroke-width:2.2}
+.ipa-svg .o-fwall{fill:var(--c-base);fill-opacity:.18;stroke:var(--c-base);stroke-width:1.6}
+.ipa-svg .o-erg{stroke:var(--c-horm);stroke-width:3;stroke-linecap:round}
+.ipa-svg .o-nuc{fill:var(--c-horm);fill-opacity:.08;stroke:var(--c-horm);stroke-width:1.4;stroke-dasharray:5 3}
+.ipa-svg .o-ves circle{fill:var(--paper);stroke:var(--c-nerve);stroke-width:1.4}
+.ipa-svg .o-xtal{stroke:var(--c-fat);stroke-width:2.4;stroke-linecap:round}

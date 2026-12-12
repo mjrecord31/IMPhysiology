@@ -4,7 +4,7 @@
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -27,6 +27,13 @@ const MODS = {
   thyroid: { kicker: 'Endocrine', title: 'Thyroid drugs', lede: 'Thionamides block thyroid peroxidase, radioiodine is trapped by the sodium–iodide symporter, β-blockers treat symptoms and levothyroxine replaces T4.' },
   adrenal: { kicker: 'Endocrine', title: 'Adrenal and glucocorticoid drugs', lede: 'Glucocorticoids and fludrocortisone act on the glucocorticoid and mineralocorticoid receptors; in Cushing syndrome, steroidogenesis inhibitors block cortisol synthesis and mifepristone blocks its receptor.' },
   osteo: { kicker: 'Endocrine', title: 'Osteoporosis', lede: 'Bisphosphonates and denosumab slow osteoclasts; teriparatide, abaloparatide and romosozumab build bone through the osteoblast.' },
+  antibac: { kicker: 'Infectious disease', title: 'Antibacterials by target', lede: 'β-lactams and vancomycin attack the wall, daptomycin the membrane, aminoglycosides, tetracyclines, macrolides and linezolid the ribosome, fluoroquinolones and rifamycins the DNA machinery, and TMP-SMX the folate pathway.' },
+  antifungal: { kicker: 'Infectious disease', title: 'Antifungals', lede: 'Azoles block ergosterol synthesis, amphotericin binds ergosterol, echinocandins block glucan synthase and flucytosine is turned into 5-FU only inside fungi.' },
+  antiviral: { kicker: 'Infectious disease', title: 'Antivirals', lede: 'HIV drugs block reverse transcriptase, integrase and protease; influenza, SARS-CoV-2, HCV and herpesvirus drugs each block one viral enzyme.' },
+  dmards: { kicker: 'Rheumatology', title: 'DMARDs and biologics', lede: 'Methotrexate anchors RA treatment; biologics block TNF, IL-6, T-cell co-stimulation or B cells, and JAK inhibitors block cytokine signalling inside the cell. IL-17 and IL-23 blockers treat psoriatic disease and spondyloarthritis.' },
+  gout: { kicker: 'Rheumatology', title: 'Gout', lede: 'Colchicine, NSAIDs, steroids or IL-1 blockade settle the flare; xanthine oxidase inhibitors, uricosurics and uricase lower urate.' },
+  opioids: { kicker: 'Neurology and addiction', title: 'Opioids and opioid use disorder', lede: 'Full agonists, the partial agonist buprenorphine and the antagonist naloxone all act at the μ receptor; α2 agonists treat the adrenergic symptoms of withdrawal.' },
+  alcohol: { kicker: 'Neurology and addiction', title: 'Alcohol withdrawal and alcohol use disorder', lede: 'Benzodiazepines restore GABA tone in withdrawal; naltrexone, acamprosate and disulfiram act on the μ receptor, glutamate signalling and aldehyde dehydrogenase.' },
   antiplatelet: { kicker: 'Hematology', title: 'Antiplatelet drugs', lede: 'Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.' },
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
@@ -37,8 +44,11 @@ const PAGES = {
   renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
   pulm: { name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
   endo: { name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
+  id: { name: 'Infectious disease', mods: ['antibac', 'antifungal', 'antiviral'], views: ['bug', 'fungus', 'virus', 'body'], refs: ['idsamrsa', 'merino', 'pappas', 'patterson', 'gandhi', 'uyeki'], texts: ['label'] },
+  rheum: { name: 'Rheumatology', mods: ['dmards', 'gout'], views: ['immune', 'urate', 'body'], refs: ['acrra', 'eularra', 'oralsurv', 'acrgout', 'cares'], texts: ['label'] },
+  neuro: { name: 'Neurology', mods: ['opioids', 'alcohol'], views: ['synapse', 'body'], refs: ['cdcopioid', 'asamaws', 'reus', 'jonas'], texts: ['label'] },
 };
-const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone'],
+const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';

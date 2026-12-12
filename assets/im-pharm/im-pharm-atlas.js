@@ -175,9 +175,11 @@
     hpa: { label: 'Adrenal axis', scene: 'hpa' },
     bone: { label: 'Bone remodelling', scene: 'bone' },
     bug: { label: 'Bacterium', scene: 'bug' },
+    fungus: { label: 'Fungal cell', scene: 'fungus' },
     virus: { label: 'Virus life cycle', scene: 'virus' },
     immune: { label: 'Immune synapse', scene: 'immune' },
     synapse: { label: 'Synapse', scene: 'synapse' },
+    urate: { label: 'Urate and the gouty joint', scene: 'urate' },
     pressor: { label: 'Vasopressor receptors', scene: 'pressor' },
     mast: { label: 'Mast cell', scene: 'mast' }
   };

@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">23 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">30 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
 <p>Drug classes drawn where they act, from anatomy to target to mechanism to physiologic effect to clinical use. Each specialty also has its own pharmacology page with just its modules.</p>
-<div class="chips"><span class="chip">20 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<div class="chips"><span class="chip">27 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse"></div>
 </section>
 <section class="section searchable" id="ipa-m-htn">
 <div class="clinical-label">Cardiovascular · mechanism atlas</div>
@@ -130,6 +130,48 @@
 <h2>Osteoporosis</h2>
 <p>Bisphosphonates and denosumab slow osteoclasts; teriparatide, abaloparatide and romosozumab build bone through the osteoblast.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="osteo"></div>
+</section>
+<section class="section searchable" id="ipa-m-antibac">
+<div class="clinical-label">Infectious disease · mechanism atlas</div>
+<h2>Antibacterials by target</h2>
+<p>β-lactams and vancomycin attack the wall, daptomycin the membrane, aminoglycosides, tetracyclines, macrolides and linezolid the ribosome, fluoroquinolones and rifamycins the DNA machinery, and TMP-SMX the folate pathway.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="antibac"></div>
+</section>
+<section class="section searchable" id="ipa-m-antifungal">
+<div class="clinical-label">Infectious disease · mechanism atlas</div>
+<h2>Antifungals</h2>
+<p>Azoles block ergosterol synthesis, amphotericin binds ergosterol, echinocandins block glucan synthase and flucytosine is turned into 5-FU only inside fungi.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="antifungal"></div>
+</section>
+<section class="section searchable" id="ipa-m-antiviral">
+<div class="clinical-label">Infectious disease · mechanism atlas</div>
+<h2>Antivirals</h2>
+<p>HIV drugs block reverse transcriptase, integrase and protease; influenza, SARS-CoV-2, HCV and herpesvirus drugs each block one viral enzyme.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="antiviral"></div>
+</section>
+<section class="section searchable" id="ipa-m-dmards">
+<div class="clinical-label">Rheumatology · mechanism atlas</div>
+<h2>DMARDs and biologics</h2>
+<p>Methotrexate anchors RA treatment; biologics block TNF, IL-6, T-cell co-stimulation or B cells, and JAK inhibitors block cytokine signalling inside the cell. IL-17 and IL-23 blockers treat psoriatic disease and spondyloarthritis.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="dmards"></div>
+</section>
+<section class="section searchable" id="ipa-m-gout">
+<div class="clinical-label">Rheumatology · mechanism atlas</div>
+<h2>Gout</h2>
+<p>Colchicine, NSAIDs, steroids or IL-1 blockade settle the flare; xanthine oxidase inhibitors, uricosurics and uricase lower urate.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gout"></div>
+</section>
+<section class="section searchable" id="ipa-m-opioids">
+<div class="clinical-label">Neurology and addiction · mechanism atlas</div>
+<h2>Opioids and opioid use disorder</h2>
+<p>Full agonists, the partial agonist buprenorphine and the antagonist naloxone all act at the μ receptor; α2 agonists treat the adrenergic symptoms of withdrawal.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="opioids"></div>
+</section>
+<section class="section searchable" id="ipa-m-alcohol">
+<div class="clinical-label">Neurology and addiction · mechanism atlas</div>
+<h2>Alcohol withdrawal and alcohol use disorder</h2>
+<p>Benzodiazepines restore GABA tone in withdrawal; naltrexone, acamprosate and disulfiram act on the μ receptor, glutamate signalling and aldehyde dehydrogenase.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="alcohol"></div>
 </section>
 <section class="section searchable" id="ipa-m-antiplatelet">
 <div class="clinical-label">Hematology · mechanism atlas</div>
@@ -241,6 +283,21 @@
 <li><a href="https://doi.org/10.1056/NEJMoa0809493" rel="noopener" target="_blank">Cummings SR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis. N Engl J Med 2009;361:756</a></li>
 <li><a href="https://doi.org/10.1056/NEJM200105103441904" rel="noopener" target="_blank">Neer RM, et al. Effect of parathyroid hormone (1-34) on fractures and bone mineral density in postmenopausal women with osteoporosis. N Engl J Med 2001;344:1434</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1708322" rel="noopener" target="_blank">Saag KG, et al. Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis. N Engl J Med 2017;377:1417</a></li>
+<li><a href="https://doi.org/10.1093/cid/ciq146" rel="noopener" target="_blank">Liu C, et al. Clinical practice guidelines by the infectious diseases society of america for the treatment of methicillin-resistant Staphylococcus aureus infections in adults and children. Clin Infect Dis 2011;52:e18</a></li>
+<li><a href="https://doi.org/10.1001/jama.2018.12163" rel="noopener" target="_blank">Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984</a></li>
+<li><a href="https://doi.org/10.1093/cid/civ933" rel="noopener" target="_blank">Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis 2016;62:e1</a></li>
+<li><a href="https://doi.org/10.1093/cid/ciw326" rel="noopener" target="_blank">Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis 2016;63:e1</a></li>
+<li><a href="https://doi.org/10.1001/jama.2022.22246" rel="noopener" target="_blank">Gandhi RT, et al. Antiretroviral Drugs for Treatment and Prevention of HIV Infection in Adults: 2022 Recommendations of the International Antiviral Society-USA Panel. JAMA 2023;329:63</a></li>
+<li><a href="https://doi.org/10.1093/cid/ciy866" rel="noopener" target="_blank">Uyeki TM, et al. Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenzaa. Clin Infect Dis 2019;68:e1</a></li>
+<li><a href="https://doi.org/10.1002/acr.24596" rel="noopener" target="_blank">Fraenkel L, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res (Hoboken) 2021;73:924</a></li>
+<li><a href="https://doi.org/10.1136/ard-2022-223356" rel="noopener" target="_blank">Smolen JS, et al. EULAR recommendations for the management of rheumatoid arthritis with synthetic and biological disease-modifying antirheumatic drugs: 2022 update. Ann Rheum Dis 2023;82:3</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2109927" rel="noopener" target="_blank">Ytterberg SR, et al. Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis. N Engl J Med 2022;386:316</a></li>
+<li><a href="https://doi.org/10.1002/acr.24180" rel="noopener" target="_blank">FitzGerald JD, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res (Hoboken) 2020;72:744</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1710895" rel="noopener" target="_blank">White WB, et al. Cardiovascular Safety of Febuxostat or Allopurinol in Patients with Gout. N Engl J Med 2018;378:1200</a></li>
+<li><a href="https://doi.org/10.15585/mmwr.rr7103a1" rel="noopener" target="_blank">Dowell D, et al. CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022. MMWR Recomm Rep 2022;71:1</a></li>
+<li><a href="https://doi.org/10.1097/ADM.0000000000000668" rel="noopener" target="_blank">The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management. J Addict Med 2020;14:1</a></li>
+<li><a href="https://doi.org/10.1176/appi.ajp.2017.1750101" rel="noopener" target="_blank">Reus VI, et al. The American Psychiatric Association Practice Guideline for the Pharmacological Treatment of Patients With Alcohol Use Disorder. Am J Psychiatry 2018;175:86</a></li>
+<li><a href="https://doi.org/10.1001/jama.2014.3628" rel="noopener" target="_blank">Jonas DE, et al. Pharmacotherapy for adults with alcohol use disorders in outpatient settings: a systematic review and meta-analysis. JAMA 2014;311:1889</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol></div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
 <p class="note ipa-foot"><b>Educational summary. Verify doses and labeling locally.</b></p></section>
@@ -256,11 +313,17 @@
 <script src="../assets/im-pharm/data-renal.js"></script>
 <script src="../assets/im-pharm/data-pulm.js"></script>
 <script src="../assets/im-pharm/data-endo.js"></script>
+<script src="../assets/im-pharm/data-id.js"></script>
+<script src="../assets/im-pharm/data-rheum.js"></script>
+<script src="../assets/im-pharm/data-neuro.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
 <script src="../assets/im-pharm/art-heme.js"></script>
 <script src="../assets/im-pharm/art-renal.js"></script>
 <script src="../assets/im-pharm/art-pulm.js"></script>
 <script src="../assets/im-pharm/art-endo.js"></script>
+<script src="../assets/im-pharm/art-id.js"></script>
+<script src="../assets/im-pharm/art-rheum.js"></script>
+<script src="../assets/im-pharm/art-neuro.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>
 </body></html>
