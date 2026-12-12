@@ -871,8 +871,8 @@ body[data-page="hub"],body[data-page="patient"]{
 .pd-search input:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
 .pd-filters{margin:12px 0 4px;display:flex;flex-direction:column;gap:8px}
 .pd-chiprow{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
-.pd-subrow{align-items:center;margin:2px 0 6px;padding:8px 0 4px 12px;border-left:3px solid var(--line)}.pd-subrow[hidden]{display:none}
-.pd-sublab{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
+.pd-subrow{align-items:center;margin:8px 0 6px;padding:2px 0 4px 12px;border-left:3px solid var(--line)}.pd-subrow[hidden]{display:none}
+.pd-sublab{flex-basis:100%;font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:0 0 2px}
 @media (max-width:600px){.pd-subrow{gap:5px;padding-left:9px}.pd-subrow .pd-chip{min-height:30px;padding:4px 9px;font-size:12px}.pd-sublab{flex-basis:100%}}
 .pd-chip{min-height:36px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--btnline);border-radius:999px;background:var(--pill);color:var(--btnfg);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .pd-chip span{font-size:11px;color:var(--muted);font-weight:600}
@@ -2049,15 +2049,18 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
   function renderChips() {
     const n = name => all.filter(d => d.category === name).length;
     $('pd-cats').innerHTML = chip('All <span>' + all.length + '</span>', state.cat === 'All', 'data-cat="All"') +
-      cats.map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
+      cats.filter(c => !(c.groups && c.groups.length)).map(c => chip(esc(c.name) + ' <span>' + n(c.name) + '</span>', state.cat === c.name, 'data-cat="' + esc(c.name) + '"')).join('') +
       chip('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Favorites <span>' + favs.size + '</span>', state.cat === 'Favorites', 'data-cat="Favorites"', ' pd-chip-fav');
-    // second row: body-system groups inside a large category (surgery), shown only while that category is picked
-    const sub = $('pd-subcats'), groups = (catOf(state.cat).groups || []).filter(g => all.some(d => d.category === state.cat && d.group === g.name));
+    // grouped categories (surgery): always shown as their own labelled row of body-system chips, never as one large chip
+    const sub = $('pd-subcats'), gcat = cats.find(c => c.groups && c.groups.length);
     if (sub) {
+      const groups = gcat ? gcat.groups.filter(g => all.some(d => d.category === gcat.name && d.group === g.name)) : [];
       sub.hidden = !groups.length;
-      sub.setAttribute('aria-label', 'Filter ' + state.cat + ' by body system');
-      sub.innerHTML = groups.length ? '<span class="pd-sublab">Body system</span>' + chip('All <span>' + n(state.cat) + '</span>', !state.group, 'data-group=""') +
-        groups.map(g => chip(esc(g.name) + ' <span>' + all.filter(d => d.category === state.cat && d.group === g.name).length + '</span>', state.group === g.name, 'data-group="' + esc(g.name) + '"')).join('') : '';
+      if (groups.length) {
+        sub.setAttribute('aria-label', gcat.name + ' by body system');
+        sub.innerHTML = '<span class="pd-sublab">' + esc(gcat.name) + ' by body system</span>' +
+          groups.map(g => chip(esc(g.name) + ' <span>' + all.filter(d => d.category === gcat.name && d.group === g.name).length + '</span>', state.cat === gcat.name && state.group === g.name, 'data-cat="' + esc(gcat.name) + '" data-group="' + esc(g.name) + '"')).join('');
+      }
     }
     $('pd-topics').innerHTML = topics.map(t => chip(esc(t.name), state.topic === t.id, 'data-topic="' + esc(t.id) + '"')).join('');
     $('pd-colls').innerHTML = colls.map(c => '<button type="button" class="pd-coll" aria-pressed="' + (state.coll === c.id) + '" data-coll="' + esc(c.id) + '"><b>' + esc(c.name) + '</b><span>' + esc(c.description || '') + '</span><small>' + c.diagrams.length + ' diagrams</small></button>').join('');
@@ -2111,8 +2114,7 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
 
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.cat) { state.cat = t.dataset.cat; state.group = ''; update(); return; }
-    if (t.dataset.group !== undefined) { state.group = t.dataset.group; update(); return; }
+    if (t.dataset.cat) { state.cat = t.dataset.cat; state.group = t.dataset.group || ''; update(); return; }
     if (t.dataset.topic) { state.topic = state.topic === t.dataset.topic ? '' : t.dataset.topic; update(); return; }
     if (t.dataset.coll) { state.coll = state.coll === t.dataset.coll ? '' : t.dataset.coll; update(); if (state.coll) grid.scrollIntoView({ block: 'nearest' }); return; }
     if (t.dataset.fav) {
