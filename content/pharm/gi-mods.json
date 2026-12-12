@@ -1,0 +1,67 @@
+{
+ "giacid": {
+  "kicker": "Gastroenterology",
+  "title": "Acid secretion & mucosal protection",
+  "lede": "Three signals (histamine from ECL cells, acetylcholine from the vagus, gastrin from antral G cells) converge on the parietal cell. Every route ends at one final common pathway: the H+/K+ ATPase."
+ },
+ "gigerd": {
+  "kicker": "Gastroenterology",
+  "title": "GERD",
+  "lede": "Reflux happens when the antireflux barrier (LES, crural diaphragm) relaxes transiently over a post-meal acid pocket. Drugs either make the refluxate less acidic or physically block it."
+ },
+ "gimotility": {
+  "kicker": "Gastroenterology",
+  "title": "Gastroparesis & motility",
+  "lede": "Gastric emptying depends on acetylcholine released by myenteric neurons onto smooth muscle. Prokinetics either increase that acetylcholine (5-HT4 agonists, D2 blockers) or act directly on the muscle (motilin agonists)."
+ },
+ "giemesis": {
+  "kicker": "Gastroenterology",
+  "title": "Nausea & vomiting",
+  "lede": "Four inputs reach the medullary vomiting network: vagal afferents from the gut, the chemoreceptor trigger zone in the area postrema, the vestibular system and higher cortical centers. Match the antiemetic to the input."
+ },
+ "giconstip": {
+  "kicker": "Gastroenterology",
+  "title": "Constipation",
+  "lede": "Stool water is set by two opposing transport systems on the colonocyte: chloride secretion (CFTR, ClC-2) pulls water in; sodium absorption (NHE3) pulls water out. Laxatives add water, add secretion, block absorption or drive propulsion."
+ },
+ "gidiarrhea": {
+  "kicker": "Gastroenterology",
+  "title": "Diarrhea",
+  "lede": "Antidiarrheals slow transit through enteric μ-opioid receptors, reduce secretion, or bind the bile acids that drive colonic secretion after ileal disease or cholecystectomy."
+ },
+ "giibs": {
+  "kicker": "Gastroenterology",
+  "title": "Irritable bowel syndrome",
+  "lede": "IBS is a disorder of gut–brain interaction: smooth muscle spasm, altered luminal fluid and visceral hypersensitivity. Pick the drug for the dominant symptom: pain and spasm, IBS-C or IBS-D."
+ },
+ "gihe": {
+  "kicker": "Gastroenterology",
+  "title": "Hepatic encephalopathy",
+  "lede": "Colonic bacteria make ammonia from protein and urea. In cirrhosis it bypasses the failing liver through portosystemic shunts and reaches the brain. Lactulose traps and expels it; rifaximin reduces the bacteria that make it."
+ },
+ "giportal": {
+  "kicker": "Gastroenterology",
+  "title": "Portal hypertension",
+  "lede": "Portal pressure = portal blood flow × intrahepatic resistance. Non-selective β-blockers cut the flow; carvedilol also lowers the resistance; octreotide constricts the splanchnic bed during acute bleeding."
+ },
+ "giascites": {
+  "kicker": "Gastroenterology",
+  "title": "Ascites",
+  "lede": "Splanchnic vasodilation lowers effective arterial volume, activating renin–angiotensin–aldosterone. The kidney retains sodium and water, which leaks into the peritoneum. Diuretics target that sodium retention."
+ },
+ "gipancreas": {
+  "kicker": "Gastroenterology",
+  "title": "Exocrine pancreatic insufficiency",
+  "lede": "Steatorrhea appears once lipase output falls below about 10% of normal. Pancrelipase replaces the missing enzymes, which are released in the duodenum where food and enzyme must meet."
+ },
+ "gibiliary": {
+  "kicker": "Gastroenterology",
+  "title": "Gallstones & cholestasis",
+  "lede": "Cholesterol stones form when bile holds more cholesterol than bile acids and phospholipids can carry. Ursodiol makes bile less saturated and more hydrophilic."
+ },
+ "giibd": {
+  "kicker": "Gastroenterology",
+  "title": "Inflammatory bowel disease",
+  "lede": "The inflammatory cascade from barrier breach to lymphocyte homing, with every conventional, biologic and small-molecule therapy placed where it acts."
+ }
+}

@@ -185,8 +185,21 @@
     emesis: { label: 'Nausea pathways', scene: 'emesis' },
     marrow: { label: 'Bone marrow', scene: 'marrow' },
     kinin: { label: 'Bradykinin pathway', scene: 'kinin' },
-    mast: { label: 'Mast cell', scene: 'mast' }
+    mast: { label: 'Mast cell', scene: 'mast' },
+    gitrunk: { label: 'Abdominal organs', scene: 'giTrunk' },
+    gigland: { label: 'Gastric gland', scene: 'giGland' },
+    giwall: { label: 'Gut wall and colonocyte', scene: 'giWall' },
+    giemesis: { label: 'Emetic circuitry', scene: 'giEmesis' },
+    giimmune: { label: 'Gut immune system', scene: 'giIbd' }
   };
+  /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
+  function drugCls(did) {
+    var g = G[did]; if (!g) return null;
+    var ks = [g.cls].concat(g.also || []).filter(function (k) { return C[k]; });
+    for (var i = 0; i < ks.length; i++) { var h = homeOf(ks[i]); if (h && h.local) return ks[i]; }
+    for (i = 0; i < ks.length; i++) if (homeOf(ks[i])) return ks[i];
+    return null;
+  }
   var ex = null;
   function homeOf(cid) { /* a module mounted on this page, else the spec page that hosts the class */
     var ms = (C[cid] && C[cid].modules) || [];
@@ -241,7 +254,9 @@
     det.innerHTML = '<div class="ipa-card"><div class="ipa-card-h"><h3>' + esc(name) + '</h3>' + (s ? '<span class="chip">' + esc(sysName(s.sys)) + '</span>' : '') + '</div>' +
       (s ? '<p>' + esc(s.anat) + '</p>' : '') +
       (s && s.classes && s.classes.length ? '<h4>Drug classes acting here</h4><div class="ipa-dchips">' + classLinks(s.classes) + '</div>' : '') +
-      (s && s.pearl ? '<div class="pbox pearl"><b class="pk">Pearl</b><p>' + esc(s.pearl) + '</p></div>' : '') + '</div>';
+      (s && s.targets && s.targets.length ? '<h4>Drug targets here</h4>' + list(s.targets) : '') +
+      (s && (s.pearl || s.board) ? '<div class="pgrid">' + (s.pearl ? '<div class="pbox pearl"><b class="pk">Pearl</b><p>' + esc(s.pearl) + '</p></div>' : '') +
+        (s.board ? '<div class="pbox hy"><b class="pk">Board point</b><p>' + esc(s.board) + '</p></div>' : '') + '</div>' : '') + '</div>';
     $$('[data-go]', det).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
   }
 
@@ -251,7 +266,7 @@
     var pool = local.length ? local : Object.keys(MOD);
     var clsIds = [], seen = {};
     pool.forEach(function (m) { MOD[m].classes.forEach(function (c) { if (!seen[c]) { seen[c] = 1; clsIds.push(c); } }); });
-    var drugIds = Object.keys(G).filter(function (d) { return seen[G[d].cls]; });
+    var drugIds = Object.keys(G).filter(function (d) { return [G[d].cls].concat(G[d].also || []).some(function (k) { return seen[k]; }); });
     var fid = 'ipa-find-' + (++uid);
     mount.innerHTML = '<div class="ipa-finder"><label for="' + fid + '">Find a drug, class, target or receptor</label>' +
       '<input id="' + fid + '" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. apixaban, NKCC2, β1, neprilysin">' +
@@ -259,7 +274,7 @@
     var inp = $('input', mount), res = $('.ipa-fres', mount), cnt = $('.ipa-fcount', mount);
     var norm = function (s) { return String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/β/g, 'beta ').replace(/α/g, 'alpha '); };
     var idx = clsIds.map(function (c) { var k = C[c]; return { id: 'ipa-c-' + c, t: k.name, sub: k.target, kind: 'Class', s: norm([k.name, k.short, k.target, k.mech, k.tags, (k.chain || []).join(' ')].join(' ')) }; })
-      .concat(drugIds.map(function (d) { var g = G[d], k = C[g.cls]; return { id: 'ipa-d-' + d, t: g.name, sub: k.name, kind: 'Drug', s: norm([g.name, g.note, k.name, k.short, k.target, k.tags].join(' ')) }; }));
+      .concat(drugIds.map(function (d) { var g = G[d], k = C[seen[g.cls] ? g.cls : (g.also || []).filter(function (x) { return seen[x]; })[0]]; return { id: 'ipa-d-' + d, t: g.name, sub: k.name, kind: 'Drug', s: norm([g.name, g.note, k.name, k.short, k.target, k.tags].join(' ')) }; }));
     function draw() {
       var q = norm(inp.value).trim(), hits;
       if (!q) {
@@ -288,7 +303,7 @@
   function has(id) {
     var m = /^ipa-([cds])-(.+)$/.exec(id || ''); if (!m) return false;
     if (m[1] === 'c') return !!(C[m[2]] && homeOf(m[2]));
-    if (m[1] === 'd') return !!(G[m[2]] && homeOf(G[m[2]].cls));
+    if (m[1] === 'd') return !!drugCls(m[2]);
     return !!(ex && S[m[2]]);
   }
   function reveal(id) {
@@ -301,7 +316,7 @@
       }
       return false;
     }
-    var cid = m[1] === 'c' ? m[2] : (G[m[2]] && G[m[2]].cls), did = m[1] === 'd' ? m[2] : null;
+    var cid = m[1] === 'c' ? m[2] : drugCls(m[2]), did = m[1] === 'd' ? m[2] : null;
     if (!cid || !C[cid]) return false;
     var h = homeOf(cid); if (!h) return false;
     if (h.href) { location.href = did ? h.href.replace(/#.*$/, '#ipa-d-' + did) : h.href; return true; }
@@ -312,6 +327,14 @@
     return true;
   }
   function scrollTo(f) { setTimeout(function () { f.scrollIntoView({ block: 'start' }); flash(f); }, 40); }
+  /* static management flowcharts: drug chips open the drug's card; chips for drugs not in the atlas are dropped */
+  function flowInit() {
+    $$('.ipa-flow [data-go]').forEach(function (b) {
+      if (!has(b.getAttribute('data-go'))) { b.parentNode.removeChild(b); return; }
+      b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); });
+    });
+    $$('.ipa-flow .ipa-dchips').forEach(function (c) { if (!c.children.length) c.parentNode.removeChild(c); });
+  }
   function fromHash() { var h = decodeURIComponent(location.hash.slice(1)); if (/^ipa-[cds]-/.test(h)) reveal(h); }
 
   /* search entries for the site-wide index (site.js calls this while indexing the page) */
@@ -352,7 +375,7 @@
   function mapInit(mount) {
     var id = mount.getAttribute('data-map'), mp = (D.maps || {})[id];
     if (!mp || !ART[mp.scene]) { mount.textContent = ''; return; }
-    var st = { v: mp.views[0].id, f: mp.filters[0].id, cls: null };
+    var st = { v: mp.views[0].id, f: mp.filters[0].id, cls: null, t: mp.toggle ? mp.toggle.dflt : null };
     var fig = figShell(mp.title, 'Signature map', 'ipa-map');
     fig.id = 'ipa-map-' + id;
     var tabs = tablist(mp.title + ': views', mp.views, st.v, function (v) { st.v = v; apply(); });
@@ -361,7 +384,15 @@
     filt.innerHTML = '<span class="lab">Show</span>' + mp.filters.map(function (f) { return '<button type="button" class="ipa-chip" data-f="' + f.id + '" aria-pressed="' + (f.id === st.f) + '">' + esc(f.label) + '</button>'; }).join('');
     var chips = document.createElement('div');
     chips.className = 'ipa-chips ipa-mapcls'; chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', mp.title + ': drug classes on the map');
-    mount.appendChild(tabs); mount.appendChild(filt); mount.appendChild(chips); mount.appendChild(fig);
+    var tog = null;
+    if (mp.toggle) { /* a two-state switch on the artwork, e.g. healthy vs inflamed mucosa */
+      tog = document.createElement('div');
+      tog.className = 'ipa-chips ipa-filter'; tog.setAttribute('role', 'group'); tog.setAttribute('aria-label', mp.title + ': ' + mp.toggle.label);
+      tog.innerHTML = '<span class="lab">' + esc(mp.toggle.label) + '</span>' + mp.toggle.opts.map(function (o) { return '<button type="button" class="ipa-chip" data-t="' + o.id + '" aria-pressed="' + (o.id === st.t) + '">' + esc(o.label) + '</button>'; }).join('');
+    }
+    var capEl = null;
+    if (mp.views.some(function (v) { return v.cap; })) { capEl = document.createElement('p'); capEl.className = 'ipa-mapcap'; capEl.setAttribute('aria-live', 'polite'); }
+    mount.appendChild(tabs); if (capEl) mount.appendChild(capEl); mount.appendChild(filt); if (tog) mount.appendChild(tog); mount.appendChild(chips); mount.appendChild(fig);
     var svg = renderScene($('.pfig-svgwrap', fig), mp.scene, false), det = $('.ipa-detail', fig);
     if (window.IMPharmAnim) IMPharmAnim.map(fig, svg, mp.scene);
     $$('.ipa-chip', filt).forEach(function (b) { b.addEventListener('click', function () {
@@ -370,8 +401,24 @@
       apply();
     }); });
     function find(a, k) { return a.filter(function (x) { return x.id === k; })[0]; }
+    function toggle() {
+      var o = find(mp.toggle.opts, st.t);
+      $$(mp.toggle.sel, svg).forEach(function (g) { g.classList.toggle(mp.toggle.cls, !!o.on); });
+    }
+    if (tog) {
+      $$('.ipa-chip', tog).forEach(function (b) { b.addEventListener('click', function () {
+        st.t = b.getAttribute('data-t');
+        $$('.ipa-chip', tog).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        toggle();
+      }); });
+      toggle();
+    }
+    var vb0 = svg.getAttribute('viewBox');
     function apply() {
       var v = find(mp.views, st.v), f = find(mp.filters, st.f);
+      var vb = v.vb || vb0;
+      if (svg.getAttribute('viewBox') !== vb) { svg.setAttribute('viewBox', vb); var q = vb.split(' '); svg.style.setProperty('--ipa-ar', (+q[2] / +q[3]).toFixed(3)); }
+      if (capEl) capEl.textContent = v.cap || '';
       var ids = v.classes.filter(function (c) { return C[c] && (!f.classes || f.classes.indexOf(c) >= 0); });
       $$('[data-v]', svg).forEach(function (g) { g.classList.toggle('pa-dimv', !!v.lit && v.lit.indexOf(g.getAttribute('data-v')) < 0); });
       drawBadges(svg, ids, pick);
@@ -562,6 +609,7 @@
   $$('.ipa-mount[data-ipa="study"]').forEach(studyInit);
   $$('.ipa-mount[data-ipa="explorer"]').forEach(explorerInit);
   $$('.ipa-mount[data-ipa="finder"]').forEach(finderInit);
+  flowInit();
   window.IMPharmAtlas = { reveal: reveal, has: has, searchDocs: searchDocs };
   addEventListener('hashchange', fromHash);
   if (location.hash) setTimeout(fromHash, 120);

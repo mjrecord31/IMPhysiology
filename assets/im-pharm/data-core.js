@@ -6,7 +6,7 @@
     module    { spec, title, kicker, scene, intro, classes:[classId] }
     class     { name, short, sys, hook, hl:[part], chain:[anatomy, target, mechanism, effect, use], target, mech, phys,
                 uses:[], pearl, board, ae:[], pitfall, q:{q,a}, drugs:[drugId], tags }
-    drug      { name, cls, note, dose }        -> inherits everything else from its class (IMPHARM.drug(id))
+    drug      { name, cls, note, dose, also:[classId] } -> inherits everything else from its class (IMPHARM.drug(id))
     structure { name, view, sys, anat, classes:[classId], pearl }
   Adding a drug is one line in a data file: drugs: { apixaban: { name: 'Apixaban', cls: 'xai', note: '…' } }.
   Educational summary. Verify doses and labeling locally.
@@ -45,7 +45,10 @@
   /* class.drugs is filled from the drug list so the two never disagree */
   D.link = function () {
     Object.keys(D.classes).forEach(function (k) { D.classes[k].drugs = []; D.classes[k].modules = []; });
-    Object.keys(D.drugs).forEach(function (id) { var c = D.classes[D.drugs[id].cls]; if (c) c.drugs.push(id); });
+    /* a drug has one home class (cls); `also` lists other classes it is used as (metoclopramide: antiemetic and prokinetic) */
+    Object.keys(D.drugs).forEach(function (id) {
+      [D.drugs[id].cls].concat(D.drugs[id].also || []).forEach(function (k) { var c = D.classes[k]; if (c && c.drugs.indexOf(id) < 0) c.drugs.push(id); });
+    });
     /* a page loads only the data files it needs: drop classes that are not loaded */
     Object.keys(D.modules).forEach(function (m) { D.modules[m].classes = D.modules[m].classes.filter(function (c) { return D.classes[c]; }); });
     Object.keys(D.modules).forEach(function (m) { D.modules[m].classes.forEach(function (c) { if (D.classes[c]) D.classes[c].modules.push(m); }); });

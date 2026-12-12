@@ -6,7 +6,7 @@
 // Run after `node build/build.mjs`. Exits 1 on any failure.
 import { DIST, serve, browser } from './lib.mjs';
 const srv = await serve(DIST), b = await browser();
-const PAGES = ['cardio', 'heme', 'renal', 'pulm', 'endo', 'id', 'rheum', 'neuro', 'onc', 'icu', 'allergy'].map(s => s + '/pharmacology.html').concat(['pharm/atlas.html', 'pharm/anatomy.html']);
+const PAGES = ['cardio', 'heme', 'renal', 'gi', 'pulm', 'endo', 'id', 'rheum', 'neuro', 'onc', 'icu', 'allergy'].map(s => s + '/pharmacology.html').concat(['pharm/atlas.html', 'pharm/anatomy.html']);
 const running = p => p.evaluate(() => ({
   smil: [...document.querySelectorAll('svg')].filter(s => s.querySelector('animate,animateMotion,animateTransform') && !s.animationsPaused()).length,
   css: document.getAnimations().filter(a => a.playState === 'running').length }));

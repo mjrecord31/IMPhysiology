@@ -142,7 +142,19 @@
     urate: ['hormone', 'Purines become urate; the kidney excretes it; crystals trigger inflammation.'], pressor: ['catechol', 'Catecholamines, vasopressin and angiotensin II act on vessel and heart receptors.', [['M70,80 L70,112', 'catechol', 2, 1.2], ['M190,80 L190,112', 'hormone', 2, 1.2], ['M300,80 L300,112', 'hormone', 2, 1.2], ['M70,148 C90,220 150,250 170,260', 'signal', 2, 2], ['M190,148 L194,258', 'signal', 2, 2], ['M300,148 C290,220 240,250 224,260', 'signal', 2, 2], ['M470,80 L470,112', 'catechol', 2, 1.2], ['M470,148 C500,220 540,250 556,260', 'signal', 2, 2]]],
     ici: ['cytokine', 'Checkpoints PD-1 and CTLA-4 put brakes on activated T cells.', [['M110,130 L190,130', 'cytokine', 2, 1.8], ['M110,190 L190,190', 'cytokine', 2, 1.8], ['M130,340 L234,340', 'cytokine', 2, 2], ['M130,400 L234,400', 'cytokine', 2, 2], ['M512,192 L600,150', 'cytokine', 2, 1.8]]], emesis: ['signal', 'Signals from the gut and the chemoreceptor zone reach the vomiting centre.'],
     marrow: ['blood', 'Growth factors drive stem cells to neutrophils, red cells and platelets.'], kinin: ['cytokine', 'Kallikrein releases bradykinin, which opens vessels and causes swelling.'],
-    mast: ['cytokine', 'Mast cells release histamine and leukotrienes.']
+    mast: ['cytokine', 'Mast cells release histamine and leukotrienes.'],
+    giTrunk: ['blood', 'Portal blood carries absorbed nutrients from the gut to the liver; bile and pancreatic juice drain into the duodenum.'],
+    giGland: ['ion', 'Histamine, acetylcholine and gastrin drive the parietal cell; the proton pump moves H⁺ into the gland lumen.'],
+    giGerd: ['ion', 'Acid from the post-meal pocket refluxes across a relaxed lower oesophageal sphincter.'],
+    giMotility: ['signal', 'Enteric neurons release acetylcholine onto gastric smooth muscle; dopamine holds them back.'],
+    giEmesis: ['signal', 'Signals from the gut, the chemoreceptor trigger zone and the vestibular system reach the vomiting centre.'],
+    giWall: ['water', 'Colonocytes move sodium, chloride and water; enteric nerves drive secretion and motility.'],
+    giHe: ['bacteria', 'Colonic bacteria make ammonia, which bypasses a cirrhotic liver and reaches the brain.'],
+    giPortal: ['blood', 'Splanchnic blood flow enters a high-resistance portal system and is diverted into varices.'],
+    giNephron: ['ion', 'In cirrhosis the kidney retains sodium under aldosterone, feeding ascites.'],
+    giPancreas: ['factor', 'Pancreatic enzymes reach the duodenum and digest fat, protein and starch.'],
+    giBiliary: ['hormone', 'The liver secretes bile acids and cholesterol into bile, which the gallbladder stores and concentrates.'],
+    giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 
   /* ---------------------------------------------------------------- particle layer */

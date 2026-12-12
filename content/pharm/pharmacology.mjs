@@ -3,8 +3,12 @@
 // Run: node content/pharm/pharmacology.mjs
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
+import fs from 'node:fs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'data-maps', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'art-maps', 'im-pharm-anim', 'im-pharm-atlas'];
+// GI modules are generated with the GI data (build/port/port-gi-pharm.mjs writes gi-mods.json)
+const GIMODS = JSON.parse(fs.readFileSync(new URL('./gi-mods.json', import.meta.url), 'utf8'));
+
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'data-gi', 'data-maps', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'art-gi', 'art-maps', 'im-pharm-anim', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -45,6 +49,7 @@ const MODS = {
   hae: { kicker: 'Allergy', title: 'Hereditary angioedema', lede: 'C1-INH, kallikrein inhibitors and icatibant act on the bradykinin pathway, which epinephrine and antihistamines do not reach.' },
   antiplatelet: { kicker: 'Hematology', title: 'Antiplatelet drugs', lede: 'Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.' },
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
+  ...GIMODS,
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
 };
 // stage 3: signature maps and comparison dashboards (the data lives in data-maps.js)
@@ -52,18 +57,21 @@ const MAPS = {
   hf: { kicker: 'Cardiovascular', title: 'Heart failure map: GDMT on RAAS, the sympathetic system and natriuretic peptides', lede: 'Three loops make heart failure worse (RAAS, sympathetic drive, renal sodium retention) and one protects (natriuretic peptides and cGMP). The four pillars block the harmful loops and boost the protective one; choose a view to isolate a loop, or filter to the pillars or the add-ons.' },
   coag: { kicker: 'Hematology', title: 'Coagulation and platelet map', lede: 'Every anticoagulant, antiplatelet, fibrinolytic and reversal agent placed where it acts. Arterial clots are platelet-rich, venous clots fibrin-rich, and thrombin links the two.' },
   dm: { kicker: 'Endocrine', title: 'Type 2 diabetes map: the glucose–insulin axis', lede: 'Gut incretins, the islet, the brain, the liver, muscle and fat, and the kidney each offer a target. Filter to the classes with heart or kidney benefit, weight loss or hypoglycemia risk.' },
+  ibd: { kicker: 'Gastroenterology', title: 'IBD map: the inflammatory cascade', lede: 'From barrier breach to lymphocyte homing, with every conventional, biologic and small-molecule therapy placed where it acts. Each view zooms to one part of the cascade; switch between healthy and inflamed mucosa, or filter by therapy type.' },
   airway: { kicker: 'Pulmonary', title: 'Asthma and COPD airway map', lede: 'Bronchodilators act on airway smooth muscle tone; inhaled steroids, roflumilast and the biologics act on inflammation, the biologics on single steps of the type 2 cascade.' }
 };
 const CMP = {
   doac: { kicker: 'Hematology', title: 'Comparison: DOACs vs warfarin', lede: 'Sort by kidney clearance or half-life to see which drug accumulates in CKD and which wears off fastest.' },
   glucose: { kicker: 'Endocrine', title: 'Comparison: SGLT2 inhibitors vs GLP-1 receptor agonists vs DPP-4 inhibitors', lede: 'Glucose-lowering and weight effects, organ protection and the adverse effects to watch for.' },
   bb: { kicker: 'Cardiovascular', title: 'Comparison: β-blockers', lede: 'Receptor selectivity, vasodilation, elimination and which three drugs carry the HFrEF mortality evidence.' },
+  ibd: { kicker: 'Gastroenterology', title: 'Comparison: IBD therapies', lede: 'Target, pathway, route and dosing, place in Crohn disease and ulcerative colitis, speed of onset, monitoring and the adverse effects that matter.' },
   bio: { kicker: 'Pulmonary', title: 'Comparison: biologics for severe asthma', lede: 'Target, dosing interval, the phenotype each fits and its other indications.' }
 };
 const PAGES = {
   cardio: { maps: ['hf'], cmps: ['bb'], name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'whelton', 'hope', 'hyvet', 'idnt', 'charm', 'ephesus', 'emphasis', 'deliver', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
   heme: { maps: ['coag'], cmps: ['doac'], name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'clot', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
   renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
+  gi: { maps: ['ibd'], cmps: ['ibd'], flows: ['cirrhosis'], name: 'Gastroenterology', mods: Object.keys(GIMODS), views: ['gitrunk', 'gigland', 'giwall', 'giemesis', 'giimmune', 'body'], refs: ['acgcd', 'acguc', 'sonic', 'sequence', 'oralsurv', 'baveno7', 'aasldasc', 'aasldhe', 'bassrifax', 'cic23', 'acgibs', 'acghp', 'acgcdi', 'eoedupi', 'confirm', 'seladelpar', 'maestro', 'pbc26'], texts: ['label'] },
   pulm: { maps: ['airway'], cmps: ['bio'], name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
   endo: { maps: ['dm'], cmps: ['glucose'], name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'surpasscvot', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
   id: { name: 'Infectious disease', mods: ['antibac', 'antifungal', 'antiviral'], views: ['bug', 'fungus', 'virus', 'body'], refs: ['idsamrsa', 'merino', 'pappas', 'patterson', 'gandhi', 'uyeki'], texts: ['label'] },
@@ -73,10 +81,45 @@ const PAGES = {
   icu: { name: 'Critical care', mods: ['pressors', 'sedation'], views: ['pressor', 'synapse', 'body'], refs: ['ssc21', 'soap2', 'vasst', 'athos3', 'padis', 'sedcom', 'mends2'], texts: ['label'] },
   allergy: { name: 'Allergy', mods: ['anaph', 'hae'], views: ['mast', 'kinin', 'body'], refs: ['wao20', 'anaph23', 'haeg', 'fast3', 'help'], texts: ['label'] },
 };
-const ALL = { maps: Object.keys(MAPS), cmps: Object.keys(CMP), name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin'],
+const ALL = { maps: Object.keys(MAPS), cmps: Object.keys(CMP), name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin', 'gitrunk', 'gigland', 'giwall', 'giemesis', 'giimmune'], flows: ['cirrhosis'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';
+
+// static management flowcharts (from the GI Quick Reference); drug chips open the drug card
+const chip = (id, name) => `<button type="button" class="ipa-dchip" data-go="ipa-d-${id}">${name}</button>`;
+const chips = (...a) => ` <span class="ipa-dchips">${a.map(x => chip(...x)).join('')}</span>`;
+const FLOWS = {
+  cirrhosis: { kicker: 'Gastroenterology · chronic liver disease', title: 'Management maps in cirrhosis',
+    lede: 'Four pathways that share the same physiology: portal hypertension drives splanchnic vasodilation, sodium retention, gut bacterial translocation and ammonia shunting. Drug chips open the mechanism card.',
+    src: 'AASLD ascites, SBP and HRS guidance 2021; Baveno VII 2022; AASLD/EASL hepatic encephalopathy guideline 2014.',
+    cards: [
+      ['Ascites', [
+        ['Diagnostic paracentesis: SAAG ≥ 1.1 g/dL means portal hypertension; check cell count (SBP) and total protein.'],
+        ['Sodium restriction ~2 g (88 mmol)/day. Fluid restriction only if Na &lt; 125 mmol/L.'],
+        ['Spironolactone 100 mg + furosemide 40 mg daily; titrate together (100:40) to a maximum of 400:160.' + chips(['spironolactone', 'Spironolactone'], ['furosemide', 'Furosemide'])],
+        ['Monitor weight (≤ 0.5 kg/day without edema), Na, K and creatinine. Avoid NSAIDs and ACE inhibitors/ARBs.'],
+        ['Refractory ascites: serial large-volume paracentesis with albumin 6–8 g per liter removed (&gt; 5 L), consider TIPS, refer for transplant.', 1]]],
+      ['Portal hypertension and varices', [
+        ['Clinically significant portal hypertension: HVPG ≥ 10 mmHg or liver stiffness ≥ 25 kPa (Baveno VII).'],
+        ['Prevent decompensation with a non-selective β-blocker; carvedilol 6.25 → 12.5 mg/day is preferred.' + chips(['carvedilol', 'Carvedilol'], ['propranolol', 'Propranolol'], ['nadolol', 'Nadolol'])],
+        ['Acute variceal bleed: vasoactive drug + ceftriaxone at presentation, restrictive transfusion (Hb 7–8 g/dL), endoscopic band ligation within 12 h.' + chips(['octreotide', 'Octreotide'], ['ceftriaxone', 'Ceftriaxone']), 1],
+        ['Pre-emptive TIPS within 72 h for high-risk patients (Child C 10–13, or Child B &gt; 7 with active bleeding at endoscopy).'],
+        ['Secondary prophylaxis: non-selective β-blocker + band ligation every 2–4 weeks until eradication.']]],
+      ['Hepatic encephalopathy', [
+        ['Find and treat the precipitant: infection, GI bleeding, constipation, over-diuresis, hypokalemia, sedatives or opioids.'],
+        ['Lactulose, titrated to 2–3 soft bowel movements daily (not to an ammonia level).' + chips(['lactulose', 'Lactulose'])],
+        ['Add rifaximin 550 mg twice daily after a recurrence (secondary prophylaxis).' + chips(['rifaximin', 'Rifaximin'])],
+        ['Nutrition: do not restrict protein (1.2–1.5 g/kg/day); small frequent meals and a late-evening snack.'],
+        ['Recurrent or persistent HE: evaluate for transplant and look for large spontaneous portosystemic shunts.', 1]]],
+      ['SBP: prophylaxis and treatment', [
+        ['Cirrhosis with GI bleeding: ceftriaxone 1 g/day for up to 7 days.' + chips(['ceftriaxone', 'Ceftriaxone'])],
+        ['After an SBP episode: long-term prophylaxis (ciprofloxacin or TMP-SMX; norfloxacin where available).' + chips(['ciprofloxacin', 'Ciprofloxacin'], ['tmpsmxd', 'TMP-SMX'])],
+        ['Primary prophylaxis: ascitic protein &lt; 1.5 g/dL plus renal dysfunction, hyponatremia or advanced liver failure.'],
+        ['Diagnosis: ascitic PMN ≥ 250 cells/mm³. Treat with a third-generation cephalosporin + albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 (high-risk patients).', 1],
+        ['Repeat paracentesis at 48 h if not improving (PMN should fall ≥ 25%); consider secondary peritonitis.']]]
+    ] }
+};
 
 function sections(P, isAtlas) {
   const out = [];
@@ -120,6 +163,20 @@ ${RIBBON}
 <h2>${m.title}</h2>
 <p>${m.lede}</p>
 <div class="ipa-mount" data-ipa="module" data-mod="${id}"></div>
+</section>`);
+  }
+  for (const id of P.flows || []) {
+    const f = FLOWS[id];
+    out.push(`<section class="section searchable" id="ipa-flow-${id}">
+<div class="clinical-label">${f.kicker}</div>
+<h2>${f.title}</h2>
+<p>${f.lede}</p>
+<div class="ipa-flows">
+${f.cards.map(([h, steps]) => `<div class="ipa-flow"><h3>${h}</h3><ol>
+${steps.map(([t, alert]) => `<li${alert ? ' class="alert"' : ''}>${alert ? '<b class="vh">Escalation: </b>' : ''}${t}</li>`).join('\n')}
+</ol></div>`).join('\n')}
+</div>
+<p class="note ipa-src"><b>Sources:</b> ${f.src}</p>
 </section>`);
   }
   out.push(`<section class="section searchable" id="ipa-study">

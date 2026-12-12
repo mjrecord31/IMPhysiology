@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">48 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">64 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
 <p>Drug classes drawn where they act, from anatomy to target to mechanism to physiologic effect to clinical use. Each specialty also has its own pharmacology page with just its modules.</p>
-<div class="chips"><span class="chip">36 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<div class="chips"><span class="chip">49 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin,gitrunk,gigland,giwall,giemesis,giimmune"></div>
 </section>
 <section class="section searchable" id="ipa-map-hf-s">
 <div class="clinical-label">Cardiovascular · signature map</div>
@@ -46,6 +46,12 @@
 <h2>Type 2 diabetes map: the glucose–insulin axis</h2>
 <p>Gut incretins, the islet, the brain, the liver, muscle and fat, and the kidney each offer a target. Filter to the classes with heart or kidney benefit, weight loss or hypoglycemia risk. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
 <div class="ipa-mount" data-ipa="map" data-map="dm"></div>
+</section>
+<section class="section searchable" id="ipa-map-ibd-s">
+<div class="clinical-label">Gastroenterology · signature map</div>
+<h2>IBD map: the inflammatory cascade</h2>
+<p>From barrier breach to lymphocyte homing, with every conventional, biologic and small-molecule therapy placed where it acts. Each view zooms to one part of the cascade; switch between healthy and inflamed mucosa, or filter by therapy type. Use the tabs (arrow keys move between them) and the filter chips; pick a badge or class chip to open its card.</p>
+<div class="ipa-mount" data-ipa="map" data-map="ibd"></div>
 </section>
 <section class="section searchable" id="ipa-map-airway-s">
 <div class="clinical-label">Pulmonary · signature map</div>
@@ -70,6 +76,12 @@
 <h2>Comparison: β-blockers</h2>
 <p>Receptor selectivity, vasodilation, elimination and which three drugs carry the HFrEF mortality evidence. Sort with the column headers, or with the sort chips on a narrow screen.</p>
 <div class="ipa-mount" data-ipa="compare" data-cmp="bb"></div>
+</section>
+<section class="section searchable" id="ipa-cmp-ibd">
+<div class="clinical-label">Gastroenterology · comparison dashboard</div>
+<h2>Comparison: IBD therapies</h2>
+<p>Target, pathway, route and dosing, place in Crohn disease and ulcerative colitis, speed of onset, monitoring and the adverse effects that matter. Sort with the column headers, or with the sort chips on a narrow screen.</p>
+<div class="ipa-mount" data-ipa="compare" data-cmp="ibd"></div>
 </section>
 <section class="section searchable" id="ipa-cmp-bio">
 <div class="clinical-label">Pulmonary · comparison dashboard</div>
@@ -287,17 +299,131 @@
 <p>Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="lysis"></div>
 </section>
+<section class="section searchable" id="ipa-m-giacid">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Acid secretion & mucosal protection</h2>
+<p>Three signals (histamine from ECL cells, acetylcholine from the vagus, gastrin from antral G cells) converge on the parietal cell. Every route ends at one final common pathway: the H+/K+ ATPase.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giacid"></div>
+</section>
+<section class="section searchable" id="ipa-m-gigerd">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>GERD</h2>
+<p>Reflux happens when the antireflux barrier (LES, crural diaphragm) relaxes transiently over a post-meal acid pocket. Drugs either make the refluxate less acidic or physically block it.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gigerd"></div>
+</section>
+<section class="section searchable" id="ipa-m-gimotility">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Gastroparesis & motility</h2>
+<p>Gastric emptying depends on acetylcholine released by myenteric neurons onto smooth muscle. Prokinetics either increase that acetylcholine (5-HT4 agonists, D2 blockers) or act directly on the muscle (motilin agonists).</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gimotility"></div>
+</section>
+<section class="section searchable" id="ipa-m-giemesis">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Nausea & vomiting</h2>
+<p>Four inputs reach the medullary vomiting network: vagal afferents from the gut, the chemoreceptor trigger zone in the area postrema, the vestibular system and higher cortical centers. Match the antiemetic to the input.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giemesis"></div>
+</section>
+<section class="section searchable" id="ipa-m-giconstip">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Constipation</h2>
+<p>Stool water is set by two opposing transport systems on the colonocyte: chloride secretion (CFTR, ClC-2) pulls water in; sodium absorption (NHE3) pulls water out. Laxatives add water, add secretion, block absorption or drive propulsion.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giconstip"></div>
+</section>
+<section class="section searchable" id="ipa-m-gidiarrhea">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Diarrhea</h2>
+<p>Antidiarrheals slow transit through enteric μ-opioid receptors, reduce secretion, or bind the bile acids that drive colonic secretion after ileal disease or cholecystectomy.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gidiarrhea"></div>
+</section>
+<section class="section searchable" id="ipa-m-giibs">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Irritable bowel syndrome</h2>
+<p>IBS is a disorder of gut–brain interaction: smooth muscle spasm, altered luminal fluid and visceral hypersensitivity. Pick the drug for the dominant symptom: pain and spasm, IBS-C or IBS-D.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giibs"></div>
+</section>
+<section class="section searchable" id="ipa-m-gihe">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Hepatic encephalopathy</h2>
+<p>Colonic bacteria make ammonia from protein and urea. In cirrhosis it bypasses the failing liver through portosystemic shunts and reaches the brain. Lactulose traps and expels it; rifaximin reduces the bacteria that make it.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gihe"></div>
+</section>
+<section class="section searchable" id="ipa-m-giportal">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Portal hypertension</h2>
+<p>Portal pressure = portal blood flow × intrahepatic resistance. Non-selective β-blockers cut the flow; carvedilol also lowers the resistance; octreotide constricts the splanchnic bed during acute bleeding.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giportal"></div>
+</section>
+<section class="section searchable" id="ipa-m-giascites">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Ascites</h2>
+<p>Splanchnic vasodilation lowers effective arterial volume, activating renin–angiotensin–aldosterone. The kidney retains sodium and water, which leaks into the peritoneum. Diuretics target that sodium retention.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giascites"></div>
+</section>
+<section class="section searchable" id="ipa-m-gipancreas">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Exocrine pancreatic insufficiency</h2>
+<p>Steatorrhea appears once lipase output falls below about 10% of normal. Pancrelipase replaces the missing enzymes, which are released in the duodenum where food and enzyme must meet.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gipancreas"></div>
+</section>
+<section class="section searchable" id="ipa-m-gibiliary">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Gallstones & cholestasis</h2>
+<p>Cholesterol stones form when bile holds more cholesterol than bile acids and phospholipids can carry. Ursodiol makes bile less saturated and more hydrophilic.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="gibiliary"></div>
+</section>
+<section class="section searchable" id="ipa-m-giibd">
+<div class="clinical-label">Gastroenterology · mechanism atlas</div>
+<h2>Inflammatory bowel disease</h2>
+<p>The inflammatory cascade from barrier breach to lymphocyte homing, with every conventional, biologic and small-molecule therapy placed where it acts.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="giibd"></div>
+</section>
 <section class="section searchable" id="ipa-m-diuretics">
 <div class="clinical-label">Renal · mechanism atlas</div>
 <h2>Diuretics by nephron segment</h2>
 <p>Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="diuretics"></div>
 </section>
+<section class="section searchable" id="ipa-flow-cirrhosis">
+<div class="clinical-label">Gastroenterology · chronic liver disease</div>
+<h2>Management maps in cirrhosis</h2>
+<p>Four pathways that share the same physiology: portal hypertension drives splanchnic vasodilation, sodium retention, gut bacterial translocation and ammonia shunting. Drug chips open the mechanism card.</p>
+<div class="ipa-flows">
+<div class="ipa-flow"><h3>Ascites</h3><ol>
+<li>Diagnostic paracentesis: SAAG ≥ 1.1 g/dL means portal hypertension; check cell count (SBP) and total protein.</li>
+<li>Sodium restriction ~2 g (88 mmol)/day. Fluid restriction only if Na &lt; 125 mmol/L.</li>
+<li>Spironolactone 100 mg + furosemide 40 mg daily; titrate together (100:40) to a maximum of 400:160. <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-spironolactone">Spironolactone</button><button type="button" class="ipa-dchip" data-go="ipa-d-furosemide">Furosemide</button></span></li>
+<li>Monitor weight (≤ 0.5 kg/day without edema), Na, K and creatinine. Avoid NSAIDs and ACE inhibitors/ARBs.</li>
+<li class="alert"><b class="vh">Escalation: </b>Refractory ascites: serial large-volume paracentesis with albumin 6–8 g per liter removed (&gt; 5 L), consider TIPS, refer for transplant.</li>
+</ol></div>
+<div class="ipa-flow"><h3>Portal hypertension and varices</h3><ol>
+<li>Clinically significant portal hypertension: HVPG ≥ 10 mmHg or liver stiffness ≥ 25 kPa (Baveno VII).</li>
+<li>Prevent decompensation with a non-selective β-blocker; carvedilol 6.25 → 12.5 mg/day is preferred. <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-carvedilol">Carvedilol</button><button type="button" class="ipa-dchip" data-go="ipa-d-propranolol">Propranolol</button><button type="button" class="ipa-dchip" data-go="ipa-d-nadolol">Nadolol</button></span></li>
+<li class="alert"><b class="vh">Escalation: </b>Acute variceal bleed: vasoactive drug + ceftriaxone at presentation, restrictive transfusion (Hb 7–8 g/dL), endoscopic band ligation within 12 h. <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-octreotide">Octreotide</button><button type="button" class="ipa-dchip" data-go="ipa-d-ceftriaxone">Ceftriaxone</button></span></li>
+<li>Pre-emptive TIPS within 72 h for high-risk patients (Child C 10–13, or Child B &gt; 7 with active bleeding at endoscopy).</li>
+<li>Secondary prophylaxis: non-selective β-blocker + band ligation every 2–4 weeks until eradication.</li>
+</ol></div>
+<div class="ipa-flow"><h3>Hepatic encephalopathy</h3><ol>
+<li>Find and treat the precipitant: infection, GI bleeding, constipation, over-diuresis, hypokalemia, sedatives or opioids.</li>
+<li>Lactulose, titrated to 2–3 soft bowel movements daily (not to an ammonia level). <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-lactulose">Lactulose</button></span></li>
+<li>Add rifaximin 550 mg twice daily after a recurrence (secondary prophylaxis). <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-rifaximin">Rifaximin</button></span></li>
+<li>Nutrition: do not restrict protein (1.2–1.5 g/kg/day); small frequent meals and a late-evening snack.</li>
+<li class="alert"><b class="vh">Escalation: </b>Recurrent or persistent HE: evaluate for transplant and look for large spontaneous portosystemic shunts.</li>
+</ol></div>
+<div class="ipa-flow"><h3>SBP: prophylaxis and treatment</h3><ol>
+<li>Cirrhosis with GI bleeding: ceftriaxone 1 g/day for up to 7 days. <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-ceftriaxone">Ceftriaxone</button></span></li>
+<li>After an SBP episode: long-term prophylaxis (ciprofloxacin or TMP-SMX; norfloxacin where available). <span class="ipa-dchips"><button type="button" class="ipa-dchip" data-go="ipa-d-ciprofloxacin">Ciprofloxacin</button><button type="button" class="ipa-dchip" data-go="ipa-d-tmpsmxd">TMP-SMX</button></span></li>
+<li>Primary prophylaxis: ascitic protein &lt; 1.5 g/dL plus renal dysfunction, hyponatremia or advanced liver failure.</li>
+<li class="alert"><b class="vh">Escalation: </b>Diagnosis: ascitic PMN ≥ 250 cells/mm³. Treat with a third-generation cephalosporin + albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 (high-risk patients).</li>
+<li>Repeat paracentesis at 48 h if not improving (PMN should fall ≥ 25%); consider secondary peritonitis.</li>
+</ol></div>
+</div>
+<p class="note ipa-src"><b>Sources:</b> AASLD ascites, SBP and HRS guidance 2021; Baveno VII 2022; AASLD/EASL hepatic encephalopathy guideline 2014.</p>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,anticoag,water,hyperk,ckd,mbd,inhalers,biologics,pah,diabetes,thyroid,adrenal,osteo,antibac,antifungal,antiviral,dmards,gout,opioids,alcohol,ici,emesis,marrow,tls,hcm,pressors,sedation,anaph,hae,antiplatelet,lysis,diuretics"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,anticoag,water,hyperk,ckd,mbd,inhalers,biologics,pah,diabetes,thyroid,adrenal,osteo,antibac,antifungal,antiviral,dmards,gout,opioids,alcohol,ici,emesis,marrow,tls,hcm,pressors,sedation,anaph,hae,antiplatelet,lysis,giacid,gigerd,gimotility,giemesis,giconstip,gidiarrhea,giibs,gihe,giportal,giascites,gipancreas,gibiliary,giibd,diuretics"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials by system</h2><div class="sourcebox">
 <h3>Cardiology</h3><ol>
@@ -383,6 +509,26 @@
 <li><a href="https://doi.org/10.1056/NEJMoa2110956" rel="noopener" target="_blank">Pitt B, et al. Cardiovascular events with finerenone in kidney disease and type 2 diabetes (FIGARO-DKD). N Engl J Med 2021;385:2252</a></li>
 <li><a href="https://doi.org/10.1016/j.kint.2017.04.006" rel="noopener" target="_blank">Ketteler M, et al. Executive summary of the 2017 KDIGO CKD-MBD guideline update: what's changed and why it matters. Kidney Int 2017;92:26</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1205624" rel="noopener" target="_blank">EVOLVE Trial Investigators. Effect of cinacalcet on cardiovascular disease in patients undergoing dialysis. N Engl J Med 2012;367:2482</a></li>
+</ol>
+<h3>Gastroenterology</h3><ol>
+<li><a href="https://doi.org/10.14309/ajg.0000000000003465" rel="noopener" target="_blank">Lichtenstein GR, et al. ACG clinical guideline: management of Crohn's disease in adults. Am J Gastroenterol 2025;120:1225</a></li>
+<li><a href="https://doi.org/10.14309/ajg.0000000000003463" rel="noopener" target="_blank">Rubin DT, et al. ACG clinical guideline update: ulcerative colitis in adults. Am J Gastroenterol 2025;120:1187</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0904492" rel="noopener" target="_blank">Colombel JF, et al. Infliximab, azathioprine, or combination therapy for Crohn's disease (SONIC). N Engl J Med 2010;362:1383</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2314585" rel="noopener" target="_blank">Peyrin-Biroulet L, et al. Risankizumab versus ustekinumab for moderate-to-severe Crohn's disease (SEQUENCE). N Engl J Med 2024;391:213</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2109927" rel="noopener" target="_blank">Ytterberg SR, et al. Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis. N Engl J Med 2022;386:316</a></li>
+<li><a href="https://doi.org/10.1016/j.jhep.2021.12.022" rel="noopener" target="_blank">de Franchis R, et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol 2022;76:959</a></li>
+<li><a href="https://doi.org/10.1002/hep.31884" rel="noopener" target="_blank">Biggins SW, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 AASLD practice guidance. Hepatology 2021;74:1014</a></li>
+<li><a href="https://doi.org/10.1002/hep.27210" rel="noopener" target="_blank">Vilstrup H, et al. Hepatic encephalopathy in chronic liver disease: 2014 AASLD/EASL practice guideline. Hepatology 2014;60:715</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0907893" rel="noopener" target="_blank">Bass NM, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med 2010;362:1071</a></li>
+<li><a href="https://doi.org/10.1053/j.gastro.2023.03.214" rel="noopener" target="_blank">Chang L, et al. AGA–ACG clinical practice guideline: pharmacological management of chronic idiopathic constipation. Gastroenterology 2023;164:1086</a></li>
+<li><a href="https://doi.org/10.14309/ajg.0000000000001036" rel="noopener" target="_blank">Lacy BE, et al. ACG clinical guideline: management of irritable bowel syndrome. Am J Gastroenterol 2021;116:17</a></li>
+<li><a href="https://doi.org/10.14309/ajg.0000000000002968" rel="noopener" target="_blank">Chey WD, et al. ACG clinical guideline: treatment of Helicobacter pylori infection. Am J Gastroenterol 2024;119:1730</a></li>
+<li><a href="https://doi.org/10.14309/ajg.0000000000001278" rel="noopener" target="_blank">Kelly CR, et al. ACG clinical guidelines: prevention, diagnosis, and treatment of Clostridioides difficile infections. Am J Gastroenterol 2021;116:1124</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2205982" rel="noopener" target="_blank">Dellon ES, et al. Dupilumab in adults and adolescents with eosinophilic esophagitis. N Engl J Med 2022;387:2317</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2008290" rel="noopener" target="_blank">Wong F, et al. Terlipressin plus albumin for the treatment of type 1 hepatorenal syndrome (CONFIRM). N Engl J Med 2021;384:818</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2312100" rel="noopener" target="_blank">Hirschfield GM, et al. A phase 3 trial of seladelpar in primary biliary cholangitis (RESPONSE). N Engl J Med 2024;390:783</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2309000" rel="noopener" target="_blank">Harrison SA, et al. A phase 3, randomized, controlled trial of resmetirom in NASH with liver fibrosis (MAESTRO-NASH). N Engl J Med 2024;390:497</a></li>
+<li><a href="https://doi.org/10.1053/j.gastro.2026.08.025" rel="noopener" target="_blank">Levy C, et al. AGA/AASLD clinical practice guideline on management of primary biliary cholangitis. Gastroenterology 2026;171:817</a></li>
 </ol>
 <h3>Pulmonary</h3><ol>
 <li><a href="https://doi.org/10.1164/rccm.202109-2205PP" rel="noopener" target="_blank">Reddel HK, et al. Global Initiative for Asthma Strategy 2021: Executive Summary and Rationale for Key Changes. Am J Respir Crit Care Med 2022;205:17</a></li>
@@ -484,6 +630,7 @@
 <script src="../assets/im-pharm/data-onc.js"></script>
 <script src="../assets/im-pharm/data-icu.js"></script>
 <script src="../assets/im-pharm/data-allergy.js"></script>
+<script src="../assets/im-pharm/data-gi.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -497,6 +644,7 @@
 <script src="../assets/im-pharm/art-onc.js"></script>
 <script src="../assets/im-pharm/art-icu.js"></script>
 <script src="../assets/im-pharm/art-allergy.js"></script>
+<script src="../assets/im-pharm/art-gi.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

@@ -139,6 +139,24 @@ export const REF = {
   charm: R('10.1016/s0140-6736(03)14282-1', 'Pfeffer MA, et al. Effects of candesartan on mortality and morbidity in patients with chronic heart failure: the CHARM-Overall programme. Lancet 2003;362:759'), // 13678868
   clot: R('10.1056/NEJMoa025313', 'Lee AY, et al. Low-molecular-weight heparin versus a coumarin for the prevention of recurrent venous thromboembolism in patients with cancer. N Engl J Med 2003;349:146'), // 12853587
   surpasscvot: R('10.1056/NEJMoa2505928', 'Nicholls SJ, et al. Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes. N Engl J Med 2025;393:2409'), // 41406444
+  // GI pharmacology (ported from the GI Quick Reference sources; each DOI resolved to PubMed on 2026-12-12)
+  acgcd: R('10.14309/ajg.0000000000003465', "Lichtenstein GR, et al. ACG clinical guideline: management of Crohn's disease in adults. Am J Gastroenterol 2025;120:1225"), // 40701562
+  acguc: R('10.14309/ajg.0000000000003463', 'Rubin DT, et al. ACG clinical guideline update: ulcerative colitis in adults. Am J Gastroenterol 2025;120:1187'), // 40701556
+  sonic: R('10.1056/NEJMoa0904492', "Colombel JF, et al. Infliximab, azathioprine, or combination therapy for Crohn's disease (SONIC). N Engl J Med 2010;362:1383"), // 20393175
+  sequence: R('10.1056/NEJMoa2314585', "Peyrin-Biroulet L, et al. Risankizumab versus ustekinumab for moderate-to-severe Crohn's disease (SEQUENCE). N Engl J Med 2024;391:213"), // 39018531
+  baveno7: R('10.1016/j.jhep.2021.12.022', 'de Franchis R, et al. Baveno VII: renewing consensus in portal hypertension. J Hepatol 2022;76:959'), // 35120736
+  aasldasc: R('10.1002/hep.31884', 'Biggins SW, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 AASLD practice guidance. Hepatology 2021;74:1014'), // 33942342
+  aasldhe: R('10.1002/hep.27210', 'Vilstrup H, et al. Hepatic encephalopathy in chronic liver disease: 2014 AASLD/EASL practice guideline. Hepatology 2014;60:715'), // 25042402
+  bassrifax: R('10.1056/NEJMoa0907893', 'Bass NM, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med 2010;362:1071'), // 20335583
+  cic23: R('10.1053/j.gastro.2023.03.214', 'Chang L, et al. AGA–ACG clinical practice guideline: pharmacological management of chronic idiopathic constipation. Gastroenterology 2023;164:1086'), // 37211380
+  acgibs: R('10.14309/ajg.0000000000001036', 'Lacy BE, et al. ACG clinical guideline: management of irritable bowel syndrome. Am J Gastroenterol 2021;116:17'), // 33315591
+  acghp: R('10.14309/ajg.0000000000002968', 'Chey WD, et al. ACG clinical guideline: treatment of Helicobacter pylori infection. Am J Gastroenterol 2024;119:1730'), // 39626064
+  acgcdi: R('10.14309/ajg.0000000000001278', 'Kelly CR, et al. ACG clinical guidelines: prevention, diagnosis, and treatment of Clostridioides difficile infections. Am J Gastroenterol 2021;116:1124'), // 34003176
+  eoedupi: R('10.1056/NEJMoa2205982', 'Dellon ES, et al. Dupilumab in adults and adolescents with eosinophilic esophagitis. N Engl J Med 2022;387:2317'), // 36546624
+  confirm: R('10.1056/NEJMoa2008290', 'Wong F, et al. Terlipressin plus albumin for the treatment of type 1 hepatorenal syndrome (CONFIRM). N Engl J Med 2021;384:818'), // 33657294
+  seladelpar: R('10.1056/NEJMoa2312100', 'Hirschfield GM, et al. A phase 3 trial of seladelpar in primary biliary cholangitis (RESPONSE). N Engl J Med 2024;390:783'), // 38381664
+  maestro: R('10.1056/NEJMoa2309000', 'Harrison SA, et al. A phase 3, randomized, controlled trial of resmetirom in NASH with liver fibrosis (MAESTRO-NASH). N Engl J Med 2024;390:497'), // 38324483
+  pbc26: R('10.1053/j.gastro.2026.08.025', 'Levy C, et al. AGA/AASLD clinical practice guideline on management of primary biliary cholangitis. Gastroenterology 2026;171:817'), // 42914292
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978
