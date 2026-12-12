@@ -682,6 +682,28 @@ aside .status{font-size:12px;opacity:.78;padding:0 10px}
 
 /* ---- hub ------------------------------------------------------------- */
 .spec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:12px 0}
+/* hub: body-system panels fill the width (two small systems per row, bigger ones a full row) */
+.spec-systems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.spec-sys{background:var(--wash);border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;min-width:0;scroll-margin-top:16px}
+.spec-sys.wide{grid-column:1/-1}
+.spec-sys .spec-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:10px 0 0}
+#hub-specs .spec-sys .spec-group{margin:0;font-size:17px;text-transform:none;letter-spacing:0;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.spec-n{font-size:12.5px;font-weight:500;color:var(--muted)}
+#hub-specs .spec-card p{font-size:14.5px;line-height:1.55;color:var(--body2)}
+#hub-specs .spec-card{padding:16px 18px;gap:8px}
+#hub-specs .spec-card h4{font-size:18px;line-height:1.3}
+@media(max-width:1100px){.spec-systems{grid-template-columns:1fr}}
+/* hub hero: intro on the left, body-system shortcuts on the right */
+.hub-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:22px 32px;align-items:start}
+.hub-hero p{font-size:15.5px;line-height:1.6}
+.hub-jump{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.hub-jump-h{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:0 0 6px}
+.hub-jump ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.hub-jump a{display:block;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none}
+.hub-jump a:hover,.hub-jump a:focus-visible{background:var(--soft);text-decoration:none}
+.hub-jump .nm{display:block;font-weight:650;font-size:14px}
+.hub-jump small{display:block;color:var(--muted);font-size:12px;line-height:1.4}
+@media(max-width:900px){.hub-hero{grid-template-columns:1fr}}
 .spec-card{border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0;border-top:4px solid var(--sc,var(--blue))}
 .spec-group{margin:22px 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 #hub-specs h2+.spec-group{margin-top:8px}
@@ -1290,7 +1312,9 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
   function tabsHTML(){
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');
-    if(cur)cur.pages.forEach(p=>{t+=a(cur.id+'/'+p,cur.short+' '+pageName(cur.id,p));});
+    // site-wide surgical anatomy and pharmacology are always one click away
+    t+=a('surg/anatomy','Surgical anatomy')+a('pharm/atlas','Pharmacology');
+    if(cur)cur.pages.forEach(p=>{const k=cur.id+'/'+p;if(k==='surg/anatomy'||k==='pharm/atlas')return;t+=a(k,k==='pharm/anatomy'?'Pharmacology body maps':cur.short+' '+pageName(cur.id,p));});
     return t+a('patient','Patient education diagrams');
   }
   function navHTML(){
