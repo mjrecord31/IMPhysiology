@@ -82,9 +82,17 @@ export function drawLabels(items, mode, { lineLen = 112 } = {}) {
 
 // ---------- atlas geometry → line art ----------
 const THIN = new Set(['wall', 'bile', 'lead', 'flow', 'pduct', 'urine', 'conduit']);
-function drawBase(b, kind) {
+function drawBase(b, kind, ghosts) {
   const t = b.type || 'path';
-  if (kind === 'ghost' || kind === 'ghostOutline') return '';
+  if (kind === 'ghost' || kind === 'ghostOutline') {   /* removed or bypassed structures: hidden, or a light dashed outline on surgery sheets */
+    if (!ghosts) return '';
+    const g = { sw: 1.3, stroke: MID, dash: '5 4' };
+    if (t === 'area') return P(b.d, g);
+    if (t === 'rect') return R(b.x, b.y, b.w, b.h, { rx: b.rx || 0, fill: 'none', ...g });
+    if (t === 'circle') return C(b.x, b.y, b.r, { fill: 'none', ...g });
+    if (t === 'path' && b.d) { const w = b.w || 14; return w >= 6 ? P(b.d, { sw: w + 1.6, stroke: MID, dash: '7 5', cap: 'butt' }) + P(b.d, { sw: Math.max(w - 1.6, 0.8), stroke: PAPER }) : P(b.d, g); }
+    return '';
+  }
   if (t === 'area') return A(b.d, { sw: 1.6 });
   if (t === 'rect') return R(b.x, b.y, b.w, b.h, { rx: b.rx || 0, sw: 1.6 });
   if (t === 'circle') return b.w ? `<circle cx="${b.x}" cy="${b.y}" r="${b.r}" fill="none" stroke="${INK}" stroke-width="${Math.min(b.w, 2.2)}"/>` : C(b.x, b.y, b.r, { sw: 1.5 });
@@ -114,7 +122,7 @@ export function fromAtlas(spec, viewId, opts = {}) {
   const [, , W, H] = (D.viewBox || '0 0 680 460').split(' ').map(Number);
   return {
     w: W, h: H,
-    body: (opts.under || '') + layers.map(l => drawBase(D.base[l.base], l.kind)).join('') + (opts.extra || ''),
+    body: (opts.under || '') + layers.map(l => drawBase(D.base[l.base], l.kind, opts.ghosts)).join('') + (opts.extra || ''),
     labels: [...labels.map(l => [rel[l.text] || l.text, l.x, l.y, l.side]), ...(opts.add || [])],
     gutter: 124
   };

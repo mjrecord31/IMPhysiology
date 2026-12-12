@@ -5,6 +5,7 @@ import * as G from './d-gien.mjs';
 import * as N from './d-nrm.mjs';
 import * as L from './d-ltd.mjs';
 import * as GI from './d-gi.mjs';
+import { surgery, surgeryCollections } from './d-surg.mjs';
 
 export const SITE = 'IM Physiology & Anatomy Atlas';
 
@@ -21,7 +22,8 @@ export const categories = [
   { name: 'Musculoskeletal', system: 'Bones and muscles', description: 'Skeleton, muscles, spine, osteoporosis and fracture healing.' },
   { name: 'Dermatology', system: 'Skin', description: 'Skin layers, pressure injuries and melanoma warning signs.' },
   { name: 'General Internal Medicine', system: 'Whole body', description: 'Whole-body anatomy, organ systems and body outlines.' },
-  { name: 'Lines, Tubes & Drains', system: 'Lines, tubes, drains and devices', description: 'Where IV lines, feeding and breathing tubes, drains, catheters, shunts and implanted devices sit in the body.' }
+  { name: 'Lines, Tubes & Drains', system: 'Lines, tubes, drains and devices', description: 'Where IV lines, feeding and breathing tubes, drains, catheters, shunts and implanted devices sit in the body.' },
+  { name: 'Surgery & Procedures', system: 'Operations and procedures', description: 'Every operation and procedure in the surgical anatomy atlas, traced in the same line-art style: what is removed, rerouted, joined or implanted.' }
 ];
 const SYS = Object.fromEntries(categories.map(c => [c.name, c.system]));
 
@@ -130,6 +132,9 @@ D('ecmo', 'ECMO (Lung Bypass)', LTD, L.ecmo, 'VV-ECMO with a drainage cannula fr
 D('vp-shunt', 'VP Shunt', LTD, L.vpShunt, 'Shunt from the brain’s fluid spaces through a valve and under-skin tubing to the belly.', ['VP shunt', 'hydrocephalus', 'shunt', 'NPH'], {});
 D('evd', 'External Ventricular Drain (EVD)', LTD, L.evd, 'Drain from the brain’s fluid spaces to a collection system levelled at the ear.', ['EVD', 'ventriculostomy', 'brain drain', 'hydrocephalus'], { topics: ['icu', 'stroke'] });
 
+// ---- Surgery & Procedures: every operation and procedure view in the surgical anatomy atlas (d-surg.mjs)
+for (const d of surgery) D(d.id, d.title, 'Surgery & Procedures', d.art, d.description, d.keywords, {});
+
 export const diagrams = list;
 
 // Featured patient-education topics: condition → diagrams that explain it (ordered).
@@ -166,6 +171,7 @@ export const collections = [
   { id: 'pulmonary', name: 'Pulmonary Essentials', description: 'Lungs, airways and gas exchange.', diagrams: ['lung-anatomy', 'bronchial-tree', 'alveolus', 'gas-exchange', 'copd', 'asthma', 'pleura', 'pulmonary-circulation'] },
   { id: 'renal', name: 'Renal Essentials', description: 'Kidneys, CKD, dialysis, fluids and electrolytes.', diagrams: ['kidney-anatomy', 'nephron', 'glomerulus', 'ckd-template', 'dialysis-overview', 'raas', 'fluid-balance', 'electrolytes'] },
   { id: 'endocrine', name: 'Endocrinology Essentials', description: 'Glands, hormones, diabetes and calcium.', diagrams: ['thyroid-anatomy', 'thyroid-regulation', 'pituitary', 'hp-axis', 'adrenal', 'diabetes-physiology', 'insulin-regulation', 'calcium-homeostasis'] },
+  ...surgeryCollections,
   { id: 'teaching', name: 'Medical Student Teaching Packs', description: 'Physiology blanks for teaching rounds and self-testing.', diagrams: ['nephron', 'raas', 'clotting-cascade', 'hematopoiesis', 'cranial-nerves', 'stroke-localization', 'autonomic-nervous-system', 'electrolytes', 'cardiac-conduction', 'hp-axis', 'disease-mechanism', 'glomerulus'] }
 ];
 
