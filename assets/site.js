@@ -730,15 +730,15 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
 })();
 
 // ---- motion: flow beads on arrows and circuits, sweeping time cursors, tracers, entrance and draw-on effects ----
-// Toggles: a site-wide Motion switch (next to the theme switch) and a per-figure pause button. Default is ON unless the
-// visitor's system asks for reduced motion; the choice is remembered (atlas-motion). Figures off screen are paused.
+// Controls: a site-wide Play/Pause animations button (next to the theme switch) and a per-figure Play/Pause button. Everything
+// starts PAUSED; the site-wide choice is remembered (atlas-motion). Figures off screen are paused.
 (function(){
   function initMotion(){
   const figs=[...document.querySelectorAll('.pfig')];if(!figs.length)return;
   const root=document.documentElement,NS='http://www.w3.org/2000/svg',KEY='atlas-motion';
   const RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   let pref=null;try{pref=localStorage.getItem(KEY)}catch(e){}
-  let on=pref?pref==='on':!RM;
+  let on=pref==='on'; // animations start paused; the visitor presses Play (remembered)
   // time-axis figures get a sweeping cursor: [x0, x1, y0, y1, seconds per sweep]
   const SWEEP={'pf-wiggers':[100,610,24,432,4],'pf-ap':[80,320,50,300,3],'pf-vent':[70,620,36,334,9],'pf-hli':[70,620,30,334,8],
     'pf-modes':[80,620,44,334,9],'pf-ventcmp':[110,620,58,330,10],'pf-sepbundle':[170,616,50,304,12],'pf-tlsclock':[80,600,40,290,10],
@@ -801,10 +801,10 @@ if(location.hash)reveal(decodeURIComponent(location.hash.slice(1)),true);
     root.classList.toggle('pm-off',!on);
     const isP=f=>on?f.classList.contains('pm-paused'):!f.classList.contains('pm-force');
     figs.forEach(f=>{const paused=isP(f);smil(f,!paused&&vis.get(f)!==false);
-      const b=f.__pmBtn;if(b){b.innerHTML=(paused?IC.on+'<span>Animate</span>':IC.off+'<span>Pause</span>');b.setAttribute('aria-pressed',String(!paused));b.setAttribute('aria-label',paused?'Play this figure\u2019s animation':'Pause this figure\u2019s animation');
+      const b=f.__pmBtn;if(b){b.innerHTML=(paused?IC.on+'<span>Play</span>':IC.off+'<span>Pause</span>');b.setAttribute('aria-pressed',String(!paused));b.setAttribute('aria-label',paused?'Play this figure\u2019s animation':'Pause this figure\u2019s animation');
         b.title=on?(paused?'Start this figure’s animation':'Pause this figure’s animation'):'Animations are off site-wide (Motion switch at the top)';}});
-    document.querySelectorAll('.ux-motion').forEach(b=>{b.setAttribute('aria-pressed',String(on));b.innerHTML=(on?IC.off:IC.on)+'<span>'+(on?'Motion on':'Motion off')+'</span>';
-      b.title=on?'Animations are on: click to turn them off everywhere':'Animations are off: click to turn them on';b.setAttribute('aria-label',on?'Turn animations off':'Turn animations on');});
+    document.querySelectorAll('.ux-motion').forEach(b=>{b.setAttribute('aria-pressed',String(on));b.innerHTML=(on?IC.off:IC.on)+'<span>'+(on?'Pause animations':'Play animations')+'</span>';
+      b.title=on?'Pause the animations in every figure':'Play the animations in every figure';b.setAttribute('aria-label',on?'Pause all animations':'Play all animations');});
   }
   function setOn(v){on=v;try{localStorage.setItem(KEY,v?'on':'off')}catch(e){}figs.forEach(f=>f.classList.remove('pm-paused','pm-force'));apply();}
   figs.forEach(prep);
