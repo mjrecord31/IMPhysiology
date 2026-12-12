@@ -70,10 +70,10 @@
         rows: [
           { drug: 'SGLT2 inhibitor', a1c: ['Intermediate', 2], wt: ['Loss (intermediate)', 2], hypo: 'No', mace: 'Benefit (empagliflozin, canagliflozin)', hf: 'Benefit', kid: 'Benefit', route: 'Oral', ae: 'Genital mycosis, euglycemic DKA, volume depletion' },
           { drug: 'GLP-1 receptor agonist', a1c: ['High to very high', 3], wt: ['Loss (intermediate to very high)', 3], hypo: 'No', mace: 'Benefit (liraglutide, semaglutide, dulaglutide)', hf: 'Neutral', kid: 'Benefit (semaglutide, FLOW)', route: 'SC weekly or daily; oral semaglutide', ae: 'Nausea, gallbladder disease, slowed gastric emptying' },
-          { drug: 'Tirzepatide (GIP/GLP-1)', a1c: ['Very high', 4], wt: ['Loss (very high)', 4], hypo: 'No', mace: 'Outcome trial reported (SURPASS-CVOT)', hf: 'Under study', kid: 'Under study', route: 'SC weekly', ae: 'Nausea, diarrhea' },
+          { drug: 'Tirzepatide (GIP/GLP-1)', a1c: ['Very high', 4], wt: ['Loss (very high)', 4], hypo: 'No', mace: 'Non-inferior to dulaglutide (SURPASS-CVOT)', hf: 'Under study', kid: 'Under study', route: 'SC weekly', ae: 'Nausea, diarrhea' },
           { drug: 'DPP-4 inhibitor', a1c: ['Intermediate', 2], wt: ['Neutral', 1], hypo: 'No', mace: 'Neutral', hf: 'Neutral (saxagliptin: more admissions)', kid: 'Neutral', route: 'Oral', ae: 'Rare pancreatitis, bullous pemphigoid' }],
         note: 'Ranks follow the ADA Standards of Care. Do not combine a DPP-4 inhibitor with a GLP-1 receptor agonist: they act on the same pathway.',
-        src: 'ADA Standards of Care in Diabetes 2025; EMPA-REG OUTCOME, LEADER, FLOW, SURMOUNT-1.' },
+        src: 'ADA Standards of Care in Diabetes 2025; EMPA-REG OUTCOME, LEADER, FLOW, SURMOUNT-1, SURPASS-CVOT.' },
       bb: { title: 'β-blockers compared', cls: ['bb'],
         cols: [{ k: 'drug', label: 'Drug' }, { k: 'sel', label: 'Receptors' }, { k: 'vaso', label: 'Vasodilating' }, { k: 'hfref', label: 'HFrEF mortality benefit' },
           { k: 'elim', label: 'Elimination' }, { k: 'lip', label: 'Lipid solubility' }, { k: 'niche', label: 'Typical niche' }],

@@ -201,3 +201,29 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 .pk-drug{fill:var(--ipa-badge)}.pk .pk-in{fill:var(--paper);stroke:none}
 .pk-dim{opacity:.25}
 .pk-block circle{fill:var(--paper);stroke:var(--c-acid);stroke-width:2}.pk-block path{stroke:var(--c-acid);stroke-width:2.2;fill:none}
+/* study mode */
+.ipa-study{margin-top:6px}
+.ipa-study-body{margin-top:12px}
+.ipa-card-flash,.ipa-quiz{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:16px 18px;max-width:760px}
+.ipa-card-flash.flipped{box-shadow:inset 4px 0 0 var(--ipa-badge)}
+.ipa-fc-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px;font-size:12px}
+.ipa-fc-n{margin-left:auto;color:var(--muted);font-weight:700}
+.ipa-fc-front{font-size:17px;font-weight:700;margin:4px 0 10px;line-height:1.4}
+.ipa-fc-back{margin:0 0 6px;padding-top:10px;border-top:1px dashed var(--line);line-height:1.5}
+.ipa-fc-cls{margin:0 0 6px;font-size:13px;color:var(--muted)}
+.ipa-fc-btns,.ipa-fc-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.ipa-fc-tools{max-width:760px}
+.ipa-fc-hint{font-size:12px;color:var(--muted)}
+.ipa-study button:not(.ipa-chip):not([role=tab]){font:inherit;font-size:14px;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);border-radius:10px;padding:7px 12px;cursor:pointer;font-weight:600}
+.ipa-study button:not(.ipa-chip):not([role=tab]):hover{background:var(--hover)}
+.ipa-study button[aria-pressed="true"]:not(.ipa-chip){background:var(--pillact);border-color:var(--pillactline);color:var(--pillactfg)}
+.ipa-q-opts{display:grid;gap:8px}
+.ipa-study .ipa-q-opt{text-align:left;width:100%;line-height:1.4}
+.ipa-study .ipa-q-opt:disabled{cursor:default;opacity:1}
+.ipa-study .ipa-q-opt.ok{border-color:var(--ipa-badge);box-shadow:inset 4px 0 0 var(--ipa-badge)}
+.ipa-study .ipa-q-opt.ok::after{content:"  ✓"}
+.ipa-study .ipa-q-opt.bad{border-style:dashed;box-shadow:inset 4px 0 0 var(--c-art)}
+.ipa-study .ipa-q-opt.bad::after{content:"  ✗ your answer"}
+.ipa-q-exp{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);line-height:1.5}
+.ipa-q-exp p{margin:0 0 8px}
+#ipa-sources h3{margin:16px 0 4px;font-size:16px}

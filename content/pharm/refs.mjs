@@ -130,6 +130,15 @@ export const REF = {
   haeg: R('10.1111/all.15214', 'Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema-The 2021 revision and update. Allergy 2022;77:1961'), // 35006617
   fast3: R('10.1016/j.anai.2011.08.015', 'Lumry WR, et al. Randomized placebo-controlled trial of the bradykinin B₂ receptor antagonist icatibant for the treatment of acute attacks of hereditary angioedema: the FAST-3 trial. Ann Allergy Asthma Immunol 2011;107:529'), // 22123383
   help: R('10.1001/jama.2018.16773', 'Banerji A, et al. Effect of Lanadelumab Compared With Placebo on Prevention of Hereditary Angioedema Attacks: A Randomized Clinical Trial. JAMA 2018;320:2108'), // 30480729
+  idnt: R('10.1056/NEJMoa011303', 'Lewis EJ, et al. Renoprotective effect of the angiotensin-receptor antagonist irbesartan in patients with nephropathy due to type 2 diabetes. N Engl J Med 2001;345:851'), // 11565517
+  hyvet: R('10.1056/NEJMoa0801369', 'Beckett NS, et al. Treatment of hypertension in patients 80 years of age or older. N Engl J Med 2008;358:1887'), // 18378519
+  hope: R('10.1056/NEJM200001203420301', 'Heart Outcomes Prevention Evaluation Study Investigators. Effects of an angiotensin-converting-enzyme inhibitor, ramipril, on cardiovascular events in high-risk patients. N Engl J Med 2000;342:145'), // 10639539
+  ephesus: R('10.1056/NEJMoa030207', 'Pitt B, et al. Eplerenone, a selective aldosterone blocker, in patients with left ventricular dysfunction after myocardial infarction. N Engl J Med 2003;348:1309'), // 12668699
+  emphasis: R('10.1056/NEJMoa1009492', 'Zannad F, et al. Eplerenone in patients with systolic heart failure and mild symptoms. N Engl J Med 2011;364:11'), // 21073363
+  deliver: R('10.1056/NEJMoa2206286', 'Solomon SD, et al. Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction. N Engl J Med 2022;387:1089'), // 36027570
+  charm: R('10.1016/s0140-6736(03)14282-1', 'Pfeffer MA, et al. Effects of candesartan on mortality and morbidity in patients with chronic heart failure: the CHARM-Overall programme. Lancet 2003;362:759'), // 13678868
+  clot: R('10.1056/NEJMoa025313', 'Lee AY, et al. Low-molecular-weight heparin versus a coumarin for the prevention of recurrent venous thromboembolism in patients with cancer. N Engl J Med 2003;349:146'), // 12853587
+  surpasscvot: R('10.1056/NEJMoa2505928', 'Nicholls SJ, et al. Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes. N Engl J Med 2025;393:2409'), // 41406444
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978

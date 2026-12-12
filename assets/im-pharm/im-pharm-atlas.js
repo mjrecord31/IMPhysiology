@@ -433,10 +433,133 @@
     draw();
   }
 
+  /* ---------------------------------------------------------------- study mode: flashcards (q, pearl, board) and generated questions, filtered by system */
+  function studyInit(mount) {
+    var pool = [], seen = {};
+    (mount.getAttribute('data-mods') || '').split(',').forEach(function (m) { (MOD[m] ? MOD[m].classes : []).forEach(function (c) { if (C[c] && !seen[c]) { seen[c] = 1; pool.push(c); } }); });
+    if (!pool.length) { mount.textContent = ''; return; }
+    var systems = [];
+    pool.forEach(function (c) { if (systems.indexOf(C[c].sys) < 0) systems.push(C[c].sys); });
+    var KEY = 'ipa-study-known', known = {};
+    try { known = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { known = {}; }
+    function saveKnown() { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) {} }
+    var st = { mode: 'cards', sys: 'all', i: 0, flip: false, order: null, hideKnown: false, q: null, score: 0, asked: 0 };
+    var cards = [];
+    pool.forEach(function (c) {
+      var k = C[c];
+      if (k.q) cards.push({ id: c + ':q', cls: c, kind: 'Question', front: k.q.q, back: k.q.a });
+      if (k.pearl) cards.push({ id: c + ':p', cls: c, kind: 'Pearl', front: 'High-yield pearl: ' + k.name + '?', back: k.pearl });
+      if (k.board) cards.push({ id: c + ':b', cls: c, kind: 'Board point', front: 'Board point: ' + k.name + '?', back: k.board });
+    });
+    mount.innerHTML = '<div class="ipa-study">' +
+      '<div class="ipa-tabs" role="tablist" aria-label="Study mode"><button type="button" role="tab" data-mode="cards" aria-selected="true" tabindex="0">Flashcards</button><button type="button" role="tab" data-mode="quiz" aria-selected="false" tabindex="-1">Questions</button></div>' +
+      (systems.length > 1 ? '<div class="ipa-chips" role="group" aria-label="Filter by system"><span class="lab">System</span><button type="button" class="ipa-chip" data-sys="all" aria-pressed="true">All</button>' +
+        systems.map(function (s) { return '<button type="button" class="ipa-chip" data-sys="' + s + '" aria-pressed="false">' + esc(sysName(s)) + '</button>'; }).join('') + '</div>' : '') +
+      '<div class="ipa-study-body" aria-live="polite"></div></div>';
+    var body = $('.ipa-study-body', mount);
+    function deck() { return cards.filter(function (c) { return (st.sys === 'all' || C[c.cls].sys === st.sys) && !(st.hideKnown && known[c.id]); }); }
+    function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    function drawCards() {
+      var d = st.order ? st.order.filter(function (c) { return deck().indexOf(c) >= 0; }) : deck();
+      if (!d.length) { body.innerHTML = '<p class="ipa-none">No cards left in this set. ' + (st.hideKnown ? 'Show the cards you marked as known to review them again.' : '') + '</p>' + cardTools(); wireTools(); return; }
+      if (st.i >= d.length) st.i = 0;
+      var c = d[st.i], k = C[c.cls], nk = cards.filter(function (x) { return known[x.id]; }).length;
+      body.innerHTML = '<div class="ipa-card-flash' + (st.flip ? ' flipped' : '') + '">' +
+        '<div class="ipa-fc-meta"><span class="chip">' + esc(sysName(k.sys)) + '</span><span class="chip">' + esc(c.kind) + '</span><span class="ipa-fc-n">' + (st.i + 1) + ' / ' + d.length + '</span></div>' +
+        '<p class="ipa-fc-front">' + esc(c.front) + '</p>' +
+        (st.flip ? '<p class="ipa-fc-back">' + esc(c.back) + '</p><p class="ipa-fc-cls">' + esc(k.name) + ' · ' + esc(k.target) + '</p>' : '') +
+        '<div class="ipa-fc-btns"><button type="button" data-a="prev">← Previous</button><button type="button" data-a="flip" aria-pressed="' + st.flip + '">' + (st.flip ? 'Hide answer' : 'Show answer') + '</button><button type="button" data-a="next">Next →</button>' +
+        (st.flip ? '<button type="button" data-a="known" aria-pressed="' + !!known[c.id] + '">' + (known[c.id] ? '✓ Known' : 'Mark as known') + '</button>' : '') + '</div></div>' +
+        cardTools(nk);
+      $$('.ipa-fc-btns button', body).forEach(function (b) { b.addEventListener('click', function () {
+        var a = b.getAttribute('data-a');
+        if (a === 'flip') st.flip = !st.flip;
+        if (a === 'next') { st.i = (st.i + 1) % d.length; st.flip = false; }
+        if (a === 'prev') { st.i = (st.i - 1 + d.length) % d.length; st.flip = false; }
+        if (a === 'known') { if (known[c.id]) delete known[c.id]; else known[c.id] = 1; saveKnown(); }
+        drawCards(); var f = $('[data-a="' + a + '"]', body) || $('[data-a="flip"]', body); if (f) f.focus();
+      }); });
+      wireTools();
+    }
+    function cardTools(nk) {
+      return '<div class="ipa-fc-tools"><button type="button" data-t="shuffle">Shuffle</button><button type="button" data-t="order">In order</button>' +
+        '<button type="button" data-t="hide" aria-pressed="' + st.hideKnown + '">Hide known cards</button>' + (nk ? '<button type="button" data-t="reset">Clear known (' + nk + ')</button>' : '') +
+        '<span class="ipa-fc-hint">Keyboard: ← and → move between cards.</span></div>';
+    }
+    function wireTools() {
+      $$('.ipa-fc-tools button', body).forEach(function (b) { b.addEventListener('click', function () {
+        var t = b.getAttribute('data-t');
+        if (t === 'shuffle') st.order = shuffle(cards);
+        if (t === 'order') st.order = null;
+        if (t === 'hide') st.hideKnown = !st.hideKnown;
+        if (t === 'reset') { known = {}; saveKnown(); }
+        st.i = 0; st.flip = false; drawCards();
+      }); });
+    }
+    /* questions: name the class from its mechanism, or name the target of a class; distractors from the same system when possible */
+    function makeQ() {
+      var ids = pool.filter(function (c) { return st.sys === 'all' || C[c].sys === st.sys; });
+      if (ids.length < 2) return null;
+      var c = ids[Math.floor(Math.random() * ids.length)], k = C[c], type = Math.random() < 0.5 ? 'mech' : 'target';
+      var others = shuffle(pool.filter(function (x) {
+        var o = C[x]; return x !== c && o.name !== k.name && o.target !== k.target && o.mech !== k.mech && o.hook !== k.hook;
+      }));
+      others.sort(function (a, b) { return (C[b].sys === k.sys) - (C[a].sys === k.sys); });
+      var pick = others.slice(0, 3).concat([c]);
+      var opts = shuffle(pick).map(function (x) { return { id: x, t: type === 'mech' ? C[x].name : C[x].target }; });
+      return { c: c, type: type, stem: type === 'mech' ? 'Which drug class works like this? “' + k.mech + '”' : 'What is the target of ' + k.name.charAt(0).toLowerCase() + k.name.slice(1) + '?', opts: opts, done: null };
+    }
+    function drawQuiz() {
+      if (!st.q) st.q = makeQ();
+      var q = st.q;
+      if (!q) { body.innerHTML = '<p class="ipa-none">Not enough classes in this system for questions.</p>'; return; }
+      var k = C[q.c];
+      body.innerHTML = '<div class="ipa-quiz"><p class="ipa-fc-meta"><span class="chip">' + esc(sysName(k.sys)) + '</span><span class="ipa-fc-n">Score ' + st.score + ' / ' + st.asked + '</span></p>' +
+        '<p class="ipa-fc-front">' + esc(q.stem) + '</p><div class="ipa-q-opts" role="group" aria-label="Answers">' +
+        q.opts.map(function (o, i) {
+          var cls = q.done ? (o.id === q.c ? ' ok' : (o.id === q.done ? ' bad' : '')) : '';
+          return '<button type="button" class="ipa-q-opt' + cls + '" data-id="' + o.id + '"' + (q.done ? ' disabled' : '') + '><b>' + 'ABCD'[i] + '.</b> ' + esc(o.t) + (q.done && o.id === q.c ? ' <span class="vh">(correct answer)</span>' : '') + '</button>';
+        }).join('') + '</div>' +
+        (q.done ? '<div class="ipa-q-exp"><p><b>' + (q.done === q.c ? '✓ Correct.' : '✗ Not quite: the answer is ' + esc(q.type === 'mech' ? k.name : k.target) + '.') + '</b> ' + esc(k.name) + ': ' + esc(k.mech) + '</p>' +
+          '<p class="ipa-q-pearl"><b>Pearl:</b> ' + esc(k.pearl || '') + '</p><p class="ipa-maplink">Mechanism card: ' + classLinks([q.c]) + '</p>' +
+          '<button type="button" class="ipa-q-next">Next question →</button></div>' : '') + '</div>';
+      $$('.ipa-q-opt', body).forEach(function (b) { b.addEventListener('click', function () {
+        q.done = b.getAttribute('data-id'); st.asked++; if (q.done === q.c) st.score++; drawQuiz(); var n = $('.ipa-q-next', body); if (n) n.focus();
+      }); });
+      var nx = $('.ipa-q-next', body); if (nx) nx.addEventListener('click', function () { st.q = null; drawQuiz(); var f = $('.ipa-q-opt', body); if (f) f.focus(); });
+      $$('[data-go]', body).forEach(function (b) { b.addEventListener('click', function () { reveal(b.getAttribute('data-go')); }); });
+    }
+    function draw() { if (st.mode === 'cards') drawCards(); else drawQuiz(); }
+    var tabs = $$('[role=tab]', mount);
+    tabs.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        st.mode = b.getAttribute('data-mode');
+        tabs.forEach(function (x) { var on = x === b; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1; });
+        draw();
+      });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault(); var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length]; n.focus(); n.click();
+      });
+    });
+    $$('[data-sys]', mount).forEach(function (b) { b.addEventListener('click', function () {
+      st.sys = b.getAttribute('data-sys'); st.i = 0; st.flip = false; st.q = null;
+      $$('[data-sys]', mount).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      draw();
+    }); });
+    body.addEventListener('keydown', function (e) {
+      if (st.mode !== 'cards' || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+      var a = e.key === 'ArrowRight' ? 'next' : e.key === 'ArrowLeft' ? 'prev' : null;
+      if (a) { e.preventDefault(); var b = $('[data-a="' + a + '"]', body); if (b) b.click(); }
+    });
+    draw();
+  }
+
   /* ---------------------------------------------------------------- boot (synchronous, so the site's zoom and motion layers see the figures) */
   $$('.ipa-mount[data-ipa="module"]').forEach(moduleInit);
   $$('.ipa-mount[data-ipa="map"]').forEach(mapInit);
   $$('.ipa-mount[data-ipa="compare"]').forEach(compareInit);
+  $$('.ipa-mount[data-ipa="study"]').forEach(studyInit);
   $$('.ipa-mount[data-ipa="explorer"]').forEach(explorerInit);
   $$('.ipa-mount[data-ipa="finder"]').forEach(finderInit);
   window.IMPharmAtlas = { reveal: reveal, has: has, searchDocs: searchDocs };

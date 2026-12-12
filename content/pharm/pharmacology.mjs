@@ -61,11 +61,11 @@ const CMP = {
   bio: { kicker: 'Pulmonary', title: 'Comparison: biologics for severe asthma', lede: 'Target, dosing interval, the phenotype each fits and its other indications.' }
 };
 const PAGES = {
-  cardio: { maps: ['hf'], cmps: ['bb'], name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'whelton', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
-  heme: { maps: ['coag'], cmps: ['doac'], name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
+  cardio: { maps: ['hf'], cmps: ['bb'], name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'whelton', 'hope', 'hyvet', 'idnt', 'charm', 'ephesus', 'emphasis', 'deliver', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
+  heme: { maps: ['coag'], cmps: ['doac'], name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'clot', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
   renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
   pulm: { maps: ['airway'], cmps: ['bio'], name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
-  endo: { maps: ['dm'], cmps: ['glucose'], name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
+  endo: { maps: ['dm'], cmps: ['glucose'], name: 'Endocrine', mods: ['diabetes', 'thyroid', 'adrenal', 'osteo'], views: ['dm', 'thyroid', 'hpa', 'bone', 'body'], refs: ['ada25', 'surpasscvot', 'leader', 'select', 'surmount', 'empareg', 'flow', 'ata16', 'ata14', 'bornstein', 'fleseriu', 'eastell', 'horizon', 'freedom', 'neer', 'arch'], texts: ['label'] },
   id: { name: 'Infectious disease', mods: ['antibac', 'antifungal', 'antiviral'], views: ['bug', 'fungus', 'virus', 'body'], refs: ['idsamrsa', 'merino', 'pappas', 'patterson', 'gandhi', 'uyeki'], texts: ['label'] },
   rheum: { name: 'Rheumatology', mods: ['dmards', 'gout'], views: ['immune', 'urate', 'body'], refs: ['acrra', 'eularra', 'oralsurv', 'acrgout', 'cares'], texts: ['label'] },
   neuro: { name: 'Neurology', mods: ['opioids', 'alcohol'], views: ['synapse', 'body'], refs: ['cdcopioid', 'asamaws', 'reus', 'jonas'], texts: ['label'] },
@@ -122,10 +122,19 @@ ${RIBBON}
 <div class="ipa-mount" data-ipa="module" data-mod="${id}"></div>
 </section>`);
   }
-  out.push(`<section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox"><ol>
-${P.refs.map(k => '<li>' + REF[k] + '</li>').join('\n')}
-${P.texts.map(k => '<li>' + TEXTS[k] + '</li>').join('\n')}
-</ol></div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
+  out.push(`<section class="section searchable" id="ipa-study">
+<div class="clinical-label">Study mode</div>
+<h2>Flashcards and questions</h2>
+<p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
+<div class="ipa-mount" data-ipa="study" data-mods="${P.mods.join(',')}"></div>
+</section>`);
+  const li = keys => keys.map(k => '<li>' + REF[k] + '</li>').join('\n');
+  const list = isAtlas
+    ? Object.values(PAGES).map(p => `<h3>${p.name}</h3><ol>\n${li(p.refs)}\n</ol>`).join('\n') + `<h3>Drug labeling</h3><ol>\n${P.texts.map(k => '<li>' + TEXTS[k] + '</li>').join('\n')}\n</ol>`
+    : `<ol>\n${li(P.refs)}\n${P.texts.map(k => '<li>' + TEXTS[k] + '</li>').join('\n')}\n</ol>`;
+  out.push(`<section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials${isAtlas ? ' by system' : ''}</h2><div class="sourcebox">
+${list}
+</div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
 <p class="note ipa-foot"><b>Educational summary. Verify doses and labeling locally.</b></p></section>`);
   return out;
 }
