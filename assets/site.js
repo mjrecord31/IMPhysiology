@@ -32,15 +32,26 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     h+='<nav class="sidetabs" aria-label="Site pages">'+tabsHTML()+'</nav>';
     h+='<div class="search"><input aria-label="Filter this page" id="q" placeholder="'+escH(BODY.dataset.filterPh||'Filter this page')+'" type="search"></div>';
     h+='<div class="navlabel">On this page</div><nav id="nav" aria-label="Topics">'+navHTML()+'</nav>';
-    h+='<button type="button" class="navspecs-toggle" aria-expanded="'+(SPEC?'false':'true')+'" aria-controls="navspecs">Specialties<span class="chev" aria-hidden="true"></span></button>';
-    h+='<nav class="navspecs" id="navspecs" aria-label="Specialties"'+(SPEC?' hidden':'')+'>'+specGroups().map(g=>
-      '<div class="navsgroup"><div class="navsgroup-h">'+escH(g.name)+'</div>'+g.specs.map(specNav).join('')+'</div>').join('')+'</nav>';
+    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle" aria-expanded="true" aria-controls="navspecs">Specialties<span class="chev" aria-hidden="true"></span></button>'+
+      '<button type="button" class="navspecs-all" aria-controls="navspecs">Expand all</button></div>';
+    // each body system is collapsed to one line by default; open it to see its specialties
+    h+='<nav class="navspecs" id="navspecs" aria-label="Specialties">'+specGroups().map((g,i)=>{
+      const cur=g.specs.some(x=>x.id===SPEC),id='navsg-'+i;
+      return '<div class="navsgroup'+(cur?' cur':'')+'"><button type="button" class="navsgroup-btn" aria-expanded="false" aria-controls="'+id+'">'+
+        '<span class="nm">'+escH(g.name)+(cur?'<span class="vh"> (current)</span>':'')+'<small>'+g.specs.map(x=>escH(x.name)).join(' · ')+'</small></span><span class="chev" aria-hidden="true"></span></button>'+
+        '<div class="navsgroup-list" id="'+id+'" hidden>'+g.specs.map(specNav).join('')+'</div></div>';
+    }).join('')+'</nav>';
     h+='<div class="navlabel">Status</div><div class="status">'+escH(M.site.status||'Educational reference. Simplified schematics; verify clinical details against current sources.')+'</div>';
     aside.innerHTML=h;
-    aside.querySelectorAll('.navspec-btn').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));$(b.getAttribute('aria-controls')).hidden=!o;}));
+    const setOpen=(b,o)=>{b.setAttribute('aria-expanded',String(o));$(b.getAttribute('aria-controls')).hidden=!o;};
+    const gbtns=[...aside.querySelectorAll('.navsgroup-btn')],all=aside.querySelector('.navspecs-all');
+    const syncAll=()=>{all.textContent=gbtns.every(b=>b.getAttribute('aria-expanded')==='true')?'Collapse all':'Expand all';};
+    aside.querySelectorAll('.navspec-btn').forEach(b=>b.addEventListener('click',()=>setOpen(b,b.getAttribute('aria-expanded')!=='true')));
+    gbtns.forEach(b=>b.addEventListener('click',()=>{setOpen(b,b.getAttribute('aria-expanded')!=='true');syncAll();}));
+    all.addEventListener('click',()=>{const o=all.textContent==='Expand all';gbtns.forEach(b=>setOpen(b,o));if(o&&ns.hidden){ns.hidden=false;tg.setAttribute('aria-expanded','true');all.hidden=false;}syncAll();});
     const tg=aside.querySelector('.navspecs-toggle'),ns=$('navspecs');
-    if(!SPEC&&window.matchMedia&&matchMedia('(max-width:980px)').matches){ns.hidden=true;tg.setAttribute('aria-expanded','false');} // hub on phones: the grid already lists them
-    tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));});
+    if(!SPEC&&window.matchMedia&&matchMedia('(max-width:980px)').matches){ns.hidden=true;tg.setAttribute('aria-expanded','false');all.hidden=true;} // hub on phones: the grid already lists them
+    tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));all.hidden=!o;});
   }
   const TI={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>'};
   const THEME='<div class="ux-theme" role="group" aria-label="Color theme">'+[['auto','Auto'],['light','Light'],['dark','Dark']].map(([m,l])=>'<button type="button" data-theme-set="'+m+'" >'+TI[m]+'<span>'+l+'</span></button>').join('')+'</div>';
