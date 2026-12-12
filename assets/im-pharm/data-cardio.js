@@ -10,7 +10,7 @@ IMPHARM.add({
       classes: ['arni', 'acei', 'arb', 'bb', 'mra', 'sglt2', 'hisdn', 'ivab', 'veric', 'dig', 'loop'] }
   },
   classes: {
-    acei: { name: 'ACE inhibitors', short: 'ACEi', sys: 'cardio', hook: 'ace', hl: ['ace', 'ang2', 'brady'],
+    acei: { name: 'ACE inhibitors', short: 'ACEi', sys: 'cardio', hook: 'ace', hl: ['ace', 'ang2', 'brady', 'eff'],
       chain: ['Lung endothelium and kidney', 'Angiotensin-converting enzyme', 'Less angiotensin II; bradykinin accumulates', 'Arteriolar and efferent dilation, less aldosterone', 'Hypertension, HFrEF, proteinuric CKD, post-MI'],
       target: 'Angiotensin-converting enzyme (kininase II)', mech: 'Blocks conversion of angiotensin I to angiotensin II and the breakdown of bradykinin.',
       phys: 'Lower systemic resistance and aldosterone; efferent arteriolar dilation lowers glomerular pressure, so proteinuria falls and creatinine may rise a little.',
@@ -21,7 +21,7 @@ IMPHARM.add({
       pitfall: 'Never combine with an ARB or aliskiren, and allow 36 hours before starting sacubitril-valsartan (angioedema).',
       q: { q: 'A patient on lisinopril develops lip swelling. Which mediator explains it, and is losartan a reasonable switch?', a: 'Bradykinin. ARBs do not block kininase II, so an ARB is usually reasonable, with caution because cross-reactive angioedema is rare but reported.' },
       tags: 'raas ace pril' },
-    arb: { name: 'Angiotensin receptor blockers', short: 'ARB', sys: 'cardio', hook: 'at1', hl: ['at1', 'at1-v', 'ang2'],
+    arb: { name: 'Angiotensin receptor blockers', short: 'ARB', sys: 'cardio', hook: 'at1', hl: ['at1', 'at1-v', 'ang2', 'eff'],
       chain: ['Arterioles, adrenal, kidney', 'AT1 receptor', 'Competitive block of angiotensin II at AT1', 'Vasodilation, less aldosterone, lower glomerular pressure', 'Hypertension, HFrEF, proteinuric CKD'],
       target: 'Angiotensin II type 1 (AT1) receptor', mech: 'Blocks angiotensin II at the AT1 receptor without raising bradykinin.',
       phys: 'Same haemodynamic profile as an ACE inhibitor: lower resistance, less aldosterone, efferent dilation.',
@@ -120,7 +120,7 @@ IMPHARM.add({
       pitfall: 'Metoprolol tartrate and atenolol are not the HFrEF drugs.',
       q: { q: 'Which three β-blockers reduce mortality in HFrEF?', a: 'Carvedilol, metoprolol succinate and bisoprolol.' },
       tags: 'beta blocker carvedilol metoprolol bisoprolol' },
-    sglt2: { name: 'SGLT2 inhibitors', short: 'SGLT2i', sys: 'cardio', hook: 'sglt2', hl: ['sglt2', 'pct'],
+    sglt2: { name: 'SGLT2 inhibitors', short: 'SGLT2i', sys: 'cardio', hook: 'sglt2', hl: ['sglt2', 'pct', 'tgf'],
       chain: ['Proximal tubule', 'SGLT2 (Na⁺-glucose cotransporter 2)', 'Blocks glucose and Na⁺ reabsorption', 'Glycosuria, natriuresis, restored tubuloglomerular feedback', 'HFrEF and HFpEF, CKD, type 2 diabetes'],
       target: 'SGLT2 in the proximal tubule', mech: 'Blocks proximal Na⁺-glucose reabsorption; more NaCl reaches the macula densa, afferent arteriole constricts, glomerular hyperfiltration falls.',
       phys: 'Mild osmotic diuresis and natriuresis; early small eGFR dip then slower decline.',

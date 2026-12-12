@@ -18,6 +18,7 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 .ipa-svg .pa-ts{font-size:11.5px;fill:var(--c-mut)}
 .ipa-svg .pa-ts.warn{fill:var(--c-acid)}.ipa-svg .pa-ts.good{fill:var(--c-horm)}
 .ipa-svg .pa-rec-t,.ipa-svg .pa-node-t,.ipa-svg .pa-pill-t,.ipa-svg .pa-ion-t{font-size:11.5px;font-weight:650;fill:var(--c-ink)}
+.ipa-svg .pa-ion circle{fill:var(--paper);stroke:var(--c-horm);stroke-width:1.6}
 .ipa-svg .pa-body{fill:var(--c-lum);stroke:var(--c-tisln);stroke-width:1.5}
 .o-brain{fill:var(--c-nerve);fill-opacity:.25;stroke:var(--c-nerve);stroke-width:1.5}.o-brain-ln{fill:none;stroke:var(--c-nerve);stroke-width:1.2}
 .o-lung{fill:var(--c-base);fill-opacity:.18;stroke:var(--c-base);stroke-width:1.4}

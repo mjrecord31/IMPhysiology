@@ -57,6 +57,18 @@ export const REF = {
   reverse: R('10.1056/NEJMoa1707278', 'Pollack CV Jr, et al. Idarucizumab for dabigatran reversal: full cohort analysis (RE-VERSE AD). N Engl J Med 2017;377:431'), // 28693366
   annexa4: R('10.1056/NEJMoa1814051', 'Connolly SJ, et al. Full study report of andexanet alfa for bleeding associated with factor Xa inhibitors (ANNEXA-4). N Engl J Med 2019;380:1326'), // 30730782
   annexai: R('10.1056/NEJMoa2313040', 'Connolly SJ, et al. Andexanet for factor Xa inhibitor-associated acute intracerebral hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745'), // 38749032
+  spasovski: R('10.1530/EJE-13-1020', 'Spasovski G, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1'), // 24569125
+  salt: R('10.1056/NEJMoa065181', 'Schrier RW, et al. Tolvaptan, a selective oral vasopressin V2-receptor antagonist, for hyponatremia (SALT-1 and SALT-2). N Engl J Med 2006;355:2099'), // 17105757
+  tempo: R('10.1056/NEJMoa1205511', 'Torres VE, et al. Tolvaptan in patients with autosomal dominant polycystic kidney disease (TEMPO 3:4). N Engl J Med 2012;367:2407'), // 23121377
+  harmonize: R('10.1001/jama.2014.15688', 'Kosiborod M, et al. Effect of sodium zirconium cyclosilicate on potassium lowering for 28 days among outpatients with hyperkalemia (HARMONIZE). JAMA 2014;312:2223'), // 25402495
+  opalhk: R('10.1056/NEJMoa1410853', 'Weir MR, et al. Patiromer in patients with kidney disease and hyperkalemia receiving RAAS inhibitors (OPAL-HK). N Engl J Med 2015;372:211'), // 25415805
+  dapackd: R('10.1056/NEJMoa2024816', 'Heerspink HJL, et al. Dapagliflozin in patients with chronic kidney disease (DAPA-CKD). N Engl J Med 2020;383:1436'), // 32970396
+  empakidney: R('10.1056/NEJMoa2204233', 'EMPA-KIDNEY Collaborative Group. Empagliflozin in patients with chronic kidney disease. N Engl J Med 2023;388:117'), // 36331190
+  credence: R('10.1056/NEJMoa1811744', 'Perkovic V, et al. Canagliflozin and renal outcomes in type 2 diabetes and nephropathy (CREDENCE). N Engl J Med 2019;380:2295'), // 30990260
+  fidelio: R('10.1056/NEJMoa2025845', 'Bakris GL, et al. Effect of finerenone on chronic kidney disease outcomes in type 2 diabetes (FIDELIO-DKD). N Engl J Med 2020;383:2219'), // 33264825
+  figaro: R('10.1056/NEJMoa2110956', 'Pitt B, et al. Cardiovascular events with finerenone in kidney disease and type 2 diabetes (FIGARO-DKD). N Engl J Med 2021;385:2252'), // 34449181
+  kdigombd: R('10.1016/j.kint.2017.04.006', 'Ketteler M, et al. Executive summary of the 2017 KDIGO CKD-MBD guideline update: what\'s changed and why it matters. Kidney Int 2017;92:26'), // 28646995
+  evolve: R('10.1056/NEJMoa1205624', 'EVOLVE Trial Investigators. Effect of cinacalcet on cardiovascular disease in patients undergoing dialysis. N Engl J Med 2012;367:2482'), // 23121374
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978

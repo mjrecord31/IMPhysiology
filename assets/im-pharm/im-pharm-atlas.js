@@ -163,6 +163,8 @@
     lipid: { label: 'Liver and LDL', scene: 'ldl' },
     nephron: { label: 'Nephron', scene: 'nephron' },
     glom: { label: 'Glomerulus and CKD', scene: 'glom' },
+    hyperk: { label: 'Potassium handling', scene: 'gutk' },
+    mineral: { label: 'CKD mineral metabolism', scene: 'mineral' },
     coag: { label: 'Coagulation', scene: 'coag' },
     platelet: { label: 'Platelet', scene: 'platelet' },
     lysis: { label: 'Fibrinolysis and reversal', scene: 'lysis' },
