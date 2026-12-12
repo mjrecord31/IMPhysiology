@@ -4,7 +4,7 @@
 import { page, writeOut } from '../../build/author/html.mjs';
 import { REF, TEXTS } from './refs.mjs';
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -20,6 +20,9 @@ const MODS = {
   hyperk: { kicker: 'Renal', title: 'Hyperkalemia', lede: 'Stabilise the cardiac membrane with calcium if the ECG is abnormal, shift potassium into cells with insulin and β2 agonists, then remove it with binders, diuretics or dialysis.' },
   ckd: { kicker: 'Renal', title: 'Slowing CKD progression', lede: 'RAS blockers dilate the efferent arteriole and SGLT2 inhibitors constrict the afferent through tubuloglomerular feedback, lowering glomerular pressure; finerenone adds anti-inflammatory, anti-fibrotic protection in diabetic kidney disease.' },
   mbd: { kicker: 'Renal', title: 'CKD–mineral and bone disorder', lede: 'Phosphate retention and falling calcitriol drive secondary hyperparathyroidism. Phosphate binders, active vitamin D and calcimimetics act at the gut, the vitamin D receptor and the calcium-sensing receptor.' },
+  inhalers: { kicker: 'Pulmonary', title: 'Inhaled and oral airway drugs', lede: 'β2 agonists relax airway smooth muscle, muscarinic antagonists block vagal constriction and inhaled corticosteroids switch off eosinophilic inflammation; montelukast and roflumilast are oral add-ons.' },
+  biologics: { kicker: 'Pulmonary', title: 'Biologics for asthma and COPD', lede: 'Anti-IgE, anti-IL-5, anti-IL-4Rα and anti-TSLP antibodies cut exacerbations in severe type 2 asthma; eosinophils, FeNO and IgE guide the choice.' },
+  pah: { kicker: 'Pulmonary', title: 'Pulmonary arterial hypertension and IPF', lede: 'Endothelin receptor antagonists, PDE5 inhibitors, riociguat, prostacyclin agents and sotatercept target the PAH pathways; nintedanib and pirfenidone slow fibrosis.' },
   antiplatelet: { kicker: 'Hematology', title: 'Antiplatelet drugs', lede: 'Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.' },
   lysis: { kicker: 'Hematology', title: 'Fibrinolytics, antifibrinolytics and reversal agents', lede: 'Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
@@ -27,9 +30,10 @@ const MODS = {
 const PAGES = {
   cardio: { name: 'Cardiology', mods: ['htn', 'hf', 'arrhythmia', 'angina', 'lipids'], views: ['heart', 'hf', 'ap', 'angina', 'lipid', 'body'], refs: ['jones25', 'heid', 'allhat', 'sprint', 'paradigm', 'dapahf', 'emperor', 'rales', 'aheft', 'shift', 'victoria', 'dig', 'dose', 'transform', 'click', 'ellison', 'joglar', 'cast', 'virani', 'grundy', 'ctt', 'improveit', 'fourier', 'odyssey', 'orion', 'clear', 'reduceit'], texts: ['label'] },
   heme: { name: 'Hematology', mods: ['anticoag', 'antiplatelet', 'lysis'], views: ['coag', 'platelet', 'lysis', 'body'], refs: ['stevens', 'tomaselli', 'joglar', 'rely', 'rocket', 'aristotle', 'engage', 'rao', 'att', 'aspree', 'cure', 'triton', 'plato', 'tra2p', 'ninds', 'peitho', 'crash2', 'haltit', 'sarode', 'reverse', 'annexa4', 'annexai'], texts: ['label'] },
-  renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] }
+  renal: { name: 'Nephrology', mods: ['diuretics', 'water', 'hyperk', 'ckd', 'mbd'], views: ['nephron', 'glom', 'hyperk', 'mineral', 'heart', 'body'], refs: ['ellison', 'dose', 'advor', 'clorotic', 'click', 'transform', 'heid', 'kdigo24', 'spasovski', 'salt', 'tempo', 'harmonize', 'opalhk', 'dapackd', 'empakidney', 'credence', 'fidelio', 'figaro', 'kdigombd', 'evolve'], texts: ['label'] },
+  pulm: { name: 'Pulmonary', mods: ['inhalers', 'biologics', 'pah'], views: ['airway', 'pv', 'body'], refs: ['gina', 'gold', 'impact', 'ethos', 'mensa', 'quest', 'navigator', 'boreas', 'escph', 'ambition', 'stellar', 'inpulsis', 'ascend'], texts: ['label'] },
 };
-const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral'],
+const ALL = { name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';

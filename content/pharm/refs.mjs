@@ -69,6 +69,19 @@ export const REF = {
   figaro: R('10.1056/NEJMoa2110956', 'Pitt B, et al. Cardiovascular events with finerenone in kidney disease and type 2 diabetes (FIGARO-DKD). N Engl J Med 2021;385:2252'), // 34449181
   kdigombd: R('10.1016/j.kint.2017.04.006', 'Ketteler M, et al. Executive summary of the 2017 KDIGO CKD-MBD guideline update: what\'s changed and why it matters. Kidney Int 2017;92:26'), // 28646995
   evolve: R('10.1056/NEJMoa1205624', 'EVOLVE Trial Investigators. Effect of cinacalcet on cardiovascular disease in patients undergoing dialysis. N Engl J Med 2012;367:2482'), // 23121374
+  gina: R('10.1164/rccm.202109-2205PP', 'Reddel HK, et al. Global Initiative for Asthma Strategy 2021: Executive Summary and Rationale for Key Changes. Am J Respir Crit Care Med 2022;205:17'), // 34658302
+  gold: R('10.1164/rccm.202301-0106PP', 'Agustí A, et al. Global Initiative for Chronic Obstructive Lung Disease 2023 Report: GOLD Executive Summary. Am J Respir Crit Care Med 2023;207:819'), // 36856433
+  ethos: R('10.1056/NEJMoa1916046', 'Rabe KF, et al. Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD. N Engl J Med 2020;383:35'), // 32579807
+  impact: R('10.1056/NEJMoa1713901', 'Lipson DA, et al. Once-Daily Single-Inhaler Triple versus Dual Therapy in Patients with COPD. N Engl J Med 2018;378:1671'), // 29668352
+  mensa: R('10.1056/NEJMoa1403290', 'Ortega HG, et al. Mepolizumab treatment in patients with severe eosinophilic asthma. N Engl J Med 2014;371:1198'), // 25199059
+  navigator: R('10.1056/NEJMoa2034975', 'Menzies-Gow A, et al. Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma. N Engl J Med 2021;384:1800'), // 33979488
+  quest: R('10.1056/NEJMoa1804092', 'Castro M, et al. Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma. N Engl J Med 2018;378:2486'), // 29782217
+  boreas: R('10.1056/NEJMoa2303951', 'Bhatt SP, et al. Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts. N Engl J Med 2023;389:205'), // 37272521
+  escph: R('10.1093/eurheartj/ehac237', 'Humbert M, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J 2022;43:3618'), // 36017548
+  ambition: R('10.1056/NEJMoa1413687', 'Galiè N, et al. Initial Use of Ambrisentan plus Tadalafil in Pulmonary Arterial Hypertension. N Engl J Med 2015;373:834'), // 26308684
+  stellar: R('10.1056/NEJMoa2213558', 'Hoeper MM, et al. Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension. N Engl J Med 2023;388:1478'), // 36877098
+  inpulsis: R('10.1056/NEJMoa1402584', 'Richeldi L, et al. Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis. N Engl J Med 2014;370:2071'), // 24836310
+  ascend: R('10.1056/NEJMoa1402582', 'King TE, et al. A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis. N Engl J Med 2014;370:2083'), // 24836312
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978

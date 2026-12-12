@@ -50,6 +50,9 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 .o-gutbox{fill:var(--c-base);fill-opacity:.12;stroke:var(--c-base);stroke-width:1.4}
 .o-ldl{fill:var(--c-fat);fill-opacity:.55;stroke:var(--c-fat);stroke-width:1.2}
 .o-fatbox{fill:var(--c-fat);fill-opacity:.14;stroke:var(--c-fat);stroke-width:1.4}
+.o-sm{fill:none;stroke:var(--c-art);stroke-width:10;stroke-opacity:.35;stroke-dasharray:14 6}
+.o-epi{fill:var(--c-base);fill-opacity:.16;stroke:var(--c-base);stroke-width:1.4}
+.o-nerve{fill:none;stroke:var(--c-nerve);stroke-width:2.5}
 .o-target{fill:var(--paper);stroke:var(--c-acid);stroke-width:2}
 .pa-rec rect{fill:var(--paper);stroke:var(--c-horm);stroke-width:2}
 .pa-rec.ch rect{stroke:var(--c-base)}.pa-rec.gpcr rect{stroke:var(--c-nerve)}.pa-rec.tr rect{stroke:var(--c-panc)}.pa-rec.nuc rect,.pa-rec.enz rect{stroke:var(--c-acid)}
