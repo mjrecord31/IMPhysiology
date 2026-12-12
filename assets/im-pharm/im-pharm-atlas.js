@@ -47,7 +47,7 @@
     return svg;
   }
   function drawBadges(svg, classIds, onPick) {
-    var a = svg.__art, layer = $('.pa-badges', svg), out = '', used = {};
+    var a = svg.__art, layer = $('.pa-badges', svg), out = '', lines = '', used = {};
     classIds.forEach(function (cid) {
       var c = C[cid], h = a.hooks[c.hook];
       if (!h) return;
@@ -55,13 +55,15 @@
       var bx = h[0], by = h[1] + off * 28, w = Math.max(44, c.short.length * 7.6 + 22);
       var ang = Math.atan2(h[3] - by, h[2] - bx), tx = h[2], ty = h[3];
       var bar = 'M' + (tx - 7 * Math.sin(ang)).toFixed(1) + ',' + (ty + 7 * Math.cos(ang)).toFixed(1) + ' L' + (tx + 7 * Math.sin(ang)).toFixed(1) + ',' + (ty - 7 * Math.cos(ang)).toFixed(1);
+      lines += '<g class="pa-lead" data-cls="' + cid + '"><path class="bl" d="M' + bx + ',' + by + ' L' + tx + ',' + ty + '"/><path class="bt" d="' + bar + '"/></g>';
       out += '<g class="pa-badge" data-cls="' + cid + '" tabindex="0" role="button" aria-pressed="false" aria-label="' + esc(c.name) + '">' +
-        '<path class="bl" d="M' + bx + ',' + by + ' L' + tx + ',' + ty + '"/><path class="bt" d="' + bar + '"/>' +
+        '<rect class="under" x="' + (bx - w / 2) + '" y="' + (by - 11) + '" width="' + w + '" height="22" rx="11"/>' +
         '<rect class="halo" x="' + (bx - w / 2 - 5) + '" y="' + (by - 16) + '" width="' + (w + 10) + '" height="32" rx="16"/>' +
         '<rect class="bg" x="' + (bx - w / 2) + '" y="' + (by - 11) + '" width="' + w + '" height="22" rx="11"/>' +
         '<text x="' + bx + '" y="' + (by + 4.5) + '" text-anchor="middle">' + esc(c.short) + '</text></g>';
     });
-    layer.innerHTML = out;
+    /* leader lines sit in their own layer under every pill, so a stacked badge's line runs behind the pills above it */
+    layer.innerHTML = '<g class="pa-leads" aria-hidden="true">' + lines + '</g>' + out;
     $$('.pa-badge', layer).forEach(function (b) { onKey(b, function () { onPick(b.getAttribute('data-cls')); }); });
   }
   function highlight(svg, cid) {
@@ -71,6 +73,7 @@
       var parts = g.getAttribute('data-p').split(' ');
       g.classList.toggle('on', parts.some(function (x) { return hl.indexOf(x) >= 0; }));
     });
+    $$('.pa-lead', svg).forEach(function (l) { var me = l.getAttribute('data-cls') === cid; l.classList.toggle('sel', me); l.classList.toggle('dim', !!cid && !me); });
     $$('.pa-badge', svg).forEach(function (b) {
       var me = b.getAttribute('data-cls') === cid;
       b.classList.toggle('sel', me); b.classList.toggle('dim', !!cid && !me); b.setAttribute('aria-pressed', String(me));
@@ -155,8 +158,25 @@
     body: { label: 'Whole body', scene: 'body' },
     heart: { label: 'Heart and vessels', scene: 'bp' },
     hf: { label: 'Failing heart', scene: 'hf' },
+    ap: { label: 'Cardiac action potential', scene: 'ap' },
+    angina: { label: 'Oxygen supply and demand', scene: 'o2' },
+    lipid: { label: 'Liver and LDL', scene: 'ldl' },
     nephron: { label: 'Nephron', scene: 'nephron' },
-    coag: { label: 'Platelet and coagulation', scene: 'coag' }
+    glom: { label: 'Glomerulus and CKD', scene: 'glom' },
+    coag: { label: 'Coagulation', scene: 'coag' },
+    platelet: { label: 'Platelet', scene: 'platelet' },
+    lysis: { label: 'Fibrinolysis and reversal', scene: 'lysis' },
+    airway: { label: 'Airway', scene: 'airway' },
+    pv: { label: 'Lung vessels and interstitium', scene: 'pv' },
+    dm: { label: 'Endocrine cell and glucose', scene: 'dm' },
+    thyroid: { label: 'Thyroid', scene: 'thyroid' },
+    bone: { label: 'Bone and mineral', scene: 'bone' },
+    bug: { label: 'Bacterium', scene: 'bug' },
+    virus: { label: 'Virus life cycle', scene: 'virus' },
+    immune: { label: 'Immune synapse', scene: 'immune' },
+    synapse: { label: 'Synapse', scene: 'synapse' },
+    pressor: { label: 'Vasopressor receptors', scene: 'pressor' },
+    mast: { label: 'Mast cell', scene: 'mast' }
   };
   var ex = null;
   function homeOf(cid) { /* a module mounted on this page, else the spec page that hosts the class */
@@ -173,7 +193,7 @@
     }).join('');
   }
   function explorerInit(mount) {
-    var views = (mount.getAttribute('data-views') || 'body').split(',').filter(function (v) { return EXV[v]; });
+    var views = (mount.getAttribute('data-views') || 'body').split(',').filter(function (v) { return EXV[v] && ART[EXV[v].scene]; });
     var tabs = document.createElement('div');
     tabs.className = 'ipa-tabs'; tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Explorer views');
     var fig = figShell('Anatomy explorer', 'Select a structure', 'ipa-exfig');

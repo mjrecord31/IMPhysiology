@@ -42,6 +42,13 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 .o-tube{fill:none;stroke:var(--c-panc);stroke-width:16;stroke-linecap:round;stroke-opacity:.55}
 .o-tube.thin{stroke-width:9}.o-tube.tal{stroke:var(--c-base)}.o-tube.dct{stroke:var(--c-horm)}.o-tube.cd{stroke:var(--c-nerve)}
 .o-md{fill:var(--c-acid)}
+.o-trace{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round}.o-trace.hl{stroke:var(--c-art);stroke-dasharray:5 4}
+.o-beam{fill:var(--c-tisln);stroke:var(--ink);stroke-width:1.2}.o-fulcrum{fill:var(--ink);fill-opacity:.7}
+.o-vbox{fill:var(--c-vein);fill-opacity:.12;stroke:var(--c-vein);stroke-width:1.4}
+.o-plaque{fill:var(--c-fat);fill-opacity:.75;stroke:var(--c-fat)}
+.o-gutbox{fill:var(--c-base);fill-opacity:.12;stroke:var(--c-base);stroke-width:1.4}
+.o-ldl{fill:var(--c-fat);fill-opacity:.55;stroke:var(--c-fat);stroke-width:1.2}
+.o-fatbox{fill:var(--c-fat);fill-opacity:.14;stroke:var(--c-fat);stroke-width:1.4}
 .o-target{fill:var(--paper);stroke:var(--c-acid);stroke-width:2}
 .pa-rec rect{fill:var(--paper);stroke:var(--c-horm);stroke-width:2}
 .pa-rec.ch rect{stroke:var(--c-base)}.pa-rec.gpcr rect{stroke:var(--c-nerve)}.pa-rec.tr rect{stroke:var(--c-panc)}.pa-rec.nuc rect,.pa-rec.enz rect{stroke:var(--c-acid)}
@@ -67,14 +74,14 @@ body{--ipa-badge:#2f6fb5;--ipa-badge-fg:#ffffff;--ipa-badge-halo:rgba(47,111,181
 
 /* badges */
 .pa-badge{cursor:pointer}
-.pa-badge .bl{stroke:var(--ipa-badge);stroke-width:1.8}
-.pa-badge .bt{stroke:var(--ipa-badge);stroke-width:3;stroke-linecap:round}
+.pa-lead .bl{stroke:var(--ipa-badge);stroke-width:1.8}.pa-lead.sel .bl{stroke-width:2.6}.pa-lead.dim{opacity:.5}
+.pa-lead .bt{stroke:var(--ipa-badge);stroke-width:3;stroke-linecap:round}
 .pa-badge .bg{fill:var(--ipa-badge)}
 .pa-badge .halo{fill:var(--ipa-badge-halo);opacity:0}
 .pa-badge text{fill:var(--ipa-badge-fg)!important;font-size:12px;font-weight:750}
 .pa-badge.sel .halo,.pa-badge:focus-visible .halo{opacity:1}
 .pa-badge.sel .bg{stroke:var(--ink);stroke-width:1.5}
-.pa-badge.dim{opacity:.5}
+.pa-badge .under{fill:var(--paper)}.pa-badge.dim .bg{fill-opacity:.5}.pa-badge.dim text{opacity:.7}
 .pa-badge:focus{outline:none}
 .pa-badge:hover{opacity:1}
 

@@ -32,6 +32,31 @@ export const REF = {
   advor: R('10.1056/NEJMoa2203094', 'Mullens W, et al. Acetazolamide in acute decompensated heart failure with volume overload (ADVOR). N Engl J Med 2022;387:1185'), // 36027559
   clorotic: R('10.1093/eurheartj/ehac689', 'Trullàs JC, et al. Combining loop with thiazide diuretics for decompensated heart failure: the CLOROTIC trial. Eur Heart J 2023;44:411'), // 36423214
   stevens: R('10.1016/j.chest.2021.07.055', 'Stevens SM, et al. Antithrombotic therapy for VTE disease: second update of the CHEST guideline and expert panel report. Chest 2021;160:e545'), // 34352278
+  cast: R('10.1056/NEJM199103213241201', 'Echt DS, et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo: the Cardiac Arrhythmia Suppression Trial. N Engl J Med 1991;324:781'), // 1900101
+  virani: R('10.1161/CIR.0000000000001168', 'Virani SS, et al. 2023 AHA/ACC/ACCP/ASPC/NLA/PCNA guideline for the management of patients with chronic coronary disease. Circulation 2023;148:e9'), // 37471501
+  grundy: R('10.1161/CIR.0000000000000625', 'Grundy SM, et al. 2018 AHA/ACC multisociety guideline on the management of blood cholesterol. Circulation 2019;139:e1082'), // 30586774
+  improveit: R('10.1056/NEJMoa1410489', 'Cannon CP, et al. Ezetimibe added to statin therapy after acute coronary syndromes (IMPROVE-IT). N Engl J Med 2015;372:2387'), // 26039521
+  fourier: R('10.1056/NEJMoa1615664', 'Sabatine MS, et al. Evolocumab and clinical outcomes in patients with cardiovascular disease (FOURIER). N Engl J Med 2017;376:1713'), // 28304224
+  odyssey: R('10.1056/NEJMoa1801174', 'Schwartz GG, et al. Alirocumab and cardiovascular outcomes after acute coronary syndrome (ODYSSEY OUTCOMES). N Engl J Med 2018;379:2097'), // 30403574
+  clear: R('10.1056/NEJMoa2215024', 'Nissen SE, et al. Bempedoic acid and cardiovascular outcomes in statin-intolerant patients (CLEAR Outcomes). N Engl J Med 2023;388:1353'), // 36876740
+  reduceit: R('10.1056/NEJMoa1812792', 'Bhatt DL, et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia (REDUCE-IT). N Engl J Med 2019;380:11'), // 30415628
+  orion: R('10.1056/NEJMoa1912387', 'Ray KK, et al. Two phase 3 trials of inclisiran in patients with elevated LDL cholesterol (ORION-10 and ORION-11). N Engl J Med 2020;382:1507'), // 32187462
+  ctt: R('10.1016/S0140-6736(10)61350-5', 'Cholesterol Treatment Trialists\' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of 170,000 participants in 26 randomised trials. Lancet 2010;376:1670'), // 21067804
+  rao: R('10.1161/CIR.0000000000001309', 'Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guideline for the management of patients with acute coronary syndromes. Circulation 2025;151:e771'), // 40014670
+  att: R('10.1016/S0140-6736(09)60503-1', 'Antithrombotic Trialists\' (ATT) Collaboration. Aspirin in the primary and secondary prevention of vascular disease: meta-analysis of individual participant data. Lancet 2009;373:1849'), // 19482214
+  aspree: R('10.1056/NEJMoa1805819', 'McNeil JJ, et al. Effect of aspirin on cardiovascular events and bleeding in the healthy elderly (ASPREE). N Engl J Med 2018;379:1509'), // 30221597
+  cure: R('10.1056/NEJMoa010746', 'Yusuf S, et al. Effects of clopidogrel in addition to aspirin in patients with acute coronary syndromes without ST-segment elevation (CURE). N Engl J Med 2001;345:494'), // 11519503
+  triton: R('10.1056/NEJMoa0706482', 'Wiviott SD, et al. Prasugrel versus clopidogrel in patients with acute coronary syndromes (TRITON-TIMI 38). N Engl J Med 2007;357:2001'), // 17982182
+  plato: R('10.1056/NEJMoa0904327', 'Wallentin L, et al. Ticagrelor versus clopidogrel in patients with acute coronary syndromes (PLATO). N Engl J Med 2009;361:1045'), // 19717846
+  tra2p: R('10.1056/NEJMoa1200933', 'Morrow DA, et al. Vorapaxar in the secondary prevention of atherothrombotic events (TRA 2°P–TIMI 50). N Engl J Med 2012;366:1404'), // 22443427
+  ninds: R('10.1056/NEJM199512143332401', 'NINDS rt-PA Stroke Study Group. Tissue plasminogen activator for acute ischemic stroke. N Engl J Med 1995;333:1581'), // 7477192
+  peitho: R('10.1056/NEJMoa1302097', 'Meyer G, et al. Fibrinolysis for patients with intermediate-risk pulmonary embolism (PEITHO). N Engl J Med 2014;370:1402'), // 24716681
+  crash2: R('10.1016/S0140-6736(10)60835-5', 'CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage. Lancet 2010;376:23'), // 20554319
+  haltit: R('10.1016/S0140-6736(20)30848-5', 'HALT-IT Trial Collaborators. Effects of a high-dose 24-h infusion of tranexamic acid on death and thromboembolic events in acute gastrointestinal bleeding. Lancet 2020;395:1927'), // 32563378
+  sarode: R('10.1161/CIRCULATIONAHA.113.002283', 'Sarode R, et al. Efficacy and safety of a 4-factor prothrombin complex concentrate in patients on vitamin K antagonists presenting with major bleeding. Circulation 2013;128:1234'), // 23935011
+  reverse: R('10.1056/NEJMoa1707278', 'Pollack CV Jr, et al. Idarucizumab for dabigatran reversal: full cohort analysis (RE-VERSE AD). N Engl J Med 2017;377:431'), // 28693366
+  annexa4: R('10.1056/NEJMoa1814051', 'Connolly SJ, et al. Full study report of andexanet alfa for bleeding associated with factor Xa inhibitors (ANNEXA-4). N Engl J Med 2019;380:1326'), // 30730782
+  annexai: R('10.1056/NEJMoa2313040', 'Connolly SJ, et al. Andexanet for factor Xa inhibitor-associated acute intracerebral hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745'), // 38749032
   rely: R('10.1056/NEJMoa0905561', 'Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139'), // 19717844
   rocket: R('10.1056/NEJMoa1009638', 'Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883'), // 21830957
   aristotle: R('10.1056/NEJMoa1107039', 'Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981'), // 21870978

@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">7 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">12 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
 <p>Drug classes drawn where they act, from anatomy to target to mechanism to physiologic effect to clinical use. Each specialty also has its own pharmacology page with just its modules.</p>
-<div class="chips"><span class="chip">4 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<div class="chips"><span class="chip">9 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,nephron,coag"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis"></div>
 </section>
 <section class="section searchable" id="ipa-m-htn">
 <div class="clinical-label">Cardiovascular · mechanism atlas</div>
@@ -41,11 +41,41 @@
 <p>Block the harmful neurohormonal loops (β-blocker, ARNI or ACEi/ARB, MRA), add SGLT2 inhibition, and unload volume with loop diuretics. Add-on drugs for selected patients: H-ISDN, ivabradine, vericiguat, digoxin.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="hf"></div>
 </section>
+<section class="section searchable" id="ipa-m-arrhythmia">
+<div class="clinical-label">Cardiovascular · mechanism atlas</div>
+<h2>Antiarrhythmics</h2>
+<p>Vaughan Williams classes map onto the action potential: sodium blockers slow phase 0 and widen the QRS, potassium blockers prolong phase 3 and the QT, and β-blockers, non-DHP calcium blockers, digoxin and adenosine slow the AV node.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="arrhythmia"></div>
+</section>
+<section class="section searchable" id="ipa-m-angina">
+<div class="clinical-label">Cardiovascular · mechanism atlas</div>
+<h2>Antianginals</h2>
+<p>Angina is oxygen demand outrunning coronary supply. β-blockers and non-DHP calcium blockers cut rate and contractility, nitrates cut preload, DHP calcium blockers cut afterload and spasm, ranolazine works without changing haemodynamics.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="angina"></div>
+</section>
+<section class="section searchable" id="ipa-m-lipids">
+<div class="clinical-label">Cardiovascular · mechanism atlas</div>
+<h2>Lipid-lowering therapy</h2>
+<p>Statins, ezetimibe, bempedoic acid and PCSK9 inhibition all lower LDL by making the liver express more LDL receptors; icosapent ethyl addresses residual risk with high triglycerides.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="lipids"></div>
+</section>
 <section class="section searchable" id="ipa-m-anticoag">
 <div class="clinical-label">Hematology · mechanism atlas</div>
 <h2>Anticoagulants</h2>
 <p>Heparins act through antithrombin; DOACs block factor Xa or thrombin directly; warfarin stops the liver making functional vitamin K-dependent factors.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="anticoag"></div>
+</section>
+<section class="section searchable" id="ipa-m-antiplatelet">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Antiplatelet drugs</h2>
+<p>Arterial thrombi are platelet-rich. Aspirin removes the thromboxane loop, P2Y12 inhibitors the ADP loop, vorapaxar the thrombin loop; GP IIb/IIIa inhibitors block the final common receptor and cilostazol raises the cAMP brake.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="antiplatelet"></div>
+</section>
+<section class="section searchable" id="ipa-m-lysis">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Fibrinolytics, antifibrinolytics and reversal agents</h2>
+<p>Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="lysis"></div>
 </section>
 <section class="section searchable" id="ipa-m-diuretics">
 <div class="clinical-label">Renal · mechanism atlas</div>
@@ -70,13 +100,38 @@
 <li><a href="https://doi.org/10.1001/jama.2022.23924" rel="noopener" target="_blank">Mentz RJ, et al. Effect of torsemide vs furosemide after discharge on all-cause mortality in patients hospitalized with heart failure (TRANSFORM-HF). JAMA 2023;329:214</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa2110730" rel="noopener" target="_blank">Agarwal R, et al. Chlorthalidone for hypertension in advanced chronic kidney disease (CLICK). N Engl J Med 2021;385:2507</a></li>
 <li><a href="https://doi.org/10.1056/NEJMra1703100" rel="noopener" target="_blank">Ellison DH, Felker GM. Diuretic treatment in heart failure. N Engl J Med 2017;377:1964</a></li>
+<li><a href="https://doi.org/10.1161/CIR.0000000000001193" rel="noopener" target="_blank">Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation. Circulation 2024;149:e1</a></li>
+<li><a href="https://doi.org/10.1056/NEJM199103213241201" rel="noopener" target="_blank">Echt DS, et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo: the Cardiac Arrhythmia Suppression Trial. N Engl J Med 1991;324:781</a></li>
+<li><a href="https://doi.org/10.1161/CIR.0000000000001168" rel="noopener" target="_blank">Virani SS, et al. 2023 AHA/ACC/ACCP/ASPC/NLA/PCNA guideline for the management of patients with chronic coronary disease. Circulation 2023;148:e9</a></li>
+<li><a href="https://doi.org/10.1161/CIR.0000000000000625" rel="noopener" target="_blank">Grundy SM, et al. 2018 AHA/ACC multisociety guideline on the management of blood cholesterol. Circulation 2019;139:e1082</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(10)61350-5" rel="noopener" target="_blank">Cholesterol Treatment Trialists' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of 170,000 participants in 26 randomised trials. Lancet 2010;376:1670</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1410489" rel="noopener" target="_blank">Cannon CP, et al. Ezetimibe added to statin therapy after acute coronary syndromes (IMPROVE-IT). N Engl J Med 2015;372:2387</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1615664" rel="noopener" target="_blank">Sabatine MS, et al. Evolocumab and clinical outcomes in patients with cardiovascular disease (FOURIER). N Engl J Med 2017;376:1713</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1801174" rel="noopener" target="_blank">Schwartz GG, et al. Alirocumab and cardiovascular outcomes after acute coronary syndrome (ODYSSEY OUTCOMES). N Engl J Med 2018;379:2097</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1912387" rel="noopener" target="_blank">Ray KK, et al. Two phase 3 trials of inclisiran in patients with elevated LDL cholesterol (ORION-10 and ORION-11). N Engl J Med 2020;382:1507</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2215024" rel="noopener" target="_blank">Nissen SE, et al. Bempedoic acid and cardiovascular outcomes in statin-intolerant patients (CLEAR Outcomes). N Engl J Med 2023;388:1353</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1812792" rel="noopener" target="_blank">Bhatt DL, et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia (REDUCE-IT). N Engl J Med 2019;380:11</a></li>
 <li><a href="https://doi.org/10.1016/j.chest.2021.07.055" rel="noopener" target="_blank">Stevens SM, et al. Antithrombotic therapy for VTE disease: second update of the CHEST guideline and expert panel report. Chest 2021;160:e545</a></li>
 <li><a href="https://doi.org/10.1016/j.jacc.2020.04.053" rel="noopener" target="_blank">Tomaselli GF, et al. 2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants. J Am Coll Cardiol 2020;76:594</a></li>
-<li><a href="https://doi.org/10.1161/CIR.0000000000001193" rel="noopener" target="_blank">Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation. Circulation 2024;149:e1</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa0905561" rel="noopener" target="_blank">Connolly SJ, et al. Dabigatran versus warfarin in patients with atrial fibrillation (RE-LY). N Engl J Med 2009;361:1139</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1009638" rel="noopener" target="_blank">Patel MR, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF). N Engl J Med 2011;365:883</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1107039" rel="noopener" target="_blank">Granger CB, et al. Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE). N Engl J Med 2011;365:981</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1310907" rel="noopener" target="_blank">Giugliano RP, et al. Edoxaban versus warfarin in patients with atrial fibrillation (ENGAGE AF-TIMI 48). N Engl J Med 2013;369:2093</a></li>
+<li><a href="https://doi.org/10.1161/CIR.0000000000001309" rel="noopener" target="_blank">Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guideline for the management of patients with acute coronary syndromes. Circulation 2025;151:e771</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(09)60503-1" rel="noopener" target="_blank">Antithrombotic Trialists' (ATT) Collaboration. Aspirin in the primary and secondary prevention of vascular disease: meta-analysis of individual participant data. Lancet 2009;373:1849</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1805819" rel="noopener" target="_blank">McNeil JJ, et al. Effect of aspirin on cardiovascular events and bleeding in the healthy elderly (ASPREE). N Engl J Med 2018;379:1509</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa010746" rel="noopener" target="_blank">Yusuf S, et al. Effects of clopidogrel in addition to aspirin in patients with acute coronary syndromes without ST-segment elevation (CURE). N Engl J Med 2001;345:494</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0706482" rel="noopener" target="_blank">Wiviott SD, et al. Prasugrel versus clopidogrel in patients with acute coronary syndromes (TRITON-TIMI 38). N Engl J Med 2007;357:2001</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0904327" rel="noopener" target="_blank">Wallentin L, et al. Ticagrelor versus clopidogrel in patients with acute coronary syndromes (PLATO). N Engl J Med 2009;361:1045</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1200933" rel="noopener" target="_blank">Morrow DA, et al. Vorapaxar in the secondary prevention of atherothrombotic events (TRA 2°P–TIMI 50). N Engl J Med 2012;366:1404</a></li>
+<li><a href="https://doi.org/10.1056/NEJM199512143332401" rel="noopener" target="_blank">NINDS rt-PA Stroke Study Group. Tissue plasminogen activator for acute ischemic stroke. N Engl J Med 1995;333:1581</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1302097" rel="noopener" target="_blank">Meyer G, et al. Fibrinolysis for patients with intermediate-risk pulmonary embolism (PEITHO). N Engl J Med 2014;370:1402</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(10)60835-5" rel="noopener" target="_blank">CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage. Lancet 2010;376:23</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(20)30848-5" rel="noopener" target="_blank">HALT-IT Trial Collaborators. Effects of a high-dose 24-h infusion of tranexamic acid on death and thromboembolic events in acute gastrointestinal bleeding. Lancet 2020;395:1927</a></li>
+<li><a href="https://doi.org/10.1161/CIRCULATIONAHA.113.002283" rel="noopener" target="_blank">Sarode R, et al. Efficacy and safety of a 4-factor prothrombin complex concentrate in patients on vitamin K antagonists presenting with major bleeding. Circulation 2013;128:1234</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1707278" rel="noopener" target="_blank">Pollack CV Jr, et al. Idarucizumab for dabigatran reversal: full cohort analysis (RE-VERSE AD). N Engl J Med 2017;377:431</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1814051" rel="noopener" target="_blank">Connolly SJ, et al. Full study report of andexanet alfa for bleeding associated with factor Xa inhibitors (ANNEXA-4). N Engl J Med 2019;380:1326</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2313040" rel="noopener" target="_blank">Connolly SJ, et al. Andexanet for factor Xa inhibitor-associated acute intracerebral hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa2203094" rel="noopener" target="_blank">Mullens W, et al. Acetazolamide in acute decompensated heart failure with volume overload (ADVOR). N Engl J Med 2022;387:1185</a></li>
 <li><a href="https://doi.org/10.1093/eurheartj/ehac689" rel="noopener" target="_blank">Trullàs JC, et al. Combining loop with thiazide diuretics for decompensated heart failure: the CLOROTIC trial. Eur Heart J 2023;44:411</a></li>
 <li><a href="https://doi.org/10.1016/j.kint.2023.10.018" rel="noopener" target="_blank">KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int 2024;105(4S):S117</a></li>

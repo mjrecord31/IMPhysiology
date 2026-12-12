@@ -46,6 +46,8 @@
   D.link = function () {
     Object.keys(D.classes).forEach(function (k) { D.classes[k].drugs = []; D.classes[k].modules = []; });
     Object.keys(D.drugs).forEach(function (id) { var c = D.classes[D.drugs[id].cls]; if (c) c.drugs.push(id); });
+    /* a page loads only the data files it needs: drop classes that are not loaded */
+    Object.keys(D.modules).forEach(function (m) { D.modules[m].classes = D.modules[m].classes.filter(function (c) { return D.classes[c]; }); });
     Object.keys(D.modules).forEach(function (m) { D.modules[m].classes.forEach(function (c) { if (D.classes[c]) D.classes[c].modules.push(m); }); });
   };
 })();
