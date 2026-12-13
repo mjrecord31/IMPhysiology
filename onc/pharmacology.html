@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="onc" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Oncology pharmacology</span><span class="topic-count">14 sections</span><span class="topic-sum">Visual mechanism atlas: Cytotoxic chemotherapy, Targeted cancer therapy, Hormonal therapy for prostate and breast cancer, Immune checkpoint inhibitors, Antiemetics, Haematopoietic growth factors, Tumour lysis syndrome, Hypercalcemia of malignancy, Antibody–drug conjugates, T-cell engagers, etoposide and bleomycin, ALK, KRAS G12C, BRAF/MEK and lenvatinib. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="onc" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Oncology pharmacology</span><span class="topic-count">16 sections</span><span class="topic-sum">Visual mechanism atlas: Cytotoxic chemotherapy, Targeted cancer therapy, Hormonal therapy for prostate and breast cancer, Immune checkpoint inhibitors, Antiemetics, Haematopoietic growth factors, Tumour lysis syndrome, Hypercalcemia of malignancy, Antibody–drug conjugates, T-cell engagers, etoposide and bleomycin, ALK, KRAS G12C, BRAF/MEK and lenvatinib, Multiple myeloma, AML and APL. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Oncology Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: cytotoxic chemotherapy; targeted cancer therapy; hormonal therapy for prostate and breast cancer; immune checkpoint inhibitors; antiemetics; haematopoietic growth factors; tumour lysis syndrome; hypercalcemia of malignancy; antibody–drug conjugates, t-cell engagers, etoposide and bleomycin; alk, kras g12c, braf/mek and lenvatinib.</p>
-<div class="chips"><span class="chip">10 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: cytotoxic chemotherapy; targeted cancer therapy; hormonal therapy for prostate and breast cancer; immune checkpoint inhibitors; antiemetics; haematopoietic growth factors; tumour lysis syndrome; hypercalcemia of malignancy; antibody–drug conjugates, t-cell engagers, etoposide and bleomycin; alk, kras g12c, braf/mek and lenvatinib; multiple myeloma; aml and apl.</p>
+<div class="chips"><span class="chip">12 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="chemo,targeted,hormonal,ici,emesis,marrow,urate,bone,adctce,driver2,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="chemo,targeted,hormonal,ici,emesis,marrow,urate,bone,adctce,driver2,myeloma,aml,body"></div>
 </section>
 <section class="section searchable" id="ipa-m-chemo">
 <div class="clinical-label">Oncology · mechanism atlas</div>
@@ -89,11 +89,23 @@
 <p>Alectinib, sotorasib and dabrafenib–trametinib on the MAPK pathway, and lenvatinib on tumour vessels.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="driver2"></div>
 </section>
+<section class="section searchable" id="ipa-m-myeloma">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Multiple myeloma</h2>
+<p>Proteasome inhibitors, lenalidomide-class drugs, anti-CD38 antibodies and BCMA T-cell engagers.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="myeloma"></div>
+</section>
+<section class="section searchable" id="ipa-m-aml">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>AML and APL</h2>
+<p>Hypomethylating agents with venetoclax, FLT3 and IDH1 inhibitors, and ATRA with arsenic for APL.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="aml"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="chemo,targeted,hormonal,ici,emesis,marrow,tls,hcm,adctce,driver2"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="chemo,targeted,hormonal,ici,emesis,marrow,tls,hcm,adctce,driver2,myeloma,aml"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -119,6 +131,13 @@
 <li><a href="https://doi.org/10.1056/NEJMoa2103695" rel="noopener" target="_blank">Skoulidis F, et al. Sotorasib for lung cancers with KRAS p.G12C mutation (CodeBreaK 100). N Engl J Med 2021;384:2371</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1708539" rel="noopener" target="_blank">Long GV, et al. Adjuvant dabrafenib plus trametinib in stage III BRAF-mutated melanoma (COMBI-AD). N Engl J Med 2017;377:1813</a></li>
 <li><a href="https://doi.org/10.1016/S0140-6736(18)30207-1" rel="noopener" target="_blank">Kudo M, et al. Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma (REFLECT). Lancet 2018;391:1163</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1817249" rel="noopener" target="_blank">Facon T, et al. Daratumumab plus lenalidomide and dexamethasone for untreated myeloma (MAIA). N Engl J Med 2019;380:2104</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(16)31594-X" rel="noopener" target="_blank">Durie BGM, et al. Bortezomib with lenalidomide and dexamethasone in newly diagnosed myeloma (SWOG S0777). Lancet 2017;389:519</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2012971" rel="noopener" target="_blank">DiNardo CD, et al. Azacitidine and venetoclax in previously untreated acute myeloid leukemia (VIALE-A). N Engl J Med 2020;383:617</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1614359" rel="noopener" target="_blank">Stone RM, et al. Midostaurin plus chemotherapy for AML with a FLT3 mutation (RATIFY). N Engl J Med 2017;377:454</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1902688" rel="noopener" target="_blank">Perl AE, et al. Gilteritinib or chemotherapy for relapsed or refractory FLT3-mutated AML (ADMIRAL). N Engl J Med 2019;381:1728</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2117344" rel="noopener" target="_blank">Montesinos P, et al. Ivosidenib and azacitidine in IDH1-mutated acute myeloid leukemia (AGILE). N Engl J Med 2022;386:1519</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1300874" rel="noopener" target="_blank">Lo-Coco F, et al. Retinoic acid and arsenic trioxide for acute promyelocytic leukemia (APL0406). N Engl J Med 2013;369:111</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -151,6 +170,7 @@
 <script src="../assets/im-pharm/data-b5a.js"></script>
 <script src="../assets/im-pharm/data-b5b.js"></script>
 <script src="../assets/im-pharm/data-b5c.js"></script>
+<script src="../assets/im-pharm/data-b6.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -174,6 +194,7 @@
 <script src="../assets/im-pharm/art-b5a.js"></script>
 <script src="../assets/im-pharm/art-b5b.js"></script>
 <script src="../assets/im-pharm/art-b5c.js"></script>
+<script src="../assets/im-pharm/art-b6.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

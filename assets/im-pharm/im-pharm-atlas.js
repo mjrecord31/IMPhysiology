@@ -243,6 +243,13 @@
     rosacea: { label: 'Mites, vessels and inflammation in rosacea', scene: 'rosface' },
     hairinfest: { label: 'Hair follicle, dermatophyte and scabies mite', scene: 'hairmite' },
     neutroder: { label: 'IL-36, TNF, IL-17 and neutrophils', scene: 'pustule' },
+    adhdsleep: { label: 'Catecholamine synapse and sleep–wake receptors', scene: 'arousal' },
+    antibac2: { label: 'Gram-negative defences and urinary targets', scene: 'gramneg' },
+    cdhp: { label: 'Stomach and colon infections', scene: 'cdhpsc' },
+    hrs: { label: 'Splanchnic vasodilation and the kidney', scene: 'hrsplanch' },
+    uro: { label: 'Prostate, bladder and penis', scene: 'prostate' },
+    myeloma: { label: 'Myeloma cell targets', scene: 'plasmac' },
+    aml: { label: 'AML blast and APL targets', scene: 'myeloblast' },
     septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */

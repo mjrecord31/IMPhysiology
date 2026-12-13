@@ -207,6 +207,13 @@
     rosface: ['cytokine', 'Mites and flushing triggers drive inflammation and redness.'],
     hairmite: ['cytokine', 'Interferon signalling draws T cells to the follicle; fungi and mites invade the skin.'],
     pustule: ['cytokine', 'IL-36, TNF and IL-17 recruit neutrophils that release oxidants.'],
+    arousal: ['signal', 'Dopamine and noradrenaline linger in the synapse when transporters are blocked; sleep drugs quiet wake signals.'],
+    gramneg: ['bacteria', 'β-lactamases destroy incoming drugs; inhibitors protect them, and cefiderocol rides in on iron transport.'],
+    cdhpsc: ['bacteria', 'Acid suppression plus antibiotics clear H. pylori; fidaxomicin and vancomycin kill C. difficile in the colon.'],
+    hrsplanch: ['blood', 'Blood pools in dilated splanchnic vessels; vasoconstrictors and albumin return it to the kidney.'],
+    prostate: ['signal', 'Blocking α1 and 5α-reductase eases outflow; M3 block or β3 activation relaxes the bladder.'],
+    plasmac: ['signal', 'Proteasome block, cereblon degradation and antibodies push myeloma cells into apoptosis.'],
+    myeloblast: ['signal', 'Targeted drugs release the block on blast maturation or trigger apoptosis.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

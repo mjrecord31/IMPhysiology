@@ -2,6 +2,23 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  apl0406: R('10.1056/NEJMoa1300874', 'Lo-Coco F, et al. Retinoic acid and arsenic trioxide for acute promyelocytic leukemia (APL0406). N Engl J Med 2013;369:111'), // 23841729
+  agile: R('10.1056/NEJMoa2117344', 'Montesinos P, et al. Ivosidenib and azacitidine in IDH1-mutated acute myeloid leukemia (AGILE). N Engl J Med 2022;386:1519'), // 35443108
+  admiral: R('10.1056/NEJMoa1902688', 'Perl AE, et al. Gilteritinib or chemotherapy for relapsed or refractory FLT3-mutated AML (ADMIRAL). N Engl J Med 2019;381:1728'), // 31665578
+  ratify: R('10.1056/NEJMoa1614359', 'Stone RM, et al. Midostaurin plus chemotherapy for AML with a FLT3 mutation (RATIFY). N Engl J Med 2017;377:454'), // 28644114
+  viale: R('10.1056/NEJMoa2012971', 'DiNardo CD, et al. Azacitidine and venetoclax in previously untreated acute myeloid leukemia (VIALE-A). N Engl J Med 2020;383:617'), // 32786187
+  s0777: R('10.1016/S0140-6736(16)31594-X', 'Durie BGM, et al. Bortezomib with lenalidomide and dexamethasone in newly diagnosed myeloma (SWOG S0777). Lancet 2017;389:519'), // 28017406
+  maia: R('10.1056/NEJMoa1817249', 'Facon T, et al. Daratumumab plus lenalidomide and dexamethasone for untreated myeloma (MAIA). N Engl J Med 2019;380:2104'), // 31141632
+  mtops: R('10.1056/NEJMoa030656', 'McConnell JD, et al. The long-term effect of doxazosin, finasteride, and combination therapy on BPH progression (MTOPS). N Engl J Med 2003;349:2387'), // 14681504
+  phalcon: R('10.1053/j.gastro.2022.05.055', 'Chey WD, et al. Vonoprazan triple and dual therapy for Helicobacter pylori infection (pHalcon-HP). Gastroenterology 2022;163:608'), // 35679950
+  modify: R('10.1056/NEJMoa1602615', 'Wilcox MH, et al. Bezlotoxumab for prevention of recurrent Clostridium difficile infection (MODIFY I and II). N Engl J Med 2017;376:305'), // 28121498
+  idsacdi: R('10.1093/cid/ciab549', 'Johnson S, et al. IDSA/SHEA 2021 focused update guidelines on management of Clostridioides difficile infection in adults. Clin Infect Dis 2021;73:e1029'), // 34164674
+  idsauti: R('10.1093/cid/ciq257', 'Gupta K, et al. International clinical practice guidelines for acute uncomplicated cystitis and pyelonephritis in women (IDSA/ESCMID). Clin Infect Dis 2011;52:e103'), // 21292654
+  credible: R('10.1016/S1473-3099(20)30796-9', 'Bassetti M, et al. Cefiderocol or best available therapy for carbapenem-resistant gram-negative infections (CREDIBLE-CR). Lancet Infect Dis 2021;21:226'), // 33058795
+  idsaamr26: R('10.1093/cid/ciag481', 'Tamma PD, et al. Infectious Diseases Society of America 2026 guidance on the treatment of antimicrobial-resistant gram-negative infections. Clin Infect Dis 2026'), // 42570093
+  darido: R('10.1016/S1474-4422(21)00436-1', 'Mignot E, et al. Safety and efficacy of daridorexant in patients with insomnia disorder. Lancet Neurol 2022;21:125'), // 35065036
+  aasmins: R('10.5664/jcsm.6470', 'Sateia MJ, et al. Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults (AASM). J Clin Sleep Med 2017;13:307'), // 27998379
+  mta: R('10.1001/archpsyc.56.12.1073', 'The MTA Cooperative Group. A 14-month randomized clinical trial of treatment strategies for attention-deficit/hyperactivity disorder. Arch Gen Psychiatry 1999;56:1073'), // 10591283
   beheard: R('10.1016/S0140-6736(24)00101-6', 'Kimball AB, et al. Efficacy and safety of bimekizumab in patients with moderate-to-severe hidradenitis suppurativa (BE HEARD I and BE HEARD II). Lancet 2024;403:2504'), // 38795716
   sunshine: R('10.1016/S0140-6736(23)00022-3', 'Kimball AB, et al. Secukinumab in moderate-to-severe hidradenitis suppurativa (SUNSHINE and SUNRISE). Lancet 2023;401:747'), // 36746171
   pioneer: R('10.1056/NEJMoa1504370', 'Kimball AB, et al. Two phase 3 trials of adalimumab for hidradenitis suppurativa (PIONEER I and II). N Engl J Med 2016;375:422'), // 27518661
