@@ -2,6 +2,29 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  caeglauser: R('10.1056/NEJMoa0902014', 'Glauser TA, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med 2010;362:790'), // 20200383
+  krauss: R('10.1016/S1474-4422(19)30399-0', 'Krauss GL, et al. Safety and efficacy of adjunctive cenobamate (YKP3089) in patients with uncontrolled focal seizures. Lancet Neurol 2020;19:38'), // 31734103
+  preventnmo: R('10.1056/NEJMoa1900866', 'Pittock SJ, et al. Eculizumab in aquaporin-4-positive neuromyelitis optica spectrum disorder (PREVENT). N Engl J Med 2019;381:614'), // 31050279
+  sakurastar: R('10.1016/S1474-4422(20)30078-8', 'Traboulsee A, et al. Safety and efficacy of satralizumab monotherapy in neuromyelitis optica spectrum disorder (SAkuraStar). Lancet Neurol 2020;19:402'), // 32333898
+  nmomentum: R('10.1016/S0140-6736(19)31817-3', 'Cree BAC, et al. Inebilizumab for the treatment of neuromyelitis optica spectrum disorder (N-MOmentum). Lancet 2019;394:1352'), // 31495497
+  firefish: R('10.1056/NEJMoa2009965', 'Baranello G, et al. Risdiplam in type 1 spinal muscular atrophy (FIREFISH). N Engl J Med 2021;384:915'), // 33626251
+  endear: R('10.1056/NEJMoa1702752', 'Finkel RS, et al. Nusinersen versus sham control in infantile-onset spinal muscular atrophy (ENDEAR). N Engl J Med 2017;377:1723'), // 29091570
+  valor: R('10.1056/NEJMoa2204705', 'Miller TM, et al. Trial of antisense oligonucleotide tofersen for SOD1 ALS (VALOR). N Engl J Med 2022;387:1099'), // 36129998
+  edaraals: R('10.1016/S1474-4422(17)30115-1', 'Writing Group; Edaravone (MCI-186) ALS 19 Study Group. Safety and efficacy of edaravone in well defined patients with amyotrophic lateral sclerosis: a randomised, double-blind, placebo-controlled trial. Lancet Neurol 2017;16:505'), // 28522181
+  bensimon: R('10.1056/NEJM199403033300901', 'Bensimon G, et al. A controlled trial of riluzole in amyotrophic lateral sclerosis. N Engl J Med 1994;330:585'), // 8302340
+  kinect3: R('10.1176/appi.ajp.2017.16091037', 'Hauser RA, et al. KINECT 3: a phase 3 randomized, double-blind, placebo-controlled trial of valbenazine for tardive dyskinesia. Am J Psychiatry 2017;174:476'), // 28320223
+  emergent2: R('10.1016/S0140-6736(23)02190-6', 'Kaul I, et al. Efficacy and safety of the muscarinic receptor agonist KarXT (xanomeline-trospium) in schizophrenia (EMERGENT-2). Lancet 2024;403:160'), // 38104575
+  gemini: R('10.4088/JCP.21m14345', 'Iosifescu DV, et al. Efficacy and safety of AXS-05 (dextromethorphan-bupropion) in patients with major depressive disorder: a phase 3 randomized clinical trial (GEMINI). J Clin Psychiatry 2022;83:21m14345'), // 35649167
+  skylark: R('10.1176/appi.ajp.20220785', 'Deligiannidis KM, et al. Zuranolone for the treatment of postpartum depression (SKYLARK). Am J Psychiatry 2023;180:668'), // 37491938
+  transform2: R('10.1176/appi.ajp.2019.19020172', 'Popova V, et al. Efficacy and safety of flexibly dosed esketamine nasal spray combined with a newly initiated oral antidepressant in treatment-resistant depression (TRANSFORM-2). Am J Psychiatry 2019;176:428'), // 31109201
+  acroa: R('10.1002/acr.24131', 'Kolasinski SL, et al. 2019 American College of Rheumatology/Arthritis Foundation guideline for the management of osteoarthritis of the hand, hip, and knee. Arthritis Care Res (Hoboken) 2020;72:149'), // 31908149
+  precision: R('10.1056/NEJMoa1611593', 'Nissen SE, et al. Cardiovascular safety of celecoxib, naproxen, or ibuprofen for arthritis (PRECISION). N Engl J Med 2016;375:2519'), // 27959716
+  purpose1: R('10.1056/NEJMoa2407001', 'Bekker LG, et al. Twice-yearly lenacapavir or daily F/TAF for HIV prevention in cisgender women (PURPOSE 1). N Engl J Med 2024;391:1179'), // 39046157
+  moveout: R('10.1056/NEJMoa2116044', 'Jayk Bernal A, et al. Molnupiravir for oral treatment of Covid-19 in nonhospitalized patients (MOVe-OUT). N Engl J Med 2022;386:509'), // 34914868
+  palm007: R('10.1056/NEJMoa2412439', 'PALM007 Writing Group. Tecovirimat for clade I MPXV infection in the Democratic Republic of Congo. N Engl J Med 2025;392:1484'), // 40239067
+  avery: R('10.1093/cid/ciab988', 'Avery RK, et al. Maribavir for refractory cytomegalovirus infections with or without resistance post-transplant: results from a phase 3 randomized clinical trial. Clin Infect Dis 2022;75:690'), // 34864943
+  marty: R('10.1056/NEJMoa1706640', 'Marty FM, et al. Letermovir prophylaxis for cytomegalovirus in hematopoietic-cell transplantation. N Engl J Med 2017;377:2433'), // 29211658
+  terrault: R('10.1002/hep.29800', 'Terrault NA, et al. Update on prevention, diagnosis, and treatment of chronic hepatitis B: AASLD 2018 hepatitis B guidance. Hepatology 2018;67:1560'), // 29405329
   cahtalyst: R('10.1056/NEJMoa2404656', 'Auchus RJ, et al. Phase 3 trial of crinecerfont in adult congenital adrenal hyperplasia (CAHtalyst). N Engl J Med 2024;391:504'), // 38828955
   optic: R('10.1056/NEJMoa1910434', 'Douglas RS, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). N Engl J Med 2020;382:341'), // 31971679
   herold: R('10.1056/NEJMoa1902226', 'Herold KC, et al. An anti-CD3 antibody, teplizumab, in relatives at risk for type 1 diabetes. N Engl J Med 2019;381:603'), // 31180194

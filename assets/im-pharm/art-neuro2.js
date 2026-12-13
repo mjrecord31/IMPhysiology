@@ -19,16 +19,16 @@
       p('sv2a', '<g class="o-ves"><circle cx="350" cy="130" r="14"/><circle cx="392" cy="150" r="14"/></g>' + t(371, 192, 'vesicles (SV2A)', 'pa-ts', 'middle')) +
       arr('M260,150 L330,170'), 'Excitatory presynaptic terminal');
     o += s('szpost', box(40, 256, 420, 170, 'o-cell') + t(250, 412, 'Postsynaptic neuron', 'pa-lbl', 'middle') +
-      rec(130, 256, 'AMPA / NMDA', 'ch') + p('gaba', rec(300, 256, 'GABA-A', 'ch')) +
-      t(130, 320, 'Na⁺, Ca²⁺ in: excite', 'pa-ts', 'middle') + t(300, 320, 'Cl⁻ in: inhibit', 'pa-ts', 'middle'), 'Postsynaptic neuron');
+      rec(130, 256, 'AMPA / NMDA', 'ch') + p('gaba', rec(280, 256, 'GABA-A', 'ch')) + p('cat', rec(392, 256, 'T-type Ca²⁺', 'ch')) +
+      t(130, 320, 'Na⁺, Ca²⁺ in: excite', 'pa-ts', 'middle') + t(280, 320, 'Cl⁻ in: inhibit', 'pa-ts', 'middle') + t(392, 320, 'thalamic bursts', 'pa-ts', 'middle'), 'Postsynaptic neuron');
     o += s('szgaba', box(490, 50, 246, 376, 'o-horm') + t(613, 72, 'Inhibitory GABA neuron and glia', 'pa-lbl', 'middle') +
       pill(613, 110, 96, 'glutamate', 'mol') + arr('M613,124 L613,150') + node(613, 172, 20, 'GAD', 'enz') + arr('M613,192 L613,214') +
       pill(613, 230, 70, 'GABA', 'mol') + arr('M613,244 L613,272') + p('gabat', node(613, 296, 22, 'GABA-T', 'enz')) + arr('M613,318 L613,340') +
       t(613, 356, 'succinic semialdehyde', 'pa-ts', 'middle') + t(613, 396, 'more GABA → more inhibition', 'pa-ts', 'middle'), 'GABA synthesis and breakdown');
     return { vb: '0 0 760 440', title: 'Antiseizure drug targets at the synapse',
-      desc: 'Top left: an excitatory glutamate terminal. Voltage-gated sodium channels carry the action potential and sustain repetitive firing; voltage-gated calcium channels with their alpha-2-delta subunit let calcium in to trigger release; synaptic vesicles carry the protein SV2A. Bottom left: the postsynaptic neuron has excitatory AMPA and NMDA glutamate channels and inhibitory GABA-A chloride channels. Right: GABA is made from glutamate by glutamic acid decarboxylase (GAD) and broken down by GABA transaminase (GABA-T).',
+      desc: 'Top left: an excitatory glutamate terminal. Voltage-gated sodium channels carry the action potential and sustain repetitive firing; voltage-gated calcium channels with their alpha-2-delta subunit let calcium in to trigger release; synaptic vesicles carry the protein SV2A. Bottom left: the postsynaptic neuron has excitatory AMPA and NMDA glutamate channels and inhibitory GABA-A chloride channels; low-threshold T-type calcium channels drive the thalamic burst firing behind absence seizures. Right: GABA is made from glutamate by glutamic acid decarboxylase (GAD) and broken down by GABA transaminase (GABA-T).',
       svg: o,
-      hooks: { nav: [140, 196, 140, 136], a2d: [250, 196, 250, 136], sv2a: [404, 98, 384, 132], gaba: [300, 360, 300, 272], vpa: [690, 250, 634, 292] } };
+      hooks: { nav: [140, 196, 140, 136], a2d: [250, 196, 250, 136], sv2a: [404, 98, 384, 132], gaba: [280, 232, 280, 242], cat: [392, 232, 392, 242], vpa: [690, 250, 634, 292] } };
   };
 
   ART.trigem = function () {

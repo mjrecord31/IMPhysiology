@@ -191,6 +191,13 @@
     gutglu: ['hormone', 'Brush-border enzymes release glucose; amylin slows the stomach; glucagon releases liver glucose.'],
     bone2: ['hormone', 'Vitamin D is activated in liver and kidney; calcium is absorbed in the gut; estrogen restrains bone resorption.'],
     endotgt: ['cytokine', 'T cells attack islets; IGF-1R signalling swells the orbit; CRF drives ACTH.'],
+    virus2: ['bacteria', 'Viral genomes are copied, packaged and released; each step is a drug target.'],
+    fungus2: ['signal', 'Squalene is converted step by step to ergosterol, which builds the fungal membrane.'],
+    painpath: ['signal', 'Prostaglandins sensitise nerves, signals climb the spinal cord, and descending pathways damp them.'],
+    mood2: ['signal', 'Glutamate bursts, GABA-A inhibition and serotonin signalling shape mood.'],
+    muscvmat: ['signal', 'Acetylcholine acts on central and peripheral muscarinic receptors; VMAT2 loads dopamine into vesicles.'],
+    motorn: ['ion', 'Glutamate and oxidative stress injure motor neurons; SMN2 splicing sets SMN protein levels.'],
+    aqp4: ['cytokine', 'B cells become plasmablasts that make AQP4 antibody, which activates complement on astrocytes.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

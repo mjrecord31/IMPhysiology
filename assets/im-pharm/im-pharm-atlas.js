@@ -227,6 +227,13 @@
     dm2: { label: 'Brush border, amylin and glucagon', scene: 'gutglu' },
     osteo2: { label: 'Vitamin D, calcium and bone ER', scene: 'bone2' },
     endotgt: { label: 'Islet, orbit and pituitary targets', scene: 'endotgt' },
+    antiviral2: { label: 'HBV, HIV capsid, CMV, mpox and SARS-CoV-2 targets', scene: 'virus2' },
+    fungal2: { label: 'Squalene epoxidase, ergosterol and CYP51', scene: 'fungus2' },
+    analgesia: { label: 'Pain targets from tissue to brain', scene: 'painpath' },
+    depress2: { label: 'NMDA, neurosteroid and serotonin targets', scene: 'mood2' },
+    psych2: { label: 'Muscarinic receptors and VMAT2', scene: 'muscvmat' },
+    motor: { label: 'Motor neuron, SMN2 and spinal cord targets', scene: 'motorn' },
+    nmosd: { label: 'B cells, IL-6 and complement in NMOSD', scene: 'aqp4' },
     septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
