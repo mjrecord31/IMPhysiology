@@ -154,6 +154,14 @@
     giNephron: ['ion', 'In cirrhosis the kidney retains sodium under aldosterone, feeding ascites.'],
     giPancreas: ['factor', 'Pancreatic enzymes reach the duodenum and digest fat, protein and starch.'],
     giBiliary: ['hormone', 'The liver secretes bile acids and cholesterol into bile, which the gallbladder stores and concentrates.'],
+    seizure: ['signal', 'Action potentials open sodium then calcium channels; glutamate excites and GABA inhibits the next neuron.'],
+    trigem: ['signal', 'The trigeminal nerve releases CGRP onto meningeal vessels, which dilate and send pain signals back.'],
+    nigro: ['hormone', 'Levodopa is absorbed, crosses the blood–brain barrier and becomes dopamine in the striatum.'],
+    cholin: ['signal', 'Acetylcholine is released and broken down by cholinesterase; APP is cut into amyloid-β.'],
+    nmj: ['signal', 'Acetylcholine crosses the cleft to the end-plate receptors; FcRn recycles IgG back to the blood.'],
+    ms: ['cytokine', 'Lymphocytes leave the lymph node, circulate, cross the blood–brain barrier and attack myelin.'],
+    mono: ['signal', 'Serotonin and noradrenaline are released into the cleft and taken back up by their transporters.'],
+    dapath: ['signal', 'Dopamine neurons project from the midbrain and hypothalamus along four pathways.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

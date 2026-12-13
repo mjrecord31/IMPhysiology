@@ -190,7 +190,15 @@
     gigland: { label: 'Gastric gland', scene: 'giGland' },
     giwall: { label: 'Gut wall and colonocyte', scene: 'giWall' },
     giemesis: { label: 'Emetic circuitry', scene: 'giEmesis' },
-    giimmune: { label: 'Gut immune system', scene: 'giIbd' }
+    giimmune: { label: 'Gut immune system', scene: 'giIbd' },
+    seizure: { label: 'Seizure synapse', scene: 'seizure' },
+    migraine: { label: 'Trigeminovascular system', scene: 'trigem' },
+    parkinson: { label: 'Levodopa and the striatum', scene: 'nigro' },
+    dementia: { label: 'Cholinergic synapse and amyloid', scene: 'cholin' },
+    mg: { label: 'Neuromuscular junction', scene: 'nmj' },
+    ms: { label: 'Lymphocytes and the CNS', scene: 'ms' },
+    depress: { label: 'Monoamine synapse', scene: 'mono' },
+    psychosis: { label: 'Dopamine pathways and lithium', scene: 'dapath' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
   function drugCls(did) {

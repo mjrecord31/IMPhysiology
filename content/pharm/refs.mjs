@@ -2,6 +2,19 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  // neurology and psychiatry, part 2 (checked against PubMed 2026-12-13; PMID after each)
+  glauser: R('10.5698/1535-7597-16.1.48', 'Glauser T, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults. Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016;16:48'), // 26900382
+  esett: R('10.1056/NEJMoa1905795', 'Kapur J, et al. Randomized trial of three anticonvulsant medications for status epilepticus (ESETT). N Engl J Med 2019;381:2103'), // 31774955
+  ailani: R('10.1111/head.14153', 'Ailani J, et al. The American Headache Society consensus statement: update on integrating new migraine treatments into clinical practice. Headache 2021;61:1021'), // 34160823
+  armstrong: R('10.1001/jama.2019.22360', 'Armstrong MJ, Okun MS. Diagnosis and treatment of Parkinson disease: a review. JAMA 2020;323:548'), // 32044947
+  clarityad: R('10.1056/NEJMoa2212948', 'van Dyck CH, et al. Lecanemab in early Alzheimer’s disease (Clarity AD). N Engl J Med 2023;388:9'), // 36449413
+  trailblazer2: R('10.1001/jama.2023.13239', 'Sims JR, et al. Donanemab in early symptomatic Alzheimer disease: the TRAILBLAZER-ALZ 2 randomized clinical trial. JAMA 2023;330:512'), // 37459141
+  mgconsensus: R('10.1212/WNL.0000000000011124', 'Narayanaswami P, et al. International consensus guidance for management of myasthenia gravis: 2020 update. Neurology 2021;96:114'), // 33144515
+  adapt: R('10.1016/S1474-4422(21)00159-9', 'Howard JF Jr, et al. Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT). Lancet Neurol 2021;20:526'), // 34146511
+  opera: R('10.1056/NEJMoa1601277', 'Hauser SL, et al. Ocrelizumab versus interferon beta-1a in relapsing multiple sclerosis (OPERA I and II). N Engl J Med 2017;376:221'), // 28002679
+  cipriani: R('10.1016/S0140-6736(17)32802-7', 'Cipriani A, et al. Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis. Lancet 2018;391:1357'), // 29477251
+  apaschizo: R('10.1176/appi.ajp.2020.177901', 'Keepers GA, et al. The American Psychiatric Association practice guideline for the treatment of patients with schizophrenia. Am J Psychiatry 2020;177:868'), // 32867516
+  canmatbd: R('10.1111/bdi.12609', 'Yatham LN, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20:97'), // 29536616
   heid: R('10.1161/CIR.0000000000001063', 'Heidenreich PA, et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure. Circulation 2022;145:e895'), // 35363499
   whelton: R('10.1161/HYP.0000000000000065', 'Whelton PK, et al. 2017 ACC/AHA guideline for the prevention, detection, evaluation, and management of high blood pressure in adults. Hypertension 2018;71:e13'), // 29133356
   joglar: R('10.1161/CIR.0000000000001193', 'Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation. Circulation 2024;149:e1'), // 38033089
