@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="allergy" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Allergy pharmacology</span><span class="topic-count">6 sections</span><span class="topic-sum">Visual mechanism atlas: Anaphylaxis, Hereditary angioedema. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="allergy" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Allergy pharmacology</span><span class="topic-count">7 sections</span><span class="topic-sum">Visual mechanism atlas: Anaphylaxis, Hereditary angioedema, Allergic rhinitis, immunotherapy and chronic urticaria. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Allergy Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: anaphylaxis; hereditary angioedema.</p>
-<div class="chips"><span class="chip">2 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: anaphylaxis; hereditary angioedema; allergic rhinitis, immunotherapy and chronic urticaria.</p>
+<div class="chips"><span class="chip">3 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="mast,kinin,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="mast,kinin,rhinitis,body"></div>
 </section>
 <section class="section searchable" id="ipa-m-anaph">
 <div class="clinical-label">Allergy · mechanism atlas</div>
@@ -41,11 +41,17 @@
 <p>C1-INH, kallikrein inhibitors and icatibant act on the bradykinin pathway, which epinephrine and antihistamines do not reach.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="hae"></div>
 </section>
+<section class="section searchable" id="ipa-m-rhinitis">
+<div class="clinical-label">Allergy and immunology · mechanism atlas</div>
+<h2>Allergic rhinitis, immunotherapy and chronic urticaria</h2>
+<p>Intranasal steroids, non-sedating antihistamines, allergen immunotherapy and remibrutinib.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="rhinitis"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="anaph,hae"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="anaph,hae,rhinitis"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -54,6 +60,7 @@
 <li><a href="https://doi.org/10.1111/all.15214" rel="noopener" target="_blank">Maurer M, et al. The international WAO/EAACI guideline for the management of hereditary angioedema-The 2021 revision and update. Allergy 2022;77:1961</a></li>
 <li><a href="https://doi.org/10.1016/j.anai.2011.08.015" rel="noopener" target="_blank">Lumry WR, et al. Randomized placebo-controlled trial of the bradykinin B₂ receptor antagonist icatibant for the treatment of acute attacks of hereditary angioedema: the FAST-3 trial. Ann Allergy Asthma Immunol 2011;107:529</a></li>
 <li><a href="https://doi.org/10.1001/jama.2018.16773" rel="noopener" target="_blank">Banerji A, et al. Effect of Lanadelumab Compared With Placebo on Prevention of Hereditary Angioedema Attacks: A Randomized Clinical Trial. JAMA 2018;320:2108</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2408792" rel="noopener" target="_blank">Metz M, et al. Remibrutinib in chronic spontaneous urticaria (REMIX-1 and REMIX-2). N Engl J Med 2025;392:984</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -85,6 +92,7 @@
 <script src="../assets/im-pharm/data-icu2.js"></script>
 <script src="../assets/im-pharm/data-b5a.js"></script>
 <script src="../assets/im-pharm/data-b5b.js"></script>
+<script src="../assets/im-pharm/data-b5c.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -107,6 +115,7 @@
 <script src="../assets/im-pharm/art-icu2.js"></script>
 <script src="../assets/im-pharm/art-b5a.js"></script>
 <script src="../assets/im-pharm/art-b5b.js"></script>
+<script src="../assets/im-pharm/art-b5c.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

@@ -198,6 +198,15 @@
     muscvmat: ['signal', 'Acetylcholine acts on central and peripheral muscarinic receptors; VMAT2 loads dopamine into vesicles.'],
     motorn: ['ion', 'Glutamate and oxidative stress injure motor neurons; SMN2 splicing sets SMN protein levels.'],
     aqp4: ['cytokine', 'B cells become plasmablasts that make AQP4 antibody, which activates complement on astrocytes.'],
+    redcell: ['blood', 'Red cells mature in the marrow; transfused iron builds up; complement attacks unprotected PNH cells.'],
+    adctce: ['signal', 'An ADC is taken into the tumour cell; a T-cell engager links T cell and tumour; DNA breaks trigger death.'],
+    rasraf: ['signal', 'Growth signals pass from ALK through KRAS, BRAF and MEK to ERK; VEGF drives new vessels.'],
+    gutwall2: ['signal', 'Opioids slow the gut through μ receptors; serotonin speeds it through 5-HT3; GLP-2 grows villi.'],
+    copper: ['blood', 'Copper is absorbed by the gut, cannot leave the liver in bile, and spills into blood and urine.'],
+    nose: ['cytokine', 'Allergen triggers mast cells and nasal inflammation; immunotherapy builds tolerance.'],
+    rosface: ['cytokine', 'Mites and flushing triggers drive inflammation and redness.'],
+    hairmite: ['cytokine', 'Interferon signalling draws T cells to the follicle; fungi and mites invade the skin.'],
+    pustule: ['cytokine', 'IL-36, TNF and IL-17 recruit neutrophils that release oxidants.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

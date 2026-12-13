@@ -2,6 +2,32 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  beheard: R('10.1016/S0140-6736(24)00101-6', 'Kimball AB, et al. Efficacy and safety of bimekizumab in patients with moderate-to-severe hidradenitis suppurativa (BE HEARD I and BE HEARD II). Lancet 2024;403:2504'), // 38795716
+  sunshine: R('10.1016/S0140-6736(23)00022-3', 'Kimball AB, et al. Secukinumab in moderate-to-severe hidradenitis suppurativa (SUNSHINE and SUNRISE). Lancet 2023;401:747'), // 36746171
+  pioneer: R('10.1056/NEJMoa1504370', 'Kimball AB, et al. Two phase 3 trials of adalimumab for hidradenitis suppurativa (PIONEER I and II). N Engl J Med 2016;375:422'), // 27518661
+  effisayil1: R('10.1056/NEJMoa2111563', 'Bachelez H, et al. Trial of spesolimab for generalized pustular psoriasis (Effisayil 1). N Engl J Med 2021;385:2431'), // 34936739
+  thriveaa1: R('10.1016/j.jaad.2024.06.097', 'King B, et al. Efficacy and safety of deuruxolitinib, an oral selective Janus kinase inhibitor, in adults with alopecia areata (THRIVE-AA1). J Am Acad Dermatol 2024;91:880'), // 39053611
+  allegro: R('10.1016/S0140-6736(23)00222-2', 'King B, et al. Efficacy and safety of ritlecitinib in adults and adolescents with alopecia areata (ALLEGRO). Lancet 2023;401:1518'), // 37062298
+  braveaa: R('10.1056/NEJMoa2110343', 'King B, et al. Two phase 3 trials of baricitinib for alopecia areata (BRAVE-AA1 and BRAVE-AA2). N Engl J Med 2022;386:1687'), // 35334197
+  remix: R('10.1056/NEJMoa2408792', 'Metz M, et al. Remibrutinib in chronic spontaneous urticaria (REMIX-1 and REMIX-2). N Engl J Med 2025;392:984'), // 40043237
+  aasldwilson: R('10.1002/hep.32805', 'Schilsky ML, et al. A multidisciplinary approach to the diagnosis and management of Wilson disease: executive summary of the 2022 Practice Guidance on Wilson disease from the AASLD. Hepatology 2023;77:1428'), // 36152019
+  steps: R('10.1053/j.gastro.2012.09.007', 'Jeppesen PB, et al. Teduglutide reduces need for parenteral support among patients with short bowel syndrome with intestinal failure (STEPS). Gastroenterology 2012;143:1473'), // 22982184
+  lembo: R('10.1056/NEJMoa1505180', 'Lembo AJ, et al. Eluxadoline for irritable bowel syndrome with diarrhea. N Engl J Med 2016;374:242'), // 26789872
+  thomasmnx: R('10.1056/NEJMoa0707377', 'Thomas J, et al. Methylnaltrexone for opioid-induced constipation in advanced illness. N Engl J Med 2008;358:2332'), // 18509120
+  kodiac: R('10.1056/NEJMoa1310246', 'Chey WD, et al. Naloxegol for opioid-induced constipation in patients with noncancer pain (KODIAC). N Engl J Med 2014;370:2387'), // 24896818
+  reflect: R('10.1016/S0140-6736(18)30207-1', 'Kudo M, et al. Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma (REFLECT). Lancet 2018;391:1163'), // 29433850
+  combiad: R('10.1056/NEJMoa1708539', 'Long GV, et al. Adjuvant dabrafenib plus trametinib in stage III BRAF-mutated melanoma (COMBI-AD). N Engl J Med 2017;377:1813'), // 28891408
+  codebreak100: R('10.1056/NEJMoa2103695', 'Skoulidis F, et al. Sotorasib for lung cancers with KRAS p.G12C mutation (CodeBreaK 100). N Engl J Med 2021;384:2371'), // 34096690
+  alex: R('10.1056/NEJMoa1704795', 'Peters S, et al. Alectinib versus crizotinib in untreated ALK-positive non-small-cell lung cancer (ALEX). N Engl J Med 2017;377:829'), // 28586279
+  majestec1: R('10.1056/NEJMoa2203478', 'Moreau P, et al. Teclistamab in relapsed or refractory multiple myeloma (MajesTEC-1). N Engl J Med 2022;387:495'), // 35661166
+  tower: R('10.1056/NEJMoa1609783', 'Kantarjian H, et al. Blinatumomab versus chemotherapy for advanced acute lymphoblastic leukemia (TOWER). N Engl J Med 2017;376:836'), // 28249141
+  echelon1: R('10.1056/NEJMoa1708984', 'Connors JM, et al. Brentuximab vedotin with chemotherapy for stage III or IV Hodgkin\'s lymphoma (ECHELON-1). N Engl J Med 2018;378:331'), // 29224502
+  ev302: R('10.1056/NEJMoa2312117', 'Powles T, et al. Enfortumab vedotin and pembrolizumab in untreated advanced urothelial cancer (EV-302). N Engl J Med 2024;390:875'), // 38446675
+  ascent: R('10.1056/NEJMoa2028485', 'Bardia A, et al. Sacituzumab govitecan in metastatic triple-negative breast cancer (ASCENT). N Engl J Med 2021;384:1529'), // 33882206
+  applypnh: R('10.1056/NEJMoa2308695', 'Peffault de Latour R, et al. Oral iptacopan monotherapy in paroxysmal nocturnal hemoglobinuria (APPLY-PNH). N Engl J Med 2024;390:994'), // 38477987
+  pegasus: R('10.1056/NEJMoa2029073', 'Hillmen P, et al. Pegcetacoplan versus eculizumab in paroxysmal nocturnal hemoglobinuria (PEGASUS). N Engl J Med 2021;384:1028'), // 33730455
+  believe: R('10.1056/NEJMoa1910182', 'Cappellini MD, et al. A phase 3 trial of luspatercept in patients with transfusion-dependent β-thalassemia (BELIEVE). N Engl J Med 2020;382:1219'), // 32212518
+  medalist: R('10.1056/NEJMoa1908892', 'Fenaux P, et al. Luspatercept in patients with lower-risk myelodysplastic syndromes (MEDALIST). N Engl J Med 2020;382:140'), // 31914241
   caeglauser: R('10.1056/NEJMoa0902014', 'Glauser TA, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med 2010;362:790'), // 20200383
   krauss: R('10.1016/S1474-4422(19)30399-0', 'Krauss GL, et al. Safety and efficacy of adjunctive cenobamate (YKP3089) in patients with uncontrolled focal seizures. Lancet Neurol 2020;19:38'), // 31734103
   preventnmo: R('10.1056/NEJMoa1900866', 'Pittock SJ, et al. Eculizumab in aquaporin-4-positive neuromyelitis optica spectrum disorder (PREVENT). N Engl J Med 2019;381:614'), // 31050279

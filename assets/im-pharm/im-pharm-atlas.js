@@ -234,6 +234,15 @@
     psych2: { label: 'Muscarinic receptors and VMAT2', scene: 'muscvmat' },
     motor: { label: 'Motor neuron, SMN2 and spinal cord targets', scene: 'motorn' },
     nmosd: { label: 'B cells, IL-6 and complement in NMOSD', scene: 'aqp4' },
+    pnhiron: { label: 'Erythroid maturation, iron and complement', scene: 'redcell' },
+    adctce: { label: 'ADCs, T-cell engagers and DNA breaks', scene: 'adctce' },
+    driver2: { label: 'MAPK pathway and tumour vessels', scene: 'rasraf' },
+    gibowel2: { label: 'Gut opioid receptors, 5-HT3 and GLP-2', scene: 'gutwall2' },
+    wilson: { label: 'Copper absorption, storage and excretion', scene: 'copper' },
+    rhinitis: { label: 'Nasal mucosa, mast cell and tolerance', scene: 'nose' },
+    rosacea: { label: 'Mites, vessels and inflammation in rosacea', scene: 'rosface' },
+    hairinfest: { label: 'Hair follicle, dermatophyte and scabies mite', scene: 'hairmite' },
+    neutroder: { label: 'IL-36, TNF, IL-17 and neutrophils', scene: 'pustule' },
     septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
