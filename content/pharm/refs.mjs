@@ -2,6 +2,8 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  adrenaltrial: R('10.1056/NEJMoa1705835', 'Venkatesh B, et al. Adjunctive glucocorticoid therapy in patients with septic shock (ADRENAL). N Engl J Med 2018;378:797'), // 29347874
+  aprocchss: R('10.1056/NEJMoa1705716', 'Annane D, et al. Hydrocortisone plus fludrocortisone for adults with septic shock (APROCCHSS). N Engl J Med 2018;378:809'), // 29490185
   acne: R('10.1016/j.jaad.2023.12.017', 'Reynolds RV, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol 2024;90:1006.e1'), // 38300170
   adtop: R('10.1016/j.jaad.2022.12.029', 'Sidbury R, et al. Guidelines of care for the management of atopic dermatitis in adults with topical therapies. J Am Acad Dermatol 2023;89:e1'), // 36641009
   adsys: R('10.1016/j.jaad.2023.08.102', 'Davis DMR, et al. Guidelines of care for the management of atopic dermatitis in adults with phototherapy and systemic therapies. J Am Acad Dermatol 2024;90:e43'), // 37943240

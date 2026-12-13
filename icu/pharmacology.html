@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="icu" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Critical care pharmacology</span><span class="topic-count">6 sections</span><span class="topic-sum">Visual mechanism atlas: Vasopressors and inotropes, ICU sedation and analgesia. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="icu" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Critical care pharmacology</span><span class="topic-count">7 sections</span><span class="topic-sum">Visual mechanism atlas: Vasopressors and inotropes, Corticosteroids in septic shock, ICU sedation and analgesia. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Critical care Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: vasopressors and inotropes; icu sedation and analgesia.</p>
-<div class="chips"><span class="chip">2 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: vasopressors and inotropes; corticosteroids in septic shock; icu sedation and analgesia.</p>
+<div class="chips"><span class="chip">3 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,13 +27,19 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="pressor,synapse,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="pressor,septicgc,synapse,body"></div>
 </section>
 <section class="section searchable" id="ipa-m-pressors">
 <div class="clinical-label">Critical care · mechanism atlas</div>
 <h2>Vasopressors and inotropes</h2>
 <p>Norepinephrine, vasopressin, angiotensin II and phenylephrine squeeze arterioles; epinephrine, dobutamine and milrinone push the heart.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="pressors"></div>
+</section>
+<section class="section searchable" id="ipa-m-septicgc">
+<div class="clinical-label">Critical care · mechanism atlas</div>
+<h2>Corticosteroids in septic shock</h2>
+<p>IV hydrocortisone, with or without fludrocortisone, restores the vascular response to catecholamines when septic shock still needs vasopressors.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="septicgc"></div>
 </section>
 <section class="section searchable" id="ipa-m-sedation">
 <div class="clinical-label">Critical care · mechanism atlas</div>
@@ -45,11 +51,13 @@
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="pressors,sedation"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="pressors,septicgc,sedation"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
 <li><a href="https://doi.org/10.1097/CCM.0000000000005337" rel="noopener" target="_blank">Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1705835" rel="noopener" target="_blank">Venkatesh B, et al. Adjunctive glucocorticoid therapy in patients with septic shock (ADRENAL). N Engl J Med 2018;378:797</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1705716" rel="noopener" target="_blank">Annane D, et al. Hydrocortisone plus fludrocortisone for adults with septic shock (APROCCHSS). N Engl J Med 2018;378:809</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa0907118" rel="noopener" target="_blank">De Backer D, et al. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med 2010;362:779</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa067373" rel="noopener" target="_blank">Russell JA, et al. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med 2008;358:877</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1704154" rel="noopener" target="_blank">Khanna A, et al. Angiotensin II for the Treatment of Vasodilatory Shock. N Engl J Med 2017;377:419</a></li>
@@ -84,6 +92,7 @@
 <script src="../assets/im-pharm/data-onc2.js"></script>
 <script src="../assets/im-pharm/data-more.js"></script>
 <script src="../assets/im-pharm/data-derm.js"></script>
+<script src="../assets/im-pharm/data-icu2.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -103,6 +112,7 @@
 <script src="../assets/im-pharm/art-onc2.js"></script>
 <script src="../assets/im-pharm/art-more.js"></script>
 <script src="../assets/im-pharm/art-derm.js"></script>
+<script src="../assets/im-pharm/art-icu2.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

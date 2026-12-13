@@ -181,6 +181,7 @@
     pilo: ['hormone', 'Androgens drive sebum; plugged follicles feed bacteria, which trigger inflammation.'],
     adskin: ['cytokine', 'Th2 cells release IL-13, IL-4 and IL-31, which act on skin and itch nerves.'],
     psoskin: ['cytokine', 'Dendritic cells release IL-23, which drives Th17 cells to release IL-17 onto keratinocytes.'],
+    shocksteroid: ['hormone', 'Cortisol acts on vascular smooth muscle; mineralocorticoids act on the collecting duct.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

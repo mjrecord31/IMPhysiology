@@ -217,7 +217,8 @@
     eoe: { label: 'Esophageal type 2 inflammation', scene: 'eoe' },
     acne: { label: 'Pilosebaceous unit', scene: 'pilo' },
     atopic: { label: 'Skin type 2 inflammation', scene: 'adskin' },
-    psoriasis: { label: 'IL-23/IL-17 axis and keratinocytes', scene: 'psoskin' }
+    psoriasis: { label: 'IL-23/IL-17 axis and keratinocytes', scene: 'psoskin' },
+    septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
   function drugCls(did) {
