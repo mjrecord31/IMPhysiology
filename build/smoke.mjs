@@ -76,7 +76,19 @@ export async function run({ browser, url, quick = false }) {
       // phone: screenshot first figure / explorer for visual review
       const sel = p.page === 'anatomy' ? '#anat-explorer' : '.pfig';
       const el = await pg.$(sel);
-      if (el) { await el.scrollIntoViewIfNeeded(); await el.screenshot({ path: path.join(SHOTS, tag(p) + '-' + w + '-' + theme + '-first-' + (p.page === 'anatomy' ? 'explorer' : 'figure') + '.png') }); }
+      if (el) {
+        await el.scrollIntoViewIfNeeded();
+        const shot = path.join(SHOTS, tag(p) + '-' + w + '-' + theme + '-first-' + (p.page === 'anatomy' ? 'explorer' : 'figure') + '.png');
+        // very large pages (pharm/atlas) can stall Playwright's element-stability wait; fall back to a clipped page capture
+        try { await el.screenshot({ path: shot, timeout: 10000 }); }
+        catch (e) {
+          const box = await el.boundingBox();
+          if (!box) throw e;
+          const sy = await pg.evaluate(() => scrollY);
+          await pg.screenshot({ path: shot, clip: { x: Math.max(0, box.x), y: Math.max(0, box.y + sy), width: box.width, height: Math.min(box.height, 2000) }, fullPage: true });
+          notes.push(at + ': first-figure capture used the clipped-page fallback');
+        }
+      }
       return;
     }
     // hash deep link
