@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="heme" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Hematology pharmacology</span><span class="topic-count">9 sections</span><span class="topic-sum">Visual mechanism atlas: Anticoagulants, Antiplatelet drugs, Fibrinolytics, antifibrinolytics and reversal agents. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="heme" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Hematology pharmacology</span><span class="topic-count">12 sections</span><span class="topic-sum">Visual mechanism atlas: Anticoagulants, Antiplatelet drugs, Fibrinolytics, antifibrinolytics and reversal agents, Anemia: iron, B12, folate and ESAs, Sickle cell disease, hemophilia, von Willebrand disease and TTP, Immune cytopenias, complement and myeloproliferative neoplasms. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Hematology Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: anticoagulants; antiplatelet drugs; fibrinolytics, antifibrinolytics and reversal agents.</p>
-<div class="chips"><span class="chip">3 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: anticoagulants; antiplatelet drugs; fibrinolytics, antifibrinolytics and reversal agents; anemia: iron, b12, folate and esas; sickle cell disease, hemophilia, von willebrand disease and ttp; immune cytopenias, complement and myeloproliferative neoplasms.</p>
+<div class="chips"><span class="chip">6 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="coag,platelet,lysis,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="coag,platelet,lysis,anemia,bleeddis,immheme,body"></div>
 </section>
 <section class="section searchable" id="ipa-map-coag-s">
 <div class="clinical-label">Hematology · signature map</div>
@@ -59,14 +59,39 @@
 <p>Plasminogen activators dissolve clots and tranexamic acid protects them; each anticoagulant has its own antidote: protamine, vitamin K with 4F-PCC, idarucizumab, andexanet alfa.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="lysis"></div>
 </section>
+<section class="section searchable" id="ipa-m-anemia">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Anemia: iron, B12, folate and ESAs</h2>
+<p>Oral iron depends on duodenal transport that hepcidin controls; IV iron bypasses it; B12 and folate restore DNA synthesis; ESAs replace erythropoietin.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="anemia"></div>
+</section>
+<section class="section searchable" id="ipa-m-bleeddis">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Sickle cell disease, hemophilia, von Willebrand disease and TTP</h2>
+<p>Hydroxyurea raises HbF; factor concentrates and emicizumab restore tenase; desmopressin releases stored vWF; caplacizumab blocks the platelet–vWF bond in TTP.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="bleeddis"></div>
+</section>
+<section class="section searchable" id="ipa-m-immheme">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Immune cytopenias, complement and myeloproliferative neoplasms</h2>
+<p>Steroids, IVIG, fostamatinib, rituximab and TPO receptor agonists treat ITP; C5 inhibitors treat PNH; JAK inhibitors treat myelofibrosis and polycythemia vera.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="immheme"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="anticoag,antiplatelet,lysis"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="anticoag,antiplatelet,lysis,anemia,bleeddis,immheme"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
+<li><a href="https://doi.org/10.1056/NEJMra1401038" rel="noopener" target="_blank">Camaschella C. Iron-deficiency anemia. N Engl J Med 2015;372:1832</a></li>
+<li><a href="https://doi.org/10.1056/NEJMcp1113996" rel="noopener" target="_blank">Stabler SP. Clinical practice. Vitamin B12 deficiency. N Engl J Med 2013;368:149</a></li>
+<li><a href="https://doi.org/10.1056/NEJM199505183322001" rel="noopener" target="_blank">Charache S, et al. Effect of hydroxyurea on the frequency of painful crises in sickle cell anemia (MSH). N Engl J Med 1995;332:1317</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1803550" rel="noopener" target="_blank">Mahlangu J, et al. Emicizumab prophylaxis in patients who have hemophilia A without inhibitors (HAVEN 3). N Engl J Med 2018;379:811</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1806311" rel="noopener" target="_blank">Scully M, et al. Caplacizumab treatment for acquired thrombotic thrombocytopenic purpura (HERCULES). N Engl J Med 2019;380:335</a></li>
+<li><a href="https://doi.org/10.1182/bloodadvances.2019000966" rel="noopener" target="_blank">Neunert C, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv 2019;3:3829</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1110557" rel="noopener" target="_blank">Verstovsek S, et al. A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis (COMFORT-I). N Engl J Med 2012;366:799</a></li>
 <li><a href="https://doi.org/10.1016/j.chest.2021.07.055" rel="noopener" target="_blank">Stevens SM, et al. Antithrombotic therapy for VTE disease: second update of the CHEST guideline and expert panel report. Chest 2021;160:e545</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa025313" rel="noopener" target="_blank">Lee AY, et al. Low-molecular-weight heparin versus a coumarin for the prevention of recurrent venous thromboembolism in patients with cancer. N Engl J Med 2003;349:146</a></li>
 <li><a href="https://doi.org/10.1016/j.jacc.2020.04.053" rel="noopener" target="_blank">Tomaselli GF, et al. 2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants. J Am Coll Cardiol 2020;76:594</a></li>
@@ -114,6 +139,8 @@
 <script src="../assets/im-pharm/data-allergy.js"></script>
 <script src="../assets/im-pharm/data-gi.js"></script>
 <script src="../assets/im-pharm/data-neuro2.js"></script>
+<script src="../assets/im-pharm/data-heme2.js"></script>
+<script src="../assets/im-pharm/data-onc2.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -129,6 +156,8 @@
 <script src="../assets/im-pharm/art-allergy.js"></script>
 <script src="../assets/im-pharm/art-gi.js"></script>
 <script src="../assets/im-pharm/art-neuro2.js"></script>
+<script src="../assets/im-pharm/art-heme2.js"></script>
+<script src="../assets/im-pharm/art-onc2.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

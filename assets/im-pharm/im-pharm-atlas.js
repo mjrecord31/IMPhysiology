@@ -198,7 +198,13 @@
     mg: { label: 'Neuromuscular junction', scene: 'nmj' },
     ms: { label: 'Lymphocytes and the CNS', scene: 'ms' },
     depress: { label: 'Monoamine synapse', scene: 'mono' },
-    psychosis: { label: 'Dopamine pathways and lithium', scene: 'dapath' }
+    psychosis: { label: 'Dopamine pathways and lithium', scene: 'dapath' },
+    anemia: { label: 'Iron, B12 and erythropoiesis', scene: 'erythro' },
+    bleeddis: { label: 'Sickle cell and bleeding disorders', scene: 'benignheme' },
+    immheme: { label: 'ITP, PNH and MPN', scene: 'immheme' },
+    chemo: { label: 'Cell cycle', scene: 'cellcycle' },
+    targeted: { label: 'Cancer cell signalling', scene: 'signal' },
+    hormonal: { label: 'Hormone axis and cancer', scene: 'hormonc' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
   function drugCls(did) {

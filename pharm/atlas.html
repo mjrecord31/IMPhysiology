@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">72 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="pharm" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">IM pharmacology atlas</span><span class="topic-count">78 sections</span><span class="topic-sum">Every specialty on one page: drug finder, whole-body anatomy explorer and all mechanism maps.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Visual IM Pharmacology Atlas</h1>
 <p>Drug classes drawn where they act, from anatomy to target to mechanism to physiologic effect to clinical use. Each specialty also has its own pharmacology page with just its modules.</p>
-<div class="chips"><span class="chip">57 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<div class="chips"><span class="chip">63 mechanism maps</span><span class="chip">Drug finder</span><span class="chip">Whole-body explorer</span><span class="chip">Five-step drug cards</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin,gitrunk,gigland,giwall,giemesis,giimmune,seizure,migraine,parkinson,dementia,mg,ms,depress,psychosis"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="body,heart,hf,ap,angina,lipid,nephron,coag,platelet,lysis,glom,hyperk,mineral,airway,pv,dm,thyroid,hpa,bone,bug,fungus,virus,immune,urate,synapse,ici,emesis,marrow,pressor,mast,kinin,gitrunk,gigland,giwall,giemesis,giimmune,seizure,migraine,parkinson,dementia,mg,ms,depress,psychosis,anemia,bleeddis,immheme,chemo,targeted,hormonal"></div>
 </section>
 <section class="section searchable" id="ipa-map-hf-s">
 <div class="clinical-label">Cardiovascular · signature map</div>
@@ -347,6 +347,42 @@
 <p>D2 blockade treats psychosis and causes movement disorders and high prolactin; second-generation drugs add 5-HT2A blockade and metabolic risk; clozapine and lithium have unique roles.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="psychosis"></div>
 </section>
+<section class="section searchable" id="ipa-m-anemia">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Anemia: iron, B12, folate and ESAs</h2>
+<p>Oral iron depends on duodenal transport that hepcidin controls; IV iron bypasses it; B12 and folate restore DNA synthesis; ESAs replace erythropoietin.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="anemia"></div>
+</section>
+<section class="section searchable" id="ipa-m-bleeddis">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Sickle cell disease, hemophilia, von Willebrand disease and TTP</h2>
+<p>Hydroxyurea raises HbF; factor concentrates and emicizumab restore tenase; desmopressin releases stored vWF; caplacizumab blocks the platelet–vWF bond in TTP.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="bleeddis"></div>
+</section>
+<section class="section searchable" id="ipa-m-immheme">
+<div class="clinical-label">Hematology · mechanism atlas</div>
+<h2>Immune cytopenias, complement and myeloproliferative neoplasms</h2>
+<p>Steroids, IVIG, fostamatinib, rituximab and TPO receptor agonists treat ITP; C5 inhibitors treat PNH; JAK inhibitors treat myelofibrosis and polycythemia vera.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="immheme"></div>
+</section>
+<section class="section searchable" id="ipa-m-chemo">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Cytotoxic chemotherapy</h2>
+<p>Alkylators, platinums, antimetabolites, topoisomerase inhibitors, taxanes and vinca alkaloids each hit a different step of cell division; their toxicities follow.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="chemo"></div>
+</section>
+<section class="section searchable" id="ipa-m-targeted">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Targeted cancer therapy</h2>
+<p>BCR-ABL, EGFR, HER2, VEGF, BTK, BCL-2, CDK4/6 and PARP inhibitors block the driver a tumour depends on; test for the target first.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="targeted"></div>
+</section>
+<section class="section searchable" id="ipa-m-hormonal">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Hormonal therapy for prostate and breast cancer</h2>
+<p>GnRH drugs, abiraterone and androgen receptor inhibitors starve prostate cancer of androgen signalling; tamoxifen, aromatase inhibitors and SERDs do the same for estrogen in breast cancer.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="hormonal"></div>
+</section>
 <section class="section searchable" id="ipa-m-giacid">
 <div class="clinical-label">Gastroenterology · mechanism atlas</div>
 <h2>Acid secretion & mucosal protection</h2>
@@ -471,7 +507,7 @@
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,anticoag,water,hyperk,ckd,mbd,inhalers,biologics,pah,diabetes,thyroid,adrenal,osteo,antibac,antifungal,antiviral,dmards,gout,opioids,alcohol,ici,emesis,marrow,tls,hcm,pressors,sedation,anaph,hae,antiplatelet,lysis,seizure,migraine,parkinson,dementia,mg,ms,depress,psychosis,giacid,gigerd,gimotility,giemesis,giconstip,gidiarrhea,giibs,gihe,giportal,giascites,gipancreas,gibiliary,giibd,diuretics"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,anticoag,water,hyperk,ckd,mbd,inhalers,biologics,pah,diabetes,thyroid,adrenal,osteo,antibac,antifungal,antiviral,dmards,gout,opioids,alcohol,ici,emesis,marrow,tls,hcm,pressors,sedation,anaph,hae,antiplatelet,lysis,seizure,migraine,parkinson,dementia,mg,ms,depress,psychosis,anemia,bleeddis,immheme,chemo,targeted,hormonal,giacid,gigerd,gimotility,giemesis,giconstip,gidiarrhea,giibs,gihe,giportal,giascites,gipancreas,gibiliary,giibd,diuretics"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials by system</h2><div class="sourcebox">
 <h3>Cardiology</h3><ol>
@@ -512,6 +548,13 @@
 <li><a href="https://doi.org/10.1056/NEJMoa1812792" rel="noopener" target="_blank">Bhatt DL, et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia (REDUCE-IT). N Engl J Med 2019;380:11</a></li>
 </ol>
 <h3>Hematology</h3><ol>
+<li><a href="https://doi.org/10.1056/NEJMra1401038" rel="noopener" target="_blank">Camaschella C. Iron-deficiency anemia. N Engl J Med 2015;372:1832</a></li>
+<li><a href="https://doi.org/10.1056/NEJMcp1113996" rel="noopener" target="_blank">Stabler SP. Clinical practice. Vitamin B12 deficiency. N Engl J Med 2013;368:149</a></li>
+<li><a href="https://doi.org/10.1056/NEJM199505183322001" rel="noopener" target="_blank">Charache S, et al. Effect of hydroxyurea on the frequency of painful crises in sickle cell anemia (MSH). N Engl J Med 1995;332:1317</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1803550" rel="noopener" target="_blank">Mahlangu J, et al. Emicizumab prophylaxis in patients who have hemophilia A without inhibitors (HAVEN 3). N Engl J Med 2018;379:811</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1806311" rel="noopener" target="_blank">Scully M, et al. Caplacizumab treatment for acquired thrombotic thrombocytopenic purpura (HERCULES). N Engl J Med 2019;380:335</a></li>
+<li><a href="https://doi.org/10.1182/bloodadvances.2019000966" rel="noopener" target="_blank">Neunert C, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv 2019;3:3829</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1110557" rel="noopener" target="_blank">Verstovsek S, et al. A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis (COMFORT-I). N Engl J Med 2012;366:799</a></li>
 <li><a href="https://doi.org/10.1016/j.chest.2021.07.055" rel="noopener" target="_blank">Stevens SM, et al. Antithrombotic therapy for VTE disease: second update of the CHEST guideline and expert panel report. Chest 2021;160:e545</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa025313" rel="noopener" target="_blank">Lee AY, et al. Low-molecular-weight heparin versus a coumarin for the prevention of recurrent venous thromboembolism in patients with cancer. N Engl J Med 2003;349:146</a></li>
 <li><a href="https://doi.org/10.1016/j.jacc.2020.04.053" rel="noopener" target="_blank">Tomaselli GF, et al. 2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants. J Am Coll Cardiol 2020;76:594</a></li>
@@ -645,6 +688,13 @@
 <li><a href="https://doi.org/10.1111/bdi.12609" rel="noopener" target="_blank">Yatham LN, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20:97</a></li>
 </ol>
 <h3>Oncology</h3><ol>
+<li><a href="https://doi.org/10.1093/eurheartj/ehac244" rel="noopener" target="_blank">Lyon AR, et al. 2022 ESC guidelines on cardio-oncology. Eur Heart J 2022;43:4229</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa022457" rel="noopener" target="_blank">O’Brien SG, et al. Imatinib compared with interferon and low-dose cytarabine for newly diagnosed chronic-phase chronic myeloid leukemia (IRIS). N Engl J Med 2003;348:994</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1713137" rel="noopener" target="_blank">Soria JC, et al. Osimertinib in untreated EGFR-mutated advanced non-small-cell lung cancer (FLAURA). N Engl J Med 2018;378:113</a></li>
+<li><a href="https://doi.org/10.1056/NEJM200103153441101" rel="noopener" target="_blank">Slamon DJ, et al. Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med 2001;344:783</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1607303" rel="noopener" target="_blank">Finn RS, et al. Palbociclib and letrozole in advanced breast cancer (PALOMA-2). N Engl J Med 2016;375:1925</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(15)61074-1" rel="noopener" target="_blank">Early Breast Cancer Trialists’ Collaborative Group (EBCTCG). Aromatase inhibitors versus tamoxifen in early breast cancer: patient-level meta-analysis of the randomised trials. Lancet 2015;386:1341</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1704174" rel="noopener" target="_blank">Fizazi K, et al. Abiraterone plus prednisone in metastatic, castration-sensitive prostate cancer (LATITUDE). N Engl J Med 2017;377:352</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1606774" rel="noopener" target="_blank">Reck M, et al. Pembrolizumab versus Chemotherapy for PD-L1-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2016;375:1823</a></li>
 <li><a href="https://doi.org/10.1200/JCO.21.01440" rel="noopener" target="_blank">Schneider BJ, et al. Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update. J Clin Oncol 2021;39:4073</a></li>
 <li><a href="https://doi.org/10.1200/JCO.20.01296" rel="noopener" target="_blank">Hesketh PJ, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38:2782</a></li>
@@ -692,6 +742,8 @@
 <script src="../assets/im-pharm/data-allergy.js"></script>
 <script src="../assets/im-pharm/data-gi.js"></script>
 <script src="../assets/im-pharm/data-neuro2.js"></script>
+<script src="../assets/im-pharm/data-heme2.js"></script>
+<script src="../assets/im-pharm/data-onc2.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -707,6 +759,8 @@
 <script src="../assets/im-pharm/art-allergy.js"></script>
 <script src="../assets/im-pharm/art-gi.js"></script>
 <script src="../assets/im-pharm/art-neuro2.js"></script>
+<script src="../assets/im-pharm/art-heme2.js"></script>
+<script src="../assets/im-pharm/art-onc2.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

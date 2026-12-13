@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="onc" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Oncology pharmacology</span><span class="topic-count">9 sections</span><span class="topic-sum">Visual mechanism atlas: Immune checkpoint inhibitors, Antiemetics, Haematopoietic growth factors, Tumour lysis syndrome, Hypercalcemia of malignancy. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="onc" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Oncology pharmacology</span><span class="topic-count">12 sections</span><span class="topic-sum">Visual mechanism atlas: Cytotoxic chemotherapy, Targeted cancer therapy, Hormonal therapy for prostate and breast cancer, Immune checkpoint inhibitors, Antiemetics, Haematopoietic growth factors, Tumour lysis syndrome, Hypercalcemia of malignancy. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Oncology Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: immune checkpoint inhibitors; antiemetics; haematopoietic growth factors; tumour lysis syndrome; hypercalcemia of malignancy.</p>
-<div class="chips"><span class="chip">5 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: cytotoxic chemotherapy; targeted cancer therapy; hormonal therapy for prostate and breast cancer; immune checkpoint inhibitors; antiemetics; haematopoietic growth factors; tumour lysis syndrome; hypercalcemia of malignancy.</p>
+<div class="chips"><span class="chip">8 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,25 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="ici,emesis,marrow,urate,bone,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="chemo,targeted,hormonal,ici,emesis,marrow,urate,bone,body"></div>
+</section>
+<section class="section searchable" id="ipa-m-chemo">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Cytotoxic chemotherapy</h2>
+<p>Alkylators, platinums, antimetabolites, topoisomerase inhibitors, taxanes and vinca alkaloids each hit a different step of cell division; their toxicities follow.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="chemo"></div>
+</section>
+<section class="section searchable" id="ipa-m-targeted">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Targeted cancer therapy</h2>
+<p>BCR-ABL, EGFR, HER2, VEGF, BTK, BCL-2, CDK4/6 and PARP inhibitors block the driver a tumour depends on; test for the target first.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="targeted"></div>
+</section>
+<section class="section searchable" id="ipa-m-hormonal">
+<div class="clinical-label">Oncology · mechanism atlas</div>
+<h2>Hormonal therapy for prostate and breast cancer</h2>
+<p>GnRH drugs, abiraterone and androgen receptor inhibitors starve prostate cancer of androgen signalling; tamoxifen, aromatase inhibitors and SERDs do the same for estrogen in breast cancer.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="hormonal"></div>
 </section>
 <section class="section searchable" id="ipa-m-ici">
 <div class="clinical-label">Oncology · mechanism atlas</div>
@@ -63,10 +81,17 @@
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="ici,emesis,marrow,tls,hcm"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="chemo,targeted,hormonal,ici,emesis,marrow,tls,hcm"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
+<li><a href="https://doi.org/10.1093/eurheartj/ehac244" rel="noopener" target="_blank">Lyon AR, et al. 2022 ESC guidelines on cardio-oncology. Eur Heart J 2022;43:4229</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa022457" rel="noopener" target="_blank">O’Brien SG, et al. Imatinib compared with interferon and low-dose cytarabine for newly diagnosed chronic-phase chronic myeloid leukemia (IRIS). N Engl J Med 2003;348:994</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1713137" rel="noopener" target="_blank">Soria JC, et al. Osimertinib in untreated EGFR-mutated advanced non-small-cell lung cancer (FLAURA). N Engl J Med 2018;378:113</a></li>
+<li><a href="https://doi.org/10.1056/NEJM200103153441101" rel="noopener" target="_blank">Slamon DJ, et al. Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med 2001;344:783</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1607303" rel="noopener" target="_blank">Finn RS, et al. Palbociclib and letrozole in advanced breast cancer (PALOMA-2). N Engl J Med 2016;375:1925</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(15)61074-1" rel="noopener" target="_blank">Early Breast Cancer Trialists’ Collaborative Group (EBCTCG). Aromatase inhibitors versus tamoxifen in early breast cancer: patient-level meta-analysis of the randomised trials. Lancet 2015;386:1341</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1704174" rel="noopener" target="_blank">Fizazi K, et al. Abiraterone plus prednisone in metastatic, castration-sensitive prostate cancer (LATITUDE). N Engl J Med 2017;377:352</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1606774" rel="noopener" target="_blank">Reck M, et al. Pembrolizumab versus Chemotherapy for PD-L1-Positive Non-Small-Cell Lung Cancer. N Engl J Med 2016;375:1823</a></li>
 <li><a href="https://doi.org/10.1200/JCO.21.01440" rel="noopener" target="_blank">Schneider BJ, et al. Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update. J Clin Oncol 2021;39:4073</a></li>
 <li><a href="https://doi.org/10.1200/JCO.20.01296" rel="noopener" target="_blank">Hesketh PJ, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38:2782</a></li>
@@ -97,6 +122,8 @@
 <script src="../assets/im-pharm/data-allergy.js"></script>
 <script src="../assets/im-pharm/data-gi.js"></script>
 <script src="../assets/im-pharm/data-neuro2.js"></script>
+<script src="../assets/im-pharm/data-heme2.js"></script>
+<script src="../assets/im-pharm/data-onc2.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -112,6 +139,8 @@
 <script src="../assets/im-pharm/art-allergy.js"></script>
 <script src="../assets/im-pharm/art-gi.js"></script>
 <script src="../assets/im-pharm/art-neuro2.js"></script>
+<script src="../assets/im-pharm/art-heme2.js"></script>
+<script src="../assets/im-pharm/art-onc2.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

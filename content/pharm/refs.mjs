@@ -2,6 +2,21 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  // hematology and oncology, part 2 (checked against PubMed 2026-12-13; PMID after each)
+  camaschella: R('10.1056/NEJMra1401038', 'Camaschella C. Iron-deficiency anemia. N Engl J Med 2015;372:1832'), // 25946282
+  stabler: R('10.1056/NEJMcp1113996', 'Stabler SP. Clinical practice. Vitamin B12 deficiency. N Engl J Med 2013;368:149'), // 23301732
+  msh: R('10.1056/NEJM199505183322001', 'Charache S, et al. Effect of hydroxyurea on the frequency of painful crises in sickle cell anemia (MSH). N Engl J Med 1995;332:1317'), // 7715639
+  haven3: R('10.1056/NEJMoa1803550', 'Mahlangu J, et al. Emicizumab prophylaxis in patients who have hemophilia A without inhibitors (HAVEN 3). N Engl J Med 2018;379:811'), // 30157389
+  hercules: R('10.1056/NEJMoa1806311', 'Scully M, et al. Caplacizumab treatment for acquired thrombotic thrombocytopenic purpura (HERCULES). N Engl J Med 2019;380:335'), // 30625070
+  ashitp: R('10.1182/bloodadvances.2019000966', 'Neunert C, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv 2019;3:3829'), // 31794604
+  comfort1: R('10.1056/NEJMoa1110557', 'Verstovsek S, et al. A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis (COMFORT-I). N Engl J Med 2012;366:799'), // 22375971
+  escco: R('10.1093/eurheartj/ehac244', 'Lyon AR, et al. 2022 ESC guidelines on cardio-oncology. Eur Heart J 2022;43:4229'), // 36017568
+  iris: R('10.1056/NEJMoa022457', 'O’Brien SG, et al. Imatinib compared with interferon and low-dose cytarabine for newly diagnosed chronic-phase chronic myeloid leukemia (IRIS). N Engl J Med 2003;348:994'), // 12637609
+  flaura: R('10.1056/NEJMoa1713137', 'Soria JC, et al. Osimertinib in untreated EGFR-mutated advanced non-small-cell lung cancer (FLAURA). N Engl J Med 2018;378:113'), // 29151359
+  slamon: R('10.1056/NEJM200103153441101', 'Slamon DJ, et al. Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med 2001;344:783'), // 11248153
+  paloma2: R('10.1056/NEJMoa1607303', 'Finn RS, et al. Palbociclib and letrozole in advanced breast cancer (PALOMA-2). N Engl J Med 2016;375:1925'), // 27959613
+  ebctcg: R('10.1016/S0140-6736(15)61074-1', 'Early Breast Cancer Trialists’ Collaborative Group (EBCTCG). Aromatase inhibitors versus tamoxifen in early breast cancer: patient-level meta-analysis of the randomised trials. Lancet 2015;386:1341'), // 26211827
+  latitude: R('10.1056/NEJMoa1704174', 'Fizazi K, et al. Abiraterone plus prednisone in metastatic, castration-sensitive prostate cancer (LATITUDE). N Engl J Med 2017;377:352'), // 28578607
   // neurology and psychiatry, part 2 (checked against PubMed 2026-12-13; PMID after each)
   glauser: R('10.5698/1535-7597-16.1.48', 'Glauser T, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults. Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016;16:48'), // 26900382
   esett: R('10.1056/NEJMoa1905795', 'Kapur J, et al. Randomized trial of three anticonvulsant medications for status epilepticus (ESETT). N Engl J Med 2019;381:2103'), // 31774955

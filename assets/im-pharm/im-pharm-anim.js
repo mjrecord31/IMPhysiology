@@ -162,6 +162,12 @@
     ms: ['cytokine', 'Lymphocytes leave the lymph node, circulate, cross the blood–brain barrier and attack myelin.'],
     mono: ['signal', 'Serotonin and noradrenaline are released into the cleft and taken back up by their transporters.'],
     dapath: ['signal', 'Dopamine neurons project from the midbrain and hypothalamus along four pathways.'],
+    erythro: ['blood', 'Iron is absorbed, carried on transferrin to the marrow and built into red cells.'],
+    benignheme: ['factor', 'Factor VIIIa bridges IXa and X; endothelium releases vWF; platelets bind vWF in TTP.'],
+    immheme: ['cytokine', 'Antibody-coated platelets are cleared in the spleen; the marrow makes new ones; complement attacks PNH red cells.'],
+    cellcycle: ['signal', 'Cells move from G1 through S, G2 and mitosis.'],
+    signal: ['signal', 'Growth signals run from surface receptors through kinases to the nucleus.'],
+    hormonc: ['hormone', 'GnRH drives LH and FSH, which drive sex hormone production; hormones reach receptors in cancer cells.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 
