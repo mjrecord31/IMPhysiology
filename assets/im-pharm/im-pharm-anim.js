@@ -182,6 +182,15 @@
     adskin: ['cytokine', 'Th2 cells release IL-13, IL-4 and IL-31, which act on skin and itch nerves.'],
     psoskin: ['cytokine', 'Dendritic cells release IL-23, which drives Th17 cells to release IL-17 onto keratinocytes.'],
     shocksteroid: ['hormone', 'Cortisol acts on vascular smooth muscle; mineralocorticoids act on the collecting duct.'],
+    htnemerg: ['signal', 'Sympathetic outflow drives β1 receptors; NO drives cGMP in arteriolar smooth muscle.'],
+    tgscene: ['blood', 'Fatty acids flow to the liver, VLDL is secreted, and lipoprotein lipase clears triglyceride.'],
+    cfsmoke: ['ion', 'Chloride leaves through CFTR; cAMP relaxes airway muscle; nicotine drives dopamine release.'],
+    igascene: ['cytokine', 'Gut-made IgA1 forms complexes that lodge in the mesangium and switch on complement.'],
+    renanemia: ['hormone', 'HIF switches on EPO, EPO drives red-cell production, and hepcidin limits iron supply.'],
+    appetite: ['hormone', 'POMC and GLP-1 signals tell the brain the body is full; lipase digests dietary fat.'],
+    gutglu: ['hormone', 'Brush-border enzymes release glucose; amylin slows the stomach; glucagon releases liver glucose.'],
+    bone2: ['hormone', 'Vitamin D is activated in liver and kidney; calcium is absorbed in the gut; estrogen restrains bone resorption.'],
+    endotgt: ['cytokine', 'T cells attack islets; IGF-1R signalling swells the orbit; CRF drives ACTH.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

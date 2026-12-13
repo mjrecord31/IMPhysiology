@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="renal" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Nephrology pharmacology</span><span class="topic-count">11 sections</span><span class="topic-sum">Visual mechanism atlas: Diuretics by nephron segment, Water balance: hyponatremia and diabetes insipidus, Hyperkalemia, Slowing CKD progression, CKD–mineral and bone disorder, Transplant immunosuppression, Alkali therapy: bicarbonate and citrate. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="renal" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Nephrology pharmacology</span><span class="topic-count">13 sections</span><span class="topic-sum">Visual mechanism atlas: Diuretics by nephron segment, Water balance: hyponatremia and diabetes insipidus, Hyperkalemia, Slowing CKD progression, CKD–mineral and bone disorder, Transplant immunosuppression, Alkali therapy: bicarbonate and citrate, IgA nephropathy, Anemia of CKD. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Nephrology Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: diuretics by nephron segment; water balance: hyponatremia and diabetes insipidus; hyperkalemia; slowing ckd progression; ckd–mineral and bone disorder; transplant immunosuppression; alkali therapy: bicarbonate and citrate.</p>
-<div class="chips"><span class="chip">7 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: diuretics by nephron segment; water balance: hyponatremia and diabetes insipidus; hyperkalemia; slowing ckd progression; ckd–mineral and bone disorder; transplant immunosuppression; alkali therapy: bicarbonate and citrate; iga nephropathy; anemia of ckd.</p>
+<div class="chips"><span class="chip">9 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="nephron,glom,hyperk,mineral,transplant,alkali,heart,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="nephron,glom,hyperk,mineral,transplant,alkali,heart,igan,ckdanemia,body"></div>
 </section>
 <section class="section searchable" id="ipa-m-diuretics">
 <div class="clinical-label">Renal · mechanism atlas</div>
@@ -71,11 +71,23 @@
 <p>Oral bicarbonate or citrate replaces the alkali the failing kidney cannot regenerate; urinary citrate also prevents stones.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="alkali"></div>
 </section>
+<section class="section searchable" id="ipa-m-igan">
+<div class="clinical-label">Nephrology · mechanism atlas</div>
+<h2>IgA nephropathy</h2>
+<p>From gut-made IgA1 to mesangial complement and proteinuria: budesonide, iptacopan, endothelin antagonists and RAS blockade.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="igan"></div>
+</section>
+<section class="section searchable" id="ipa-m-ckdanemia">
+<div class="clinical-label">Nephrology · mechanism atlas</div>
+<h2>Anemia of CKD</h2>
+<p>Iron first, then an ESA or an oral HIF prolyl hydroxylase inhibitor in dialysis patients.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="ckdanemia"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="diuretics,water,hyperk,ckd,mbd,transplant,alkali"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="diuretics,water,hyperk,ckd,mbd,transplant,alkali,igan,ckdanemia"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -101,6 +113,11 @@
 <li><a href="https://doi.org/10.1056/NEJMoa1205624" rel="noopener" target="_blank">EVOLVE Trial Investigators. Effect of cinacalcet on cardiovascular disease in patients undergoing dialysis. N Engl J Med 2012;367:2482</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa067411" rel="noopener" target="_blank">Ekberg H, et al. Reduced exposure to calcineurin inhibitors in renal transplantation (ELITE-Symphony). N Engl J Med 2007;357:2562</a></li>
 <li><a href="https://doi.org/10.1681/ASN.2008111205" rel="noopener" target="_blank">de Brito-Ashurst I, et al. Bicarbonate supplementation slows progression of CKD and improves nutritional status. J Am Soc Nephrol 2009;20:2075</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(23)02302-4" rel="noopener" target="_blank">Rovin BH, et al. Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results. Lancet 2023;402:2077</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2409415" rel="noopener" target="_blank">Heerspink HJL, et al. Atrasentan in patients with IgA nephropathy (ALIGN). N Engl J Med 2025;392:544</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(23)01554-4" rel="noopener" target="_blank">Lafayette R, et al. Efficacy and safety of a targeted-release formulation of budesonide in patients with primary IgA nephropathy (NefIgArd). Lancet 2023;402:859</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2410316" rel="noopener" target="_blank">Perkovic V, et al. Alternative complement pathway inhibition with iptacopan in IgA nephropathy (APPLAUSE-IgAN). N Engl J Med 2025;392:531</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2113379" rel="noopener" target="_blank">Singh AK, et al. Daprodustat for the treatment of anemia in patients undergoing dialysis (ASCEND-D). N Engl J Med 2021;385:2325</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -130,6 +147,7 @@
 <script src="../assets/im-pharm/data-more.js"></script>
 <script src="../assets/im-pharm/data-derm.js"></script>
 <script src="../assets/im-pharm/data-icu2.js"></script>
+<script src="../assets/im-pharm/data-b5a.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -150,6 +168,7 @@
 <script src="../assets/im-pharm/art-more.js"></script>
 <script src="../assets/im-pharm/art-derm.js"></script>
 <script src="../assets/im-pharm/art-icu2.js"></script>
+<script src="../assets/im-pharm/art-b5a.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

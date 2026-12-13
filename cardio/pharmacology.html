@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="cardio" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Cardiology pharmacology</span><span class="topic-count">12 sections</span><span class="topic-sum">Visual mechanism atlas: Hypertension, Heart failure with reduced EF (GDMT), Antiarrhythmics, Antianginals, Lipid-lowering therapy, Cardiomyopathy, ATTR amyloid and cardiac inflammation. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="cardio" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Cardiology pharmacology</span><span class="topic-count">14 sections</span><span class="topic-sum">Visual mechanism atlas: Hypertension, Heart failure with reduced EF (GDMT), Antiarrhythmics, Antianginals, Lipid-lowering therapy, Cardiomyopathy, ATTR amyloid and cardiac inflammation, Beta-blockers, central agents and hypertensive emergency, Triglycerides and rare lipid disorders. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Cardiology Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: hypertension; heart failure with reduced ef (gdmt); antiarrhythmics; antianginals; lipid-lowering therapy; cardiomyopathy, attr amyloid and cardiac inflammation.</p>
-<div class="chips"><span class="chip">6 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: hypertension; heart failure with reduced ef (gdmt); antiarrhythmics; antianginals; lipid-lowering therapy; cardiomyopathy, attr amyloid and cardiac inflammation; beta-blockers, central agents and hypertensive emergency; triglycerides and rare lipid disorders.</p>
+<div class="chips"><span class="chip">8 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="heart,hf,ap,angina,lipid,cmp,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="heart,hf,ap,angina,lipid,cmp,htn2,tgl,body"></div>
 </section>
 <section class="section searchable" id="ipa-map-hf-s">
 <div class="clinical-label">Cardiovascular · signature map</div>
@@ -77,11 +77,23 @@
 <p>Myosin inhibitors for obstructive HCM, TTR stabilisers and silencers for amyloid cardiomyopathy, colchicine and IL-1 blockers for pericarditis and coronary inflammation.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="cmp"></div>
 </section>
+<section class="section searchable" id="ipa-m-htn2">
+<div class="clinical-label">Cardiology · mechanism atlas</div>
+<h2>Beta-blockers, central agents and hypertensive emergency</h2>
+<p>Beta-blockers when there is a second indication, central α2 agonists as late add-ons, and titratable IV drugs for hypertensive emergency and aortic dissection.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="htn2"></div>
+</section>
+<section class="section searchable" id="ipa-m-tgl">
+<div class="clinical-label">Cardiology · mechanism atlas</div>
+<h2>Triglycerides and rare lipid disorders</h2>
+<p>Fibrates for severe hypertriglyceridemia, niacin, and the LDL-receptor-independent drugs for homozygous familial hypercholesterolemia.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="tgl"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,cmp"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="htn,hf,arrhythmia,angina,lipids,cmp,htn2,tgl"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -125,6 +137,11 @@
 <li><a href="https://doi.org/10.1056/NEJMoa1912388" rel="noopener" target="_blank">Tardif JC, et al. Efficacy and safety of low-dose colchicine after myocardial infarction (COLCOT). N Engl J Med 2019;381:2497</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa2021372" rel="noopener" target="_blank">Nidorf SM, et al. Colchicine in patients with chronic coronary disease (LoDoCo2). N Engl J Med 2020;383:1838</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1208536" rel="noopener" target="_blank">Imazio M, et al. A randomized trial of colchicine for acute pericarditis (ICAP). N Engl J Med 2013;369:1522</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2401424" rel="noopener" target="_blank">Maron MS, et al. Aficamten for symptomatic obstructive hypertrophic cardiomyopathy (SEQUOIA-HCM). N Engl J Med 2024;390:1849</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2210645" rel="noopener" target="_blank">Das Pradhan A, et al. Triglyceride lowering with pemafibrate to reduce cardiovascular risk (PROMINENT). N Engl J Med 2022;387:1923</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1107579" rel="noopener" target="_blank">AIM-HIGH Investigators. Niacin in patients with low HDL cholesterol levels receiving intensive statin therapy. N Engl J Med 2011;365:2255</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(12)61731-0" rel="noopener" target="_blank">Cuchel M, et al. Efficacy and safety of a microsomal triglyceride transfer protein inhibitor in patients with homozygous familial hypercholesterolaemia. Lancet 2013;381:40</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2004215" rel="noopener" target="_blank">Raal FJ, et al. Evinacumab for homozygous familial hypercholesterolemia (ELIPSE HoFH). N Engl J Med 2020;383:711</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -154,6 +171,7 @@
 <script src="../assets/im-pharm/data-more.js"></script>
 <script src="../assets/im-pharm/data-derm.js"></script>
 <script src="../assets/im-pharm/data-icu2.js"></script>
+<script src="../assets/im-pharm/data-b5a.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -174,6 +192,7 @@
 <script src="../assets/im-pharm/art-more.js"></script>
 <script src="../assets/im-pharm/art-derm.js"></script>
 <script src="../assets/im-pharm/art-icu2.js"></script>
+<script src="../assets/im-pharm/art-b5a.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

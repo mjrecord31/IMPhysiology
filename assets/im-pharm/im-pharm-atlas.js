@@ -218,6 +218,15 @@
     acne: { label: 'Pilosebaceous unit', scene: 'pilo' },
     atopic: { label: 'Skin type 2 inflammation', scene: 'adskin' },
     psoriasis: { label: 'IL-23/IL-17 axis and keratinocytes', scene: 'psoskin' },
+    htn2: { label: 'Sympathetic and NO targets in hypertension', scene: 'htnemerg' },
+    tgl: { label: 'Triglyceride-rich lipoproteins', scene: 'tgscene' },
+    cfsmoke: { label: 'CFTR, airway PDEs and nicotine receptors', scene: 'cfsmoke' },
+    igan: { label: 'IgA nephropathy: gut to glomerulus', scene: 'igascene' },
+    ckdanemia: { label: 'EPO, HIF and iron', scene: 'renanemia' },
+    obesity: { label: 'Appetite circuits and fat absorption', scene: 'appetite' },
+    dm2: { label: 'Brush border, amylin and glucagon', scene: 'gutglu' },
+    osteo2: { label: 'Vitamin D, calcium and bone ER', scene: 'bone2' },
+    endotgt: { label: 'Islet, orbit and pituitary targets', scene: 'endotgt' },
     septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */

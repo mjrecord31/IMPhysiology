@@ -2,6 +2,28 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  cahtalyst: R('10.1056/NEJMoa2404656', 'Auchus RJ, et al. Phase 3 trial of crinecerfont in adult congenital adrenal hyperplasia (CAHtalyst). N Engl J Med 2024;391:504'), // 38828955
+  optic: R('10.1056/NEJMoa1910434', 'Douglas RS, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). N Engl J Med 2020;382:341'), // 31971679
+  herold: R('10.1056/NEJMoa1902226', 'Herold KC, et al. An anti-CD3 antibody, teplizumab, in relatives at risk for type 1 diabetes. N Engl J Med 2019;381:603'), // 31180194
+  vital: R('10.1056/NEJMoa1809944', 'Manson JE, et al. Vitamin D supplements and prevention of cancer and cardiovascular disease (VITAL). N Engl J Med 2019;380:33'), // 30415629
+  moretrial: R('10.1001/jama.282.7.637', 'Ettinger B, et al. Reduction of vertebral fracture risk in postmenopausal women with osteoporosis treated with raloxifene (MORE). JAMA 1999;282:637'), // 10517716
+  stopniddm: R('10.1016/S0140-6736(02)08905-5', 'Chiasson JL, et al. Acarbose for prevention of type 2 diabetes mellitus: the STOP-NIDDM randomised trial. Lancet 2002;359:2072'), // 12086760
+  clement: R('10.1016/S2213-8587(20)30364-8', 'Clément K, et al. Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency. Lancet Diabetes Endocrinol 2020;8:960'), // 33137293
+  cori: R('10.1016/S0140-6736(10)60888-4', 'Greenway FL, et al. Effect of naltrexone plus bupropion on weight loss in overweight and obese adults (COR-I). Lancet 2010;376:595'), // 20673995
+  conquer: R('10.1016/S0140-6736(11)60205-5', 'Gadde KM, et al. Effects of low-dose, controlled-release, phentermine plus topiramate combination on weight and associated comorbidities (CONQUER). Lancet 2011;377:1341'), // 21481449
+  ascendd: R('10.1056/NEJMoa2113379', 'Singh AK, et al. Daprodustat for the treatment of anemia in patients undergoing dialysis (ASCEND-D). N Engl J Med 2021;385:2325'), // 34739194
+  applause: R('10.1056/NEJMoa2410316', 'Perkovic V, et al. Alternative complement pathway inhibition with iptacopan in IgA nephropathy (APPLAUSE-IgAN). N Engl J Med 2025;392:531'), // 39453772
+  nefigard: R('10.1016/S0140-6736(23)01554-4', 'Lafayette R, et al. Efficacy and safety of a targeted-release formulation of budesonide in patients with primary IgA nephropathy (NefIgArd). Lancet 2023;402:859'), // 37591292
+  align: R('10.1056/NEJMoa2409415', 'Heerspink HJL, et al. Atrasentan in patients with IgA nephropathy (ALIGN). N Engl J Med 2025;392:544'), // 39460694
+  protect: R('10.1016/S0140-6736(23)02302-4', 'Rovin BH, et al. Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results. Lancet 2023;402:2077'), // 37931634
+  eagles: R('10.1016/S0140-6736(16)30272-0', 'Anthenelli RM, et al. Neuropsychiatric safety and efficacy of varenicline, bupropion, and nicotine patch in smokers with and without psychiatric disorders (EAGLES). Lancet 2016;387:2507'), // 27116918
+  enhance: R('10.1164/rccm.202306-0944OC', 'Anzueto A, et al. Ensifentrine, a novel phosphodiesterase 3 and 4 inhibitor for the treatment of COPD (ENHANCE trials). Am J Respir Crit Care Med 2023;208:406'), // 37364283
+  middleton: R('10.1056/NEJMoa1908639', 'Middleton PG, et al. Elexacaftor–tezacaftor–ivacaftor for cystic fibrosis with a single Phe508del allele. N Engl J Med 2019;381:1809'), // 31697873
+  elipse: R('10.1056/NEJMoa2004215', 'Raal FJ, et al. Evinacumab for homozygous familial hypercholesterolemia (ELIPSE HoFH). N Engl J Med 2020;383:711'), // 32813947
+  cuchel: R('10.1016/S0140-6736(12)61731-0', 'Cuchel M, et al. Efficacy and safety of a microsomal triglyceride transfer protein inhibitor in patients with homozygous familial hypercholesterolaemia. Lancet 2013;381:40'), // 23122768
+  aimhigh: R('10.1056/NEJMoa1107579', 'AIM-HIGH Investigators. Niacin in patients with low HDL cholesterol levels receiving intensive statin therapy. N Engl J Med 2011;365:2255'), // 22085343
+  prominent: R('10.1056/NEJMoa2210645', 'Das Pradhan A, et al. Triglyceride lowering with pemafibrate to reduce cardiovascular risk (PROMINENT). N Engl J Med 2022;387:1923'), // 36342113
+  sequoia: R('10.1056/NEJMoa2401424', 'Maron MS, et al. Aficamten for symptomatic obstructive hypertrophic cardiomyopathy (SEQUOIA-HCM). N Engl J Med 2024;390:1849'), // 38739079
   adrenaltrial: R('10.1056/NEJMoa1705835', 'Venkatesh B, et al. Adjunctive glucocorticoid therapy in patients with septic shock (ADRENAL). N Engl J Med 2018;378:797'), // 29347874
   aprocchss: R('10.1056/NEJMoa1705716', 'Annane D, et al. Hydrocortisone plus fludrocortisone for adults with septic shock (APROCCHSS). N Engl J Med 2018;378:809'), // 29490185
   acne: R('10.1016/j.jaad.2023.12.017', 'Reynolds RV, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol 2024;90:1006.e1'), // 38300170
