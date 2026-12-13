@@ -168,6 +168,16 @@
     cellcycle: ['signal', 'Cells move from G1 through S, G2 and mitosis.'],
     signal: ['signal', 'Growth signals run from surface receptors through kinases to the nucleus.'],
     hormonc: ['hormone', 'GnRH drives LH and FSH, which drive sex hormone production; hormones reach receptors in cancer cells.'],
+    tbcell: ['bacteria', 'Mycobacteria build a waxy cell wall, transcribe and translate genes and make ATP inside macrophages.'],
+    parasite: ['blood', 'The malaria parasite digests haemoglobin and must detoxify haem; worms and RSV have their own targets.'],
+    tcellact: ['cytokine', 'Antigen, co-stimulation and IL-2 drive calcineurin, NFAT and mTOR signals to clonal T-cell expansion.'],
+    alkali: ['ion', 'Alkali is absorbed, citrate becomes bicarbonate in the liver, and the CKD kidney excretes too little acid.'],
+    sle: ['cytokine', 'Interferon from dendritic cells, B-cell survival signals and immune complexes drive lupus; C5a amplifies neutrophils in vasculitis.'],
+    myocard: ['hormone', 'Myosin pulls on actin; the liver makes TTR, which can split and misfold into amyloid; NLRP3 releases IL-1β.'],
+    pitpara: ['hormone', 'Hypothalamic signals restrain pituitary hormones; GH drives liver IGF-1; PTH drives calcitriol production.'],
+    gonadal: ['hormone', 'GnRH drives LH and FSH, which drive the gonads; sex hormones act on their target tissues.'],
+    liverbile: ['hormone', 'Nuclear receptors set bile acid and fat metabolism; bile flows down the duct; fat and inflammation drive MASH fibrosis.'],
+    eoe: ['cytokine', 'Th2 cytokines act on the epithelium, which releases eotaxin-3 and draws in eosinophils.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

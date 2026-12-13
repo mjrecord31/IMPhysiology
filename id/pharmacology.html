@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="id" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Infectious disease pharmacology</span><span class="topic-count">7 sections</span><span class="topic-sum">Visual mechanism atlas: Antibacterials by target, Antifungals, Antivirals. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="id" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Infectious disease pharmacology</span><span class="topic-count">9 sections</span><span class="topic-sum">Visual mechanism atlas: Antibacterials by target, Antifungals, Antivirals, Tuberculosis, Antimalarials, anthelmintics and RSV antibodies. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Infectious disease Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: antibacterials by target; antifungals; antivirals.</p>
-<div class="chips"><span class="chip">3 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: antibacterials by target; antifungals; antivirals; tuberculosis; antimalarials, anthelmintics and rsv antibodies.</p>
+<div class="chips"><span class="chip">5 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="bug,fungus,virus,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="bug,fungus,virus,tb,antipara,body"></div>
 </section>
 <section class="section searchable" id="ipa-m-antibac">
 <div class="clinical-label">Infectious disease · mechanism atlas</div>
@@ -47,11 +47,23 @@
 <p>HIV drugs block reverse transcriptase, integrase and protease; influenza, SARS-CoV-2, HCV and herpesvirus drugs each block one viral enzyme.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="antiviral"></div>
 </section>
+<section class="section searchable" id="ipa-m-tb">
+<div class="clinical-label">Infectious disease · mechanism atlas</div>
+<h2>Tuberculosis</h2>
+<p>Isoniazid, rifampin, pyrazinamide and ethambutol each hit a different part of the mycobacterium; bedaquiline, pretomanid and linezolid treat drug-resistant TB.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="tb"></div>
+</section>
+<section class="section searchable" id="ipa-m-antipara">
+<div class="clinical-label">Infectious disease · mechanism atlas</div>
+<h2>Antimalarials, anthelmintics and RSV antibodies</h2>
+<p>Blood-stage antimalarials, hypnozoite killers for radical cure, drugs that paralyse or starve worms, and long-acting antibodies against the RSV F protein.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="antipara"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="antibac,antifungal,antiviral"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="antibac,antifungal,antiviral,tb,antipara"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -61,6 +73,9 @@
 <li><a href="https://doi.org/10.1093/cid/ciw326" rel="noopener" target="_blank">Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis 2016;63:e1</a></li>
 <li><a href="https://doi.org/10.1001/jama.2022.22246" rel="noopener" target="_blank">Gandhi RT, et al. Antiretroviral Drugs for Treatment and Prevention of HIV Infection in Adults: 2022 Recommendations of the International Antiviral Society-USA Panel. JAMA 2023;329:63</a></li>
 <li><a href="https://doi.org/10.1093/cid/ciy866" rel="noopener" target="_blank">Uyeki TM, et al. Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenzaa. Clin Infect Dis 2019;68:e1</a></li>
+<li><a href="https://doi.org/10.1093/cid/ciw376" rel="noopener" target="_blank">Nahid P, et al. Official ATS/CDC/IDSA clinical practice guidelines: treatment of drug-susceptible tuberculosis. Clin Infect Dis 2016;63:e147</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(18)30324-6" rel="noopener" target="_blank">Ashley EA, Pyae Phyo A, Woodrow CJ. Malaria. Lancet 2018;391:1608</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2110275" rel="noopener" target="_blank">Hammitt LL, et al. Nirsevimab for prevention of RSV in healthy late-preterm and term infants (MELODY). N Engl J Med 2022;386:837</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -87,6 +102,7 @@
 <script src="../assets/im-pharm/data-neuro2.js"></script>
 <script src="../assets/im-pharm/data-heme2.js"></script>
 <script src="../assets/im-pharm/data-onc2.js"></script>
+<script src="../assets/im-pharm/data-more.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -104,6 +120,7 @@
 <script src="../assets/im-pharm/art-neuro2.js"></script>
 <script src="../assets/im-pharm/art-heme2.js"></script>
 <script src="../assets/im-pharm/art-onc2.js"></script>
+<script src="../assets/im-pharm/art-more.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>

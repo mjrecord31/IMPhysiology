@@ -2,6 +2,27 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  nahid: R('10.1093/cid/ciw376', 'Nahid P, et al. Official ATS/CDC/IDSA clinical practice guidelines: treatment of drug-susceptible tuberculosis. Clin Infect Dis 2016;63:e147'), // 27516382
+  ashley: R('10.1016/S0140-6736(18)30324-6', 'Ashley EA, Pyae Phyo A, Woodrow CJ. Malaria. Lancet 2018;391:1608'), // 29631781
+  melody: R('10.1056/NEJMoa2110275', 'Hammitt LL, et al. Nirsevimab for prevention of RSV in healthy late-preterm and term infants (MELODY). N Engl J Med 2022;386:837'), // 35235726
+  elite: R('10.1056/NEJMoa067411', 'Ekberg H, et al. Reduced exposure to calcineurin inhibitors in renal transplantation (ELITE-Symphony). N Engl J Med 2007;357:2562'), // 18094377
+  bicarb: R('10.1681/ASN.2008111205', 'de Brito-Ashurst I, et al. Bicarbonate supplementation slows progression of CKD and improves nutritional status. J Am Soc Nephrol 2009;20:2075'), // 19608703
+  eularsle: R('10.1136/ard-2023-224762', 'Fanouriakis A, et al. EULAR recommendations for the management of systemic lupus erythematosus: 2023 update. Ann Rheum Dis 2024;83:15'), // 37827694
+  blissln: R('10.1056/NEJMoa2001180', 'Furie R, et al. Two-year, randomized, controlled trial of belimumab in lupus nephritis (BLISS-LN). N Engl J Med 2020;383:1117'), // 32937045
+  tulip2: R('10.1056/NEJMoa1912196', 'Morand EF, et al. Trial of anifrolumab in active systemic lupus erythematosus (TULIP-2). N Engl J Med 2020;382:211'), // 31851795
+  aurora: R('10.1016/S0140-6736(21)00578-X', 'Rovin BH, et al. Efficacy and safety of voclosporin versus placebo for lupus nephritis (AURORA 1). Lancet 2021;397:2070'), // 33971155
+  advocate: R('10.1056/NEJMoa2023386', 'Jayne DRW, et al. Avacopan for the treatment of ANCA-associated vasculitis (ADVOCATE). N Engl J Med 2021;384:599'), // 33596356
+  explorer: R('10.1016/S0140-6736(20)31792-X', 'Olivotto I, et al. Mavacamten for treatment of symptomatic obstructive hypertrophic cardiomyopathy (EXPLORER-HCM). Lancet 2020;396:759'), // 32871100
+  attract: R('10.1056/NEJMoa1805689', 'Maurer MS, et al. Tafamidis treatment for patients with transthyretin amyloid cardiomyopathy (ATTR-ACT). N Engl J Med 2018;379:1007'), // 30145929
+  colcot: R('10.1056/NEJMoa1912388', 'Tardif JC, et al. Efficacy and safety of low-dose colchicine after myocardial infarction (COLCOT). N Engl J Med 2019;381:2497'), // 31733140
+  lodoco2: R('10.1056/NEJMoa2021372', 'Nidorf SM, et al. Colchicine in patients with chronic coronary disease (LoDoCo2). N Engl J Med 2020;383:1838'), // 32865380
+  icap: R('10.1056/NEJMoa1208536', 'Imazio M, et al. A randomized trial of colchicine for acute pericarditis (ICAP). N Engl J Med 2013;369:1522'), // 23992557
+  prl: R('10.1210/jc.2010-1692', 'Melmed S, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96:273'), // 21296991
+  testo: R('10.1210/jc.2018-00229', 'Bhasin S, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2018;103:1715'), // 29562364
+  traverse: R('10.1056/NEJMoa2215025', 'Lincoff AM, et al. Cardiovascular safety of testosterone-replacement therapy (TRAVERSE). N Engl J Med 2023;389:107'), // 37326322
+  nams: R('10.1097/GME.0000000000002028', 'The 2022 hormone therapy position statement of The North American Menopause Society. Menopause 2022;29:767'), // 35797481
+  devote: R('10.1056/NEJMoa1615692', 'Marso SP, et al. Efficacy and safety of degludec versus glargine in type 2 diabetes (DEVOTE). N Engl J Med 2017;377:723'), // 28605603
+  elative: R('10.1056/NEJMoa2306185', 'Kowdley KV, et al. Efficacy and safety of elafibranor in primary biliary cholangitis (ELATIVE). N Engl J Med 2024;390:795'), // 37962077
   // hematology and oncology, part 2 (checked against PubMed 2026-12-13; PMID after each)
   camaschella: R('10.1056/NEJMra1401038', 'Camaschella C. Iron-deficiency anemia. N Engl J Med 2015;372:1832'), // 25946282
   stabler: R('10.1056/NEJMcp1113996', 'Stabler SP. Clinical practice. Vitamin B12 deficiency. N Engl J Med 2013;368:149'), // 23301732

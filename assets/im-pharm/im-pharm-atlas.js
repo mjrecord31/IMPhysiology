@@ -204,7 +204,17 @@
     immheme: { label: 'ITP, PNH and MPN', scene: 'immheme' },
     chemo: { label: 'Cell cycle', scene: 'cellcycle' },
     targeted: { label: 'Cancer cell signalling', scene: 'signal' },
-    hormonal: { label: 'Hormone axis and cancer', scene: 'hormonc' }
+    hormonal: { label: 'Hormone axis and cancer', scene: 'hormonc' },
+    tb: { label: 'Mycobacterium tuberculosis', scene: 'tbcell' },
+    antipara: { label: 'Malaria, worms and RSV', scene: 'parasite' },
+    transplant: { label: 'T-cell activation', scene: 'tcellact' },
+    alkali: { label: 'CKD acidosis and alkali', scene: 'alkali' },
+    lupus: { label: 'Lupus and ANCA vasculitis', scene: 'sle' },
+    cmp: { label: 'Sarcomere, TTR and inflammation', scene: 'myocard' },
+    pituitary: { label: 'Pituitary and parathyroid', scene: 'pitpara' },
+    sexhorm: { label: 'Gonadal axis and targets', scene: 'gonadal' },
+    pbcmash: { label: 'Liver nuclear receptors and bile duct', scene: 'liverbile' },
+    eoe: { label: 'Esophageal type 2 inflammation', scene: 'eoe' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
   function drugCls(did) {

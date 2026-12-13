@@ -8,12 +8,12 @@
 <div class="shell"><aside data-shell="aside"></aside><main>
 <div data-shell="topbar"></div>
 
-<div class="topic" id="topic-pharm" data-spec="endo" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Endocrine pharmacology</span><span class="topic-count">10 sections</span><span class="topic-sum">Visual mechanism atlas: Type 2 diabetes, Thyroid drugs, Adrenal and glucocorticoid drugs, Osteoporosis. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
+<div class="topic" id="topic-pharm" data-spec="endo" data-pin="open"><h3 class="topic-head"><button class="topic-toggle" type="button" aria-expanded="false" aria-controls="body-topic-pharm"><span class="chev" aria-hidden="true"></span><span class="topic-title">Endocrine pharmacology</span><span class="topic-count">12 sections</span><span class="topic-sum">Visual mechanism atlas: Type 2 diabetes, Thyroid drugs, Adrenal and glucocorticoid drugs, Osteoporosis, Pituitary tumours and hypoparathyroidism, Sex-hormone replacement and menopause. Anatomy → target → mechanism → physiologic effect → clinical use.</span></button></h3><div class="topic-body" id="body-topic-pharm" hidden>
 <section class="hero searchable">
 <div class="kicker">Pharmacology</div>
 <h1>Endocrine Pharmacology Atlas</h1>
-<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: type 2 diabetes; thyroid drugs; adrenal and glucocorticoid drugs; osteoporosis.</p>
-<div class="chips"><span class="chip">4 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
+<p>Where each drug class acts, what it does there and why that matters at the bedside, drawn on the anatomy: type 2 diabetes; thyroid drugs; adrenal and glucocorticoid drugs; osteoporosis; pituitary tumours and hypoparathyroidism; sex-hormone replacement and menopause.</p>
+<div class="chips"><span class="chip">6 mechanism maps</span><span class="chip">Five-step drug cards</span><span class="chip">Anatomy explorer</span><span class="chip">Keyboard and full screen</span><span class="chip warn">Educational summary - verify clinical details</span></div>
 </section>
 <section class="section searchable" id="ipa-overview">
 <div class="clinical-label">Overview</div>
@@ -27,7 +27,7 @@
 <div class="clinical-label">Anatomy explorer</div>
 <h2>Start from the anatomy</h2>
 <p>Choose a view, then select a structure (click, tap, or Tab to it and press Enter). The panel explains what the structure does and lists the drug classes that act there; each opens its mechanism card.</p>
-<div class="ipa-mount" data-ipa="explorer" data-views="dm,thyroid,hpa,bone,body"></div>
+<div class="ipa-mount" data-ipa="explorer" data-views="dm,thyroid,hpa,bone,pituitary,sexhorm,body"></div>
 </section>
 <section class="section searchable" id="ipa-map-dm-s">
 <div class="clinical-label">Endocrine · signature map</div>
@@ -65,11 +65,23 @@
 <p>Bisphosphonates and denosumab slow osteoclasts; teriparatide, abaloparatide and romosozumab build bone through the osteoblast.</p>
 <div class="ipa-mount" data-ipa="module" data-mod="osteo"></div>
 </section>
+<section class="section searchable" id="ipa-m-pituitary">
+<div class="clinical-label">Endocrine · mechanism atlas</div>
+<h2>Pituitary tumours and hypoparathyroidism</h2>
+<p>Dopamine agonists for prolactinoma, somatostatin analogues and pegvisomant for acromegaly, and PTH replacement or calcitriol for hypoparathyroidism.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="pituitary"></div>
+</section>
+<section class="section searchable" id="ipa-m-sexhorm">
+<div class="clinical-label">Endocrine · mechanism atlas</div>
+<h2>Sex-hormone replacement and menopause</h2>
+<p>Testosterone for confirmed hypogonadism; estrogen with a progestogen (if there is a uterus) for menopause; NK3 antagonists as a non-hormonal option for hot flushes.</p>
+<div class="ipa-mount" data-ipa="module" data-mod="sexhorm"></div>
+</section>
 <section class="section searchable" id="ipa-study">
 <div class="clinical-label">Study mode</div>
 <h2>Flashcards and questions</h2>
 <p>Flashcards come from each class's check-yourself question, high-yield pearl and board point. Questions ask you to name the class from its mechanism or the target of a class, with answer choices from the same system. Filter by system; cards you mark as known are remembered on this device.</p>
-<div class="ipa-mount" data-ipa="study" data-mods="diabetes,thyroid,adrenal,osteo"></div>
+<div class="ipa-mount" data-ipa="study" data-mods="diabetes,thyroid,adrenal,osteo,pituitary,sexhorm"></div>
 </section>
 <section class="section searchable" id="ipa-sources"><div class="kicker">Sources</div><h2>Guidelines and trials</h2><div class="sourcebox">
 <ol>
@@ -89,6 +101,11 @@
 <li><a href="https://doi.org/10.1056/NEJMoa0809493" rel="noopener" target="_blank">Cummings SR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis. N Engl J Med 2009;361:756</a></li>
 <li><a href="https://doi.org/10.1056/NEJM200105103441904" rel="noopener" target="_blank">Neer RM, et al. Effect of parathyroid hormone (1-34) on fractures and bone mineral density in postmenopausal women with osteoporosis. N Engl J Med 2001;344:1434</a></li>
 <li><a href="https://doi.org/10.1056/NEJMoa1708322" rel="noopener" target="_blank">Saag KG, et al. Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis. N Engl J Med 2017;377:1417</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1615692" rel="noopener" target="_blank">Marso SP, et al. Efficacy and safety of degludec versus glargine in type 2 diabetes (DEVOTE). N Engl J Med 2017;377:723</a></li>
+<li><a href="https://doi.org/10.1210/jc.2010-1692" rel="noopener" target="_blank">Melmed S, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96:273</a></li>
+<li><a href="https://doi.org/10.1210/jc.2018-00229" rel="noopener" target="_blank">Bhasin S, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2018;103:1715</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2215025" rel="noopener" target="_blank">Lincoff AM, et al. Cardiovascular safety of testosterone-replacement therapy (TRAVERSE). N Engl J Med 2023;389:107</a></li>
+<li><a href="https://doi.org/10.1097/GME.0000000000002028" rel="noopener" target="_blank">The 2022 hormone therapy position statement of The North American Menopause Society. Menopause 2022;29:767</a></li>
 <li>US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.</li>
 </ol>
 </div><p class="note">Each DOI was checked against its PubMed record. Drug cards summarise standard practice and these sources; they are not prescribing instructions.</p>
@@ -115,6 +132,7 @@
 <script src="../assets/im-pharm/data-neuro2.js"></script>
 <script src="../assets/im-pharm/data-heme2.js"></script>
 <script src="../assets/im-pharm/data-onc2.js"></script>
+<script src="../assets/im-pharm/data-more.js"></script>
 <script src="../assets/im-pharm/data-maps.js"></script>
 <script src="../assets/im-pharm/art-core.js"></script>
 <script src="../assets/im-pharm/art-cardio.js"></script>
@@ -132,6 +150,7 @@
 <script src="../assets/im-pharm/art-neuro2.js"></script>
 <script src="../assets/im-pharm/art-heme2.js"></script>
 <script src="../assets/im-pharm/art-onc2.js"></script>
+<script src="../assets/im-pharm/art-more.js"></script>
 <script src="../assets/im-pharm/art-maps.js"></script>
 <script src="../assets/im-pharm/im-pharm-anim.js"></script>
 <script src="../assets/im-pharm/im-pharm-atlas.js"></script>
