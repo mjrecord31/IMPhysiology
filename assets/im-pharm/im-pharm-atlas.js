@@ -214,7 +214,10 @@
     pituitary: { label: 'Pituitary and parathyroid', scene: 'pitpara' },
     sexhorm: { label: 'Gonadal axis and targets', scene: 'gonadal' },
     pbcmash: { label: 'Liver nuclear receptors and bile duct', scene: 'liverbile' },
-    eoe: { label: 'Esophageal type 2 inflammation', scene: 'eoe' }
+    eoe: { label: 'Esophageal type 2 inflammation', scene: 'eoe' },
+    acne: { label: 'Pilosebaceous unit', scene: 'pilo' },
+    atopic: { label: 'Skin type 2 inflammation', scene: 'adskin' },
+    psoriasis: { label: 'IL-23/IL-17 axis and keratinocytes', scene: 'psoskin' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */
   function drugCls(did) {

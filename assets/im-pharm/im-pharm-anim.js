@@ -178,6 +178,9 @@
     gonadal: ['hormone', 'GnRH drives LH and FSH, which drive the gonads; sex hormones act on their target tissues.'],
     liverbile: ['hormone', 'Nuclear receptors set bile acid and fat metabolism; bile flows down the duct; fat and inflammation drive MASH fibrosis.'],
     eoe: ['cytokine', 'Th2 cytokines act on the epithelium, which releases eotaxin-3 and draws in eosinophils.'],
+    pilo: ['hormone', 'Androgens drive sebum; plugged follicles feed bacteria, which trigger inflammation.'],
+    adskin: ['cytokine', 'Th2 cells release IL-13, IL-4 and IL-31, which act on skin and itch nerves.'],
+    psoskin: ['cytokine', 'Dendritic cells release IL-23, which drives Th17 cells to release IL-17 onto keratinocytes.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

@@ -2,6 +2,13 @@
 import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
+  acne: R('10.1016/j.jaad.2023.12.017', 'Reynolds RV, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol 2024;90:1006.e1'), // 38300170
+  adtop: R('10.1016/j.jaad.2022.12.029', 'Sidbury R, et al. Guidelines of care for the management of atopic dermatitis in adults with topical therapies. J Am Acad Dermatol 2023;89:e1'), // 36641009
+  adsys: R('10.1016/j.jaad.2023.08.102', 'Davis DMR, et al. Guidelines of care for the management of atopic dermatitis in adults with phototherapy and systemic therapies. J Am Acad Dermatol 2024;90:e43'), // 37943240
+  solo: R('10.1056/NEJMoa1610020', 'Simpson EL, et al. Two phase 3 trials of dupilumab versus placebo in atopic dermatitis (SOLO 1 and 2). N Engl J Med 2016;375:2335'), // 27690741
+  lebri: R('10.1056/NEJMoa2206714', 'Silverberg JI, et al. Two phase 3 trials of lebrikizumab for moderate-to-severe atopic dermatitis. N Engl J Med 2023;388:1080'), // 36920778
+  psobio: R('10.1016/j.jaad.2018.11.057', 'Menter A, et al. Joint AAD-NPF guidelines of care for the management and treatment of psoriasis with biologics. J Am Acad Dermatol 2019;80:1029'), // 30772098
+  poetyk: R('10.1016/j.jaad.2022.07.002', 'Armstrong AW, et al. Deucravacitinib versus placebo and apremilast in moderate to severe plaque psoriasis (POETYK PSO-1). J Am Acad Dermatol 2023;88:29'), // 35820547
   nahid: R('10.1093/cid/ciw376', 'Nahid P, et al. Official ATS/CDC/IDSA clinical practice guidelines: treatment of drug-susceptible tuberculosis. Clin Infect Dis 2016;63:e147'), // 27516382
   ashley: R('10.1016/S0140-6736(18)30324-6', 'Ashley EA, Pyae Phyo A, Woodrow CJ. Malaria. Lancet 2018;391:1608'), // 29631781
   melody: R('10.1056/NEJMoa2110275', 'Hammitt LL, et al. Nirsevimab for prevention of RSV in healthy late-preterm and term infants (MELODY). N Engl J Med 2022;386:837'), // 35235726
