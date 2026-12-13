@@ -13,7 +13,8 @@ export const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 /** Every built page: {key:'gi/physiology'|'hub', rel:'gi/physiology.html', spec, page} */
 export function pages() {
-  const out = [{ key: 'hub', rel: 'index.html', spec: '', page: 'hub' }, { key: 'patient', rel: 'patient-diagrams.html', spec: '', page: 'patient' }];
+  const out = [{ key: 'hub', rel: 'index.html', spec: '', page: 'hub' }, { key: 'patient', rel: 'patient-diagrams.html', spec: '', page: 'patient' },
+    { key: 'anat-hub', rel: 'surgical-anatomy.html', spec: '', page: 'anat-hub' }, { key: 'pharm-hub', rel: 'pharmacology.html', spec: '', page: 'pharm-hub' }];
   for (const s of liveSpecs()) for (const p of s.pages) out.push({ key: s.id + '/' + p, rel: s.id + '/' + p + '.html', spec: s.id, page: p });
   return out;
 }

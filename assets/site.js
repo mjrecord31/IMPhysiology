@@ -11,7 +11,7 @@ const BODY=document.body;
 const SPEC=BODY.dataset.spec||'';                 // '' on the hub
 const PKIND=BODY.dataset.page||'hub';             // physiology | anatomy | hub
 const ROOT=BODY.dataset.root||'';
-const PAGE=SPEC?SPEC+'/'+PKIND:(PKIND==='patient'?'patient':'hub'); // page key used by search entries
+const PAGE=SPEC?SPEC+'/'+PKIND:(['patient','anat-hub','pharm-hub'].includes(PKIND)?PKIND:'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
 const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators',pharmacology:'pharmacology',atlas:'pharmacology atlas'};
 const PAGE_LABEL=(s,p)=>s==='pharm'?({anatomy:'Body maps',atlas:'Pharmacology atlas'}[p]||p):({physiology:'Physiology',anatomy:'Surgical anatomy',tools:'Calculators',pharmacology:'Pharmacology'}[p]||p);
@@ -19,6 +19,8 @@ const pageName=(s,p)=>s==='pharm'?({anatomy:'body maps',atlas:'atlas'}[p]||p):(P
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
   if(key==='patient')return M.inline?'patient-diagrams.html':ROOT+'patient-diagrams.html';
+  if(key==='anat-hub')return M.inline?'surgical-anatomy.html':ROOT+'surgical-anatomy.html';
+  if(key==='pharm-hub')return M.inline?'pharmacology.html':ROOT+'pharmacology.html';
   const [s,p]=key.split('/');return M.inline?s+'-'+p+'.html':ROOT+s+'/'+p+'.html';
 }
 const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -84,8 +86,9 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     const a=(key,label)=>'<a href="'+pageHref(key)+'"'+(key===PAGE?' aria-current="page"':'')+'>'+escH(label)+'</a>';
     let t=a('hub','All specialties');
     // site-wide surgical anatomy and pharmacology are always one click away
-    t+=a('surg/anatomy','Surgical anatomy')+a('pharm/atlas','Pharmacology');
-    if(cur)cur.pages.forEach(p=>{const k=cur.id+'/'+p;if(k==='surg/anatomy'||k==='pharm/atlas')return;t+=a(k,k==='pharm/anatomy'?'Pharmacology body maps':cur.short+' '+pageName(cur.id,p));});
+    t+=a('anat-hub','Surgical anatomy')+a('pharm-hub','Pharmacology');
+    const LBL={'surg/anatomy':'General surgical anatomy','pharm/atlas':'Full pharmacology atlas','pharm/anatomy':'Pharmacology body maps'};
+    if(cur)cur.pages.forEach(p=>{const k=cur.id+'/'+p;t+=a(k,LBL[k]||cur.short+' '+pageName(cur.id,p));});
     return t+a('patient','Patient education diagrams');
   }
   function navHTML(){

@@ -2,6 +2,7 @@
 // Usage: node build/build.mjs [--inline] [--no-search]
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import { ROOT, DIST, DIST_INLINE, config, liveSpecs, loadAnatomy, pages, serve, browser } from './lib.mjs';
 import { run as validate } from './validate.mjs';
 
@@ -55,9 +56,32 @@ const grid = '<div class="spec-systems">' + groups.map(g => '<section class="spe
   '<div class="spec-grid">' + g.specs.map(card).join('') + '</div></section>').join('') + '</div>';
 const jump = '<ul>' + groups.map(g => '<li><a href="#' + slug(g.name) + '"><span class="nm">' + esc(g.name) + '</span><small>' + g.specs.map(x => esc(x.name)).join(' · ') + '</small></a></li>').join('') + '</ul>';
 
+// chooser pages behind the "Surgical anatomy" and "Pharmacology" top tabs: the same body-system panels, one link per specialty
+const pick = page => groups.map(g => ({ name: g.name, specs: g.specs.filter(x => x.status === 'live' && x.pages.includes(page) && x.id !== 'pharm') })).filter(g => g.specs.length);
+const chooser = (gs, page, blurb, label) => '<div class="spec-systems flow">' + gs.map(g => '<section class="spec-sys" aria-label="' + esc(g.name) + '">' +
+  '<h3 class="spec-group">' + esc(g.name) + '</h3><div class="spec-grid">' + g.specs.map(x =>
+    '<div class="spec-card ' + x.id + '"><h4><span class="sdot ' + x.id + '" aria-hidden="true"></span>' + esc(x.name) + '</h4><p>' + blurb(x) + '</p><div class="links"><a class="btn primary" href="' + x.id + '/' + page + '.html">' + label + '</a></div></div>').join('') +
+  '</div></section>').join('') + '</div>';
+const anatBlurb = x => { const A = loadAnatomy(x.id); if (!A) return esc(x.blurb); const cats = A.categories.filter(c => A.views.some(v => v.category === c.id)).map(c => c.name || c.label || c.id);
+  return '<b>' + A.views.length + ' views</b> · ' + esc(cats.join(', ')); };
+const PH = (() => { const w = {}; w.window = w; const ctx = vm.createContext(w);
+  const dir = path.join(ROOT, 'assets/im-pharm'), fl = fs.readdirSync(dir).filter(f => /^data-/.test(f) && f !== 'data-core.js');
+  for (const f of ['data-core.js', ...fl]) vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), ctx);
+  return w.IMPHARM; })();
+const pharmBlurb = x => { const ms = Object.values(PH.modules).filter(m => m.spec === x.id).map(m => m.title);
+  return '<b>' + ms.length + ' mechanism map' + (ms.length === 1 ? '' : 's') + '</b> · ' + esc(ms.join(', ')); };
+const anatGrid = chooser(pick('anatomy'), 'anatomy', anatBlurb, 'Surgical anatomy');
+const pharmGrid = chooser(pick('pharmacology'), 'pharmacology', pharmBlurb, 'Pharmacology');
+const pharmAll = '<div class="spec-systems"><div class="spec-grid spec-all"><div class="spec-card pharm"><h4><span class="sdot pharm" aria-hidden="true"></span>Full pharmacology atlas</h4><p>Every system on one page: drug finder, whole-body anatomy explorer, ' +
+  Object.keys(PH.modules).length + ' mechanism maps, signature maps, comparison dashboards and study mode.</p><div class="links"><a class="btn primary" href="pharm/atlas.html">Open the atlas</a></div></div>' +
+  '<div class="spec-card pharm"><h4><span class="sdot pharm" aria-hidden="true"></span>Pharmacology body maps</h4><p>Hover-to-learn drug maps on the body: where each drug class acts and what it does to the organs, with clinical notes.</p><div class="links"><a class="btn primary" href="pharm/anatomy.html">Open body maps</a></div></div></div></div>';
+
 for (const p of pages()) {
   let h = rd(p.rel);
-  if (p.key === 'hub') h = h.replace('<!-- SPEC-GRID -->', grid).replace('<!-- SYS-JUMP -->', jump).replace('<!-- SPEC-COUNT -->', String(cfg.specs.filter(s => s.status === 'live').length));
+  if (p.key === 'anat-hub') h = h.replace('<!-- ANAT-GRID -->', anatGrid);
+  if (p.key === 'pharm-hub') h = h.replace('<!-- PHARM-GRID -->', pharmGrid).replace('<!-- PHARM-ALL -->', pharmAll);
+  if (p.key === 'hub')
+ h = h.replace('<!-- SPEC-GRID -->', grid).replace('<!-- SYS-JUMP -->', jump).replace('<!-- SPEC-COUNT -->', String(cfg.specs.filter(s => s.status === 'live').length));
   wr(p.rel, h);
 }
 console.log('build: dist/ written (' + pages().length + ' pages)');
