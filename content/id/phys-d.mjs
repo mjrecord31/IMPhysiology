@@ -5,7 +5,7 @@ import { REF, TEXTS } from './refs.mjs';
 export const intro = () => `<section class="section searchable" id="id-intro">
 <div class="clinical-label">Start here</div>
 <h2>How to use this physiology guide</h2>
-<p>Each section follows the same pattern as the other specialties: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figures</b> → <b>When it goes wrong</b> table → exam boxes → a clinical case → a quiz. Finish with the <a href="#id-must">must-know page</a>. Deep neck, retroperitoneal and spinal infection spaces, and an index of device-infection views across the atlas, are on the <a href="anatomy.html">ID anatomy page</a>.</p>
+<p>Each section follows the same pattern as the other specialties: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figures</b> → <b>When it goes wrong</b> table → exam boxes → a clinical case → a quiz. Finish with the <a href="#id-tb">Tuberculosis<span>Latent, active, drugs</span></a><a href="#id-must">must-know page</a>. Deep neck, retroperitoneal and spinal infection spaces, and an index of device-infection views across the atlas, are on the <a href="anatomy.html">ID anatomy page</a>.</p>
 <div class="phys-organs"><a href="#id-immunity">Immunity<span>Defect → organism</span></a><a href="#id-complement">Complement<span>Deficiencies, HAE</span></a><a href="#id-hyper">Hypersensitivity<span>Types I–IV, drugs</span></a><a href="#id-abx">Antimicrobials<span>Targets, resistance</span></a><a href="#id-sepsis">Sepsis<span>Sepsis-3, shock</span></a><a href="#id-hiv">HIV<span>Life cycle, ART</span></a><a href="#id-fever">Fever<span>Set point, hyperthermia</span></a><a href="#id-must">Must-know page<span>Concepts, missed questions</span></a></div>
 <div class="grid3">
 <div class="pbox pearl"><b class="pk">Board Pearl</b><p>Frequently tested facts and mechanisms.</p></div>
@@ -47,5 +47,5 @@ ${quiz('Most commonly missed board questions', [
 </section>`;
 
 export const sources = () => `<section class="section searchable" id="id-sources"><div class="kicker">Sources</div><h2>Sources for the ID physiology guide</h2><div class="sourcebox"><ol>
-${[REF.singer, REF.evans, REF.baddour, REF.kusumoto, REF.berbari, REF.darouiche, TEXTS.janeway, TEXTS.mandell, TEXTS.dhhs].map(x => '<li>' + x + '</li>').join('\n')}
+${[REF.singer, REF.evans, REF.baddour, REF.kusumoto, REF.berbari, REF.darouiche, REF.nahid, REF.sterling, REF.dorman, TEXTS.janeway, TEXTS.mandell, TEXTS.dhhs].map(x => '<li>' + x + '</li>').join('\n')}
 </ol></div><p class="note">Physiology content is a teaching summary. Thresholds are typical values and vary between sources. DOIs were checked against PubMed; the DHHS guidelines are cited as a living document.</p></section>`;

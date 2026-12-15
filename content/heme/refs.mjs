@@ -4,6 +4,9 @@ const R = (d, t) => doi(d, t);
 const PM = (pmid, t) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/" rel="noopener" target="_blank">${t}</a>`;
 export const REF = {
   hoffman: PM('11434702', 'Hoffman M, Monroe DM 3rd. A cell-based model of hemostasis. Thromb Haemost 2001;85:958 (PMID 11434702; PubMed lists no DOI)'),
+  kato: R('10.1038/nrdp.2018.10', 'Kato GJ, et al. Sickle cell disease. Nat Rev Dis Primers 2018;4:18010'), // 29542687
+  taher: R('10.1016/S0140-6736(17)31822-6', 'Taher AT, Weatherall DJ, Cappellini MD. Thalassaemia. Lancet 2018;391:155'), // 28774421
+  carson: R('10.1001/jama.2023.12914', 'Carson JL, et al. Red blood cell transfusion: 2023 AABB international guidelines. JAMA 2023;330:1892'), // 37824153
   ganz: R('10.1152/physrev.00008.2013', 'Ganz T. Systemic iron homeostasis. Physiol Rev 2013;93:1721'), // 24137020
   cairo: R('10.1111/j.1365-2141.2004.05094.x', 'Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification. Br J Haematol 2004;127:3'), // 15384972
   brodsky: R('10.1182/blood-2014-02-522128', 'Brodsky RA. Paroxysmal nocturnal hemoglobinuria. Blood 2014;124:2804'), // 25237200

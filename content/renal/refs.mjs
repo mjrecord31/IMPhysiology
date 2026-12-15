@@ -3,6 +3,8 @@ import { doi } from '../../build/author/html.mjs';
 const R = (d, t) => doi(d, t);
 export const REF = {
   kdigo24: R('10.1016/j.kint.2023.10.018', 'KDIGO 2024 clinical practice guideline for the evaluation and management of chronic kidney disease. Kidney Int 2024;105(4S):S117'), // 38490803
+  kellum: R('10.1038/s41572-021-00284-z', 'Kellum JA, et al. Acute kidney injury. Nat Rev Dis Primers 2021;7:52'), // 34267223
+  kdigogn: R('10.1016/j.kint.2021.05.021', 'KDIGO 2021 clinical practice guideline for the management of glomerular diseases. Kidney Int 2021;100(4S):S1'), // 34556256
   lok: R('10.1053/j.ajkd.2019.12.001', 'Lok CE, et al. KDOQI clinical practice guideline for vascular access: 2019 update. Am J Kidney Dis 2020;75(4 Suppl 2):S1'), // 32778223
   mbd: R('10.1016/j.kisu.2017.04.001', 'KDIGO 2017 clinical practice guideline update for CKD–mineral and bone disorder (CKD-MBD). Kidney Int Suppl 2017;7:1'), // 30675420
   crabtree: R('10.3747/pdi.2018.00232', 'Crabtree JH, et al. Creating and maintaining optimal peritoneal dialysis access in the adult patient: 2019 update. Perit Dial Int 2019;39:414'), // 31028108

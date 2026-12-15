@@ -6,7 +6,7 @@ export const intro = () => `<section class="section searchable" id="neuro-intro"
 <div class="clinical-label">Start here</div>
 <h2>How to use this physiology guide</h2>
 <p>Each section follows the same pattern as the other specialties: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figures</b> → <b>When it goes wrong</b> table → exam boxes → a clinical case → a quiz. Finish with the <a href="#neuro-must">must-know page</a>. Shunts, drains, carotid procedures, craniectomy and neuromodulation devices are on the <a href="anatomy.html">neurology anatomy explorer</a>.</p>
-<div class="phys-organs"><a href="#neuro-auto">Autoregulation &amp; ICP<span>CPP, Monro–Kellie</span></a><a href="#neuro-csf">CSF<span>Hydrocephalus, IIH</span></a><a href="#neuro-local">Localization<span>Tracts, syndromes</span></a><a href="#neuro-nmj">NMJ<span>MG, LEMS, toxins</span></a><a href="#neuro-herniation">Herniation<span>Syndromes</span></a><a href="#neuro-must">Must-know page<span>Concepts, missed questions</span></a></div>
+<div class="phys-organs"><a href="#neuro-auto">Autoregulation &amp; ICP<span>CPP, Monro–Kellie</span></a><a href="#neuro-csf">CSF<span>Hydrocephalus, IIH</span></a><a href="#neuro-local">Localization<span>Tracts, syndromes</span></a><a href="#neuro-nmj">NMJ<span>MG, LEMS, toxins</span></a><a href="#neuro-herniation">Herniation<span>Syndromes</span></a><a href="#neuro-stroke">Stroke<span>Core, penumbra</span></a><a href="#neuro-seizure">Seizures<span>Status epilepticus</span></a><a href="#neuro-must">Must-know page<span>Concepts, missed questions</span></a></div>
 <div class="grid3">
 <div class="pbox pearl"><b class="pk">Board Pearl</b><p>Frequently tested facts and mechanisms.</p></div>
 <div class="pbox pit"><b class="pk">Common Pitfall</b><p>Commonly confused physiology and traps on exams and wards.</p></div>
@@ -47,5 +47,5 @@ ${quiz('Most commonly missed board questions', [
 </section>`;
 
 export const sources = () => `<section class="section searchable" id="neuro-sources"><div class="kicker">Sources</div><h2>Sources for the neurology physiology guide</h2><div class="sourcebox"><ol>
-${[REF.carney, REF.fried, REF.mollan, REF.narayanaswami, REF.kleindorfer, TEXTS.adams, TEXTS.guyton].map(x => '<li>' + x + '</li>').join('\n')}
+${[REF.carney, REF.fried, REF.prabhakaran, REF.glauser, REF.esett, REF.mollan, REF.narayanaswami, REF.kleindorfer, TEXTS.adams, TEXTS.guyton].map(x => '<li>' + x + '</li>').join('\n')}
 </ol></div><p class="note">Physiology content is a teaching summary. Values are typical and vary between sources. DOIs were checked against PubMed.</p></section>`;

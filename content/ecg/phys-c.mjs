@@ -6,7 +6,7 @@ export const intro = () => `<section class="section searchable" id="ecg-intro">
 <div class="clinical-label">Start here</div>
 <h2>How to use the ECG guide</h2>
 <p>The practical 12-lead: how to measure on the paper, where the electrodes go and what each lead sees, how to get the axis, and the patterns that change management today. The conduction system, AV blocks and pre-excitation are already on the <a href="../cardio/physiology.html#pf-ecg">cardiology ECG figure</a>, and action potentials and antiarrhythmic classes on the <a href="../cardio/physiology.html#cardio-ap">cardiology page</a>; QT-prolonging drugs are mapped on the <a href="../pharm/anatomy.html#anat-qt">pharmacology QT view</a>.</p>
-<div class="phys-organs"><a href="#ecg-paper">Paper &amp; intervals<span>Rate, PR, QRS, QTc</span></a><a href="#ecg-leads">Leads<span>Placement, territories</span></a><a href="#ecg-axis">Axis<span>Quadrant method</span></a><a href="#ecg-patterns">Patterns<span>STEMI, K⁺, LVH, BBB</span></a><a href="#ecg-must">Must-know page<span>Concepts, missed questions</span></a></div>
+<div class="phys-organs"><a href="#ecg-paper">Paper &amp; intervals<span>Rate, PR, QRS, QTc</span></a><a href="#ecg-leads">Leads<span>Placement, territories</span></a><a href="#ecg-axis">Axis<span>Quadrant method</span></a><a href="#ecg-patterns">Patterns<span>STEMI, K⁺, LVH, BBB</span></a><a href="#ecg-arrhy">Arrhythmias<span>AF, flutter, SVT, VT, blocks</span></a><a href="#ecg-must">Must-know page<span>Concepts, missed questions</span></a></div>
 <div class="grid2">
 <div class="card"><h4>Using the figures</h4><ul><li><b>Next / Play</b> walks through a systematic read; arrow keys work when the figure has focus.</li><li><b>Overlay</b> buttons redraw the tracing for a rhythm, placement error or pattern.</li><li>Waveforms are schematic teaching drawings, not recordings.</li></ul></div>
 <div class="card"><h4>Hover definitions</h4><p>For example ${def('contiguous leads', 'Leads that face the same wall of the heart, such as II, III and aVF.')}, ${def('J point', 'The end of the QRS and start of the ST segment.')} and ${def('reciprocal change', 'ST depression in leads facing the opposite wall from an ST elevation; supports a true infarct.')}.</p></div>
@@ -37,7 +37,7 @@ ${quiz('Most commonly missed board questions', [
 </section>`;
 
 export const sources = () => `<section class="section searchable" id="ecg-sources"><div class="kicker">Sources</div><h2>Sources for the ECG guide</h2><div class="sourcebox"><ol>
-${[REF.kligfield, REF.surawicz, REF.rautaharju, REF.hancock, REF.wagner, REF.thygesen, REF.drew, REF.antz].map(x => '<li>' + x + '</li>').join('\n')}
+${[REF.kligfield, REF.surawicz, REF.rautaharju, REF.hancock, REF.wagner, REF.thygesen, REF.drew, REF.antz, REF.joglar, REF.page].map(x => '<li>' + x + '</li>').join('\n')}
 </ol></div><p class="note">Schematic waveforms drawn for teaching; criteria follow the cited AHA/ACCF/HRS statements and consensus documents. DOIs were checked against PubMed.</p></section>`;
 
 export const calcScript = () => `<script>

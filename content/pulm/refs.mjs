@@ -9,6 +9,8 @@ export const REF = {
   ardsnet: R('10.1056/NEJM200005043421801', 'Acute Respiratory Distress Syndrome Network. Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome. N Engl J Med 2000;342:1301'), // 10793162
   amato: R('10.1056/NEJMsa1410639', 'Amato MBP, et al. Driving pressure and survival in the acute respiratory distress syndrome. N Engl J Med 2015;372:747'), // 25693014
   matthay: R('10.1164/rccm.202303-0558WS', 'Matthay MA, et al. A new global definition of acute respiratory distress syndrome. Am J Respir Crit Care Med 2024;209:37'), // 37487152
+  escpe: R('10.1093/eurheartj/ehz405', 'Konstantinides SV, et al. 2019 ESC guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41:543'), // 31504429
+  proseva: R('10.1056/NEJMoa1214103', 'Guérin C, et al. Prone positioning in severe acute respiratory distress syndrome (PROSEVA). N Engl J Med 2013;368:2159'), // 23688302
   light: R('10.7326/0003-4819-77-4-507', 'Light RW, et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507'), // 4642731
   eolia: R('10.1056/NEJMoa1800385', 'Combes A, et al. ECMO for severe acute respiratory distress syndrome (EOLIA). N Engl J Med 2018;378:1965'), // 29791822
   liberate: R('10.1164/rccm.201803-0590OC', 'Criner GJ, et al. Endobronchial valves in heterogeneous emphysema (LIBERATE). Am J Respir Crit Care Med 2018;198:1151'), // 29787288

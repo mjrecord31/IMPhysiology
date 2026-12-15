@@ -13,5 +13,6 @@ export const REF = {
   klastersky: R('10.1200/JCO.2000.18.16.3038', 'Klastersky J, et al. The MASCC risk index: a multinational scoring system for identifying low-risk febrile neutropenic cancer patients. J Clin Oncol 2000;18:3038'), // 10944139
   schneider: R('10.1200/JCO.21.01440', 'Schneider BJ, et al. Management of immune-related adverse events in patients treated with immune checkpoint inhibitor therapy: ASCO guideline update. J Clin Oncol 2021;39:4073'), // 34724392
   postow: R('10.1056/NEJMra1703481', 'Postow MA, Sidlow R, Hellmann MD. Immune-related adverse events associated with immune checkpoint blockade. N Engl J Med 2018;378:158'), // 29320654
+  leedw: R('10.1016/j.bbmt.2018.12.758', 'Lee DW, et al. ASTCT consensus grading for cytokine release syndrome and neurologic toxicity associated with immune effector cells. Biol Blood Marrow Transplant 2019;25:625'), // 30592986
   stewart: R('10.1056/NEJMcp042806', 'Stewart AF. Hypercalcemia associated with cancer. N Engl J Med 2005;352:373') // 15673803
 };

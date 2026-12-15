@@ -6,7 +6,7 @@ export const intro = () => `<section class="section searchable" id="onc-intro">
 <div class="clinical-label">Start here</div>
 <h2>How to use this oncologic emergencies guide</h2>
 <p>Six problems that bring patients with cancer to the emergency department, the wards and the ICU. Each section follows the atlas pattern: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figure</b> → <b>When it goes wrong</b> → pearls → a case → a quiz. It builds on the <a href="../heme/physiology.html#pf-tls">hematology TLS mechanism</a>, the <a href="../endo/physiology.html#endo-calcium">calcium and PTH section</a> and the <a href="../icu/physiology.html">critical care guide</a>.</p>
-<div class="phys-organs"><a href="#onc-tls">Tumor lysis<span>Lab clock, rasburicase</span></a><a href="#onc-mscc">Cord compression<span>MRI, steroids, surgery</span></a><a href="#onc-svc">SVC syndrome<span>Stent vs tissue first</span></a><a href="#onc-fn">Neutropenic fever<span>First hour, MASCC</span></a><a href="#onc-irae">Immunotherapy toxicity<span>Organ by organ</span></a><a href="#onc-hcm">Hypercalcemia<span>PTHrP, bisphosphonate</span></a><a href="#onc-must">Must-know page<span>Concepts, missed questions</span></a></div>
+<div class="phys-organs"><a href="#onc-tls">Tumor lysis<span>Lab clock, rasburicase</span></a><a href="#onc-mscc">Cord compression<span>MRI, steroids, surgery</span></a><a href="#onc-svc">SVC syndrome<span>Stent vs tissue first</span></a><a href="#onc-fn">Neutropenic fever<span>First hour, MASCC</span></a><a href="#onc-irae">Immunotherapy toxicity<span>Organ by organ</span></a><a href="#onc-hcm">Hypercalcemia<span>PTHrP, bisphosphonate</span></a><a href="#onc-crs">CAR-T toxicity<span>CRS, ICANS</span></a><a href="#onc-must">Must-know page<span>Concepts, missed questions</span></a></div>
 <div class="grid3">
 <div class="pbox pearl"><b class="pk">Board Pearl</b><p>Frequently tested facts and mechanisms.</p></div>
 <div class="pbox pit"><b class="pk">Common Pitfall</b><p>Commonly confused physiology and traps on exams and wards.</p></div>
@@ -47,7 +47,7 @@ ${quiz('Most commonly missed board questions', [
 </section>`;
 
 export const sources = () => `<section class="section searchable" id="onc-sources"><div class="kicker">Sources</div><h2>Sources for the oncologic emergencies guide</h2><div class="sourcebox"><ol>
-${[REF.cairo, REF.howard, REF.lawton, REF.patchell, REF.wilson, REF.freifeld, REF.taplitz, REF.klastersky, REF.postow, REF.schneider, REF.stewart].map(x => '<li>' + x + '</li>').join('\n')}
+${[REF.cairo, REF.howard, REF.lawton, REF.patchell, REF.wilson, REF.freifeld, REF.taplitz, REF.klastersky, REF.postow, REF.schneider, REF.stewart, REF.leedw].map(x => '<li>' + x + '</li>').join('\n')}
 </ol></div><p class="note">Teaching summary of physiology and guideline recommendations; doses are typical adult values and local protocols vary. DOIs were checked against PubMed.</p></section>`;
 
 export const calcScript = () => `<script>

@@ -10,5 +10,7 @@ export const REF = {
   hancock: R('10.1161/CIRCULATIONAHA.108.191097', 'Hancock EW, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram, part V: ECG changes associated with cardiac chamber hypertrophy. Circulation 2009;119:e251'), // 19228820
   wagner: R('10.1161/CIRCULATIONAHA.108.191098', 'Wagner GS, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram, part VI: acute ischemia/infarction. Circulation 2009;119:e262'), // 19228819
   thygesen: R('10.1161/CIR.0000000000000617', 'Thygesen K, et al. Fourth universal definition of myocardial infarction (2018). Circulation 2018;138:e618'), // 30571511
+  joglar: R('10.1161/CIR.0000000000001193', 'Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation. Circulation 2024;149:e1'), // 38033089
+  page: R('10.1161/CIR.0000000000000311', 'Page RL, et al. 2015 ACC/AHA/HRS guideline for the management of adult patients with supraventricular tachycardia. Circulation 2016;133:e506'), // 26399663
   antz: R('10.1016/j.hrthm.2016.05.024', 'Antzelevitch C, et al. J-wave syndromes expert consensus conference report: emerging concepts and gaps in knowledge. Heart Rhythm 2016;13:e295') // 27423412
 };
