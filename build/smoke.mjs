@@ -85,8 +85,10 @@ export async function run({ browser, url, quick = false }) {
           const box = await el.boundingBox();
           if (!box) throw e;
           const sy = await pg.evaluate(() => scrollY);
-          await pg.screenshot({ path: shot, clip: { x: Math.max(0, box.x), y: Math.max(0, box.y + sy), width: box.width, height: Math.min(box.height, 2000) }, fullPage: true });
-          notes.push(at + ': first-figure capture used the clipped-page fallback');
+          try {
+            await pg.screenshot({ path: shot, timeout: 20000, clip: { x: Math.max(0, box.x), y: Math.max(0, box.y + sy), width: box.width, height: Math.min(box.height, 2000) }, fullPage: true });
+            notes.push(at + ': first-figure capture used the clipped-page fallback');
+          } catch { notes.push(at + ': first-figure review screenshot skipped (capture timed out; review image only, not a test)'); }
         }
       }
       return;
