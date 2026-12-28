@@ -250,6 +250,8 @@
     uro: { label: 'Prostate, bladder and penis', scene: 'prostate' },
     myeloma: { label: 'Myeloma cell targets', scene: 'plasmac' },
     aml: { label: 'AML blast and APL targets', scene: 'myeloblast' },
+    beers: { label: 'Beers drug classes', scene: 'geribeers' },
+    gerikid: { label: 'Aging kidney and drug clearance', scene: 'gerikid' },
     septicgc: { label: 'Corticosteroids in shock', scene: 'shocksteroid' }
   };
   /* the class a drug opens under: its own class, or an `also` class that has a module on this page */

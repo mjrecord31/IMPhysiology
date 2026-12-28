@@ -5,8 +5,8 @@ import { REF } from './refs.mjs';
 export const intro = () => `<section class="section searchable" id="geri-intro">
 <div class="clinical-label">Start here</div>
 <h2>How to use this geriatrics guide</h2>
-<p>Three problems that shape the care of almost every hospitalized older adult: delirium, falls and frailty, and medications. Each section follows the atlas pattern: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figure</b> → <b>When it goes wrong</b> → pearls → a case → a quiz.</p>
-<div class="phys-organs"><a href="#geri-delirium">Delirium<span>Threshold model, CAM</span></a><a href="#geri-falls">Falls and frailty<span>Multifactorial, Fried</span></a><a href="#geri-rx">Prescribing<span>PK changes, Beers</span></a><a href="#geri-must">Must-know page<span>Concepts, missed questions</span></a></div>
+<p>Eight problems that shape the care of almost every hospitalized older adult: delirium, falls and frailty, medications, continence, nutrition and swallowing, cognition and capacity, surgery, and immobility. Each section follows the atlas pattern: <b>Need to know in 30 seconds</b> → core physiology → <b>interactive figure</b> → <b>When it goes wrong</b> → pearls → a case → a quiz.</p>
+<div class="phys-organs"><a href="#geri-delirium">Delirium<span>Threshold model, CAM</span></a><a href="#geri-falls">Falls and frailty<span>Multifactorial, Fried</span></a><a href="#geri-rx">Prescribing<span>PK changes, Beers</span></a><a href="#geri-uro">Incontinence<span>Four types, retention</span></a><a href="#geri-nutr">Nutrition<span>Sarcopenia, dysphagia</span></a><a href="#geri-cog">Cognition<span>Dementia, capacity</span></a><a href="#geri-periop">Surgery<span>Frailty, postop delirium</span></a><a href="#geri-immob">Immobility<span>Bed rest, pressure injury</span></a><a href="#geri-must">Must-know page<span>Concepts, missed questions</span></a></div>
 <div class="grid3">
 <div class="pbox pearl"><b class="pk">Board Pearl</b><p>Frequently tested facts and mechanisms.</p></div>
 <div class="pbox pit"><b class="pk">Common Pitfall</b><p>Commonly confused physiology and traps on exams and wards.</p></div>
@@ -21,8 +21,8 @@ export const intro = () => `<section class="section searchable" id="geri-intro">
 export const must = () => `<section class="section searchable" id="geri-must">
 <div class="clinical-label">Final page</div>
 <h2>Geriatrics Every Internal Medicine Resident Should Know</h2>
-<h3>The 12 highest-yield concepts</h3>
-<ol class="p50"><li>Delirium = acute inattention; test attention.</li><li>CAM: 1 + 2 + (3 or 4).</li><li>Hypoactive delirium is common and missed.</li><li>Prevention is multicomponent and non-drug.</li><li>Review drugs first in every delirium.</li><li>Ask about falls; prior falls predict falls.</li><li>Lying and standing blood pressure.</li><li>Exercise and deprescribing prevent falls.</li><li>Frailty: 3 of 5 Fried criteria.</li><li>Start low, go slow.</li><li>Avoid strong anticholinergics and benzodiazepines.</li><li>Look for prescribing cascades.</li></ol>
+<h3>The 18 highest-yield concepts</h3>
+<ol class="p50"><li>Delirium = acute inattention; test attention.</li><li>CAM: 1 + 2 + (3 or 4).</li><li>Hypoactive delirium is common and missed.</li><li>Prevention is multicomponent and non-drug.</li><li>Review drugs first in every delirium.</li><li>Ask about falls; prior falls predict falls.</li><li>Lying and standing blood pressure.</li><li>Exercise and deprescribing prevent falls.</li><li>Frailty: 3 of 5 Fried criteria.</li><li>Start low, go slow.</li><li>Avoid strong anticholinergics and benzodiazepines.</li><li>Look for prescribing cascades.</li><li>New incontinence: check a post-void residual.</li><li>Weight loss is a symptom; screen and weigh.</li><li>Advanced dementia: hand feeding, not tubes.</li><li>Capacity is decision-specific.</li><li>Frailty predicts surgical outcomes better than age.</li><li>Bed rest harms: mobilise and remove tethers.</li></ol>
 ${quiz('Most commonly missed board questions', [
   { stem: 'Sleepy, inattentive 82-year-old on day 2 after hip surgery:', opts: ['Depression', 'Hypoactive delirium', 'Dementia progression', 'Normal aging'], ans: 'b', exp: 'Test attention.' },
   { stem: 'Agitated delirium, no withdrawal, first step:', opts: ['Lorazepam', 'Find and treat causes; non-drug measures', 'Restraints', 'Diphenhydramine'], ans: 'b', exp: 'Drugs last.' },
@@ -37,7 +37,7 @@ ${quiz('Most commonly missed board questions', [
 </section>`;
 
 export const sources = () => `<section class="section searchable" id="geri-sources"><div class="kicker">Sources</div><h2>Sources for the geriatrics guide</h2><div class="sourcebox"><ol>
-${[REF.inouye14, REF.cam, REF.marcantonio, REF.tinetti, REF.fried, REF.beers].map(x => '<li>' + x + '</li>').join('\n')}
+${[REF.inouye14, REF.cam, REF.marcantonio, REF.tinetti, REF.fried, REF.beers, REF.lukacz, REF.grayach, REF.espen, REF.ewgsop2, REF.agstube, REF.refeed, REF.livingston, REF.appelbaum, REF.mohanty, REF.agsdel, REF.covinsky, REF.edsberg].map(x => '<li>' + x + '</li>').join('\n')}
 </ol></div><p class="note">Teaching summary; DOIs were checked against PubMed.</p></section>`;
 
 export const calcScript = () => `<script>

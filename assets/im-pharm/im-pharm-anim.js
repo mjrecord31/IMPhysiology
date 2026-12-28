@@ -214,6 +214,8 @@
     prostate: ['signal', 'Blocking α1 and 5α-reductase eases outflow; M3 block or β3 activation relaxes the bladder.'],
     plasmac: ['signal', 'Proteasome block, cereblon degradation and antibodies push myeloma cells into apoptosis.'],
     myeloblast: ['signal', 'Targeted drugs release the block on blast maturation or trigger apoptosis.'],
+    geribeers: ['signal', 'Sedatives, anticholinergics and antipsychotics act on brain receptors; other classes act on the β cell, kidney and stomach.'],
+    gerikid: ['blood', 'Drugs reach their targets through the blood and are filtered by a glomerulus that slows with age.'],
     giIbd: ['cytokine', 'Bacteria cross a broken barrier; dendritic cells, T cells and cytokines drive inflammation and lymphocytes home to the gut.']
   };
 

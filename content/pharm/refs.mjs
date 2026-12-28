@@ -153,6 +153,8 @@ export const REF = {
   joglar: R('10.1161/CIR.0000000000001193', 'Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial fibrillation. Circulation 2024;149:e1'), // 38033089
   ada: R('10.2337/dc25-S009', 'American Diabetes Association Professional Practice Committee. 9. Pharmacologic approaches to glycemic treatment: Standards of Care in Diabetes—2025. Diabetes Care 2025;48(Suppl 1):S181'), // 39651989
   grundy: R('10.1161/CIR.0000000000000625', 'Grundy SM, et al. 2018 AHA/ACC guideline on the management of blood cholesterol. Circulation 2019;139:e1082'), // 30586774
+  stopp3: R('10.1007/s41999-023-00777-y', 'O\'Mahony D, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 3. Eur Geriatr Med 2023;14:625'), // 37256475
+  grayach: R('10.1001/jamainternmed.2014.7663', 'Gray SL, et al. Cumulative use of strong anticholinergics and incident dementia: a prospective cohort study. JAMA Intern Med 2015;175:401'), // 25621434
   beers: R('10.1111/jgs.18372', 'American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc 2023;71:2052'), // 37139824
   tomaselli: R('10.1016/j.jacc.2020.04.053', 'Tomaselli GF, et al. 2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants. J Am Coll Cardiol 2020;76:594'), // 32680646
   ellison: R('10.1056/NEJMra1703100', 'Ellison DH, Felker GM. Diuretic treatment in heart failure. N Engl J Med 2017;377:1964'), // 29141174
@@ -313,5 +315,8 @@ export const REF = {
 export const TEXTS = {
   gina: 'Global Initiative for Asthma (GINA). <i>Global Strategy for Asthma Management and Prevention</i> (annual report, ginasthma.org).',
   gold: 'Global Initiative for Chronic Obstructive Lung Disease (GOLD). <i>Global Strategy for the Diagnosis, Management, and Prevention of COPD</i> (annual report, goldcopd.org).',
+  pottie: 'Pottie K, et al. Deprescribing benzodiazepine receptor agonists: evidence-based clinical practice guideline. Can Fam Physician 2018;64:339 (PMID 29760253; no DOI listed in PubMed).',
+  farrell: 'Farrell B, et al. Deprescribing proton pump inhibitors: evidence-based clinical practice guideline. Can Fam Physician 2017;63:354 (PMID 28500192; no DOI listed in PubMed).',
+  bjerre: 'Bjerre LM, et al. Deprescribing antipsychotics for behavioural and psychological symptoms of dementia and insomnia: evidence-based clinical practice guideline. Can Fam Physician 2018;64:17 (PMID 29358245; no DOI listed in PubMed).',
   label: 'US prescribing information (FDA labels) for individual drugs: renal dose limits and boxed warnings.'
 };

@@ -8,7 +8,7 @@ import fs from 'node:fs';
 // GI modules are generated with the GI data (build/port/port-gi-pharm.mjs writes gi-mods.json)
 const GIMODS = JSON.parse(fs.readFileSync(new URL('./gi-mods.json', import.meta.url), 'utf8'));
 
-const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'data-gi', 'data-neuro2', 'data-heme2', 'data-onc2', 'data-more', 'data-derm', 'data-icu2', 'data-b5a', 'data-b5b', 'data-b5c', 'data-b6', 'data-maps', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'art-gi', 'art-neuro2', 'art-heme2', 'art-onc2', 'art-more', 'art-derm', 'art-icu2', 'art-b5a', 'art-b5b', 'art-b5c', 'art-b6', 'art-maps', 'im-pharm-anim', 'im-pharm-atlas'];
+const JS = ['data-core', 'data-cardio', 'data-heme', 'data-renal', 'data-pulm', 'data-endo', 'data-id', 'data-rheum', 'data-neuro', 'data-onc', 'data-icu', 'data-allergy', 'data-gi', 'data-neuro2', 'data-heme2', 'data-onc2', 'data-more', 'data-derm', 'data-icu2', 'data-b5a', 'data-b5b', 'data-b5c', 'data-b6', 'data-geri', 'data-maps', 'art-core', 'art-cardio', 'art-heme', 'art-renal', 'art-pulm', 'art-endo', 'art-id', 'art-rheum', 'art-neuro', 'art-onc', 'art-icu', 'art-allergy', 'art-gi', 'art-neuro2', 'art-heme2', 'art-onc2', 'art-more', 'art-derm', 'art-icu2', 'art-b5a', 'art-b5b', 'art-b5c', 'art-b6', 'art-geri', 'art-maps', 'im-pharm-anim', 'im-pharm-atlas'];
 const extraHead = '\n<link rel="stylesheet" href="../assets/im-pharm/im-pharm-atlas.css">';
 const extraScripts = JS.map(f => `<script src="../assets/im-pharm/${f}.js"></script>`).join('\n') + '\n';
 
@@ -110,6 +110,8 @@ const MODS = {
   sexhorm: { kicker: 'Endocrine', title: 'Sex-hormone replacement and menopause', lede: 'Testosterone for confirmed hypogonadism; estrogen with a progestogen (if there is a uterus) for menopause; NK3 antagonists as a non-hormonal option for hot flushes.' },
   pbcmash: { kicker: 'Hepatology', title: 'PBC and MASH', lede: 'Ursodiol first for PBC, then PPAR or FXR agonists; resmetirom and GLP-1-based weight loss for MASH with fibrosis.' },
   eoe: { kicker: 'Gastroenterology', title: 'Eosinophilic esophagitis', lede: 'PPIs, swallowed topical steroids and dupilumab treat the type 2 inflammation of EoE.' },
+  beers: { kicker: 'Geriatrics', title: 'Beers drug classes and safer alternatives', lede: 'Sedatives, anticholinergics, antipsychotics, sulfonylureas, NSAIDs and long-term PPIs: why each harms older adults, and what to use instead (AGS Beers 2023).' },
+  gerikid: { kicker: 'Geriatrics', title: 'Kidney function and drug dosing in older adults', lede: 'GFR falls with age while creatinine stays normal: dose DOACs, enoxaparin, gabapentinoids, metformin and digoxin by estimated clearance.' },
   diuretics: { kicker: 'Renal', title: 'Diuretics by nephron segment', lede: 'Each diuretic blocks sodium entry at one segment; potency follows how much sodium that segment reclaims, and side effects follow what the downstream segments do with the extra load.' }
 };
 // stage 3: signature maps and comparison dashboards (the data lives in data-maps.js)
@@ -140,9 +142,10 @@ const PAGES = {
   onc: { name: 'Oncology', mods: ['chemo', 'targeted', 'hormonal', 'ici', 'emesis', 'marrow', 'tls', 'hcm', 'adctce', 'driver2', 'myeloma', 'aml'], views: ['chemo', 'targeted', 'hormonal', 'ici', 'emesis', 'marrow', 'urate', 'bone', 'adctce', 'driver2', 'myeloma', 'aml', 'body'], refs: ['escco', 'iris', 'flaura', 'slamon', 'paloma2', 'ebctcg', 'latitude', 'kn024', 'irae', 'antiemesis', 'gcsf', 'tls', 'hcm', 'ascent', 'ev302', 'echelon1', 'tower', 'majestec1', 'alex', 'codebreak100', 'combiad', 'reflect', 'maia', 's0777', 'viale', 'ratify', 'admiral', 'agile', 'apl0406'], texts: ['label'] },
   icu: { name: 'Critical care', mods: ['pressors', 'septicgc', 'sedation'], views: ['pressor', 'septicgc', 'synapse', 'body'], refs: ['ssc21', 'adrenaltrial', 'aprocchss', 'soap2', 'vasst', 'athos3', 'padis', 'sedcom', 'mends2'], texts: ['label'] },
   derm: { name: 'Dermatology', mods: ['acne', 'atopic', 'psoriasis', 'rosacea', 'hairinfest', 'neutroder'], views: ['acne', 'atopic', 'psoriasis', 'rosacea', 'hairinfest', 'neutroder', 'body'], refs: ['acne', 'adtop', 'adsys', 'solo', 'lebri', 'psobio', 'poetyk', 'braveaa', 'allegro', 'thriveaa1', 'effisayil1', 'pioneer', 'sunshine', 'beheard'], texts: ['label'] },
+  geri: { name: 'Geriatrics', flows: ['deprescribe'], mods: ['beers', 'gerikid'], views: ['beers', 'gerikid', 'body'], refs: ['beers', 'stopp3', 'grayach'], texts: ['pottie', 'farrell', 'bjerre', 'label'] },
   allergy: { name: 'Allergy', mods: ['anaph', 'hae', 'rhinitis'], views: ['mast', 'kinin', 'rhinitis', 'body'], refs: ['wao20', 'anaph23', 'haeg', 'fast3', 'help', 'remix'], texts: ['label'] },
 };
-const ALL = { maps: Object.keys(MAPS), cmps: Object.keys(CMP), name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin', 'gitrunk', 'gigland', 'giwall', 'giemesis', 'giimmune', 'seizure', 'migraine', 'parkinson', 'dementia', 'mg', 'ms', 'depress', 'psychosis', 'anemia', 'bleeddis', 'immheme', 'chemo', 'targeted', 'hormonal', 'tb', 'antipara', 'transplant', 'alkali', 'lupus', 'cmp', 'pituitary', 'sexhorm', 'pbcmash', 'eoe', 'acne', 'atopic', 'psoriasis', 'septicgc', 'htn2', 'tgl', 'cfsmoke', 'igan', 'ckdanemia', 'obesity', 'dm2', 'osteo2', 'endotgt', 'antiviral2', 'fungal2', 'analgesia', 'depress2', 'psych2', 'motor', 'nmosd', 'pnhiron', 'adctce', 'driver2', 'gibowel2', 'wilson', 'rhinitis', 'rosacea', 'hairinfest', 'neutroder', 'adhdsleep', 'antibac2', 'cdhp', 'hrs', 'uro', 'myeloma', 'aml'], flows: ['cirrhosis'],
+const ALL = { maps: Object.keys(MAPS), cmps: Object.keys(CMP), name: 'All specialties', mods: Object.keys(MODS), views: ['body', 'heart', 'hf', 'ap', 'angina', 'lipid', 'nephron', 'coag', 'platelet', 'lysis', 'glom', 'hyperk', 'mineral', 'airway', 'pv', 'dm', 'thyroid', 'hpa', 'bone', 'bug', 'fungus', 'virus', 'immune', 'urate', 'synapse', 'ici', 'emesis', 'marrow', 'pressor', 'mast', 'kinin', 'gitrunk', 'gigland', 'giwall', 'giemesis', 'giimmune', 'seizure', 'migraine', 'parkinson', 'dementia', 'mg', 'ms', 'depress', 'psychosis', 'anemia', 'bleeddis', 'immheme', 'chemo', 'targeted', 'hormonal', 'tb', 'antipara', 'transplant', 'alkali', 'lupus', 'cmp', 'pituitary', 'sexhorm', 'pbcmash', 'eoe', 'acne', 'atopic', 'psoriasis', 'septicgc', 'htn2', 'tgl', 'cfsmoke', 'igan', 'ckdanemia', 'obesity', 'dm2', 'osteo2', 'endotgt', 'antiviral2', 'fungal2', 'analgesia', 'depress2', 'psych2', 'motor', 'nmosd', 'pnhiron', 'adctce', 'driver2', 'gibowel2', 'wilson', 'rhinitis', 'rosacea', 'hairinfest', 'neutroder', 'adhdsleep', 'antibac2', 'cdhp', 'hrs', 'uro', 'myeloma', 'aml', 'beers', 'gerikid'], flows: ['cirrhosis', 'deprescribe'],
   refs: [...new Set(Object.values(PAGES).flatMap(p => p.refs))], texts: ['label'] };
 
 const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug card reads"><li class="r1"><span class="rk"><span class="rn" aria-hidden="true">1</span>Anatomy</span><span class="rv">the organ or cell</span></li><li class="r2"><span class="rk"><span class="rn" aria-hidden="true">2</span>Target</span><span class="rv">receptor, channel or enzyme</span></li><li class="r3"><span class="rk"><span class="rn" aria-hidden="true">3</span>Mechanism</span><span class="rv">what the drug does to it</span></li><li class="r4"><span class="rk"><span class="rn" aria-hidden="true">4</span>Physiologic effect</span><span class="rv">what changes in the body</span></li><li class="r5"><span class="rk"><span class="rn" aria-hidden="true">5</span>Clinical use</span><span class="rv">when we prescribe it</span></li></ol>';
@@ -151,6 +154,35 @@ const RIBBON = '<ol class="ipa-ribbon ipa-legend" aria-label="How every drug car
 const chip = (id, name) => `<button type="button" class="ipa-dchip" data-go="ipa-d-${id}">${name}</button>`;
 const chips = (...a) => ` <span class="ipa-dchips">${a.map(x => chip(...x)).join('')}</span>`;
 const FLOWS = {
+  deprescribe: { kicker: 'Geriatrics · deprescribing', title: 'Deprescribing: how to taper common drugs',
+    lede: 'Stopping a drug is a treatment decision too: agree the goal with the patient, taper slowly, and plan what to watch for. Drug chips open the mechanism card.',
+    src: 'Pottie 2018 (benzodiazepine receptor agonists), Farrell 2017 (PPIs), Bjerre 2018 (antipsychotics): Canadian evidence-based deprescribing guidelines; AGS Beers Criteria 2023.',
+    cards: [
+      ['Benzodiazepines and Z-drugs', [
+        ['Offer a taper to every older adult taking one for insomnia, whatever the duration of use.' + chips(['lorazepam', 'Lorazepam'], ['zolpidem', 'Zolpidem'])],
+        ['Reduce the dose by about 25% every 2 weeks; use 12.5% steps near the end, or planned drug-free nights.'],
+        ['Add cognitive behavioural therapy for insomnia and sleep hygiene: it raises success.'],
+        ['Expect temporary rebound insomnia and anxiety; slow the taper rather than stop it.'],
+        ['Never stop abruptly after long-term use: withdrawal can cause seizures and delirium.', 1]]],
+      ['Proton pump inhibitors', [
+        ['Check the indication: keep for Barrett esophagus, severe esophagitis, a past bleeding ulcer, or high-risk NSAID or antiplatelet use.' + chips(['omeprazole', 'Omeprazole'], ['pantoprazole', 'Pantoprazole'])],
+        ['For GERD or mild esophagitis treated at least 4 weeks with symptoms resolved: lower the daily dose, or stop and use on demand.'],
+        ['Warn about rebound heartburn for a few weeks; an antacid or H2 blocker helps.'],
+        ['Review at 4 and 12 weeks; restart only if symptoms return.'],
+        ['Alarm symptoms (bleeding, weight loss, dysphagia) need endoscopy, not a PPI restart.', 1]]],
+      ['Antipsychotics in dementia or for insomnia', [
+        ['Reassess behaviour treated for 3 months or more once symptoms are stable; insomnia alone is not an indication.' + chips(['quetiapine', 'Quetiapine'], ['risperidone', 'Risperidone'])],
+        ['Taper in steps (for example to 75%, 50% and 25% of the dose, every 1–2 weeks), then stop.'],
+        ['Use non-drug approaches: find pain, constipation, retention, noise or boredom.'],
+        ['Monitor for return of distressing symptoms; restart at the lowest dose only if needed.'],
+        ['Severe agitation with danger, psychosis or a primary psychiatric disorder: involve psychiatry.', 1]]],
+      ['Anticholinergic burden', [
+        ['List every drug with anticholinergic effects, including over-the-counter sleep aids and allergy pills.' + chips(['diphenhydramine', 'Diphenhydramine'], ['oxybutynin', 'Oxybutynin'])],
+        ['Burden scales add each drug\'s score: the total matters more than any one drug.'],
+        ['Swap first: sleep measures for diphenhydramine; mirabegron or bladder training for oxybutynin; sertraline for paroxetine.' + chips(['mirabegron', 'Mirabegron'])],
+        ['Taper tricyclics and paroxetine slowly to avoid cholinergic rebound and discontinuation symptoms.'],
+        ['New confusion, retention or constipation: look for an anticholinergic first.', 1]]]
+    ] },
   cirrhosis: { kicker: 'Gastroenterology · chronic liver disease', title: 'Management maps in cirrhosis',
     lede: 'Four pathways that share the same physiology: portal hypertension drives splanchnic vasodilation, sodium retention, gut bacterial translocation and ammonia shunting. Drug chips open the mechanism card.',
     src: 'AASLD ascites, SBP and HRS guidance 2021; Baveno VII 2022; AASLD/EASL hepatic encephalopathy guideline 2014.',
