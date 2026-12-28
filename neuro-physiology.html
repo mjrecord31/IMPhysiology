@@ -1050,6 +1050,17 @@ body.pd-modal{overflow:hidden}
 .vz-full .vz-bar .anat-fsw .sw-track{width:34px;height:20px}
 .vz-full .vz-bar .anat-fsw .sw-knob{width:14px;height:14px}
 .vz-full .vz-bar .anat-fsw[aria-checked="true"] .sw-knob{left:17px}
+
+/* sidebar on a specialty page: the topic headings and the "Other specialties" dropdown read clearly */
+#nav .navtopic>.navrow .topic-main{font-size:15.5px;font-weight:800;color:#fff;line-height:1.3;padding:7px 8px}
+#nav .navtopic+.navtopic{margin-top:6px}
+#nav .subnav a{font-size:13px}
+.navspecs-head:has(.side-other){margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.navspecs-toggle.side-other{font-size:14.5px;font-weight:800;text-transform:none;letter-spacing:0;opacity:1;padding:10px 12px;margin:0;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:rgba(255,255,255,.07)}
+.navspecs-toggle.side-other:hover{background:rgba(255,255,255,.14)}
+.navspecs-toggle.side-other .chev{width:8px;height:8px}
+.navlabel.side-spec{font-size:13px;font-weight:800;opacity:1;color:#fff;letter-spacing:.08em;margin:16px 10px 7px}
+.navlabel.side-spec .sdot{width:10px;height:10px}
 </style>
 </head><body data-spec="neuro" data-page="physiology" data-root="../" data-filter-ph="Filter physiology (e.g., CPP, myasthenia)">
 <div class="shell"><aside data-shell="aside"></aside><main>
@@ -1286,7 +1297,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     else if(cur)h+='<div class="navlabel side-spec"><span class="sdot '+cur.id+'" aria-hidden="true"></span>'+escH(cur.name)+'</div>';
     h+='<div class="search"><input aria-label="Filter this page" id="q" placeholder="'+escH(BODY.dataset.filterPh||'Filter this page')+'" type="search"></div>';
     h+='<div class="navlabel">On this page</div><nav id="nav" aria-label="Topics">'+navHTML()+'</nav>';
-    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle" aria-expanded="true" aria-controls="navspecs">'+(SPEC?'Other specialties':'Specialties')+'<span class="chev" aria-hidden="true"></span></button>'+
+    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle'+(SPEC?' side-other':'')+'" aria-expanded="true" aria-controls="navspecs">'+(SPEC?'Other specialties':'Specialties')+'<span class="chev" aria-hidden="true"></span></button>'+
       '<button type="button" class="navspecs-all" aria-controls="navspecs">Expand all</button></div>';
     // each body system is collapsed to one line by default; open it to see its specialties
     h+='<nav class="navspecs" id="navspecs" aria-label="Specialties">'+specGroups().map((g,i)=>{
