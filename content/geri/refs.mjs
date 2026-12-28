@@ -22,6 +22,17 @@ export const REF = {
   edsberg: R('10.1097/WON.0000000000000281', 'Edsberg LE, et al. Revised National Pressure Ulcer Advisory Panel pressure injury staging system. J Wound Ostomy Continence Nurs 2016;43:585'), // 27749790
   bateni: R('10.1016/j.apmr.2004.04.023', 'Bateni H, Maki BE. Assistive devices for balance and mobility: benefits, demands, and adverse consequences. Arch Phys Med Rehabil 2005;86:134'), // 15641004
   wgfalls: R('10.1093/ageing/afac205', 'Montero-Odasso M, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing 2022;51:afac205'), // 36178003
+  fast: 'Reisberg B. Functional assessment staging (FAST). Psychopharmacol Bull 1988;24:653 (PMID 3249767; no DOI in PubMed)',
+  minicog: R('10.1002/1099-1166(200011)15:11<1021::aid-gps234>3.0.co;2-6', 'Borson S, et al. The Mini-Cog: a cognitive "vital signs" measure for dementia screening in multi-lingual elderly. Int J Geriatr Psychiatry 2000;15:1021'), // 11113982
+  minicog2: R('10.1046/j.1532-5415.2003.51465.x', 'Borson S, et al. The Mini-Cog as a screen for dementia: validation in a population-based sample. J Am Geriatr Soc 2003;51:1451'), // 14511167
+  ad8: R('10.1212/01.wnl.0000172958.95282.2a', 'Galvin JE, et al. The AD8: a brief informant interview to detect dementia. Neurology 2005;65:559'), // 16116116
+  fourat: R('10.1093/ageing/afu021', 'Bellelli G, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing 2014;43:496'), // 24590568
+  phq2: R('10.1097/01.MLR.0000093487.78664.3C', 'Kroenke K, Spitzer RL, Williams JBW. The Patient Health Questionnaire-2: validity of a two-item depression screener. Med Care 2003;41:1284'), // 14583691
+  katz: R('10.1001/jama.1963.03060120024016', 'Katz S, et al. Studies of illness in the aged. The index of ADL: a standardized measure of biological and psychosocial function. JAMA 1963;185:914'), // 14044222
+  lawton: 'Lawton MP, Brody EM. Assessment of older people: self-maintaining and instrumental activities of daily living. Gerontologist 1969;9:179 (PMID 5349366; no DOI in PubMed)',
+  cfs: R('10.1503/cmaj.050051', 'Rockwood K, et al. A global clinical measure of fitness and frailty in elderly people. CMAJ 2005;173:489'), // 16129869
+  cfs2: R('10.5770/cgj.23.463', 'Rockwood K, Theou O. Using the Clinical Frailty Scale in allocating scarce health care resources. Can Geriatr J 2020;23:210'), // 32904824
+  tug: R('10.1111/j.1532-5415.1991.tb01616.x', 'Podsiadlo D, Richardson S. The timed "Up & Go": a test of basic functional mobility for frail elderly persons. J Am Geriatr Soc 1991;39:142'), // 1991946
   stopp3: R('10.1007/s41999-023-00777-y', 'O\'Mahony D, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 3. Eur Geriatr Med 2023;14:625') // 37256475
 };
 // PubMed lists no DOI for these; cited by PMID.

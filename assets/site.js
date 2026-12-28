@@ -14,8 +14,8 @@ const ROOT=BODY.dataset.root||'';
 const PAGE=SPEC?SPEC+'/'+PKIND:(['patient','anat-hub','pharm-hub'].includes(PKIND)?PKIND:'hub'); // page key used by search entries
 const specById=Object.fromEntries((M.specs||[]).map(s=>[s.id,s]));
 const PAGE_NAMES={physiology:'physiology',anatomy:'surgical anatomy',tools:'calculators',pharmacology:'pharmacology',atlas:'pharmacology atlas'};
-const PAGE_LABEL=(s,p)=>s==='pharm'?({anatomy:'Body maps',atlas:'Pharmacology atlas'}[p]||p):({physiology:'Physiology',anatomy:'Surgical anatomy',tools:'Calculators',pharmacology:'Pharmacology'}[p]||p);
-const pageName=(s,p)=>s==='pharm'?({anatomy:'body maps',atlas:'atlas'}[p]||p):(PAGE_NAMES[p]||p);
+const PAGE_LABEL=(s,p)=>s==='geri'&&p==='tools'?'Assessments':s==='pharm'?({anatomy:'Body maps',atlas:'Pharmacology atlas'}[p]||p):({physiology:'Physiology',anatomy:'Surgical anatomy',tools:'Calculators',pharmacology:'Pharmacology'}[p]||p);
+const pageName=(s,p)=>s==='geri'&&p==='tools'?'assessments':s==='pharm'?({anatomy:'body maps',atlas:'atlas'}[p]||p):(PAGE_NAMES[p]||p);
 function pageHref(key){ // key: 'gi/physiology' | 'hub'
   if(key==='hub')return M.inline?'index.html':ROOT+'index.html';
   if(key==='patient')return M.inline?'patient-diagrams.html':ROOT+'patient-diagrams.html';

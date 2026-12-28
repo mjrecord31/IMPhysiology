@@ -607,3 +607,14 @@ body.pd-modal{overflow:hidden}
 .fit-pre{display:flex;gap:6px;flex-wrap:wrap}
 .fit-pre button{font:inherit;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);cursor:pointer}
 .fit-note{flex-basis:100%;color:var(--muted);font-size:12px}
+
+/* geriatric assessment tools */
+.fastlad{display:flex;gap:4px;margin-top:10px}
+.fastlad span{flex:1;text-align:center;padding:6px 0;border-radius:6px;border:1px solid var(--line);font-weight:800;font-size:13px;color:var(--muted);background:var(--paper)}
+.fastlad span.past{background:var(--soft);color:var(--ink)}
+.fastlad span.on{background:var(--blue);border-color:var(--blue);color:var(--paper);outline:2px solid var(--blue2);outline-offset:1px}
+.pfig .ctile{fill:var(--paper);stroke:var(--line);stroke-width:1.5}
+.pfig .hot:hover>.ctile,.pfig .hot.sel>.ctile{stroke:var(--blue);stroke-width:3}
+.pfig .ccore{fill:var(--soft);stroke:var(--blue);stroke-width:2}
+.pfig .cspoke{stroke:var(--line);stroke-width:2}
+.scorecard .subtle{font-size:13px;color:var(--muted);margin:4px 0}

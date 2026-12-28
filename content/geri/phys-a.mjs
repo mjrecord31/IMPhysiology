@@ -102,7 +102,7 @@ export const delirium = () => section({
     { stem: 'Benzodiazepines are appropriate for delirium from:', opts: ['UTI', 'Alcohol withdrawal', 'Hypoxia', 'Retention'], ans: 'b', exp: 'Otherwise worsen it.' },
     { stem: 'Key feature separating delirium from dementia:', opts: ['Memory loss', 'Inattention with acute onset', 'Age', 'Language'], ans: 'b', exp: 'Attention.' }
   ] },
-  links: '<a href="../neuro/physiology.html">neurology physiology</a> · <a href="../pharm/anatomy.html">pharmacology: anticholinergic burden map</a>',
+  links: '<a href="../geri/tools.html#geri-tools-del">4AT delirium screen</a> · <a href="../neuro/physiology.html">neurology physiology</a> · <a href="../pharm/anatomy.html">pharmacology: anticholinergic burden map</a>',
   sources: [REF.inouye14, REF.cam, REF.marcantonio]
 });
 
@@ -184,7 +184,7 @@ export const falls = () => section({
     { stem: 'Fried frailty needs how many criteria?', opts: ['1', '2', '3 or more', 'All 5'], ans: 'c', exp: '1–2 is prefrail.' },
     { stem: 'Most effective single intervention class:', opts: ['Hip protectors', 'Exercise with balance training', 'Bed alarms', 'Restraints'], ans: 'b', exp: 'Plus deprescribing.' }
   ] },
-  links: '<a href="../endo/physiology.html">endocrinology: bone and calcium</a> · <a href="../neuro/physiology.html">neurology: gait</a>',
+  links: '<a href="../geri/tools.html#geri-tools-frail">Clinical Frailty Scale, TUG and sarcopenia tools</a> · <a href="../endo/physiology.html">endocrinology: bone and calcium</a> · <a href="../neuro/physiology.html">neurology: gait</a>',
   sources: [REF.tinetti, REF.fried]
 });
 

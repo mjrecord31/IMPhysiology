@@ -165,7 +165,7 @@ export const nutr = () => section({
     { stem: 'What should be given before restarting feeding in a patient at high refeeding risk?', opts: ['Thiamine', 'Folate only', 'Insulin', 'Bicarbonate'], ans: 'a', exp: 'Prevents Wernicke encephalopathy.' },
     { stem: 'Best treatment for sarcopenia:', opts: ['Bed rest', 'Resistance exercise with adequate protein', 'Testosterone for all', 'Appetite stimulants'], ans: 'b', exp: 'Exercise is the core.' }
   ] },
-  links: '<a href="#geri-falls">falls and frailty</a> · <a href="../neuro/physiology.html#neuro-stroke">stroke</a> · <a href="../gi/physiology.html">GI physiology</a>',
+  links: '<a href="../geri/tools.html#geri-tools-frail">sarcopenia check (grip, chair stands, gait speed)</a> · <a href="#geri-falls">falls and frailty</a> · <a href="../neuro/physiology.html#neuro-stroke">stroke</a> · <a href="../gi/physiology.html">GI physiology</a>',
   sources: [REF.espen, REF.ewgsop2, REF.agstube, REF.refeed]
 });
 
@@ -244,7 +244,7 @@ export const cog = () => section({
     { stem: 'Which is NOT one of the four capacity abilities?', opts: ['Understanding', 'Appreciation', 'Agreeing with the doctor', 'Expressing a choice'], ans: 'c', exp: 'Patients may refuse.' },
     { stem: 'A surrogate should decide based on:', opts: ['Their own preference', 'What the patient would have wanted', 'The physician\'s view', 'Cost'], ans: 'b', exp: 'Substituted judgment.' }
   ] },
-  links: '<a href="#geri-delirium">delirium</a> · <a href="../neuro/pharmacology.html">dementia drugs</a> · <a href="pharmacology.html">deprescribing antipsychotics</a>',
+  links: '<a href="../geri/tools.html#geri-tools-cog">FAST, Mini-Cog and AD8 tools</a> · <a href="#geri-delirium">delirium</a> · <a href="../neuro/pharmacology.html">dementia drugs</a> · <a href="pharmacology.html">deprescribing antipsychotics</a>',
   sources: [REF.livingston, REF.appelbaum, REF.grayach]
 });
 
