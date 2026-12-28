@@ -358,6 +358,14 @@ details.pcase .reveal{margin-top:8px}
 .pfig .ovfill{fill:var(--c-acid);fill-opacity:.16;stroke:var(--c-acid);stroke-width:1.5;stroke-dasharray:4 3}
 @media (prefers-reduced-motion: reduce){.pfig .flow{animation:none}}
 /* quiz */
+details.pquiz-fold{border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:8px;background:var(--paper);margin:12px 0}
+details.pquiz-fold>summary{list-style:none;cursor:pointer;padding:10px 14px;font-weight:700;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+details.pquiz-fold>summary::-webkit-details-marker{display:none}
+details.pquiz-fold>summary::before{content:'▸';display:inline-block;transition:transform .15s;color:var(--muted)}
+details.pquiz-fold[open]>summary::before{transform:rotate(90deg)}
+@media (prefers-reduced-motion:reduce){details.pquiz-fold>summary::before{transition:none}}
+details.pquiz-fold>summary .pqf-n{font-weight:600;font-size:.85em;color:var(--muted)}
+details.pquiz-fold>.pquiz{border:0;margin:0;border-radius:0 0 8px 8px;border-top:1px solid var(--line)}
 .pquiz{border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:12px 14px;margin:14px 0}
 .pquiz-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .pquiz-h h3{margin:0}

@@ -176,6 +176,11 @@ export async function run({ browser, url, quick = false }) {
       if (await pg.$(f + '.hot')) { const c = await capText(); if (!c.trim()) errors.push(at + ' #' + id + ': hotspot left empty caption'); }
     }
     // quizzes: answer all (first wrong where possible), score updates, reset
+    // quizzes are folded (optional): each starts closed, then is opened to test it
+    const folds = await pg.$$eval('details.pquiz-fold', ds => ds.map(d => d.open));
+    if (folds.some(o => o)) errors.push(at + ': a quiz is open by default');
+    if (folds.length !== (await pg.$$('.pquiz')).length) errors.push(at + ': quiz not inside a collapsed fold');
+    await pg.$$eval('details.pquiz-fold', ds => ds.forEach(d => { d.open = true; }));
     const quizzes = await pg.$$('.pquiz');
     let nQ = 0;
     for (const qz of quizzes) {

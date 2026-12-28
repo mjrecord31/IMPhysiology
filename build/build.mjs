@@ -76,8 +76,26 @@ const pharmAll = '<div class="spec-systems"><div class="spec-grid spec-all"><div
   Object.keys(PH.modules).length + ' mechanism maps, signature maps, comparison dashboards and study mode.</p><div class="links"><a class="btn primary" href="pharm/atlas.html">Open the atlas</a></div></div>' +
   '<div class="spec-card pharm"><h4><span class="sdot pharm" aria-hidden="true"></span>Pharmacology body maps</h4><p>Hover-to-learn drug maps on the body: where each drug class acts and what it does to the organs, with clinical notes.</p><div class="links"><a class="btn primary" href="pharm/anatomy.html">Open body maps</a></div></div></div></div>';
 
+// quizzes are optional: every .pquiz block is wrapped in a collapsed <details> (works without JavaScript; search hits open it)
+function foldQuizzes(h) {
+  const OPEN = '<div class="pquiz">';
+  let out = '', i = 0;
+  for (;;) {
+    const a = h.indexOf(OPEN, i);
+    if (a < 0) return out + h.slice(i);
+    let depth = 0, j = a, end = -1;
+    const tag = /<div\b|<\/div>/g; tag.lastIndex = a;
+    for (let m; (m = tag.exec(h));) { depth += m[0] === '</div>' ? -1 : 1; if (!depth) { end = m.index + 6; break; } }
+    if (end < 0) throw new Error('foldQuizzes: unbalanced quiz markup');
+    const block = h.slice(a, end), n = (block.match(/class="pq"/g) || []).length;
+    const title = ((block.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1] || 'Quiz').trim();
+    out += h.slice(i, a) + `<details class="pquiz-fold"><summary><span class="pqf-t">${title}</span><span class="pqf-n">Optional · ${n} question${n === 1 ? '' : 's'}</span></summary>${block}</details>`;
+    i = end; j = end;
+  }
+}
+
 for (const p of pages()) {
-  let h = rd(p.rel);
+  let h = foldQuizzes(rd(p.rel));
   if (p.key === 'anat-hub') h = h.replace('<!-- ANAT-GRID -->', anatGrid);
   if (p.key === 'pharm-hub') h = h.replace('<!-- PHARM-GRID -->', pharmGrid).replace('<!-- PHARM-ALL -->', pharmAll);
   if (p.key === 'hub')
