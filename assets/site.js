@@ -37,7 +37,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     else if(cur)h+='<div class="navlabel side-spec"><span class="sdot '+cur.id+'" aria-hidden="true"></span>'+escH(cur.name)+'</div>';
     h+='<div class="search"><input aria-label="Filter this page" id="q" placeholder="'+escH(BODY.dataset.filterPh||'Filter this page')+'" type="search"></div>';
     h+='<div class="navlabel">On this page</div><nav id="nav" aria-label="Topics">'+navHTML()+'</nav>';
-    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle" aria-expanded="true" aria-controls="navspecs">'+(SPEC?'Other specialties':'Specialties')+'<span class="chev" aria-hidden="true"></span></button>'+
+    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle'+(SPEC?' side-other':'')+'" aria-expanded="true" aria-controls="navspecs">'+(SPEC?'Other specialties':'Specialties')+'<span class="chev" aria-hidden="true"></span></button>'+
       '<button type="button" class="navspecs-all" aria-controls="navspecs">Expand all</button></div>';
     // each body system is collapsed to one line by default; open it to see its specialties
     h+='<nav class="navspecs" id="navspecs" aria-label="Specialties">'+specGroups().map((g,i)=>{
