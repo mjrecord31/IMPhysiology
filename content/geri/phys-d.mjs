@@ -180,8 +180,9 @@ function homeFig() {
   const tub = `<rect class="dvf" x="330" y="236" width="282" height="82" rx="8"/><path class="dv thin" d="M336 244H606"/>`;
   const bench = hot('Tub transfer bench|Straddles the tub wall: sit down outside the tub, then slide across and lift the legs over, so no one has to step over the tub wall. Use with a hand-held shower and non-slip strips in the tub.', [296, 196, 136, 124],
     `<rect class="dvx" x="304" y="214" width="116" height="12" rx="4"/><path class="dv" d="M312 226V318M326 226V236M392 226V236M410 226V236M410 214V176"/>`, ' data-s="2" data-ovhide="haz"');
-  const gbTub = hot('Grab bars at the tub|A vertical bar at the entry steadies the step in and out; a horizontal bar along the wall helps when sitting and standing. Fix into studs or with rated anchors.', [336, 112, 260, 104],
-    `<path class="bar" d="M352 124V200M502 204H588"/><circle class="dvh" cx="352" cy="124" r="4"/><circle class="dvh" cx="352" cy="200" r="4"/><circle class="dvh" cx="502" cy="204" r="4"/><circle class="dvh" cx="588" cy="204" r="4"/>`, ' data-s="4" data-ovhide="haz"');
+  const gbInfo = 'Grab bars at the tub|A vertical bar at the entry steadies the step in and out; a horizontal bar along the wall helps when sitting and standing. Fix into studs or with rated anchors.';
+  const gbTub = hot(gbInfo, [338, 114, 28, 96], `<path class="bar" d="M352 124V200"/><circle class="dvh" cx="352" cy="124" r="4"/><circle class="dvh" cx="352" cy="200" r="4"/>`, ' data-s="4" data-ovhide="haz"') +
+    hot(gbInfo, [504, 192, 94, 24], `<path class="bar" d="M512 204H588"/><circle class="dvh" cx="512" cy="204" r="4"/><circle class="dvh" cx="588" cy="204" r="4"/>`, ' data-s="4" data-ovhide="haz"');
   const shower = hot('Hand-held shower|A shower head on a hose lets the person wash while seated on the bench and keeps the water where it is wanted. Set the water heater to a safe temperature to avoid scalds.', [446, 64, 54, 176],
     `<path class="dv thin" d="M470 70V170"/><rect class="dvx" x="462" y="78" width="16" height="26" rx="5"/><path class="hose" d="M470 104C452 150 500 190 486 236"/>`, ' data-s="3" data-ovhide="haz"');
   const labels = `<g data-ovhide="haz">` + T(115, 140, 'Raised seat, arms', 'sl') + T(218, 172, 'Grab bar', 'sl') + T(230, 262, 'Reacher', 'sl', 'end') + T(276, 342, 'Night light', 'sl') +
