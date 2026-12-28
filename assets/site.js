@@ -31,10 +31,13 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
   const cur=specById[SPEC];
   if(aside){
     let h='<div class="brand"><a href="'+pageHref('hub')+'">'+escH(M.site.title)+'<small>'+escH(M.site.subtitle||'')+'</small></a></div>';
-    h+='<nav class="sidetabs" aria-label="Site pages">'+tabsHTML()+'</nav>';
+    // the top bar carries the site-wide tabs; the sidebar keeps to the page in hand: this specialty's pages, then its contents
+    if(cur&&cur.pages.length>1)h+='<div class="navlabel side-spec"><span class="sdot '+cur.id+'" aria-hidden="true"></span>'+escH(cur.name)+'</div><nav class="sideswitch" aria-label="'+escH(cur.name)+' pages">'+
+      cur.pages.map(p=>{const k=cur.id+'/'+p;return '<a href="'+pageHref(k)+'"'+(k===PAGE?' aria-current="page"':'')+'>'+escH(PAGE_LABEL(cur.id,p))+'</a>';}).join('')+'</nav>';
+    else if(cur)h+='<div class="navlabel side-spec"><span class="sdot '+cur.id+'" aria-hidden="true"></span>'+escH(cur.name)+'</div>';
     h+='<div class="search"><input aria-label="Filter this page" id="q" placeholder="'+escH(BODY.dataset.filterPh||'Filter this page')+'" type="search"></div>';
     h+='<div class="navlabel">On this page</div><nav id="nav" aria-label="Topics">'+navHTML()+'</nav>';
-    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle" aria-expanded="true" aria-controls="navspecs">Specialties<span class="chev" aria-hidden="true"></span></button>'+
+    h+='<div class="navspecs-head"><button type="button" class="navspecs-toggle" aria-expanded="true" aria-controls="navspecs">'+(SPEC?'Other specialties':'Specialties')+'<span class="chev" aria-hidden="true"></span></button>'+
       '<button type="button" class="navspecs-all" aria-controls="navspecs">Expand all</button></div>';
     // each body system is collapsed to one line by default; open it to see its specialties
     h+='<nav class="navspecs" id="navspecs" aria-label="Specialties">'+specGroups().map((g,i)=>{
@@ -52,7 +55,7 @@ const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
     gbtns.forEach(b=>b.addEventListener('click',()=>{setOpen(b,b.getAttribute('aria-expanded')!=='true');syncAll();}));
     all.addEventListener('click',()=>{const o=all.textContent==='Expand all';gbtns.forEach(b=>setOpen(b,o));if(o&&ns.hidden){ns.hidden=false;tg.setAttribute('aria-expanded','true');all.hidden=false;}syncAll();});
     const tg=aside.querySelector('.navspecs-toggle'),ns=$('navspecs');
-    if(!SPEC&&window.matchMedia&&matchMedia('(max-width:980px)').matches){ns.hidden=true;tg.setAttribute('aria-expanded','false');all.hidden=true;} // hub on phones: the grid already lists them
+    if(SPEC||(window.matchMedia&&matchMedia('(max-width:980px)').matches)){ns.hidden=true;tg.setAttribute('aria-expanded','false');all.hidden=true;} // a specialty page keeps to its own topic; on hub phones the grid already lists them
     tg.addEventListener('click',()=>{const o=ns.hidden;ns.hidden=!o;tg.setAttribute('aria-expanded',String(o));all.hidden=!o;});
   }
   const TI={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>'};

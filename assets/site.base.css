@@ -443,6 +443,13 @@ main [id]{scroll-margin-top:78px}
 .pagetabs{display:flex;gap:6px;margin:0 0 8px;flex-wrap:wrap}
 .pagetabs a{font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);text-decoration:none}
 .pagetabs a[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:var(--paper)}
+.side-spec{display:flex;align-items:center;gap:7px;opacity:.85;margin-top:14px}
+.side-spec .sdot{flex:none}
+.sideswitch{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px;padding:3px;border:1px solid rgba(255,255,255,.16);border-radius:10px}
+.sideswitch a{flex:1 1 auto;text-align:center;color:var(--sidefg);padding:6px 6px;border-radius:7px;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
+.sideswitch a:hover{background:rgba(255,255,255,.08)}
+.sideswitch a[aria-current="page"]{background:rgba(255,255,255,.16);color:#fff}
+.sideswitch a:focus-visible{outline:2px solid #fff;outline-offset:1px}
 .sidetabs{display:grid;gap:4px;margin:10px 0 4px}
 .sidetabs a{display:block;color:var(--sidefg);padding:7px 10px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.14)}
 .sidetabs a[aria-current="page"]{background:rgba(255,255,255,.14)}
