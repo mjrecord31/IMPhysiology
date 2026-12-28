@@ -565,3 +565,45 @@ body.pd-modal{overflow:hidden}
 .navspecs-toggle.side-other .chev{width:8px;height:8px}
 .navlabel.side-spec{font-size:13px;font-weight:800;opacity:1;color:#fff;letter-spacing:.08em;margin:16px 10px 7px}
 .navlabel.side-spec .sdot{width:10px;height:10px}
+
+/* geriatrics mobility pictures: devices, cane fitting, bathroom */
+.pfig .dv{fill:none;stroke:var(--c-ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.pfig .dv.thin{stroke-width:2}
+.pfig .dvf{fill:var(--c-tis);stroke:var(--c-tisln);stroke-width:1.5}
+.pfig .dvx{fill:var(--c-base);stroke:var(--c-ink);stroke-width:1.2;fill-opacity:.85}
+.pfig .dvr{fill:var(--c-ink)}
+.pfig .dvh{fill:var(--c-ink)}
+.pfig .dvw{fill:none;stroke:var(--c-ink);stroke-width:3}
+.pfig .dvw.thin{stroke-width:1.5}
+.pfig .dvb{fill:none;stroke:var(--c-mut);stroke-width:1.5;stroke-dasharray:4 3}
+.pfig .floor{stroke:var(--c-tisln);stroke-width:3;fill:none}
+.pfig .hitb{fill:transparent;stroke:transparent;stroke-width:2}
+.pfig .hot:focus{outline:none}.pfig .hot:focus-visible>.hitb{stroke:var(--blue);stroke-width:3;stroke-dasharray:6 4}
+.pfig .ovring{fill:none;stroke:var(--c-horm);stroke-width:3;stroke-dasharray:8 5}
+.pfig .okt{fill:var(--c-horm);font-weight:800}.pfig .badt{fill:var(--c-acid);font-weight:800}
+.pfig .skin{fill:var(--c-tis);stroke:var(--c-tisln);stroke-width:1.5}
+.pfig .limb{fill:none;stroke:var(--c-tisln);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.pfig .limb.bad{stroke:var(--c-acid);stroke-opacity:.75}
+.pfig .mark{fill:var(--c-acid)}
+.pfig .guide{stroke:var(--c-acid);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.pfig .gtrack{fill:none;stroke:var(--line);stroke-width:10;stroke-linecap:round}
+.pfig .gband{fill:none;stroke:var(--c-horm);stroke-width:10}
+.pfig .needle{stroke:var(--c-ink);stroke-width:3.5;stroke-linecap:round}
+.pfig .big{font-size:24px}
+.pfig .v-ok{fill:var(--c-horm)}.pfig .v-low,.pfig .v-high{fill:var(--c-acid)}
+.pfig .ghost{stroke:var(--c-acid);stroke-width:3;stroke-dasharray:5 4;fill:none}.pfig .ghostf{fill:none;stroke:var(--c-acid);stroke-width:2}
+.pfig .wall{fill:var(--c-lum);stroke:var(--line)}.pfig .flr{fill:var(--c-tis);opacity:.55}
+.pfig .bar{stroke:var(--c-ink);stroke-width:6;stroke-linecap:round;fill:none}
+.pfig .bar.bad{stroke:var(--c-mut);stroke-width:3}
+.pfig .towel{fill:var(--c-fat);fill-opacity:.55;stroke:var(--c-mut)}
+.pfig .rug{fill:var(--c-acid);fill-opacity:.35;stroke:var(--c-acid);stroke-dasharray:3 2}
+.pfig .hose{fill:none;stroke:var(--c-mut);stroke-width:2.5}
+.pfig .ray{stroke:var(--c-fat);stroke-width:3;stroke-linecap:round}
+.pfig .path{fill:none;stroke:var(--c-fat);stroke-width:4;stroke-dasharray:2 7;stroke-linecap:round}
+.fitctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.fitctl label{font-weight:700}
+.fitctl input[type=range]{flex:1 1 200px;min-width:160px;accent-color:var(--blue)}
+.fitctl output{font-weight:800;min-width:9.5em}
+.fit-pre{display:flex;gap:6px;flex-wrap:wrap}
+.fit-pre button{font:inherit;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--btnline);background:var(--btn);color:var(--btnfg);cursor:pointer}
+.fit-note{flex-basis:100%;color:var(--muted);font-size:12px}

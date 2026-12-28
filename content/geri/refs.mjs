@@ -20,11 +20,15 @@ export const REF = {
   agsdel: R('10.1111/jgs.13281', 'American Geriatrics Society Expert Panel on Postoperative Delirium in Older Adults. American Geriatrics Society abstracted clinical practice guideline for postoperative delirium in older adults. J Am Geriatr Soc 2015;63:142'), // 25495432
   covinsky: R('10.1001/jama.2011.1556', 'Covinsky KE, Pierluissi E, Johnston CB. Hospitalization-associated disability. JAMA 2011;306:1782'), // 22028354
   edsberg: R('10.1097/WON.0000000000000281', 'Edsberg LE, et al. Revised National Pressure Ulcer Advisory Panel pressure injury staging system. J Wound Ostomy Continence Nurs 2016;43:585'), // 27749790
+  bateni: R('10.1016/j.apmr.2004.04.023', 'Bateni H, Maki BE. Assistive devices for balance and mobility: benefits, demands, and adverse consequences. Arch Phys Med Rehabil 2005;86:134'), // 15641004
+  wgfalls: R('10.1093/ageing/afac205', 'Montero-Odasso M, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing 2022;51:afac205'), // 36178003
   stopp3: R('10.1007/s41999-023-00777-y', 'O\'Mahony D, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 3. Eur Geriatr Med 2023;14:625') // 37256475
 };
-// PubMed lists no DOI for these three; cited by PMID.
+// PubMed lists no DOI for these; cited by PMID.
 export const NODOI = {
   pottie: 'Pottie K, et al. Deprescribing benzodiazepine receptor agonists: evidence-based clinical practice guideline. Can Fam Physician 2018;64:339 (PMID 29760253).',
   farrell: 'Farrell B, et al. Deprescribing proton pump inhibitors: evidence-based clinical practice guideline. Can Fam Physician 2017;63:354 (PMID 28500192).',
+  bradley: 'Bradley SM, Hernandez CR. Geriatric assistive devices. Am Fam Physician 2011;84:405 (PMID 21842786).',
+  vanhook: 'Van Hook FW, Demonbreun D, Weiss BD. Ambulatory devices for chronic gait disorders in the elderly. Am Fam Physician 2003;67:1717 (PMID 12725450).',
   bjerre: 'Bjerre LM, et al. Deprescribing antipsychotics for behavioural and psychological symptoms of dementia and insomnia: evidence-based clinical practice guideline. Can Fam Physician 2018;64:17 (PMID 29358245).'
 };
