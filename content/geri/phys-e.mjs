@@ -30,7 +30,7 @@ function sleepFig() {
     `<g data-s="2"><path class="n3mark" d="M${X(2.7)} 230H${X(3.4)}M${X(4.1)} 230H${X(4.7)}"/>` + T(X(3.6), 264, 'deep N3 early in the night', 'ss okt') + '</g>' +
     `<g data-s="3"><path class="remmark" d="M${X(3.6)} 100H${X(3.8)}M${X(5.1)} 100H${X(5.4)}M${X(6.6)} 100H${X(7.0)}M${X(8.0)} 100H${X(8.5)}M${X(8.9)} 100H${X(9.6)}"/>` + T(X(6.6), 86, 'REM periods lengthen toward morning', 'ss') + '</g>' +
     `<g data-s="4"><rect class="circ" x="${X(2.5)}" y="288" width="${X(10) - X(2.5)}" height="16" rx="8"/>` + T(X(6.2), 322, 'Biological night: melatonin high, core temperature low', 'ss') + '</g>' +
-    `<g data-s="1">` + T(X(2.2), 56, 'lights out 23:00', 'ss') + '</g>' + T(320, 352, 'Young adult: 4–5 cycles of about 90 minutes, few awakenings', 'sl') + '</g>';
+    `<g data-s="1">` + T(X(2.2), 56, 'lights out 23:00', 'ss') + '</g>' + `<g data-s="5"><circle class="mark" cx="${X(7.32)}" cy="70" r="5"/>` + T(X(7.32), 56, 'brief awakening', 'ss') + '</g>' + T(320, 352, 'Young adult: 4–5 cycles of about 90 minutes, few awakenings', 'sl') + '</g>';
   const ov = (k, pts, extra, line1, line2 = '') => `<g data-ov="${k}"><path class="hyp ${k}" d="${trace(pts)}"/>${extra}` + T(320, 352, line1, 'sl') + (line2 ? T(320, 370, line2, 'ss') : '') + '</g>';
   const old = ov('old', OLD, `<rect class="circ" x="${X(0.5)}" y="288" width="${X(8) - X(0.5)}" height="16" rx="8"/>` + T(X(4.2), 322, 'Phase advance: sleepy early, awake early', 'ss') +
     T(X(0.9), 56, 'asleep 21:45', 'ss') + T(X(8), 56, 'awake 05:00', 'ss'),
