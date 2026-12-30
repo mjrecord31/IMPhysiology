@@ -33,6 +33,12 @@ export const REF = {
   cfs: R('10.1503/cmaj.050051', 'Rockwood K, et al. A global clinical measure of fitness and frailty in elderly people. CMAJ 2005;173:489'), // 16129869
   cfs2: R('10.5770/cgj.23.463', 'Rockwood K, Theou O. Using the Clinical Frailty Scale in allocating scarce health care resources. Can Geriatr J 2020;23:210'), // 32904824
   tug: R('10.1111/j.1532-5415.1991.tb01616.x', 'Podsiadlo D, Richardson S. The timed "Up & Go": a test of basic functional mobility for frail elderly persons. J Am Geriatr Soc 1991;39:142'), // 1991946
+  ohayon: R('10.1093/sleep/27.7.1255', 'Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. Sleep 2004;27:1255'), // 15586779
+  qaseem: R('10.7326/M15-2175', 'Qaseem A, et al. Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. Ann Intern Med 2016;165:125'), // 27136449
+  sateia: R('10.5664/jcsm.6470', 'Sateia MJ, et al. Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 2017;13:307'), // 27998379
+  edinger: R('10.5664/jcsm.8986', 'Edinger JD, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 2021;17:255'), // 33164742
+  chung: R('10.1097/ALN.0b013e31816d83e4', 'Chung F, et al. STOP questionnaire: a tool to screen patients for obstructive sleep apnea. Anesthesiology 2008;108:812'), // 18431116
+  rls25: R('10.5664/jcsm.11390', 'Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 2025;21:137'), // 39324694
   stopp3: R('10.1007/s41999-023-00777-y', 'O\'Mahony D, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 3. Eur Geriatr Med 2023;14:625') // 37256475
 };
 // PubMed lists no DOI for these; cited by PMID.

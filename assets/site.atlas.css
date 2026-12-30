@@ -618,3 +618,13 @@ body.pd-modal{overflow:hidden}
 .pfig .ccore{fill:var(--soft);stroke:var(--blue);stroke-width:2}
 .pfig .cspoke{stroke:var(--line);stroke-width:2}
 .scorecard .subtle{font-size:13px;color:var(--muted);margin:4px 0}
+
+/* geriatrics sleep hypnogram */
+.pfig .hgrid{stroke:var(--line);stroke-width:1;stroke-dasharray:2 4;fill:none}
+.pfig .hyp{fill:none;stroke:var(--c-base);stroke-width:3;stroke-linejoin:round}
+.pfig .hyp.old,.pfig .hyp.hosp{stroke:var(--c-nerve)}.pfig .hyp.insom,.pfig .hyp.osa{stroke:var(--c-acid)}
+.pfig .n3mark{stroke:var(--c-horm);stroke-width:6;stroke-linecap:round;opacity:.6}
+.pfig .remmark{stroke:var(--c-panc);stroke-width:6;stroke-linecap:round;opacity:.6}
+.pfig .circ{fill:var(--c-nerve);fill-opacity:.22;stroke:var(--c-nerve);stroke-width:1.5}
+.pfig .spo2{fill:none;stroke:var(--c-acid);stroke-width:2}
+.pfig .bell{stroke:var(--c-acid);stroke-width:3;stroke-linecap:round}
